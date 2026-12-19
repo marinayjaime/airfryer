@@ -1,0 +1,870 @@
+[
+  {
+    "id": "PI01",
+    "slug": "patatas-fritas-congeladas",
+    "titulo": "Patatas fritas congeladas extracrujientes",
+    "descripcion": "Patatas fritas de bolsa con Max Crisp: doradas y crujientes en un cuarto de hora, directas del congelador y sin añadir aceite.",
+    "categoria": "picoteo-congelados",
+    "etiquetas": [
+      "congelado",
+      "basico",
+      "para-compartir"
+    ],
+    "raciones": {
+      "base": 2,
+      "min": 1,
+      "max": 4,
+      "maxPorZona": 2,
+      "reparto": "Max Crisp solo funciona en una zona a la vez y no admite Match Cook. En un recipiente van hasta 500 g (2 raciones); para 3 o 4 raciones haz dos tandas consecutivas con los mismos ajustes. Para la segunda usa el otro recipiente o deja templar el primero: los congelados no deben caer sobre el vidrio caliente."
+    },
+    "preparacionMin": 2,
+    "ingredientes": [
+      {
+        "nombre": "Patatas fritas congeladas",
+        "cantidad": 500,
+        "unidad": "g",
+        "escalable": true,
+        "nota": "sin descongelar"
+      },
+      {
+        "nombre": "Sal",
+        "cantidad": null,
+        "unidad": null,
+        "escalable": false,
+        "nota": "al gusto, al sacarlas"
+      },
+      {
+        "nombre": "Pimentón dulce",
+        "cantidad": null,
+        "unidad": null,
+        "escalable": false,
+        "nota": "una pizca, opcional"
+      },
+      {
+        "nombre": "Kétchup",
+        "cantidad": 30,
+        "unidad": "ml",
+        "escalable": true,
+        "nota": "para mojar, opcional"
+      }
+    ],
+    "preparacion": [
+      "Comprueba las instrucciones del envase por si el fabricante da ajustes propios para freidora de aire.",
+      "Coloca la rejilla en uno de los recipientes y echa las patatas congeladas, sin descongelar ni añadir aceite. Repártelas para que queden niveladas."
+    ],
+    "coccion": {
+      "rejilla": true,
+      "carga": {
+        "pesoPorZonaG": 500,
+        "grosorCm": null,
+        "colocacion": "500 g de patatas congeladas niveladas sobre la rejilla, en un solo recipiente."
+      },
+      "fases": [
+        {
+          "funcion": "max-crisp",
+          "temperaturaC": 240,
+          "minutos": 15,
+          "revisarDesdeMin": 12,
+          "avisos": [
+            {
+              "minuto": 8,
+              "accion": "remover",
+              "texto": "Sacude el recipiente o remueve las patatas para que se doren por igual."
+            }
+          ]
+        }
+      ]
+    },
+    "final": [
+      "Sácalas cuando estén doradas y sálalas al momento, con una pizca de pimentón si te apetece.",
+      "Sírvelas enseguida: pierden el crujiente al enfriarse."
+    ],
+    "criterio": {
+      "tipo": "punto",
+      "senal": "De color dorado uniforme, sin llegar a tostarse, crujientes por fuera y tiernas por dentro.",
+      "fabricante": true
+    },
+    "referencias": [
+      {
+        "fuente": "ninja-qsg-af300",
+        "dato": "Tabla Max Crisp: 500 g de patatas fritas congeladas por zona, 15 min.",
+        "adaptacion": "Mismos ajustes. Se remueven en el minuto 8 y se revisan desde el minuto 12; prevalecen las indicaciones del envase."
+      },
+      {
+        "fuente": "ninja-guia-dd10x",
+        "dato": "Max Crisp es una función de temperatura fija.",
+        "adaptacion": "Se usa en una sola zona; para más cantidad se hacen tandas consecutivas."
+      }
+    ],
+    "verificacion": "orientativa",
+    "foto": "patatas-fritas-congeladas"
+  },
+  {
+    "id": "PI02",
+    "slug": "nuggets-de-pollo",
+    "titulo": "Nuggets de pollo (congelados)",
+    "descripcion": "Nuggets de bolsa con Max Crisp, crujientes en menos de diez minutos y sin aceite. Con una salsa de mostaza y miel que se mezcla en un momento.",
+    "categoria": "picoteo-congelados",
+    "etiquetas": [
+      "congelado",
+      "rebozado",
+      "con-salsa"
+    ],
+    "raciones": {
+      "base": 2,
+      "min": 1,
+      "max": 4,
+      "maxPorZona": 2,
+      "reparto": "Max Crisp solo funciona en una zona a la vez y no admite Match Cook. En un recipiente van hasta 350 g (2 raciones); para 3 o 4 raciones haz dos tandas consecutivas con los mismos ajustes. Para la segunda usa el otro recipiente o deja templar el primero: los congelados no deben caer sobre el vidrio caliente."
+    },
+    "preparacionMin": 3,
+    "ingredientes": [
+      {
+        "nombre": "Nuggets de pollo congelados",
+        "cantidad": 350,
+        "unidad": "g",
+        "escalable": true,
+        "nota": "unos 24, sin descongelar",
+        "origen": [
+          "carne"
+        ]
+      },
+      {
+        "nombre": "Mostaza de Dijon",
+        "cantidad": 15,
+        "unidad": "ml",
+        "escalable": true
+      },
+      {
+        "nombre": "Miel",
+        "cantidad": 15,
+        "unidad": "ml",
+        "escalable": true,
+        "origen": [
+          "miel"
+        ]
+      },
+      {
+        "nombre": "Kétchup",
+        "cantidad": 30,
+        "unidad": "ml",
+        "escalable": true,
+        "nota": "para mojar, opcional"
+      }
+    ],
+    "preparacion": [
+      "Mira en el envase si los nuggets vienen precocinados o crudos y qué indica el fabricante: si parten de crudo o da otros tiempos, mandan sus instrucciones.",
+      "Mezcla la mostaza con la miel en un cuenco pequeño.",
+      "Coloca la rejilla en uno de los recipientes y reparte los nuggets congelados en una capa lo más nivelada posible."
+    ],
+    "coccion": {
+      "rejilla": true,
+      "carga": {
+        "pesoPorZonaG": 350,
+        "grosorCm": null,
+        "colocacion": "350 g de nuggets congelados nivelados sobre la rejilla, en un solo recipiente."
+      },
+      "fases": [
+        {
+          "funcion": "max-crisp",
+          "temperaturaC": 240,
+          "minutos": 9,
+          "revisarDesdeMin": 8,
+          "rangoMin": [
+            8,
+            10
+          ],
+          "avisos": [
+            {
+              "minuto": 5,
+              "accion": "remover",
+              "texto": "Sacude el recipiente o remueve los nuggets."
+            }
+          ]
+        }
+      ]
+    },
+    "final": [
+      "Abre el nugget más grueso para comprobar el punto en el centro.",
+      "Sírvelos con la salsa de mostaza y miel y, si quieres, kétchup."
+    ],
+    "criterio": {
+      "tipo": "aves",
+      "senal": "Rebozado dorado y crujiente, y carne blanca, firme y muy caliente hasta el centro.",
+      "fabricante": true
+    },
+    "referencias": [
+      {
+        "fuente": "ninja-qsg-af300",
+        "dato": "Tabla Max Crisp: 350 g de nuggets de pollo congelados (24) por zona, 8–10 min.",
+        "adaptacion": "Mismos ajustes. Se programan 9 min, se remueven en el minuto 5 y se revisan desde el minuto 8; prevalecen las indicaciones del envase."
+      },
+      {
+        "fuente": "aesan-2021-004",
+        "dato": "Carne de aves: 74 °C en el centro del producto.",
+        "adaptacion": "Sin cambios."
+      }
+    ],
+    "verificacion": "orientativa",
+    "foto": "nuggets-de-pollo"
+  },
+  {
+    "id": "PI03",
+    "slug": "aros-de-cebolla",
+    "titulo": "Aros de cebolla (congelados)",
+    "descripcion": "Aros de cebolla rebozados con Max Crisp: nueve minutos del congelador a la mesa, con salsa barbacoa para mojar.",
+    "categoria": "picoteo-congelados",
+    "etiquetas": [
+      "congelado",
+      "rebozado",
+      "para-compartir"
+    ],
+    "raciones": {
+      "base": 2,
+      "min": 1,
+      "max": 4,
+      "maxPorZona": 2,
+      "reparto": "Max Crisp solo funciona en una zona a la vez y no admite Match Cook. En un recipiente van hasta 300 g (2 raciones); para 3 o 4 raciones haz dos tandas consecutivas con los mismos ajustes. Para la segunda usa el otro recipiente o deja templar el primero: los congelados no deben caer sobre el vidrio caliente."
+    },
+    "preparacionMin": 2,
+    "ingredientes": [
+      {
+        "nombre": "Aros de cebolla congelados",
+        "cantidad": 300,
+        "unidad": "g",
+        "escalable": true,
+        "nota": "sin descongelar",
+        "origen": [
+          "elaborado"
+        ]
+      },
+      {
+        "nombre": "Salsa barbacoa",
+        "cantidad": 30,
+        "unidad": "ml",
+        "escalable": true,
+        "nota": "para mojar"
+      },
+      {
+        "nombre": "Pimentón ahumado",
+        "cantidad": null,
+        "unidad": null,
+        "escalable": false,
+        "nota": "una pizca, opcional"
+      },
+      {
+        "nombre": "Sal",
+        "cantidad": null,
+        "unidad": null,
+        "escalable": false,
+        "nota": "al gusto"
+      }
+    ],
+    "preparacion": [
+      "Comprueba las instrucciones del envase por si el fabricante da ajustes propios para freidora de aire.",
+      "Coloca la rejilla en uno de los recipientes y reparte los aros congelados, sin descongelar ni añadir aceite, lo más nivelados posible."
+    ],
+    "coccion": {
+      "rejilla": true,
+      "carga": {
+        "pesoPorZonaG": 300,
+        "grosorCm": null,
+        "colocacion": "300 g de aros congelados nivelados sobre la rejilla, en un solo recipiente."
+      },
+      "fases": [
+        {
+          "funcion": "max-crisp",
+          "temperaturaC": 240,
+          "minutos": 9,
+          "revisarDesdeMin": 7,
+          "avisos": [
+            {
+              "minuto": 5,
+              "accion": "remover",
+              "texto": "Sacude el recipiente o remueve los aros con cuidado."
+            }
+          ]
+        }
+      ]
+    },
+    "final": [
+      "Sácalos cuando estén dorados, antes de que el rebozado se oscurezca.",
+      "Sírvelos al momento con una pizca de sal y de pimentón ahumado y la salsa barbacoa para mojar."
+    ],
+    "criterio": {
+      "tipo": "punto",
+      "senal": "Rebozado dorado y crujiente, sin zonas pálidas ni blandas.",
+      "fabricante": true
+    },
+    "referencias": [
+      {
+        "fuente": "ninja-qsg-af300",
+        "dato": "Tabla Max Crisp: 300 g de aros de cebolla congelados por zona, 9 min.",
+        "adaptacion": "Mismos ajustes. Se remueven en el minuto 5 y se revisan desde el minuto 7; prevalecen las indicaciones del envase."
+      }
+    ],
+    "verificacion": "orientativa",
+    "foto": "aros-de-cebolla"
+  },
+  {
+    "id": "PI04",
+    "slug": "empanadillas-de-atun",
+    "titulo": "Empanadillas de atún",
+    "descripcion": "Empanadillas de obleas con el relleno de siempre: atún, tomate frito y huevo duro. Pinceladas con huevo, salen doradas y crujientes sin freír.",
+    "categoria": "picoteo-congelados",
+    "etiquetas": [
+      "para-compartir"
+    ],
+    "raciones": {
+      "base": 2,
+      "min": 1,
+      "max": 4,
+      "maxPorZona": 1,
+      "reparto": "En cada recipiente caben 4 empanadillas en una capa, que es una ración. La receta base, de 8, ya se reparte 4 y 4 en los dos recipientes con Match Cook; para 3 o 4 raciones haz después una segunda tanda con los mismos ajustes."
+    },
+    "preparacionMin": 20,
+    "reposoMin": 2,
+    "ingredientes": [
+      {
+        "nombre": "Obleas para empanadillas",
+        "cantidad": 8,
+        "unidad": "ud",
+        "escalable": true,
+        "nota": "redondas, de las refrigeradas",
+        "formas": [
+          "Oblea para empanadillas",
+          "Obleas para empanadillas"
+        ]
+      },
+      {
+        "nombre": "Atún en conserva",
+        "cantidad": 120,
+        "unidad": "g",
+        "escalable": true,
+        "nota": "peso escurrido (dos latas pequeñas), en aceite o al natural",
+        "origen": [
+          "pescado"
+        ]
+      },
+      {
+        "nombre": "Tomate frito",
+        "cantidad": 60,
+        "unidad": "ml",
+        "escalable": true
+      },
+      {
+        "nombre": "Huevo duro",
+        "cantidad": 1,
+        "unidad": "ud",
+        "escalable": true,
+        "nota": "ya cocido, pelado y picado",
+        "origen": [
+          "huevo"
+        ],
+        "formas": [
+          "Huevo duro",
+          "Huevos duros"
+        ]
+      },
+      {
+        "nombre": "Huevo batido",
+        "cantidad": 1,
+        "unidad": "ud",
+        "escalable": false,
+        "nota": "para pincelar; con uno basta",
+        "origen": [
+          "huevo"
+        ],
+        "formas": [
+          "Huevo batido",
+          "Huevos batidos"
+        ]
+      }
+    ],
+    "preparacion": [
+      "Desmiga el atún bien escurrido y mézclalo con el tomate frito y el huevo duro picado. El relleno debe quedar jugoso, pero no líquido.",
+      "Pon una cucharada de relleno en el centro de cada oblea, dóblala en media luna y sella el borde apretando con un tenedor.",
+      "Pincela las empanadillas por las dos caras con una capa fina de huevo batido.",
+      "Coloca la rejilla en los dos recipientes y reparte 4 empanadillas en cada uno, en una capa y sin que se toquen: se cocinan a la vez con Match Cook. Si solo haces 4, usa un recipiente."
+    ],
+    "coccion": {
+      "rejilla": true,
+      "carga": {
+        "pesoPorZonaG": null,
+        "grosorCm": null,
+        "colocacion": "Cuatro empanadillas por recipiente, en una capa sobre la rejilla y sin tocarse."
+      },
+      "fases": [
+        {
+          "funcion": "air-fry",
+          "temperaturaC": 180,
+          "minutos": 8,
+          "revisarDesdeMin": 7,
+          "avisos": [
+            {
+              "minuto": 4,
+              "accion": "voltear",
+              "texto": "Da la vuelta a las empanadillas con unas pinzas."
+            }
+          ]
+        }
+      ]
+    },
+    "final": [
+      "Déjalas reposar 2 minutos en un plato: el relleno sale muy caliente.",
+      "Sírvelas templadas o a temperatura ambiente."
+    ],
+    "criterio": {
+      "tipo": "huevo",
+      "senal": "Masa dorada y crujiente por las dos caras, con el huevo de pincelar cuajado y sin zonas crudas en el pliegue."
+    },
+    "referencias": [
+      {
+        "fuente": "dap-empanadillas",
+        "dato": "Empanadillas con obleas grandes pinceladas con huevo, 4 por tanda: 180 °C, 8 min, vuelta a mitad.",
+        "adaptacion": "Relleno clásico de atún, tomate frito y huevo duro. Las 8 empanadillas se reparten 4 y 4 en los dos recipientes con Match Cook y se revisan desde el minuto 7."
+      },
+      {
+        "fuente": "aesan-2021-004",
+        "dato": "Platos con huevo: 70 °C en el centro durante 2 segundos.",
+        "adaptacion": "Sin cambios."
+      }
+    ],
+    "verificacion": "orientativa",
+    "foto": "empanadillas-de-atun"
+  },
+  {
+    "id": "PI05",
+    "slug": "croquetas-congeladas",
+    "titulo": "Croquetas congeladas",
+    "descripcion": "Croquetas de bolsa directas del congelador, pinceladas con aceite para que se doren como si estuvieran fritas. Doce minutos con una vuelta a mitad.",
+    "categoria": "picoteo-congelados",
+    "etiquetas": [
+      "congelado",
+      "rebozado",
+      "para-compartir"
+    ],
+    "raciones": {
+      "base": 2,
+      "min": 1,
+      "max": 4,
+      "maxPorZona": 2,
+      "reparto": "En un recipiente caben 12 croquetas en una capa, sin apilar. Para 3 o 4 raciones repártelas entre los dos recipientes y usa Match Cook con los mismos ajustes."
+    },
+    "preparacionMin": 5,
+    "reposoMin": 2,
+    "ingredientes": [
+      {
+        "nombre": "Croquetas congeladas",
+        "cantidad": 12,
+        "unidad": "ud",
+        "escalable": true,
+        "nota": "unos 350 g, del sabor que prefieras, sin descongelar",
+        "origen": [
+          "elaborado"
+        ],
+        "formas": [
+          "Croqueta congelada",
+          "Croquetas congeladas"
+        ]
+      },
+      {
+        "nombre": "Aceite de oliva virgen extra",
+        "cantidad": 15,
+        "unidad": "ml",
+        "escalable": true,
+        "nota": "para pincelar al principio y a mitad de cocción"
+      },
+      {
+        "nombre": "Canónigos",
+        "cantidad": 50,
+        "unidad": "g",
+        "escalable": true,
+        "nota": "para acompañar"
+      },
+      {
+        "nombre": "Tomates cherry",
+        "cantidad": 100,
+        "unidad": "g",
+        "escalable": true,
+        "nota": "en mitades, para acompañar"
+      }
+    ],
+    "preparacion": [
+      "Comprueba las instrucciones del envase: si el fabricante da ajustes para freidora de aire, mandan los suyos.",
+      "Pincela las croquetas congeladas con la mitad del aceite, sin descongelarlas.",
+      "Coloca la rejilla en el recipiente y pon las croquetas en una sola capa, sin apilarlas y con algo de espacio entre ellas."
+    ],
+    "coccion": {
+      "rejilla": true,
+      "carga": {
+        "pesoPorZonaG": 350,
+        "grosorCm": null,
+        "colocacion": "Doce croquetas congeladas en una sola capa sobre la rejilla, sin apilar."
+      },
+      "fases": [
+        {
+          "funcion": "air-fry",
+          "temperaturaC": 180,
+          "minutos": 12,
+          "avisos": [
+            {
+              "minuto": 6,
+              "accion": "voltear",
+              "texto": "Da la vuelta a las croquetas y vuelve a pincelarlas con aceite."
+            }
+          ]
+        }
+      ]
+    },
+    "final": [
+      "Abre una croqueta: el relleno debe estar muy caliente hasta el centro. Si sigue tibio, añade 1 o 2 minutos con el botón +1 min.",
+      "Déjalas reposar 2 minutos, que por dentro queman, y sírvelas con los canónigos y los tomates."
+    ],
+    "criterio": {
+      "tipo": "sobras",
+      "senal": "Doradas y crujientes por fuera, con el relleno cremoso y muy caliente hasta el centro.",
+      "fabricante": true
+    },
+    "referencias": [
+      {
+        "fuente": "dap-croquetas-congeladas",
+        "dato": "16 croquetas congeladas sin descongelar, en una capa y pinceladas con aceite: 180 °C, 6 min, vuelta y otros 6 min, tras precalentar.",
+        "adaptacion": "Sin precalentar y con 12 croquetas para dos raciones. Mismo tiempo total, con la vuelta en el minuto 6; prevalecen las indicaciones del envase."
+      },
+      {
+        "fuente": "aesan-2021-004",
+        "dato": "Recalentamiento de comidas preparadas: 74 °C en el centro durante 15 segundos.",
+        "adaptacion": "Sin cambios."
+      }
+    ],
+    "verificacion": "orientativa",
+    "foto": "croquetas-congeladas"
+  },
+  {
+    "id": "PI06",
+    "slug": "varitas-de-pescado-congeladas",
+    "titulo": "Varitas de pescado (congeladas)",
+    "descripcion": "Varitas de pescado del congelador, crujientes por las dos caras en un cuarto de hora. Con limón y una salsa fría de yogur y mostaza.",
+    "categoria": "picoteo-congelados",
+    "etiquetas": [
+      "congelado",
+      "rebozado"
+    ],
+    "raciones": {
+      "base": 2,
+      "min": 1,
+      "max": 4,
+      "maxPorZona": 2,
+      "reparto": "En un recipiente caben 10 varitas en una capa (2 raciones). Para 3 o 4 raciones repártelas entre los dos recipientes y usa Match Cook con los mismos ajustes."
+    },
+    "preparacionMin": 4,
+    "ingredientes": [
+      {
+        "nombre": "Varitas de pescado congeladas",
+        "cantidad": 10,
+        "unidad": "ud",
+        "escalable": true,
+        "nota": "unos 280 g, sin descongelar",
+        "origen": [
+          "pescado"
+        ],
+        "formas": [
+          "Varita de pescado congelada",
+          "Varitas de pescado congeladas"
+        ]
+      },
+      {
+        "nombre": "Yogur natural",
+        "cantidad": 60,
+        "unidad": "g",
+        "escalable": true,
+        "nota": "sin azúcar",
+        "origen": [
+          "lacteo"
+        ]
+      },
+      {
+        "nombre": "Mostaza de Dijon",
+        "cantidad": 5,
+        "unidad": "ml",
+        "escalable": true
+      },
+      {
+        "nombre": "Limón",
+        "cantidad": 1,
+        "unidad": "ud",
+        "escalable": true,
+        "nota": "en gajos",
+        "formas": [
+          "Limón",
+          "Limones"
+        ]
+      }
+    ],
+    "preparacion": [
+      "Comprueba las instrucciones del envase: si el fabricante da ajustes propios para freidora de aire, mandan los suyos.",
+      "Mezcla el yogur con la mostaza y guarda la salsa en la nevera.",
+      "Coloca la rejilla en el recipiente y pon las varitas congeladas en una capa, sin que se monten."
+    ],
+    "coccion": {
+      "rejilla": true,
+      "carga": {
+        "pesoPorZonaG": 280,
+        "grosorCm": null,
+        "colocacion": "Diez varitas congeladas en una capa sobre la rejilla, sin montarse."
+      },
+      "fases": [
+        {
+          "funcion": "air-fry",
+          "temperaturaC": 200,
+          "minutos": 15,
+          "revisarDesdeMin": 12,
+          "avisos": [
+            {
+              "minuto": 8,
+              "accion": "voltear",
+              "texto": "Da la vuelta a las varitas con unas pinzas."
+            }
+          ]
+        }
+      ]
+    },
+    "final": [
+      "Abre una varita por el centro para comprobar el punto.",
+      "Sírvelas con la salsa de yogur y gajos de limón."
+    ],
+    "criterio": {
+      "tipo": "pescado",
+      "senal": "Empanado dorado y crujiente por las dos caras, y pescado blanco, opaco y muy caliente en el centro.",
+      "fabricante": true
+    },
+    "referencias": [
+      {
+        "fuente": "ninja-qsg-af300",
+        "dato": "Tabla de congelados (Air Fry): 10 varitas de pescado (280 g) por zona, 200 °C, 15 min.",
+        "adaptacion": "Mismos ajustes, con una vuelta a mitad, en el minuto 8, y revisión desde el minuto 12; prevalecen las indicaciones del envase."
+      },
+      {
+        "fuente": "aesan-2021-004",
+        "dato": "Pescado: 68 °C en el centro durante 15 segundos.",
+        "adaptacion": "Sin cambios."
+      }
+    ],
+    "verificacion": "orientativa",
+    "foto": "varitas-de-pescado-congeladas"
+  },
+  {
+    "id": "PI07",
+    "slug": "pimientos-de-padron",
+    "titulo": "Pimientos de Padrón",
+    "descripcion": "Pimientos de Padrón con una cucharadita de aceite, arrugados y tiernos en ocho minutos y sin salpicar la cocina. La sal gruesa, siempre al final.",
+    "categoria": "picoteo-congelados",
+    "etiquetas": [
+      "basico",
+      "para-compartir"
+    ],
+    "raciones": {
+      "base": 2,
+      "min": 1,
+      "max": 4,
+      "maxPorZona": 2,
+      "reparto": "En un recipiente caben 250 g de pimientos. Para 3 o 4 raciones repártelos entre los dos recipientes y usa Match Cook con los mismos ajustes."
+    },
+    "preparacionMin": 5,
+    "ingredientes": [
+      {
+        "nombre": "Pimientos de Padrón",
+        "cantidad": 250,
+        "unidad": "g",
+        "escalable": true,
+        "nota": "lavados y muy bien secos, con el rabito"
+      },
+      {
+        "nombre": "Aceite de oliva virgen extra",
+        "cantidad": 5,
+        "unidad": "ml",
+        "escalable": true
+      },
+      {
+        "nombre": "Sal gruesa",
+        "cantidad": null,
+        "unidad": null,
+        "escalable": false,
+        "nota": "al gusto, al sacarlos"
+      },
+      {
+        "nombre": "Pan",
+        "cantidad": 100,
+        "unidad": "g",
+        "escalable": true,
+        "nota": "para acompañar, opcional"
+      }
+    ],
+    "preparacion": [
+      "Lava los pimientos y sécalos a conciencia con un paño o papel de cocina: si quedan mojados, se cuecen en lugar de arrugarse.",
+      "Mézclalos en un cuenco con el aceite hasta que queden brillantes.",
+      "Coloca la rejilla en el recipiente y echa los pimientos. Quedarán algo superpuestos; por eso se remueven a mitad."
+    ],
+    "coccion": {
+      "rejilla": true,
+      "carga": {
+        "pesoPorZonaG": 250,
+        "grosorCm": null,
+        "colocacion": "250 g de pimientos repartidos sobre la rejilla, lo más nivelados posible."
+      },
+      "fases": [
+        {
+          "funcion": "air-fry",
+          "temperaturaC": 150,
+          "minutos": 8,
+          "avisos": [
+            {
+              "minuto": 4,
+              "accion": "remover",
+              "texto": "Sacude el recipiente o remueve los pimientos."
+            }
+          ]
+        }
+      ]
+    },
+    "final": [
+      "Pásalos a un plato y espolvoréalos con sal gruesa mientras están calientes.",
+      "Sírvelos enseguida, con pan si quieres."
+    ],
+    "criterio": {
+      "tipo": "punto",
+      "senal": "Piel arrugada, con alguna ampolla tostada, y pimientos blandos al pincharlos."
+    },
+    "referencias": [
+      {
+        "fuente": "dap-pimientos-padron",
+        "dato": "250 g de pimientos secos con una cucharadita de aceite: 150 °C, 8 min; sal gruesa al final.",
+        "adaptacion": "Mismos ajustes y cantidad. Se remueven a mitad, en el minuto 4, porque quedan superpuestos."
+      },
+      {
+        "fuente": "ninja-guia-dd10x",
+        "dato": "Si los alimentos se superponen, la guía aconseja sacudir el recipiente a mitad de cocción.",
+        "adaptacion": "Se aplica con un aviso para remover en el minuto 4."
+      }
+    ],
+    "verificacion": "orientativa",
+    "foto": "pimientos-de-padron"
+  },
+  {
+    "id": "PI08",
+    "slug": "camembert-fundido",
+    "titulo": "Camembert fundido",
+    "descripcion": "Un camembert entero fundido en su caja de madera, con ajo y romero clavados en la corteza. Para romperlo con una cuchara y mojar pan mientras está caliente.",
+    "categoria": "picoteo-congelados",
+    "etiquetas": [
+      "para-compartir"
+    ],
+    "raciones": {
+      "base": 2,
+      "min": 2,
+      "max": 4,
+      "maxPorZona": 2,
+      "reparto": "Un queso por recipiente, para dos de picoteo. Para 4 raciones pon un segundo queso en el otro recipiente y usa Match Cook con los mismos ajustes.",
+      "paso": 2
+    },
+    "preparacionMin": 5,
+    "reposoMin": 2,
+    "ingredientes": [
+      {
+        "nombre": "Queso camembert",
+        "cantidad": 1,
+        "unidad": "ud",
+        "escalable": true,
+        "nota": "entero, de 250 g, en caja de madera",
+        "origen": [
+          "lacteo"
+        ],
+        "formas": [
+          "Queso camembert",
+          "Quesos camembert"
+        ]
+      },
+      {
+        "nombre": "Ajo",
+        "cantidad": 1,
+        "unidad": "ud",
+        "escalable": true,
+        "nota": "en láminas finas",
+        "formas": [
+          "Diente de ajo",
+          "Dientes de ajo"
+        ]
+      },
+      {
+        "nombre": "Ramita de romero fresco",
+        "cantidad": 1,
+        "unidad": "ud",
+        "escalable": true,
+        "nota": "en trocitos",
+        "formas": [
+          "Ramita de romero fresco",
+          "Ramitas de romero fresco"
+        ]
+      },
+      {
+        "nombre": "Aceite de oliva virgen extra",
+        "cantidad": 5,
+        "unidad": "ml",
+        "escalable": true
+      },
+      {
+        "nombre": "Pan o picos",
+        "cantidad": 100,
+        "unidad": "g",
+        "escalable": true,
+        "nota": "para mojar"
+      },
+      {
+        "nombre": "Pimienta negra",
+        "cantidad": null,
+        "unidad": null,
+        "escalable": false,
+        "nota": "al gusto"
+      }
+    ],
+    "preparacion": [
+      "Saca el queso de la caja y quítale todo el envoltorio. Forra la base de la caja, sin la tapa, con papel de horno recortado para que no sobresalga, y vuelve a poner el queso dentro. Si la caja no es de madera o lleva piezas de plástico, usa una cazuelita apta para horno.",
+      "Haz unos cortes en la corteza de arriba, sin llegar al fondo, y clava en ellos las láminas de ajo y el romero. Riega con el aceite y un poco de pimienta.",
+      "Coloca la rejilla en el recipiente y pon la caja en el centro, bien asentada."
+    ],
+    "coccion": {
+      "rejilla": true,
+      "carga": {
+        "pesoPorZonaG": 250,
+        "grosorCm": null,
+        "colocacion": "Un camembert de 250 g en su caja forrada, sin tapa, en el centro de la rejilla."
+      },
+      "fases": [
+        {
+          "funcion": "air-fry",
+          "temperaturaC": 160,
+          "minutos": 12,
+          "avisos": []
+        }
+      ]
+    },
+    "final": [
+      "Saca la caja con una espátula o unas pinzas y déjala reposar 2 minutos sobre una tabla.",
+      "Rompe la corteza con una cuchara y sírvelo en la misma caja, con pan o picos para mojar."
+    ],
+    "criterio": {
+      "tipo": "punto",
+      "senal": "El queso tiembla al mover la caja y la corteza cede sin resistencia al presionarla con una cuchara."
+    },
+    "referencias": [
+      {
+        "fuente": "happyfoodie-camembert",
+        "dato": "Camembert de 250 g en su caja forrada o en una fuente de cerámica: 160 °C, 12 min.",
+        "adaptacion": "Mismos ajustes, con cortes en la corteza, ajo, romero y aceite, y la caja apoyada en la rejilla del recipiente."
+      }
+    ],
+    "verificacion": "orientativa",
+    "foto": "camembert-fundido"
+  }
+]

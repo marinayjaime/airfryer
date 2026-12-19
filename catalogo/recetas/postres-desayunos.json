@@ -1,0 +1,1269 @@
+[
+  {
+    "id": "PO01",
+    "slug": "manzanas-asadas",
+    "titulo": "Manzanas asadas con canela",
+    "descripcion": "Manzanas enteras rellenas de mantequilla, azúcar moreno y canela, asadas hasta que la pulpa se puede comer con cuchara.",
+    "categoria": "postres-desayunos",
+    "etiquetas": [
+      "postre",
+      "basico"
+    ],
+    "raciones": {
+      "base": 2,
+      "min": 1,
+      "max": 4,
+      "maxPorZona": 2,
+      "reparto": "En un recipiente caben dos manzanas de pie, separadas. Para 3 o 4 reparte las manzanas entre los dos recipientes y usa Match Cook con los mismos ajustes."
+    },
+    "preparacionMin": 8,
+    "reposoMin": 5,
+    "ingredientes": [
+      {
+        "nombre": "Manzanas golden o reineta",
+        "cantidad": 2,
+        "unidad": "ud",
+        "escalable": true,
+        "nota": "medianas, de unos 180 g",
+        "formas": [
+          "Manzana golden o reineta",
+          "Manzanas golden o reineta"
+        ]
+      },
+      {
+        "nombre": "Mantequilla",
+        "cantidad": 20,
+        "unidad": "g",
+        "escalable": true,
+        "nota": "en dos trozos",
+        "origen": [
+          "lacteo"
+        ]
+      },
+      {
+        "nombre": "Azúcar moreno",
+        "cantidad": 20,
+        "unidad": "g",
+        "escalable": true
+      },
+      {
+        "nombre": "Canela molida",
+        "cantidad": 5,
+        "unidad": "ml",
+        "escalable": true
+      },
+      {
+        "nombre": "Nueces",
+        "cantidad": 20,
+        "unidad": "g",
+        "escalable": true,
+        "nota": "picadas; opcionales"
+      }
+    ],
+    "preparacion": [
+      "Lava las manzanas y quítales el corazón desde arriba con un descorazonador o un cuchillo pequeño, sin perforar la base, para que el relleno no se escape.",
+      "Mezcla el azúcar con la canela y las nueces, rellena los huecos y tapa cada uno con un trozo de mantequilla. Pincha la piel dos o tres veces para que no reviente.",
+      "Coloca la rejilla en el recipiente y pon las manzanas de pie, separadas entre sí."
+    ],
+    "coccion": {
+      "rejilla": true,
+      "carga": {
+        "pesoPorZonaG": 360,
+        "grosorCm": null,
+        "colocacion": "Dos manzanas enteras de pie sobre la rejilla, sin tocarse."
+      },
+      "fases": [
+        {
+          "funcion": "air-fry",
+          "temperaturaC": 200,
+          "minutos": 15,
+          "revisarDesdeMin": 12,
+          "rangoMin": [
+            10,
+            15
+          ],
+          "avisos": []
+        }
+      ]
+    },
+    "final": [
+      "Déjalas templar 5 minutos: el relleno sale muy caliente.",
+      "Sírvelas con su jugo, solas o con yogur o helado de vainilla."
+    ],
+    "criterio": {
+      "tipo": "punto",
+      "senal": "La piel está arrugada y dorada y un cuchillo entra hasta el centro sin resistencia."
+    },
+    "referencias": [
+      {
+        "fuente": "dap-manzanas-asadas",
+        "dato": "2 manzanas medianas enteras y descorazonadas: 200 °C, 10–15 min con la freidora precalentada, hasta que estén tiernas al pincharlas.",
+        "adaptacion": "Relleno propio de mantequilla, azúcar moreno y canela. Aquí no se precalienta: se programa el extremo alto del intervalo, 15 min, y se revisa desde el minuto 12; si siguen firmes, se añade tiempo con «+1 min»."
+      }
+    ],
+    "verificacion": "orientativa",
+    "foto": "manzanas-asadas"
+  },
+  {
+    "id": "PO02",
+    "slug": "brownie-de-chocolate",
+    "titulo": "Brownie de chocolate",
+    "descripcion": "Brownie jugoso de chocolate negro y cacao, horneado directamente en el recipiente forrado con papel. Sale una placa para cortar en ocho porciones.",
+    "categoria": "postres-desayunos",
+    "etiquetas": [
+      "postre",
+      "sin-rejilla",
+      "para-compartir"
+    ],
+    "raciones": {
+      "base": 8,
+      "min": 8,
+      "max": 16,
+      "maxPorZona": 8,
+      "reparto": "Una masa llena un recipiente y da 8 porciones; no la dobles en el mismo recipiente. Para 16, prepara otra masa igual en el segundo recipiente, también sin rejilla y forrado, y usa Match Cook con los mismos ajustes.",
+      "unidad": "porciones",
+      "paso": 8
+    },
+    "preparacionMin": 15,
+    "reposoMin": 20,
+    "ingredientes": [
+      {
+        "nombre": "Chocolate negro",
+        "cantidad": 120,
+        "unidad": "g",
+        "escalable": true,
+        "nota": "para postres, troceado"
+      },
+      {
+        "nombre": "Mantequilla",
+        "cantidad": 80,
+        "unidad": "g",
+        "escalable": true,
+        "origen": [
+          "lacteo"
+        ]
+      },
+      {
+        "nombre": "Azúcar",
+        "cantidad": 175,
+        "unidad": "g",
+        "escalable": true
+      },
+      {
+        "nombre": "Huevos",
+        "cantidad": 2,
+        "unidad": "ud",
+        "escalable": true,
+        "nota": "medianos, a temperatura ambiente",
+        "origen": [
+          "huevo"
+        ],
+        "formas": [
+          "Huevo",
+          "Huevos"
+        ]
+      },
+      {
+        "nombre": "Harina de trigo",
+        "cantidad": 60,
+        "unidad": "g",
+        "escalable": true
+      },
+      {
+        "nombre": "Cacao puro en polvo",
+        "cantidad": 30,
+        "unidad": "g",
+        "escalable": true
+      },
+      {
+        "nombre": "Sal",
+        "cantidad": null,
+        "unidad": null,
+        "escalable": false,
+        "nota": "una pizca"
+      }
+    ],
+    "preparacion": [
+      "Retira la rejilla y forra el recipiente, en frío, con una hoja de papel de horno que cubra el fondo y suba por las paredes. Deja que sobresalga unos centímetros por encima de la masa para tirar de él después, sin pasar del borde del recipiente.",
+      "Funde el chocolate con la mantequilla al baño maría o en el microondas, en golpes de 30 segundos, y deja que se temple 5 minutos.",
+      "Bate los huevos con el azúcar y la sal hasta que espumen, incorpora el chocolate fundido y, por último, la harina y el cacao tamizados, mezclando lo justo.",
+      "Vierte la masa en el recipiente forrado, sin rejilla, y alisa la superficie."
+    ],
+    "coccion": {
+      "rejilla": false,
+      "carga": {
+        "pesoPorZonaG": null,
+        "grosorCm": null,
+        "colocacion": "Masa extendida en una capa uniforme sobre papel de horno, directamente en el recipiente sin rejilla."
+      },
+      "fases": [
+        {
+          "funcion": "bake",
+          "temperaturaC": 160,
+          "minutos": 38,
+          "revisarDesdeMin": 35,
+          "rangoMin": [
+            35,
+            40
+          ],
+          "avisos": []
+        }
+      ]
+    },
+    "final": [
+      "Comprueba el punto con un palillo en el centro.",
+      "Saca el recipiente, apóyalo sobre un salvamanteles seco y deja enfriar el brownie dentro 20 minutos.",
+      "Tira del papel para desmoldarlo y córtalo en 8 porciones."
+    ],
+    "criterio": {
+      "tipo": "huevo",
+      "senal": "La superficie está seca y agrietada, los bordes se separan del papel y un palillo clavado en el centro sale con migas húmedas, sin masa líquida."
+    },
+    "referencias": [
+      {
+        "fuente": "ninja-qsg-af300",
+        "dato": "Receta de la guía: brownie con 120 g de chocolate, 175 g de azúcar, 2 huevos, 60 g de harina y 30 g de cacao, en el cajón sin rejilla forrado con papel, Bake 160 °C, 35–40 min.",
+        "adaptacion": "Sin crema de cacahuete: la grasa es mantequilla. Se programan 38 min y se revisa desde el minuto 35."
+      },
+      {
+        "fuente": "aesan-2021-004",
+        "dato": "Platos con huevo: 70 °C en el centro.",
+        "adaptacion": "Sin cambios."
+      }
+    ],
+    "verificacion": "orientativa",
+    "foto": "brownie-de-chocolate"
+  },
+  {
+    "id": "PO03",
+    "slug": "magdalenas-de-platano",
+    "titulo": "Magdalenas de plátano",
+    "descripcion": "Magdalenas tiernas de plátano muy maduro con un toque de canela, horneadas en cápsulas dobles de papel. Salen seis por recipiente.",
+    "categoria": "postres-desayunos",
+    "etiquetas": [
+      "desayuno",
+      "postre",
+      "sin-rejilla"
+    ],
+    "raciones": {
+      "base": 6,
+      "min": 6,
+      "max": 12,
+      "maxPorZona": 6,
+      "reparto": "En un recipiente caben 6 magdalenas. Para 12, dobla la masa, pon seis en cada recipiente, los dos sin rejilla, y usa Match Cook con los mismos ajustes.",
+      "unidad": "magdalenas",
+      "paso": 6
+    },
+    "preparacionMin": 12,
+    "reposoMin": 10,
+    "ingredientes": [
+      {
+        "nombre": "Plátano muy maduro",
+        "cantidad": 1,
+        "unidad": "ud",
+        "escalable": true,
+        "nota": "grande, de unos 120 g ya pelado",
+        "formas": [
+          "Plátano muy maduro",
+          "Plátanos muy maduros"
+        ]
+      },
+      {
+        "nombre": "Huevo",
+        "cantidad": 1,
+        "unidad": "ud",
+        "escalable": true,
+        "nota": "mediano",
+        "origen": [
+          "huevo"
+        ],
+        "formas": [
+          "Huevo",
+          "Huevos"
+        ]
+      },
+      {
+        "nombre": "Azúcar moreno",
+        "cantidad": 50,
+        "unidad": "g",
+        "escalable": true
+      },
+      {
+        "nombre": "Aceite de girasol",
+        "cantidad": 40,
+        "unidad": "ml",
+        "escalable": true
+      },
+      {
+        "nombre": "Leche",
+        "cantidad": 30,
+        "unidad": "ml",
+        "escalable": true,
+        "origen": [
+          "lacteo"
+        ]
+      },
+      {
+        "nombre": "Harina de trigo",
+        "cantidad": 100,
+        "unidad": "g",
+        "escalable": true
+      },
+      {
+        "nombre": "Levadura química",
+        "cantidad": 4,
+        "unidad": "g",
+        "escalable": true,
+        "nota": "impulsor en polvo"
+      },
+      {
+        "nombre": "Canela molida",
+        "cantidad": 2.5,
+        "unidad": "ml",
+        "escalable": true
+      },
+      {
+        "nombre": "Sal",
+        "cantidad": null,
+        "unidad": null,
+        "escalable": false,
+        "nota": "una pizca"
+      }
+    ],
+    "preparacion": [
+      "Chafa el plátano con un tenedor hasta hacerlo puré. Bátelo con el huevo, el azúcar, el aceite y la leche.",
+      "Añade la harina, la levadura, la canela y la sal, y mezcla lo justo para que no queden grumos secos.",
+      "Prepara 6 cápsulas dobles de papel (una dentro de otra, 12 en total) para que aguanten la forma y llénalas hasta tres cuartos.",
+      "Retira la rejilla y coloca las 6 magdalenas en el fondo del recipiente, juntas pero sin deformarse."
+    ],
+    "coccion": {
+      "rejilla": false,
+      "carga": {
+        "pesoPorZonaG": null,
+        "grosorCm": null,
+        "colocacion": "Seis cápsulas dobles llenas a tres cuartos, de pie en el fondo del recipiente, sin rejilla."
+      },
+      "fases": [
+        {
+          "funcion": "bake",
+          "temperaturaC": 160,
+          "minutos": 17,
+          "revisarDesdeMin": 15,
+          "rangoMin": [
+            15,
+            20
+          ],
+          "avisos": []
+        }
+      ]
+    },
+    "final": [
+      "Comprueba el punto con un palillo en el centro de una magdalena.",
+      "Sácalas con cuidado y déjalas enfriar 10 minutos sobre una rejilla antes de comerlas."
+    ],
+    "criterio": {
+      "tipo": "huevo",
+      "senal": "Han subido, están doradas y un palillo clavado en el centro sale limpio."
+    },
+    "referencias": [
+      {
+        "fuente": "ninja-qsg-af300",
+        "dato": "Receta de la guía: 12 muffins de plátano en cápsulas dobles, 6 por cajón sin rejilla, Bake 160 °C, 15–20 min con Match Cook, comprobando con un palillo.",
+        "adaptacion": "Media masa para 6 magdalenas en un recipiente, sin caramelo. Se programan 17 min y se revisa desde el minuto 15."
+      },
+      {
+        "fuente": "aesan-2021-004",
+        "dato": "Platos con huevo: 70 °C en el centro.",
+        "adaptacion": "Sin cambios."
+      }
+    ],
+    "verificacion": "orientativa",
+    "foto": "magdalenas-de-platano"
+  },
+  {
+    "id": "PO04",
+    "slug": "magdalenas-de-yogur-y-limon",
+    "titulo": "Magdalenas de yogur y limón",
+    "descripcion": "Magdalenas esponjosas de yogur con ralladura de limón, de las de siempre, en una tanda pequeña de seis.",
+    "categoria": "postres-desayunos",
+    "etiquetas": [
+      "desayuno",
+      "postre",
+      "sin-rejilla"
+    ],
+    "raciones": {
+      "base": 6,
+      "min": 6,
+      "max": 12,
+      "maxPorZona": 6,
+      "reparto": "En un recipiente caben 6 magdalenas. Para 12, dobla la masa, pon seis en cada recipiente, los dos sin rejilla, y usa Match Cook con los mismos ajustes.",
+      "unidad": "magdalenas",
+      "paso": 6
+    },
+    "preparacionMin": 12,
+    "reposoMin": 10,
+    "ingredientes": [
+      {
+        "nombre": "Huevo",
+        "cantidad": 1,
+        "unidad": "ud",
+        "escalable": true,
+        "nota": "mediano",
+        "origen": [
+          "huevo"
+        ],
+        "formas": [
+          "Huevo",
+          "Huevos"
+        ]
+      },
+      {
+        "nombre": "Azúcar",
+        "cantidad": 60,
+        "unidad": "g",
+        "escalable": true
+      },
+      {
+        "nombre": "Yogur natural",
+        "cantidad": 60,
+        "unidad": "g",
+        "escalable": true,
+        "nota": "medio yogur, sin azúcar",
+        "origen": [
+          "lacteo"
+        ]
+      },
+      {
+        "nombre": "Aceite de girasol",
+        "cantidad": 40,
+        "unidad": "ml",
+        "escalable": true,
+        "nota": "o de oliva suave"
+      },
+      {
+        "nombre": "Harina de trigo",
+        "cantidad": 100,
+        "unidad": "g",
+        "escalable": true
+      },
+      {
+        "nombre": "Levadura química",
+        "cantidad": 4,
+        "unidad": "g",
+        "escalable": true,
+        "nota": "impulsor en polvo"
+      },
+      {
+        "nombre": "Ralladura de limón",
+        "cantidad": null,
+        "unidad": null,
+        "escalable": false,
+        "nota": "la de medio limón"
+      },
+      {
+        "nombre": "Sal",
+        "cantidad": null,
+        "unidad": null,
+        "escalable": false,
+        "nota": "una pizca"
+      }
+    ],
+    "preparacion": [
+      "Bate el huevo con el azúcar un par de minutos, hasta que blanquee. Añade el yogur, el aceite y la ralladura de limón.",
+      "Incorpora la harina, la levadura y la sal, y mezcla lo justo para tener una masa lisa.",
+      "Prepara 6 cápsulas dobles de papel (una dentro de otra, 12 en total) y llénalas hasta tres cuartos.",
+      "Retira la rejilla y coloca las 6 magdalenas en el fondo del recipiente, juntas pero sin deformarse."
+    ],
+    "coccion": {
+      "rejilla": false,
+      "carga": {
+        "pesoPorZonaG": null,
+        "grosorCm": null,
+        "colocacion": "Seis cápsulas dobles llenas a tres cuartos, de pie en el fondo del recipiente, sin rejilla."
+      },
+      "fases": [
+        {
+          "funcion": "bake",
+          "temperaturaC": 160,
+          "minutos": 17,
+          "revisarDesdeMin": 15,
+          "rangoMin": [
+            15,
+            20
+          ],
+          "avisos": []
+        }
+      ]
+    },
+    "final": [
+      "Comprueba el punto con un palillo en el centro de una magdalena. Si sale manchado, añade tiempo con el botón +1 min y vuelve a comprobar.",
+      "Sácalas con cuidado y déjalas enfriar 10 minutos sobre una rejilla."
+    ],
+    "criterio": {
+      "tipo": "huevo",
+      "senal": "Han subido con copete, están doradas y un palillo clavado en el centro sale limpio."
+    },
+    "referencias": [
+      {
+        "fuente": "ninja-qsg-af300",
+        "dato": "Receta de muffins de la guía: 12 unidades en cápsulas dobles, 6 por cajón sin rejilla, Bake 160 °C, 15–20 min con Match Cook.",
+        "adaptacion": "Masa propia de yogur y limón, con el mismo tamaño de cápsula y 6 unidades en un recipiente. Al cambiar la masa, el punto se comprueba con un palillo desde el minuto 15; si sale manchado, se añade tiempo con «+1 min»."
+      },
+      {
+        "fuente": "aesan-2021-004",
+        "dato": "Platos con huevo: 70 °C en el centro.",
+        "adaptacion": "Sin cambios."
+      }
+    ],
+    "verificacion": "orientativa",
+    "foto": "magdalenas-de-yogur-y-limon"
+  },
+  {
+    "id": "PO05",
+    "slug": "torrijas-rapidas-de-brioche",
+    "titulo": "Torrijas rápidas de brioche",
+    "descripcion": "Rebanadas gruesas de brioche empapadas en leche, huevo y canela, doradas por fuera y cremosas por dentro. Torrijas de diario, sin sartén.",
+    "categoria": "postres-desayunos",
+    "etiquetas": [
+      "desayuno",
+      "postre"
+    ],
+    "raciones": {
+      "base": 2,
+      "min": 1,
+      "max": 4,
+      "maxPorZona": 2,
+      "reparto": "En un recipiente caben dos rebanadas en una capa. Para 3 o 4 reparte las torrijas entre los dos recipientes y usa Match Cook con los mismos ajustes."
+    },
+    "preparacionMin": 8,
+    "ingredientes": [
+      {
+        "nombre": "Rebanadas de pan brioche",
+        "cantidad": 2,
+        "unidad": "ud",
+        "escalable": true,
+        "nota": "gruesas, de unos 3 cm; mejor del día anterior",
+        "origen": [
+          "huevo",
+          "lacteo"
+        ],
+        "formas": [
+          "Rebanada de pan brioche",
+          "Rebanadas de pan brioche"
+        ]
+      },
+      {
+        "nombre": "Huevo",
+        "cantidad": 1,
+        "unidad": "ud",
+        "escalable": true,
+        "nota": "mediano",
+        "origen": [
+          "huevo"
+        ],
+        "formas": [
+          "Huevo",
+          "Huevos"
+        ]
+      },
+      {
+        "nombre": "Leche",
+        "cantidad": 100,
+        "unidad": "ml",
+        "escalable": true,
+        "origen": [
+          "lacteo"
+        ]
+      },
+      {
+        "nombre": "Azúcar",
+        "cantidad": 20,
+        "unidad": "g",
+        "escalable": true,
+        "nota": "la mitad antes de empezar y el resto al dar la vuelta"
+      },
+      {
+        "nombre": "Canela molida",
+        "cantidad": 2.5,
+        "unidad": "ml",
+        "escalable": true
+      },
+      {
+        "nombre": "Ralladura de limón",
+        "cantidad": null,
+        "unidad": null,
+        "escalable": false,
+        "nota": "la de medio limón, al gusto"
+      },
+      {
+        "nombre": "Aceite en espray",
+        "cantidad": null,
+        "unidad": null,
+        "escalable": false,
+        "nota": "2 pulverizaciones para engrasar la rejilla si no usas papel de horno"
+      }
+    ],
+    "preparacion": [
+      "Bate en un plato hondo el huevo con la leche, la canela y la ralladura de limón.",
+      "Empapa las rebanadas de brioche unos 30 segundos por cada lado, sin que se deshagan, y deja que escurran el exceso.",
+      "Coloca la rejilla en el recipiente y cúbrela con papel de horno recortado a su medida, o pulverízala con aceite. Pon las dos rebanadas en una capa, sin que se toquen, y espolvoréalas con la mitad del azúcar."
+    ],
+    "coccion": {
+      "rejilla": true,
+      "carga": {
+        "pesoPorZonaG": null,
+        "grosorCm": 3,
+        "colocacion": "Dos rebanadas empapadas en una capa, sobre papel de horno o sobre la rejilla engrasada."
+      },
+      "fases": [
+        {
+          "funcion": "air-fry",
+          "temperaturaC": 180,
+          "minutos": 13,
+          "revisarDesdeMin": 12,
+          "rangoMin": [
+            12,
+            14
+          ],
+          "avisos": [
+            {
+              "minuto": 7,
+              "accion": "voltear",
+              "texto": "Da la vuelta a las torrijas con una espátula y espolvorea el resto del azúcar."
+            }
+          ]
+        }
+      ]
+    },
+    "final": [
+      "Comprueba el punto: el centro debe estar cuajado, sin huevo líquido.",
+      "Sírvelas templadas, con un poco más de canela o con fruta fresca."
+    ],
+    "criterio": {
+      "tipo": "huevo",
+      "senal": "Están doradas por las dos caras, firmes al tocarlas y, al abrir una, el centro está cuajado y jugoso, sin huevo líquido."
+    },
+    "referencias": [
+      {
+        "fuente": "bbcgf-french-toast",
+        "dato": "2 rebanadas gruesas de brioche empapadas en huevo y leche: 180 °C, 6–7 min, vuelta y otros 6–7 min hasta dorar.",
+        "adaptacion": "Mismos ajustes en una sola fase de 13 min, con aviso de vuelta en el minuto 7, y aromas de torrija (canela y limón). Aquí no se precalienta: se revisa desde el minuto 12 y, si les falta color, se añade tiempo con «+1 min»."
+      },
+      {
+        "fuente": "aesan-2021-004",
+        "dato": "Platos con huevo: 70 °C en el centro.",
+        "adaptacion": "Sin cambios."
+      }
+    ],
+    "verificacion": "orientativa",
+    "foto": "torrijas-rapidas-de-brioche"
+  },
+  {
+    "id": "PO06",
+    "slug": "galletas-con-chocolate",
+    "titulo": "Galletas con pepitas de chocolate",
+    "descripcion": "Galletas de mantequilla y azúcar moreno con pepitas de chocolate, de borde dorado y centro tierno. Ocho galletas, cuatro en cada recipiente.",
+    "categoria": "postres-desayunos",
+    "etiquetas": [
+      "postre",
+      "para-compartir"
+    ],
+    "raciones": {
+      "base": 8,
+      "min": 4,
+      "max": 16,
+      "maxPorZona": 4,
+      "reparto": "En cada recipiente caben 4 galletas bien separadas, porque se extienden al hornearse. La receta base hornea 4 y 4 en los dos recipientes con Match Cook; para 16, haz dos tandas consecutivas y guarda la masa en la nevera entre una y otra.",
+      "unidad": "galletas",
+      "paso": 4
+    },
+    "preparacionMin": 15,
+    "reposoMin": 2,
+    "ingredientes": [
+      {
+        "nombre": "Mantequilla",
+        "cantidad": 60,
+        "unidad": "g",
+        "escalable": true,
+        "nota": "blanda, a temperatura ambiente",
+        "origen": [
+          "lacteo"
+        ]
+      },
+      {
+        "nombre": "Azúcar moreno",
+        "cantidad": 75,
+        "unidad": "g",
+        "escalable": true
+      },
+      {
+        "nombre": "Huevo batido",
+        "cantidad": 25,
+        "unidad": "ml",
+        "escalable": true,
+        "nota": "medio huevo mediano",
+        "origen": [
+          "huevo"
+        ]
+      },
+      {
+        "nombre": "Harina de trigo",
+        "cantidad": 110,
+        "unidad": "g",
+        "escalable": true
+      },
+      {
+        "nombre": "Levadura química",
+        "cantidad": 2,
+        "unidad": "g",
+        "escalable": true,
+        "nota": "una pizca generosa de impulsor en polvo"
+      },
+      {
+        "nombre": "Pepitas de chocolate",
+        "cantidad": 75,
+        "unidad": "g",
+        "escalable": true
+      },
+      {
+        "nombre": "Sal",
+        "cantidad": null,
+        "unidad": null,
+        "escalable": false,
+        "nota": "una pizca"
+      }
+    ],
+    "preparacion": [
+      "Bate la mantequilla blanda con el azúcar hasta que quede cremosa y añade el huevo batido.",
+      "Incorpora la harina, la levadura y la sal, mezcla lo justo y termina con las pepitas de chocolate. Si la masa queda muy blanda, déjala 15 minutos en la nevera.",
+      "Forma 8 bolas del tamaño de una nuez y aplástalas ligeramente.",
+      "Coloca la rejilla en los dos recipientes y cúbrela con papel de horno recortado a su medida. Reparte 4 bolas en cada uno, bien separadas. La receta base usa los dos recipientes con Match Cook."
+    ],
+    "coccion": {
+      "rejilla": true,
+      "carga": {
+        "pesoPorZonaG": null,
+        "grosorCm": null,
+        "colocacion": "Cuatro bolas de masa por recipiente, ligeramente aplastadas y bien separadas, sobre papel de horno colocado encima de la rejilla."
+      },
+      "fases": [
+        {
+          "funcion": "air-fry",
+          "temperaturaC": 160,
+          "minutos": 12,
+          "revisarDesdeMin": 9,
+          "rangoMin": [
+            9,
+            15
+          ],
+          "avisos": []
+        }
+      ]
+    },
+    "final": [
+      "Déjalas reposar 2 minutos dentro del recipiente: salen blandas y se asientan al enfriarse.",
+      "Pásalas con el papel a una rejilla y deja que se enfríen del todo."
+    ],
+    "criterio": {
+      "tipo": "huevo",
+      "senal": "Los bordes están dorados y firmes y el centro, todavía algo blando, ya no brilla como la masa cruda."
+    },
+    "referencias": [
+      {
+        "fuente": "bbcgf-cookies",
+        "dato": "Bolas de masa del tamaño de una nuez sobre papel de horno: 160 °C, 9–15 min por tandas, revisando cada 2 min; 2 min de reposo.",
+        "adaptacion": "Media masa para 8 galletas, 4 por recipiente con Match Cook. Se programan 12 min y se revisa desde el minuto 9, cada 2 min. Aquí no se precalienta: si les falta color, se añade tiempo con «+1 min»."
+      },
+      {
+        "fuente": "aesan-2021-004",
+        "dato": "Platos con huevo: 70 °C en el centro.",
+        "adaptacion": "Sin cambios."
+      }
+    ],
+    "verificacion": "orientativa",
+    "foto": "galletas-con-chocolate"
+  },
+  {
+    "id": "PO07",
+    "slug": "platano-asado-con-canela",
+    "titulo": "Plátano asado con canela",
+    "descripcion": "Plátanos maduros abiertos a lo largo y asados con canela y mantequilla hasta quedar melosos. Un postre de diez minutos que pide yogur o helado.",
+    "categoria": "postres-desayunos",
+    "etiquetas": [
+      "postre",
+      "basico"
+    ],
+    "raciones": {
+      "base": 2,
+      "min": 1,
+      "max": 4,
+      "maxPorZona": 2,
+      "reparto": "En un recipiente caben dos plátanos abiertos en una capa. Para 3 o 4 repártelos entre los dos recipientes y usa Match Cook con los mismos ajustes."
+    },
+    "preparacionMin": 5,
+    "ingredientes": [
+      {
+        "nombre": "Plátanos maduros",
+        "cantidad": 2,
+        "unidad": "ud",
+        "escalable": true,
+        "nota": "maduros pero firmes",
+        "formas": [
+          "Plátano maduro",
+          "Plátanos maduros"
+        ]
+      },
+      {
+        "nombre": "Mantequilla",
+        "cantidad": 10,
+        "unidad": "g",
+        "escalable": true,
+        "nota": "en daditos",
+        "origen": [
+          "lacteo"
+        ]
+      },
+      {
+        "nombre": "Canela molida",
+        "cantidad": 2.5,
+        "unidad": "ml",
+        "escalable": true
+      },
+      {
+        "nombre": "Miel",
+        "cantidad": 10,
+        "unidad": "ml",
+        "escalable": true,
+        "nota": "opcional: en lugar de la mantequilla o para terminar",
+        "origen": [
+          "miel"
+        ]
+      },
+      {
+        "nombre": "Yogur griego natural",
+        "cantidad": 100,
+        "unidad": "g",
+        "escalable": true,
+        "nota": "para servir; o helado de vainilla",
+        "origen": [
+          "lacteo"
+        ]
+      }
+    ],
+    "preparacion": [
+      "Pela los plátanos y ábrelos a lo largo, sin separar del todo las dos mitades.",
+      "Coloca la rejilla en el recipiente y cúbrela con papel de horno recortado a su medida. Pon los plátanos encima con el corte hacia arriba, espolvorea la canela y reparte la mantequilla en daditos o, si lo prefieres, un hilo de miel."
+    ],
+    "coccion": {
+      "rejilla": true,
+      "carga": {
+        "pesoPorZonaG": 240,
+        "grosorCm": null,
+        "colocacion": "Dos plátanos abiertos a lo largo, con el corte hacia arriba, sobre papel de horno encima de la rejilla."
+      },
+      "fases": [
+        {
+          "funcion": "air-fry",
+          "temperaturaC": 170,
+          "minutos": 10,
+          "avisos": []
+        }
+      ]
+    },
+    "final": [
+      "Pásalos a los platos con ayuda del papel: salen muy blandos.",
+      "Sírvelos calientes con el yogur y, si quieres, un hilo de miel."
+    ],
+    "criterio": {
+      "tipo": "punto",
+      "senal": "La pulpa está blanda y brillante y los bordes empiezan a dorarse."
+    },
+    "referencias": [
+      {
+        "fuente": "dap-platano-asado",
+        "dato": "Plátano abierto a lo largo: 170 °C, 10 min, hasta que esté tierno y ligeramente dorado.",
+        "adaptacion": "Mismos ajustes, con canela y mantequilla y sobre papel de horno. Aquí no se precalienta: si al terminar le falta color, se añade tiempo con «+1 min»."
+      }
+    ],
+    "verificacion": "orientativa",
+    "foto": "platano-asado-con-canela"
+  },
+  {
+    "id": "PO08",
+    "slug": "granola-casera",
+    "titulo": "Granola casera con frutos secos",
+    "descripcion": "Copos de avena tostados con miel, frutos secos y pipas de calabaza. Se hace en diez minutos y se guarda en un bote para los desayunos de la semana.",
+    "categoria": "postres-desayunos",
+    "etiquetas": [
+      "desayuno",
+      "sin-rejilla"
+    ],
+    "raciones": {
+      "base": 8,
+      "min": 8,
+      "max": 8,
+      "maxPorZona": 8,
+      "reparto": "Esta cantidad cubre el fondo de un recipiente en una capa fina y da unas 8 raciones de desayuno; no la dobles en el mismo recipiente. Para hacer más, prepara otra tanda igual en el segundo recipiente, también sin rejilla y forrado, y usa Match Cook.",
+      "unidad": "raciones"
+    },
+    "preparacionMin": 5,
+    "reposoMin": 15,
+    "ingredientes": [
+      {
+        "nombre": "Copos de avena",
+        "cantidad": 150,
+        "unidad": "g",
+        "escalable": true
+      },
+      {
+        "nombre": "Miel",
+        "cantidad": 100,
+        "unidad": "ml",
+        "escalable": true,
+        "origen": [
+          "miel"
+        ]
+      },
+      {
+        "nombre": "Frutos secos",
+        "cantidad": 80,
+        "unidad": "g",
+        "escalable": true,
+        "nota": "nueces, almendras o avellanas, troceados"
+      },
+      {
+        "nombre": "Pipas de calabaza",
+        "cantidad": 30,
+        "unidad": "g",
+        "escalable": true,
+        "nota": "peladas"
+      },
+      {
+        "nombre": "Aceite de girasol",
+        "cantidad": 30,
+        "unidad": "ml",
+        "escalable": true,
+        "nota": "o de oliva suave"
+      },
+      {
+        "nombre": "Canela molida",
+        "cantidad": 5,
+        "unidad": "ml",
+        "escalable": true
+      },
+      {
+        "nombre": "Sal",
+        "cantidad": null,
+        "unidad": null,
+        "escalable": false,
+        "nota": "una pizca"
+      }
+    ],
+    "preparacion": [
+      "Mezcla en un bol la miel con el aceite, la canela y la sal. Añade los copos de avena, los frutos secos y las pipas, y remueve hasta que todo quede impregnado.",
+      "Retira la rejilla y forra el recipiente, en frío, con papel de horno que suba un par de centímetros por las paredes, sin pasar del borde.",
+      "Extiende la mezcla sobre el papel en una capa fina y uniforme."
+    ],
+    "coccion": {
+      "rejilla": false,
+      "carga": {
+        "pesoPorZonaG": 430,
+        "grosorCm": null,
+        "colocacion": "Mezcla extendida en una capa fina sobre papel de horno, directamente en el recipiente sin rejilla."
+      },
+      "fases": [
+        {
+          "funcion": "air-fry",
+          "temperaturaC": 170,
+          "minutos": 10,
+          "revisarDesdeMin": 8,
+          "avisos": [
+            {
+              "minuto": 5,
+              "accion": "remover",
+              "texto": "Remueve la granola con una cuchara de madera, de los bordes al centro, y vuelve a extenderla."
+            }
+          ]
+        }
+      ]
+    },
+    "final": [
+      "Sácala tirando del papel y extiéndela en una bandeja: sale blanda y se endurece al enfriarse, en unos 15 minutos.",
+      "Rómpela en trozos y guárdala en un bote hermético cuando esté fría del todo."
+    ],
+    "criterio": {
+      "tipo": "punto",
+      "senal": "Los copos están dorados y huelen a tostado; en caliente siguen blandos y crujen al enfriarse."
+    },
+    "referencias": [
+      {
+        "fuente": "cosori-recetario-lite",
+        "dato": "Granola de avena, miel y frutos secos en una cesta de 3,8 L: 170 °C, 10 min, removiendo a mitad, con precalentado.",
+        "adaptacion": "Proporciones propias, sobre papel de horno y sin rejilla. Aquí no se precalienta: se revisa desde el minuto 8 y, si le falta color, se añade tiempo con «+1 min». Se endurece al enfriar."
+      }
+    ],
+    "verificacion": "orientativa",
+    "foto": "granola-casera"
+  },
+  {
+    "id": "PO09",
+    "slug": "bizcocho-de-platano",
+    "titulo": "Bizcocho de plátano",
+    "descripcion": "Bizcocho jugoso de plátano muy maduro y aceite suave, horneado en un molde alargado dentro del recipiente. Para desayunar o merendar varios días.",
+    "categoria": "postres-desayunos",
+    "etiquetas": [
+      "desayuno",
+      "postre"
+    ],
+    "raciones": {
+      "base": 8,
+      "min": 8,
+      "max": 8,
+      "maxPorZona": 8,
+      "reparto": "Un molde de 1 litro por recipiente da 8 porciones; no dobles la masa en el mismo molde. Para dos bizcochos, prepara otro molde igual en el segundo recipiente y usa Match Cook con los mismos ajustes.",
+      "unidad": "porciones"
+    },
+    "preparacionMin": 15,
+    "reposoMin": 15,
+    "ingredientes": [
+      {
+        "nombre": "Plátanos muy maduros",
+        "cantidad": 2,
+        "unidad": "ud",
+        "escalable": true,
+        "nota": "con la piel moteada",
+        "formas": [
+          "Plátano muy maduro",
+          "Plátanos muy maduros"
+        ]
+      },
+      {
+        "nombre": "Huevos",
+        "cantidad": 2,
+        "unidad": "ud",
+        "escalable": true,
+        "nota": "medianos",
+        "origen": [
+          "huevo"
+        ],
+        "formas": [
+          "Huevo",
+          "Huevos"
+        ]
+      },
+      {
+        "nombre": "Azúcar",
+        "cantidad": 150,
+        "unidad": "g",
+        "escalable": true
+      },
+      {
+        "nombre": "Aceite de girasol",
+        "cantidad": 150,
+        "unidad": "ml",
+        "escalable": true,
+        "nota": "o de oliva suave; un poco más para engrasar el molde"
+      },
+      {
+        "nombre": "Harina de trigo",
+        "cantidad": 150,
+        "unidad": "g",
+        "escalable": true
+      },
+      {
+        "nombre": "Levadura química",
+        "cantidad": 8,
+        "unidad": "g",
+        "escalable": true,
+        "nota": "impulsor en polvo"
+      },
+      {
+        "nombre": "Canela molida",
+        "cantidad": 5,
+        "unidad": "ml",
+        "escalable": true
+      },
+      {
+        "nombre": "Sal",
+        "cantidad": null,
+        "unidad": null,
+        "escalable": false,
+        "nota": "una pizca"
+      }
+    ],
+    "preparacion": [
+      "Antes de hacer la masa, comprueba en frío que el molde alargado de 1 litro cabe holgado en el recipiente, apoyado en la rejilla y con espacio libre por encima. Engrásalo y fórralo con papel de horno.",
+      "Chafa los plátanos con un tenedor. Bate los huevos con el azúcar, añade el aceite y el puré de plátano.",
+      "Incorpora la harina, la levadura, la canela y la sal, mezclando lo justo, y vierte la masa en el molde.",
+      "Coloca la rejilla en el recipiente y pon el molde encima, centrado."
+    ],
+    "coccion": {
+      "rejilla": true,
+      "carga": {
+        "pesoPorZonaG": null,
+        "grosorCm": null,
+        "colocacion": "Molde alargado de 1 litro centrado sobre la rejilla, sin tocar las paredes del recipiente."
+      },
+      "fases": [
+        {
+          "funcion": "bake",
+          "temperaturaC": 160,
+          "minutos": 50,
+          "revisarDesdeMin": 45,
+          "rangoMin": [
+            45,
+            60
+          ],
+          "avisos": [
+            {
+              "minuto": 20,
+              "accion": "comprobar",
+              "texto": "Mira el color: si se dora demasiado, cúbrelo con papel de aluminio bien ajustado al molde."
+            }
+          ]
+        }
+      ]
+    },
+    "final": [
+      "Comprueba el punto con una brocheta en el centro. Si sale manchada, añade tiempo con el botón +1 min y vuelve a comprobar.",
+      "Saca el molde con cuidado y deja reposar el bizcocho 15 minutos antes de desmoldarlo sobre una rejilla.",
+      "Córtalo cuando esté frío."
+    ],
+    "criterio": {
+      "tipo": "huevo",
+      "senal": "Ha subido, la superficie está dorada y firme y una brocheta clavada en el centro sale limpia."
+    },
+    "referencias": [
+      {
+        "fuente": "bbcgf-banana-bread",
+        "dato": "Molde de 1 litro que quepa en la cesta: bake a 160 °C, 45–60 min; se revisa a los 20 min y se tapa con aluminio si se dora de más; pincho limpio.",
+        "adaptacion": "Masa propia con aceite en lugar de mantequilla. Se programan 50 min y se revisa desde el minuto 45. Aquí no se precalienta: si la brocheta sale manchada, se añade tiempo con «+1 min», hasta los 60 min del intervalo."
+      },
+      {
+        "fuente": "aesan-2021-004",
+        "dato": "Platos con huevo: 70 °C en el centro.",
+        "adaptacion": "Sin cambios."
+      }
+    ],
+    "verificacion": "orientativa",
+    "foto": "bizcocho-de-platano"
+  },
+  {
+    "id": "PO10",
+    "slug": "boniato-asado-con-canela",
+    "titulo": "Boniato asado con yogur y canela",
+    "descripcion": "Boniato asado entero hasta que la pulpa queda como una crema dulce, servido con yogur frío, canela y un hilo de miel.",
+    "categoria": "postres-desayunos",
+    "etiquetas": [
+      "postre",
+      "basico"
+    ],
+    "raciones": {
+      "base": 2,
+      "min": 1,
+      "max": 4,
+      "maxPorZona": 4,
+      "reparto": "En un recipiente caben hasta 4 boniatos enteros en una capa, así que no hace falta repartir. Si son grandes y se tocan, pon dos en cada recipiente y usa Match Cook con los mismos ajustes."
+    },
+    "preparacionMin": 5,
+    "ingredientes": [
+      {
+        "nombre": "Boniatos",
+        "cantidad": 2,
+        "unidad": "ud",
+        "escalable": true,
+        "nota": "de unos 225 g, enteros y con piel",
+        "formas": [
+          "Boniato",
+          "Boniatos"
+        ]
+      },
+      {
+        "nombre": "Yogur griego natural",
+        "cantidad": 150,
+        "unidad": "g",
+        "escalable": true,
+        "nota": "frío",
+        "origen": [
+          "lacteo"
+        ]
+      },
+      {
+        "nombre": "Canela molida",
+        "cantidad": 2.5,
+        "unidad": "ml",
+        "escalable": true
+      },
+      {
+        "nombre": "Miel",
+        "cantidad": 20,
+        "unidad": "ml",
+        "escalable": true,
+        "origen": [
+          "miel"
+        ]
+      },
+      {
+        "nombre": "Nueces",
+        "cantidad": 30,
+        "unidad": "g",
+        "escalable": true,
+        "nota": "troceadas"
+      }
+    ],
+    "preparacion": [
+      "Lava y seca los boniatos, sin pelarlos, y pínchalos tres veces con un tenedor.",
+      "Coloca la rejilla en el recipiente y pon los boniatos enteros, separados entre sí."
+    ],
+    "coccion": {
+      "rejilla": true,
+      "carga": {
+        "pesoPorZonaG": 450,
+        "grosorCm": null,
+        "colocacion": "Boniatos enteros sobre la rejilla, en una capa y sin tocarse."
+      },
+      "fases": [
+        {
+          "funcion": "air-fry",
+          "temperaturaC": 200,
+          "minutos": 32,
+          "revisarDesdeMin": 30,
+          "rangoMin": [
+            30,
+            35
+          ],
+          "avisos": [
+            {
+              "minuto": 15,
+              "accion": "voltear",
+              "texto": "Da la vuelta a los boniatos con unas pinzas."
+            }
+          ]
+        }
+      ]
+    },
+    "final": [
+      "Comprueba el punto: un cuchillo debe llegar al centro sin resistencia. Si son más gruesos, añade tiempo con el botón +1 min.",
+      "Pásalos a los platos, ábrelos a lo largo, ahueca la pulpa con un tenedor y espolvorea la canela.",
+      "Añade el yogur frío, las nueces y la miel justo antes de servir."
+    ],
+    "criterio": {
+      "tipo": "vegetales",
+      "senal": "La piel está arrugada, asoma algo de almíbar y un cuchillo llega al centro sin encontrar resistencia."
+    },
+    "referencias": [
+      {
+        "fuente": "ninja-qsg-af300",
+        "dato": "Tabla Air Fry: 4 boniatos enteros de 225 g por zona, pinchados 3 veces, sin aceite, 200 °C, 30–35 min.",
+        "adaptacion": "Dos boniatos para 2 raciones, con los mismos ajustes: 32 min, vuelta a mitad y revisión desde el minuto 30. El yogur, la canela y la miel se añaden en el plato."
+      },
+      {
+        "fuente": "aesan-2021-004",
+        "dato": "Vegetales cocinados: 70 °C durante 2 minutos en el centro.",
+        "adaptacion": "Sin cambios."
+      }
+    ],
+    "verificacion": "orientativa",
+    "foto": "boniato-asado-con-canela"
+  }
+]

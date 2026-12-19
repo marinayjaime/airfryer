@@ -1,0 +1,1278 @@
+[
+  {
+    "id": "M01",
+    "slug": "pollo-al-limon-con-patatas-baby",
+    "titulo": "Pollo al limón con patatas baby",
+    "descripcion": "Pechugas marinadas con limón y orégano y patatas nuevas asadas con tomillo y ajo. Con un limón hay para los dos recipientes.",
+    "raciones": 2,
+    "estrategia": "smart-finish",
+    "preparacionMin": 15,
+    "zonas": [
+      {
+        "zona": 1,
+        "receta": "pollo-al-limon",
+        "plato": "Pollo al limón",
+        "cantidad": "2 pechugas de pollo de unos 150 g, con un grosor parejo de 2,5 cm, marinadas 10 minutos y escurridas",
+        "pesoG": 300,
+        "funcion": "air-fry",
+        "temperaturaC": 200,
+        "minutos": 18,
+        "avisos": [
+          {
+            "minuto": 9,
+            "accion": "voltear",
+            "texto": "Da la vuelta a las pechugas de pollo con unas pinzas."
+          }
+        ],
+        "modificaciones": "Sin cambios respecto a la receta individual."
+      },
+      {
+        "zona": 2,
+        "receta": "patatas-baby-al-limon-y-tomillo",
+        "plato": "Patatas baby",
+        "cantidad": "500 g de patatas nuevas pequeñas con piel; en mitades las que pasen de 3 cm",
+        "pesoG": 500,
+        "funcion": "roast",
+        "temperaturaC": 180,
+        "minutos": 20,
+        "avisos": [
+          {
+            "minuto": 10,
+            "accion": "remover",
+            "texto": "Remueve las patatas baby con una espátula o sacude su recipiente."
+          }
+        ],
+        "modificaciones": "Sin cambios respecto a la receta individual."
+      }
+    ],
+    "preparacion": [
+      "Empieza por el pollo, que necesita marinar: si las 2 pechugas son muy gruesas por un extremo, aplánalas con la mano hasta un grosor parejo de unos 2,5 cm.",
+      "Mezcla 30 ml de zumo de limón, la ralladura de medio limón, 1 diente de ajo rallado, 15 ml de aceite de oliva, 5 ml de orégano seco, sal y pimienta. Unta las pechugas y déjalas marinar 10 minutos.",
+      "Mientras, lava y seca 500 g de patatas nuevas, con piel, y parte por la mitad las que pasen de unos 3 cm. Mézclalas en un bol con 30 ml de aceite, 15 ml de zumo de limón, algo de ralladura, 5 ml de tomillo seco, 2 dientes de ajo con piel aplastados, sal y pimienta.",
+      "Coloca la rejilla en el recipiente de la zona 2 y reparte las patatas y los ajos en una capa, con el corte hacia abajo las que vayan en mitades. Deja en el bol el aliño que sobre.",
+      "Coloca la rejilla en el recipiente de la zona 1 y pon las pechugas escurridas en una capa, sin que se toquen."
+    ],
+    "final": [
+      "Comprueba el pollo en el centro de la pechuga más gruesa: 74 °C, carne blanca y firme y jugos transparentes. Las patatas están cuando un cuchillo entra sin resistencia en la más grande.",
+      "Si a uno de los dos le falta, añade 2 o 3 minutos solo en esa zona con Time o «+1 min» y saca ya el otro recipiente.",
+      "Deja reposar las pechugas 3 minutos fuera del recipiente, córtalas en lonchas y sírvelas con las patatas, los ajos asados y un chorrito de limón fresco."
+    ],
+    "referencias": [
+      {
+        "fuente": "ninja-qsg-af300",
+        "dato": "Tabla Air Fry: 2 pechugas de pollo de 150 g por zona, 200 °C, 15–18 min. Receta de la guía: 500 g de patatas nuevas con piel, limón y tomillo, Roast 180 °C, 20 min, agitando a los 10 min.",
+        "adaptacion": "Los ajustes de cada zona son los de las dos recetas individuales: Air Fry para el pollo y Roast para las patatas, sin cambios."
+      },
+      {
+        "fuente": "ninja-guia-dd10x",
+        "dato": "Pasos de Smart Finish de la guía del DD102EU: cada zona se programa con su función, temperatura y tiempo, y la más corta espera en HOLD hasta que a las dos les queda el mismo tiempo.",
+        "adaptacion": "Sin cambios en los pasos. Las patatas duran 2 minutos más que el pollo, así que arrancan primero."
+      },
+      {
+        "fuente": "aesan-2021-004",
+        "dato": "Carne de aves: 74 °C en el centro del producto.",
+        "adaptacion": "Sin cambios."
+      }
+    ],
+    "verificacion": "orientativa",
+    "foto": "pollo-al-limon"
+  },
+  {
+    "id": "M02",
+    "slug": "salmon-con-mostaza-y-esparragos",
+    "titulo": "Salmón con mostaza y espárragos verdes",
+    "descripcion": "Dos lomos de salmón con una capa fina de mostaza y un manojo de espárragos con las yemas tostadas. Piden los mismos ajustes y están en diez minutos.",
+    "raciones": 2,
+    "estrategia": "match-cook",
+    "preparacionMin": 10,
+    "zonas": [
+      {
+        "zona": 1,
+        "receta": "salmon-con-mostaza",
+        "plato": "Salmón con mostaza",
+        "cantidad": "2 lomos de salmón con piel de unos 140 g y 2,5–3 cm de grosor, untados con mostaza por arriba y por los lados",
+        "pesoG": 280,
+        "funcion": "air-fry",
+        "temperaturaC": 200,
+        "minutos": 10,
+        "avisos": [],
+        "modificaciones": "Sin cambios respecto a la receta individual."
+      },
+      {
+        "zona": 2,
+        "receta": "esparragos-verdes",
+        "plato": "Espárragos verdes",
+        "cantidad": "250 g de espárragos verdes (un manojo), sin la base leñosa",
+        "pesoG": 250,
+        "funcion": "air-fry",
+        "temperaturaC": 200,
+        "minutos": 10,
+        "avisos": [
+          {
+            "minuto": 5,
+            "accion": "remover",
+            "texto": "Mueve los espárragos con unas pinzas para que se doren por igual."
+          }
+        ],
+        "modificaciones": "Sin cambios respecto a la receta individual."
+      }
+    ],
+    "preparacion": [
+      "Lava y seca 250 g de espárragos verdes y quítales la base leñosa: al doblarlos por el extremo se parten solos donde empieza la parte tierna. Úntalos con 15 ml de aceite de oliva, sal y pimienta.",
+      "Seca bien los 2 lomos de salmón con papel de cocina y sálalos ligeramente.",
+      "Mezcla 15 ml de mostaza de Dijon con 5 ml de zumo de limón, 5 ml de aceite y un poco de pimienta. Unta con la mezcla la parte de arriba y los lados de cada lomo, sin tocar la piel.",
+      "Coloca la rejilla en el recipiente de la zona 1 y pon el salmón con la piel hacia abajo, en una capa y sin que los lomos se toquen.",
+      "Coloca la rejilla en el recipiente de la zona 2 y extiende los espárragos en una capa, todos en el mismo sentido; si no caben a lo largo, córtalos por la mitad."
+    ],
+    "final": [
+      "Comprueba el salmón en el centro del lomo más grueso: 68 °C, mostaza dorada y carne opaca que se separa en lascas. Los espárragos deben doblarse sin partirse, con las yemas algo tostadas.",
+      "Los espárragos finos pueden estar antes de tiempo: míralos desde el minuto 8 y, si ya están, termina solo la zona 2 manteniendo pulsado su botón 2 segundos. Si a uno de los dos le falta al terminar, añade 1 o 2 minutos solo en esa zona con Time o «+1 min».",
+      "Saca el salmón con una espátula, deslizándola entre la piel y la rejilla. Sírvelo con eneldo y reparte 15 ml de zumo de limón sobre los espárragos."
+    ],
+    "referencias": [
+      {
+        "fuente": "ninja-qsg-af300",
+        "dato": "Tabla Air Fry: 2 lomos de salmón (260 g) por zona, 200 °C, 8–10 min; 200 g de espárragos enteros por zona, 200 °C, 8–12 min.",
+        "adaptacion": "Los dos intervalos coinciden en 10 min a 200 °C, que son los ajustes de las dos recetas individuales. Cargamos 280 g de salmón y un manojo de 250 g."
+      },
+      {
+        "fuente": "ninja-guia-dd10x",
+        "dato": "Pasos de Match Cook de la guía del DD102EU: se programa la zona 1 y Match Cook copia función, temperatura y tiempo en la zona 2.",
+        "adaptacion": "Sin cambios en los pasos. La guía lo plantea para repartir una tanda grande; aquí cada recipiente lleva un plato distinto que pide los mismos ajustes."
+      },
+      {
+        "fuente": "aesan-2021-004",
+        "dato": "Pescado: 68 °C en el centro durante 15 segundos.",
+        "adaptacion": "Sin cambios."
+      }
+    ],
+    "verificacion": "orientativa",
+    "foto": "salmon-con-mostaza"
+  },
+  {
+    "id": "M03",
+    "slug": "merluza-con-costra-y-patatas-gajo",
+    "titulo": "Merluza con costra y patatas gajo",
+    "descripcion": "Merluza bajo una costra crujiente de pan rallado, ajo y perejil, con gajos de patata con piel y pimentón. Las patatas tardan el doble y empiezan antes.",
+    "raciones": 2,
+    "estrategia": "smart-finish",
+    "preparacionMin": 15,
+    "zonas": [
+      {
+        "zona": 1,
+        "receta": "merluza-con-costra",
+        "plato": "Merluza con costra",
+        "cantidad": "2 lomos de merluza sin espinas de unos 140 g y 2,5 cm de grosor, con la costra de pan rallado por encima",
+        "pesoG": 280,
+        "funcion": "air-fry",
+        "temperaturaC": 200,
+        "minutos": 10,
+        "avisos": [],
+        "modificaciones": "Sin cambios respecto a la receta individual."
+      },
+      {
+        "zona": 2,
+        "receta": "patatas-gajo",
+        "plato": "Patatas gajo",
+        "cantidad": "500 g de patatas medianas con piel, en gajos de 2,5 cm",
+        "pesoG": 500,
+        "funcion": "air-fry",
+        "temperaturaC": 200,
+        "minutos": 20,
+        "avisos": [
+          {
+            "minuto": 7,
+            "accion": "remover",
+            "texto": "Remueve las patatas gajo con una espátula o sacude su recipiente."
+          },
+          {
+            "minuto": 14,
+            "accion": "remover",
+            "texto": "Remueve de nuevo las patatas gajo para que se tuesten por los dos cortes."
+          }
+        ],
+        "modificaciones": "Sin cambios respecto a la receta individual."
+      }
+    ],
+    "preparacion": [
+      "Empieza por las patatas, que son lo que más tarda: lava bien 500 g de patatas medianas, sécalas y córtalas a lo largo, con piel, en gajos de unos 2,5 cm por la parte más gruesa.",
+      "Mézclalas en un bol con 15 ml de aceite de oliva, 5 ml de ajo en polvo, 5 ml de pimentón dulce, sal y pimienta. Coloca la rejilla en el recipiente de la zona 2 y reparte los gajos en una capa nivelada, con la piel hacia abajo los que puedas.",
+      "Para la costra, mezcla 30 g de pan rallado con 1 diente de ajo rallado, 15 ml de perejil fresco picado, la ralladura de medio limón y 15 ml de aceite, hasta que parezca arena húmeda.",
+      "Seca los 2 lomos de merluza con papel de cocina y salpimiéntalos. Coloca la rejilla en el recipiente de la zona 1 y ponlos en una capa, separados.",
+      "Reparte la costra sobre la merluza y apriétala con los dedos para que el aire no la levante."
+    ],
+    "final": [
+      "Comprueba la merluza en el centro: 68 °C, costra dorada y carne blanca y opaca que se separa en lascas. En las patatas, un cuchillo debe entrar sin resistencia en el gajo más grueso.",
+      "Si a uno de los dos le falta, añade 2 o 3 minutos solo en esa zona con Time o «+1 min» y saca ya el otro recipiente.",
+      "Saca la merluza con una espátula ancha para no romper la costra y sírvela con las patatas y unos gajos de limón."
+    ],
+    "referencias": [
+      {
+        "fuente": "ninja-qsg-af300",
+        "dato": "Tabla Air Fry: 2 lomos de bacalao (240 g) por zona, 200 °C, 8–10 min; 750 g de patata en gajos de 2,5 cm por zona, 200 °C, 18–20 min.",
+        "adaptacion": "Merluza en lugar de bacalao, con costra, y 500 g de patata con piel, como en las recetas individuales. Los ajustes de cada zona no cambian."
+      },
+      {
+        "fuente": "ninja-guia-dd10x",
+        "dato": "Pasos de Smart Finish de la guía del DD102EU: cada zona se programa con su función, temperatura y tiempo, y la más corta espera en HOLD hasta que a las dos les queda el mismo tiempo.",
+        "adaptacion": "Sin cambios en los pasos. Las patatas arrancan primero y la merluza espera 10 minutos en HOLD."
+      },
+      {
+        "fuente": "aesan-2021-004",
+        "dato": "Pescado: 68 °C en el centro durante 15 segundos.",
+        "adaptacion": "Sin cambios."
+      }
+    ],
+    "verificacion": "orientativa",
+    "foto": "merluza-con-costra"
+  },
+  {
+    "id": "M04",
+    "slug": "tiras-de-pollo-con-patatas-fritas",
+    "titulo": "Tiras de pollo con panko y patatas fritas",
+    "descripcion": "Tiras de pechuga rebozadas en panko y patatas fritas cortadas en casa, con una salsa fría de yogur y mostaza. El pollo se reboza mientras las patatas están en remojo.",
+    "raciones": 2,
+    "estrategia": "smart-finish",
+    "preparacionMin": 45,
+    "zonas": [
+      {
+        "zona": 1,
+        "receta": "tiras-de-pollo-con-panko",
+        "plato": "Tiras de pollo con panko",
+        "cantidad": "300 g de pechuga de pollo en tiras de 2 cm de grosor, rebozadas en harina, huevo y panko",
+        "pesoG": 300,
+        "funcion": "air-fry",
+        "temperaturaC": 200,
+        "minutos": 14,
+        "avisos": [
+          {
+            "minuto": 7,
+            "accion": "voltear",
+            "texto": "Da la vuelta a las tiras de pollo y pulveriza con aceite la otra cara."
+          }
+        ],
+        "modificaciones": "Sin cambios respecto a la receta individual."
+      },
+      {
+        "zona": 2,
+        "receta": "patatas-fritas-caseras",
+        "plato": "Patatas fritas",
+        "cantidad": "450 g de patatas para freír, peladas, en bastones finos de 1 cm, remojadas 30 minutos y bien secas",
+        "pesoG": 450,
+        "funcion": "air-fry",
+        "temperaturaC": 200,
+        "minutos": 22,
+        "avisos": [
+          {
+            "minuto": 8,
+            "accion": "remover",
+            "texto": "Remueve bien las patatas fritas o sacude su recipiente para soltarlas."
+          },
+          {
+            "minuto": 15,
+            "accion": "remover",
+            "texto": "Remueve otra vez las patatas fritas, llevando al centro las de los bordes."
+          }
+        ],
+        "modificaciones": "Sin cambios respecto a la receta individual."
+      }
+    ],
+    "preparacion": [
+      "Empieza por las patatas: pela 450 g y córtalas en bastones finos de 1 cm de lado, todos parecidos. Déjalas 30 minutos en un bol con agua fría para que suelten almidón.",
+      "Durante el remojo, corta 300 g de pechuga de pollo en tiras de unos 2 cm de grosor y salpimiéntalas. Mezcla 60 g de panko con 5 ml de pimentón dulce.",
+      "Pasa las tiras por 30 g de harina, por 1 huevo batido y por el panko, apretando un poco para que se adhiera. Guárdalas en la nevera hasta que las patatas estén listas.",
+      "Mezcla 125 g de yogur natural con 10 ml de mostaza de Dijon y una pizca de sal, y guarda la salsa en la nevera.",
+      "Escurre las patatas y sécalas a conciencia con un paño limpio: cuanto más secas, más crujientes. Mézclalas con 15 ml de aceite de oliva, coloca la rejilla en el recipiente de la zona 2 y repártelas sueltas, sin apelmazarlas.",
+      "Coloca la rejilla en el recipiente de la zona 1, reparte las tiras en una capa sin que se toquen y pulverízalas con aceite, 3 o 4 pulverizaciones."
+    ],
+    "final": [
+      "Parte la tira más gruesa para comprobar el pollo: 74 °C en el centro, carne blanca y jugosa, sin zonas rosadas. Las patatas deben tener un dorado claro y uniforme, crujientes por fuera y tiernas al partirlas.",
+      "Si a uno de los dos le falta, añade 2 o 3 minutos solo en esa zona con Time o «+1 min» y saca ya el otro recipiente.",
+      "Sala las patatas nada más sacarlas, con una pizca de pimentón si te gusta, y sírvelo todo al momento con la salsa de yogur y mostaza para mojar."
+    ],
+    "referencias": [
+      {
+        "fuente": "ninja-qsg-af300",
+        "dato": "Tabla Air Fry: 450 g de patatas en bastones finos cortados a mano por zona, con remojo de 30 min, 200 °C, 20–24 min; 2 pechugas de pollo de 150 g por zona, 200 °C, 15–18 min. Receta de la guía: varitas de pescado empanadas, Air Fry 210 °C, 15 min con vuelta.",
+        "adaptacion": "Ajustes de las recetas individuales: 22 min para las patatas y 14 min a 200 °C, el máximo de Air Fry en el DD102EU, para el pollo en tiras de 2 cm con panko."
+      },
+      {
+        "fuente": "ninja-guia-dd10x",
+        "dato": "Pasos de Smart Finish de la guía del DD102EU: cada zona se programa con su función, temperatura y tiempo, y la más corta espera en HOLD hasta que a las dos les queda el mismo tiempo.",
+        "adaptacion": "Sin cambios en los pasos. Las patatas arrancan primero y el pollo espera 8 minutos en HOLD."
+      },
+      {
+        "fuente": "aesan-2021-004",
+        "dato": "Carne de aves: 74 °C en el centro del producto.",
+        "adaptacion": "Sin cambios."
+      }
+    ],
+    "verificacion": "orientativa",
+    "foto": "tiras-de-pollo-con-panko"
+  },
+  {
+    "id": "M05",
+    "slug": "hamburguesas-con-boniato-especiado",
+    "titulo": "Hamburguesas con boniato especiado",
+    "descripcion": "Hamburguesas de ternera hechas hasta el centro y dados de boniato con pimentón y comino en el sitio de las patatas de siempre.",
+    "raciones": 2,
+    "estrategia": "smart-finish",
+    "preparacionMin": 15,
+    "zonas": [
+      {
+        "zona": 1,
+        "receta": "hamburguesas-de-ternera",
+        "plato": "Hamburguesas de ternera",
+        "cantidad": "2 hamburguesas de ternera de 125 g y 2,5 cm de grosor, formadas en casa",
+        "pesoG": 250,
+        "funcion": "air-fry",
+        "temperaturaC": 190,
+        "minutos": 12,
+        "avisos": [
+          {
+            "minuto": 6,
+            "accion": "voltear",
+            "texto": "Da la vuelta a las hamburguesas sin aplastarlas."
+          }
+        ],
+        "modificaciones": "Sin cambios respecto a la receta individual."
+      },
+      {
+        "zona": 2,
+        "receta": "boniato-especiado",
+        "plato": "Boniato especiado",
+        "cantidad": "500 g de boniato pelado, en dados de 2,5 cm",
+        "pesoG": 500,
+        "funcion": "air-fry",
+        "temperaturaC": 200,
+        "minutos": 18,
+        "avisos": [
+          {
+            "minuto": 6,
+            "accion": "remover",
+            "texto": "Remueve los dados de boniato con una espátula o sacude su recipiente."
+          },
+          {
+            "minuto": 12,
+            "accion": "remover",
+            "texto": "Remueve otra vez el boniato para que se dore por todas las caras."
+          }
+        ],
+        "modificaciones": "Sin cambios respecto a la receta individual."
+      }
+    ],
+    "preparacion": [
+      "Empieza por el boniato, que tarda más: pela 500 g y córtalo en dados de unos 2,5 cm, lo más parejos que puedas.",
+      "Mézclalo en un bol con 15 ml de aceite de oliva, 5 ml de pimentón dulce, 5 ml de comino molido, 5 ml de ajo en polvo, sal y pimienta. Coloca la rejilla en el recipiente de la zona 2 y reparte los dados en una capa nivelada.",
+      "Divide 250 g de carne picada de ternera en 2 porciones de 125 g y dales forma de hamburguesa de 2,5 cm de grosor, sin apretar demasiado. Hunde un poco el centro con el pulgar y salpimiéntalas por las dos caras.",
+      "Coloca la rejilla en el recipiente de la zona 1 y pon las hamburguesas en una capa, separadas.",
+      "Deja listo lo que va en frío: 2 panecillos abiertos, 1 tomate en rodajas, media cebolla en aros finos y unas hojas de lechuga."
+    ],
+    "final": [
+      "Comprueba una hamburguesa en el centro: 70 °C, firme al presionar, sin zonas rosadas y con jugos claros. El boniato está cuando un cuchillo entra hasta el centro sin resistencia.",
+      "Si a uno de los dos le falta, añade 2 o 3 minutos solo en esa zona con Time o «+1 min» y saca ya el otro recipiente. La carne picada no se sirve rosada.",
+      "Si quieres queso, pon una loncha sobre cada hamburguesa nada más sacarla. Móntalas en los panecillos con tomate, cebolla y lechuga, y sirve el boniato al lado, recién hecho."
+    ],
+    "referencias": [
+      {
+        "fuente": "ninja-qsg-af300",
+        "dato": "Tabla Air Fry: 4 hamburguesas de 125 g y 2,5 cm de grosor por zona, 190 °C, 12 min; 750 g de boniato en dados de 2,5 cm por zona, 200 °C, 15–20 min.",
+        "adaptacion": "Dos hamburguesas y 500 g de boniato, con los ajustes de las recetas individuales; cada zona conserva su temperatura."
+      },
+      {
+        "fuente": "ninja-guia-dd10x",
+        "dato": "Pasos de Smart Finish de la guía del DD102EU: cada zona se programa con su función, temperatura y tiempo, y la más corta espera en HOLD hasta que a las dos les queda el mismo tiempo.",
+        "adaptacion": "Sin cambios en los pasos. El boniato arranca primero y las hamburguesas esperan 6 minutos en HOLD."
+      },
+      {
+        "fuente": "aesan-stec-2025",
+        "dato": "Carne picada: cocinarla completamente, a 70 °C o más en el centro durante al menos 2 minutos.",
+        "adaptacion": "Sin cambios."
+      }
+    ],
+    "verificacion": "orientativa",
+    "foto": "hamburguesas-de-ternera"
+  },
+  {
+    "id": "M06",
+    "slug": "fajitas-de-pollo-con-mazorcas",
+    "titulo": "Fajitas de pollo con mazorcas",
+    "descripcion": "Pollo, pimiento y cebolla con comino y pimentón en un recipiente y mazorcas tostadas con mantequilla de pimentón en el otro. Una cena para montar en la mesa y comer con las manos.",
+    "raciones": 2,
+    "estrategia": "smart-finish",
+    "preparacionMin": 20,
+    "zonas": [
+      {
+        "zona": 1,
+        "receta": "fajitas-de-pollo",
+        "plato": "Relleno de fajitas",
+        "cantidad": "300 g de pechuga de pollo, 1 pimiento rojo y media cebolla, todo en tiras de 1 cm (unos 550 g)",
+        "pesoG": 550,
+        "funcion": "air-fry",
+        "temperaturaC": 200,
+        "minutos": 20,
+        "avisos": [
+          {
+            "minuto": 10,
+            "accion": "remover",
+            "texto": "Remueve bien el relleno de las fajitas para que el pollo y la verdura cambien de sitio."
+          },
+          {
+            "minuto": 15,
+            "accion": "remover",
+            "texto": "Remueve de nuevo el relleno de las fajitas y vuelve a extenderlo."
+          }
+        ],
+        "modificaciones": "Sin cambios respecto a la receta individual."
+      },
+      {
+        "zona": 2,
+        "receta": "mazorcas-de-maiz",
+        "plato": "Mazorcas de maíz",
+        "cantidad": "2 mazorcas de maíz frescas, enteras, sin hojas ni barbas",
+        "pesoG": null,
+        "funcion": "air-fry",
+        "temperaturaC": 200,
+        "minutos": 14,
+        "avisos": [
+          {
+            "minuto": 7,
+            "accion": "voltear",
+            "texto": "Da la vuelta a las mazorcas con unas pinzas."
+          }
+        ],
+        "modificaciones": "Sin cambios respecto a la receta individual."
+      }
+    ],
+    "preparacion": [
+      "Lo primero, saca 30 g de mantequilla de la nevera para que se ablande. Cuando esté blanda, trabájala con un tenedor junto con 5 ml de pimentón dulce y una pizca de sal, y resérvala a temperatura ambiente.",
+      "Corta 300 g de pechuga de pollo, 1 pimiento rojo y media cebolla en tiras de un grosor parecido, de 1 cm más o menos.",
+      "Mézclalo todo en un cuenco con 15 ml de aceite de oliva, 5 ml de pimentón dulce, 5 ml de comino molido, 5 ml de ajo en polvo, sal y pimienta. Coloca la rejilla en el recipiente de la zona 1 y reparte la mezcla en una capa lo más uniforme posible.",
+      "Quita a las 2 mazorcas las hojas y las barbas, sécalas y úntalas con 15 ml de aceite de oliva suave.",
+      "Coloca la rejilla en el recipiente de la zona 2 y pon las mazorcas tumbadas, sin que se monten; si no caben enteras, pártelas por la mitad."
+    ],
+    "final": [
+      "Comprueba el pollo en las tiras más gruesas: 74 °C, blanco hasta el centro y con los bordes dorados. Las mazorcas están cuando los granos se ven hinchados, con algunas zonas tostadas.",
+      "Si a uno de los dos le falta, añade 2 o 3 minutos solo en esa zona con Time o «+1 min» y saca ya el otro recipiente.",
+      "Pasa el relleno a una fuente y alíñalo con 15 ml de zumo de limón. Templa 4 tortillas de trigo pequeñas fuera de la freidora: en una sartén sin aceite o unos segundos en el microondas.",
+      "Unta las mazorcas, ya en el plato y aún calientes, con la mantequilla de pimentón. Lleva todo a la mesa y rellena las tortillas al momento."
+    ],
+    "referencias": [
+      {
+        "fuente": "ninja-qsg-af300",
+        "dato": "Receta de la guía: fajitas de pollo con cebolla y pimiento, Air Fry 200 °C, 20 min, removiendo a los 10 y a los 15 min. Tabla Air Fry: 4 mazorcas enteras sin hojas por zona, 200 °C, 12–15 min.",
+        "adaptacion": "Cantidades para dos (unos 550 g de relleno y 2 mazorcas) con los ajustes de las recetas individuales. La guía acompaña las fajitas con patatas; aquí van con mazorcas."
+      },
+      {
+        "fuente": "ninja-guia-dd10x",
+        "dato": "Pasos de Smart Finish de la guía del DD102EU: cada zona se programa con su función, temperatura y tiempo, y la más corta espera en HOLD hasta que a las dos les queda el mismo tiempo.",
+        "adaptacion": "Sin cambios en los pasos. Las fajitas arrancan primero y las mazorcas esperan 6 minutos en HOLD."
+      },
+      {
+        "fuente": "aesan-2021-004",
+        "dato": "Carne de aves: 74 °C en el centro del producto.",
+        "adaptacion": "Sin cambios."
+      }
+    ],
+    "verificacion": "orientativa",
+    "foto": "fajitas-de-pollo"
+  },
+  {
+    "id": "M07",
+    "slug": "contramuslos-con-pimientos-asados",
+    "titulo": "Contramuslos al pimentón con pimientos asados",
+    "descripcion": "Contramuslos con hueso y la piel tostada al pimentón de la Vera, con pimientos rojos asados enteros y aliñados con ajo. Cuenta con diez minutos más al final para pelar los pimientos.",
+    "raciones": 2,
+    "estrategia": "smart-finish",
+    "preparacionMin": 12,
+    "zonas": [
+      {
+        "zona": 1,
+        "receta": "contramuslos-al-pimenton",
+        "plato": "Contramuslos al pimentón",
+        "cantidad": "4 contramuslos de pollo con hueso y piel, unos 750 g en total",
+        "pesoG": 750,
+        "funcion": "air-fry",
+        "temperaturaC": 200,
+        "minutos": 26,
+        "avisos": [
+          {
+            "minuto": 13,
+            "accion": "voltear",
+            "texto": "Da la vuelta a los contramuslos para que la piel quede hacia arriba."
+          }
+        ],
+        "modificaciones": "Sin cambios respecto a la receta individual."
+      },
+      {
+        "zona": 2,
+        "receta": "pimientos-asados",
+        "plato": "Pimientos asados",
+        "cantidad": "2 pimientos rojos enteros, de unos 200 g cada uno y de pared gruesa",
+        "pesoG": null,
+        "funcion": "air-fry",
+        "temperaturaC": 200,
+        "minutos": 16,
+        "avisos": [
+          {
+            "minuto": 8,
+            "accion": "voltear",
+            "texto": "Da la vuelta a los pimientos con unas pinzas."
+          }
+        ],
+        "modificaciones": "Sin cambios respecto a la receta individual."
+      }
+    ],
+    "preparacion": [
+      "Seca muy bien los 4 contramuslos con papel de cocina, sobre todo la piel: cuanto más seca, mejor se tuesta.",
+      "Mezcla 15 ml de aceite de oliva con 10 ml de pimentón dulce de la Vera, 5 ml de ajo en polvo, 5 ml de orégano seco, sal y pimienta. Unta los contramuslos por todas partes, también por debajo de la piel si se deja.",
+      "Coloca la rejilla en el recipiente de la zona 1 y pon los contramuslos con la piel hacia abajo, en una capa y sin amontonar.",
+      "Lava y seca los 2 pimientos y úntalos enteros, con el rabo, con 15 ml de aceite de oliva.",
+      "Coloca la rejilla en el recipiente de la zona 2 y pon los pimientos tumbados, uno junto al otro, sin que se monten.",
+      "Deja preparado un bol con un plato que lo tape para los pimientos y corta 1 diente de ajo en láminas muy finas para el aliño."
+    ],
+    "final": [
+      "Comprueba el pollo junto al hueso: 74 °C, piel tostada y jugos transparentes, sin rastro rosado. Los pimientos deben tener la piel arrugada, con ampollas tostadas, y ceder al apretarlos con las pinzas.",
+      "Si a uno de los dos le falta, añade 2 o 3 minutos solo en esa zona con Time o «+1 min» y saca ya el otro recipiente.",
+      "Pasa los pimientos al bol, tápalo con el plato y déjalos sudar 10 minutos para que la piel se despegue sola. Mientras, saca los contramuslos a una fuente y cúbrelos sin apretar para que reposen sin enfriarse.",
+      "Pela los pimientos, quítales el rabo y las semillas y córtalos en tiras. Alíñalos con 15 ml de aceite, el ajo laminado, 5 ml de vinagre de Jerez si quieres y sal, y sírvelos con el pollo."
+    ],
+    "referencias": [
+      {
+        "fuente": "ninja-qsg-af300",
+        "dato": "Tabla Air Fry: 4 contramuslos de pollo con hueso (800 g) por zona, 200 °C, 22–28 min; 2 pimientos enteros por zona, 200 °C, 16 min.",
+        "adaptacion": "Ajustes de las recetas individuales: 26 min para unos 750 g de contramuslos con adobo seco y 16 min para los pimientos, untados con aceite."
+      },
+      {
+        "fuente": "ninja-guia-dd10x",
+        "dato": "Pasos de Smart Finish de la guía del DD102EU: cada zona se programa con su función, temperatura y tiempo, y la más corta espera en HOLD hasta que a las dos les queda el mismo tiempo.",
+        "adaptacion": "Sin cambios en los pasos. Los contramuslos arrancan primero y los pimientos esperan 10 minutos en HOLD."
+      },
+      {
+        "fuente": "aesan-2021-004",
+        "dato": "Carne de aves: 74 °C en el centro del producto.",
+        "adaptacion": "Sin cambios."
+      }
+    ],
+    "verificacion": "orientativa",
+    "foto": "contramuslos-al-pimenton"
+  },
+  {
+    "id": "M08",
+    "slug": "solomillo-a-la-mostaza-con-zanahorias",
+    "titulo": "Solomillo a la mostaza con zanahorias al comino",
+    "descripcion": "Solomillo de cerdo con costra de dos mostazas, cortado en medallones, con zanahorias caramelizadas al comino y una salsa fría de yogur.",
+    "raciones": 2,
+    "estrategia": "smart-finish",
+    "preparacionMin": 20,
+    "zonas": [
+      {
+        "zona": 1,
+        "receta": "solomillo-de-cerdo-a-la-mostaza",
+        "plato": "Solomillo a la mostaza",
+        "cantidad": "1 solomillo de cerdo entero de unos 400 g, limpio de telillas y untado con las dos mostazas",
+        "pesoG": 400,
+        "funcion": "air-fry",
+        "temperaturaC": 190,
+        "minutos": 22,
+        "avisos": [
+          {
+            "minuto": 11,
+            "accion": "voltear",
+            "texto": "Da la vuelta al solomillo con unas pinzas."
+          }
+        ],
+        "modificaciones": "Sin cambios respecto a la receta individual."
+      },
+      {
+        "zona": 2,
+        "receta": "zanahorias-al-comino",
+        "plato": "Zanahorias al comino",
+        "cantidad": "400 g de zanahorias peladas, en trozos de 1,5 cm",
+        "pesoG": 400,
+        "funcion": "air-fry",
+        "temperaturaC": 200,
+        "minutos": 15,
+        "avisos": [
+          {
+            "minuto": 8,
+            "accion": "remover",
+            "texto": "Remueve las zanahorias con una espátula o sacude su recipiente."
+          }
+        ],
+        "modificaciones": "Sin cambios respecto a la receta individual."
+      }
+    ],
+    "preparacion": [
+      "Saca el solomillo de la nevera 15 minutos antes. Sécalo, quítale las telillas y, si la punta es muy fina, dóblala hacia dentro para que el grosor sea parejo.",
+      "Mientras se atempera, pela 400 g de zanahorias y córtalas en trozos de 1,5 cm; si son muy gruesas, ábrelas antes a lo largo. Mézclalas en un bol con 15 ml de aceite de oliva, 5 ml de comino molido, sal y pimienta.",
+      "Mezcla 15 ml de mostaza antigua con 15 ml de mostaza de Dijon, 15 ml de aceite, 5 ml de tomillo seco, sal y pimienta, y unta todo el solomillo.",
+      "Para la salsa, mezcla 60 g de yogur griego natural con otros 15 ml de mostaza de Dijon y 5 ml de miel, y guárdala en la nevera.",
+      "Coloca la rejilla en el recipiente de la zona 1 y pon el solomillo en el centro; si no cabe a lo largo, córtalo en dos mitades y sepáralas.",
+      "Coloca la rejilla en el recipiente de la zona 2 y reparte las zanahorias en una capa nivelada."
+    ],
+    "final": [
+      "Comprueba el solomillo en el centro de la parte más gruesa: 63 °C y, después, al menos 3 minutos de reposo. Las zanahorias están cuando un cuchillo las atraviesa sin resistencia y tienen los bordes caramelizados.",
+      "Si a uno de los dos le falta, añade 2 o 3 minutos solo en esa zona con Time o «+1 min» y saca ya el otro recipiente.",
+      "Deja reposar el solomillo 5 minutos fuera del recipiente antes de cortarlo. Las zanahorias aguantan bien la espera: están igual de buenas templadas.",
+      "Corta el solomillo en medallones de un dedo de grosor y sírvelo con la salsa fría de yogur y mostaza y las zanahorias, con perejil picado por encima."
+    ],
+    "referencias": [
+      {
+        "fuente": "ninja-qsg-af300",
+        "dato": "Tabla Air Fry: 2 solomillos de cerdo de 350–500 g por zona, 190 °C, 20–27 min; 500 g de zanahoria pelada en trozos de 1,5 cm por zona, 200 °C, 13–16 min.",
+        "adaptacion": "Un solomillo de unos 400 g y 400 g de zanahoria, con los ajustes de las recetas individuales; cada zona mantiene su temperatura."
+      },
+      {
+        "fuente": "ninja-guia-dd10x",
+        "dato": "Pasos de Smart Finish de la guía del DD102EU: cada zona se programa con su función, temperatura y tiempo, y la más corta espera en HOLD hasta que a las dos les queda el mismo tiempo.",
+        "adaptacion": "Sin cambios en los pasos. El solomillo arranca primero y las zanahorias esperan 7 minutos en HOLD."
+      },
+      {
+        "fuente": "aesan-2021-004",
+        "dato": "Filetes y chuletas de vacuno y cerdo: 63 °C en el centro y 3 minutos de reposo.",
+        "adaptacion": "Sin cambios."
+      }
+    ],
+    "verificacion": "orientativa",
+    "foto": "solomillo-de-cerdo-a-la-mostaza"
+  },
+  {
+    "id": "M09",
+    "slug": "chuletas-con-coles-de-bruselas",
+    "titulo": "Chuletas de cerdo con coles de Bruselas",
+    "descripcion": "Chuletas gruesas con ajo y romero y coles de Bruselas tostadas, con un toque de balsámico al final. Comparten temperatura y tiempo, así que las dos zonas van iguales.",
+    "raciones": 2,
+    "estrategia": "match-cook",
+    "preparacionMin": 20,
+    "zonas": [
+      {
+        "zona": 1,
+        "receta": "chuletas-de-cerdo",
+        "plato": "Chuletas de cerdo",
+        "cantidad": "2 chuletas de cerdo con hueso, gruesas, de unos 250 g y 2,5 cm",
+        "pesoG": 500,
+        "funcion": "air-fry",
+        "temperaturaC": 200,
+        "minutos": 18,
+        "avisos": [
+          {
+            "minuto": 9,
+            "accion": "voltear",
+            "texto": "Da la vuelta a las chuletas con unas pinzas."
+          }
+        ],
+        "modificaciones": "Sin cambios respecto a la receta individual."
+      },
+      {
+        "zona": 2,
+        "receta": "coles-de-bruselas",
+        "plato": "Coles de Bruselas",
+        "cantidad": "400 g de coles de Bruselas limpias, en mitades",
+        "pesoG": 400,
+        "funcion": "air-fry",
+        "temperaturaC": 200,
+        "minutos": 18,
+        "avisos": [
+          {
+            "minuto": 9,
+            "accion": "remover",
+            "texto": "Remueve las coles de Bruselas con una espátula o sacude su recipiente."
+          }
+        ],
+        "modificaciones": "Sin cambios respecto a la receta individual."
+      }
+    ],
+    "preparacion": [
+      "Saca las 2 chuletas de la nevera 15 minutos antes y sécalas con papel de cocina. Haz dos o tres cortes en el borde de grasa para que no se curven.",
+      "Mientras, quita a 400 g de coles de Bruselas las hojas exteriores estropeadas, recorta la base y córtalas por la mitad a lo largo. Mézclalas en un bol con 15 ml de aceite de oliva, sal y pimienta.",
+      "Mezcla otros 15 ml de aceite con 5 ml de ajo en polvo, 5 ml de romero seco, sal y pimienta, y unta las chuletas por las dos caras.",
+      "Coloca la rejilla en el recipiente de la zona 1 y pon las chuletas en una capa, sin que se monten.",
+      "Coloca la rejilla en el recipiente de la zona 2 y reparte las coles en una capa, con el corte hacia abajo las que puedas."
+    ],
+    "final": [
+      "Comprueba una chuleta en el centro, junto al hueso: 63 °C y, después, 3 minutos de reposo. Las coles están cuando las hojas de fuera crujen y el corazón se atraviesa con un cuchillo sin esfuerzo.",
+      "Si a uno de los dos le falta, añade 2 o 3 minutos solo en esa zona con Time o «+1 min» y saca ya el otro recipiente.",
+      "Deja reposar las chuletas 3 minutos fuera del recipiente antes de cortarlas. Mientras, aliña las coles con 5 ml de vinagre balsámico de Módena.",
+      "Sirve las chuletas con los jugos del reposo por encima y las coles calientes al lado."
+    ],
+    "referencias": [
+      {
+        "fuente": "ninja-qsg-af300",
+        "dato": "Tabla Air Fry: 2 chuletas de cerdo gruesas con hueso de 250 g por zona, 200 °C, 18–19 min; 500 g de coles de Bruselas en mitades por zona, 200 °C, 15–20 min.",
+        "adaptacion": "Los dos intervalos coinciden en 18 min a 200 °C, que son los ajustes de las dos recetas individuales. Cargamos 2 chuletas y 400 g de coles."
+      },
+      {
+        "fuente": "ninja-guia-dd10x",
+        "dato": "Pasos de Match Cook de la guía del DD102EU: se programa la zona 1 y Match Cook copia función, temperatura y tiempo en la zona 2.",
+        "adaptacion": "Sin cambios en los pasos. La guía lo plantea para repartir una tanda grande; aquí cada recipiente lleva un plato distinto que pide los mismos ajustes."
+      },
+      {
+        "fuente": "aesan-2021-004",
+        "dato": "Filetes y chuletas de vacuno y cerdo: 63 °C en el centro y 3 minutos de reposo.",
+        "adaptacion": "Sin cambios."
+      }
+    ],
+    "verificacion": "orientativa",
+    "foto": "chuletas-de-cerdo"
+  },
+  {
+    "id": "M10",
+    "slug": "lomo-empanado-con-calabacin",
+    "titulo": "Lomo empanado con calabacín al orégano",
+    "descripcion": "Filetes finos de lomo con su empanado crujiente, hechos sin sartén, y calabacín dorado al orégano de guarnición. Cena de diario en un cuarto de hora de freidora.",
+    "raciones": 2,
+    "estrategia": "smart-finish",
+    "preparacionMin": 18,
+    "zonas": [
+      {
+        "zona": 1,
+        "receta": "lomo-empanado",
+        "plato": "Lomo empanado",
+        "cantidad": "4 filetes de lomo de cerdo de 1 cm de grosor (unos 300 g), empanados con harina, huevo y pan rallado",
+        "pesoG": 300,
+        "funcion": "roast",
+        "temperaturaC": 200,
+        "minutos": 15,
+        "avisos": [
+          {
+            "minuto": 8,
+            "accion": "voltear",
+            "texto": "Da la vuelta a los filetes de lomo y pulveriza con aceite la otra cara."
+          }
+        ],
+        "modificaciones": "Sin cambios respecto a la receta individual."
+      },
+      {
+        "zona": 2,
+        "receta": "calabacin-al-oregano",
+        "plato": "Calabacín al orégano",
+        "cantidad": "450 g de calabacín (dos medianos) sin pelar, en cuartos a lo largo y trozos de 2,5 cm",
+        "pesoG": 450,
+        "funcion": "air-fry",
+        "temperaturaC": 200,
+        "minutos": 16,
+        "avisos": [
+          {
+            "minuto": 8,
+            "accion": "remover",
+            "texto": "Remueve el calabacín con cuidado para que no se rompa."
+          }
+        ],
+        "modificaciones": "Sin cambios respecto a la receta individual."
+      }
+    ],
+    "preparacion": [
+      "Si los 4 filetes de lomo pasan de 1 cm, aplánalos un poco entre dos hojas de papel de horno. Sécalos y salpimiéntalos.",
+      "Bate 1 huevo con 5 ml de ajo en polvo. Pasa los filetes por 30 g de harina, por el huevo y por 60 g de pan rallado, apretando para que se pegue bien.",
+      "Lava y seca 450 g de calabacín y, sin pelarlo, córtalo en cuartos a lo largo y después en trozos de unos 2,5 cm. Mézclalo con 15 ml de aceite de oliva, 5 ml de orégano seco y pimienta; la sal, al final, para que no suelte agua.",
+      "Coloca la rejilla en el recipiente de la zona 2 y reparte el calabacín en una capa nivelada, con la piel hacia abajo los trozos que puedas.",
+      "Coloca la rejilla en el recipiente de la zona 1, pon los filetes en una capa sin montarlos y pulverízalos con aceite, 3 o 4 pulverizaciones."
+    ],
+    "final": [
+      "Corta el filete más grueso para comprobar el lomo: 63 °C en el centro, carne blanca y jugosa y empanado dorado por las dos caras. El calabacín debe estar dorado en los cantos y tierno, sin perder la forma.",
+      "Si a uno de los dos le falta, añade 2 o 3 minutos solo en esa zona con Time o «+1 min» y saca ya el otro recipiente.",
+      "Deja reposar los filetes 3 minutos sobre un plato con papel de cocina, para que no se ablanden por debajo. Sala el calabacín al sacarlo y sírvelo con el lomo."
+    ],
+    "referencias": [
+      {
+        "fuente": "ninja-qsg-af300",
+        "dato": "Receta de la guía: lomo de cerdo empanado de 1 cm de grosor, Roast 200 °C, 15 min, con vuelta en el minuto 8. Tabla Air Fry: 500 g de calabacín en cuartos a lo largo y trozos de 2,5 cm por zona, 200 °C, 15–18 min.",
+        "adaptacion": "Cantidades para dos (4 filetes, unos 300 g, y 450 g de calabacín) con los ajustes de las recetas individuales: Roast en la zona 1 y Air Fry en la zona 2."
+      },
+      {
+        "fuente": "ninja-guia-dd10x",
+        "dato": "Pasos de Smart Finish de la guía del DD102EU: cada zona se programa con su función, temperatura y tiempo, y la más corta espera en HOLD hasta que a las dos les queda el mismo tiempo.",
+        "adaptacion": "Sin cambios en los pasos. El calabacín dura 1 minuto más que el lomo, así que arranca primero."
+      },
+      {
+        "fuente": "aesan-2021-004",
+        "dato": "Filetes y chuletas de vacuno y cerdo: 63 °C en el centro y 3 minutos de reposo.",
+        "adaptacion": "Sin cambios."
+      }
+    ],
+    "verificacion": "orientativa",
+    "foto": "lomo-empanado"
+  },
+  {
+    "id": "M11",
+    "slug": "albondigas-con-patatas-bravas",
+    "titulo": "Albóndigas con patatas bravas",
+    "descripcion": "Albóndigas de ternera y cerdo doradas sin freír y patatas bravas con su salsa de tomate y pimentón picante, hecha aparte en un cazo. La salsa da para mojar las dos cosas.",
+    "raciones": 2,
+    "estrategia": "smart-finish",
+    "preparacionMin": 25,
+    "zonas": [
+      {
+        "zona": 1,
+        "receta": "albondigas-caseras",
+        "plato": "Albóndigas caseras",
+        "cantidad": "12 albóndigas de unos 3 cm, hechas con 300 g de carne picada mixta de ternera y cerdo",
+        "pesoG": 350,
+        "funcion": "air-fry",
+        "temperaturaC": 190,
+        "minutos": 12,
+        "avisos": [
+          {
+            "minuto": 6,
+            "accion": "remover",
+            "texto": "Mueve las albóndigas con unas pinzas para que se doren por todos lados."
+          }
+        ],
+        "modificaciones": "Sin cambios respecto a la receta individual."
+      },
+      {
+        "zona": 2,
+        "receta": "patatas-bravas",
+        "plato": "Patatas bravas",
+        "cantidad": "500 g de patatas peladas, en dados irregulares de 2,5 cm",
+        "pesoG": 500,
+        "funcion": "air-fry",
+        "temperaturaC": 200,
+        "minutos": 20,
+        "avisos": [
+          {
+            "minuto": 7,
+            "accion": "remover",
+            "texto": "Remueve las patatas bravas con una espátula o sacude su recipiente."
+          },
+          {
+            "minuto": 14,
+            "accion": "remover",
+            "texto": "Remueve de nuevo las patatas bravas para que se doren por todos los lados."
+          }
+        ],
+        "modificaciones": "Sin cambios respecto a la receta individual."
+      }
+    ],
+    "preparacion": [
+      "Empieza por las patatas, que tardan más: pela 500 g y córtalas en dados irregulares de unos 2,5 cm. Sécalas con un paño y mézclalas con 15 ml de aceite de oliva y sal.",
+      "Coloca la rejilla en el recipiente de la zona 2 y reparte las patatas en una capa nivelada.",
+      "Mezcla 20 g de pan rallado con 30 ml de leche y déjalo un par de minutos hasta que se empape. Añade 300 g de carne picada mixta, 1 diente de ajo rallado, 15 ml de perejil fresco picado, sal y pimienta, y trabaja la mezcla lo justo para que se una.",
+      "Con las manos húmedas, forma 12 albóndigas de unos 3 cm, bien prietas para que no se abran. Coloca la rejilla en el recipiente de la zona 1, repártelas sin que se toquen y pulverízalas con aceite, 2 o 3 pulverizaciones.",
+      "Haz la salsa brava aparte, en un cazo: dora 1 diente de ajo picado fino un minuto a fuego suave en otros 15 ml de aceite, retíralo del fuego y remueve dentro 5 ml de pimentón picante y 5 ml de pimentón dulce. Añade 200 g de tomate triturado, 5 ml de vinagre de Jerez y sal, y deja que cueza a fuego bajo unos 10 minutos, hasta que espese; puede terminar mientras trabaja la freidora."
+    ],
+    "final": [
+      "Abre una albóndiga para comprobarla: 70 °C en el centro, hecha por igual, sin zonas rosadas y con jugos claros. Las patatas deben estar doradas y crujientes, y un cuchillo debe entrar en el centro sin resistencia.",
+      "Si a uno de los dos le falta, añade 2 o 3 minutos solo en esa zona con Time o «+1 min» y saca ya el otro recipiente. La carne picada no se sirve rosada.",
+      "Pasa las patatas a una fuente, rectifica de sal y reparte por encima parte de la salsa brava caliente. Sirve las albóndigas al lado, con el resto de la salsa para mojar."
+    ],
+    "referencias": [
+      {
+        "fuente": "ninja-qsg-af300",
+        "dato": "Tabla Air Fry: 4 hamburguesas de 125 g y 2,5 cm de grosor por zona, 190 °C, 12 min; 750 g de patata en gajos de 2,5 cm por zona, 200 °C, 18–20 min.",
+        "adaptacion": "El picado va en albóndigas de 3 cm y la patata, 500 g, en dados de 2,5 cm, como en las recetas individuales. Los ajustes de cada zona no cambian y la salsa brava se hace fuera de la freidora."
+      },
+      {
+        "fuente": "ninja-guia-dd10x",
+        "dato": "Pasos de Smart Finish de la guía del DD102EU: cada zona se programa con su función, temperatura y tiempo, y la más corta espera en HOLD hasta que a las dos les queda el mismo tiempo.",
+        "adaptacion": "Sin cambios en los pasos. Las patatas arrancan primero y las albóndigas esperan 8 minutos en HOLD."
+      },
+      {
+        "fuente": "aesan-stec-2025",
+        "dato": "Carne picada: cocinarla completamente, a 70 °C o más en el centro durante al menos 2 minutos.",
+        "adaptacion": "Sin cambios."
+      }
+    ],
+    "verificacion": "orientativa",
+    "foto": "albondigas-caseras"
+  },
+  {
+    "id": "M12",
+    "slug": "salmon-glaseado-con-judias-verdes",
+    "titulo": "Salmón glaseado con judías verdes y almendras",
+    "descripcion": "Salmón marinado en miel, soja y jengibre, oscuro y brillante, con judías verdes finas y almendra tostada. El cuarto de hora de marinado da de sobra para preparar las judías.",
+    "raciones": 2,
+    "estrategia": "smart-finish",
+    "preparacionMin": 20,
+    "zonas": [
+      {
+        "zona": 1,
+        "receta": "salmon-con-miel-y-soja",
+        "plato": "Salmón con miel y soja",
+        "cantidad": "2 lomos de salmón con piel de 150–170 g y unos 3 cm de grosor, marinados 15 minutos y escurridos",
+        "pesoG": 320,
+        "funcion": "air-fry",
+        "temperaturaC": 200,
+        "minutos": 12,
+        "avisos": [],
+        "modificaciones": "Sin cambios respecto a la receta individual."
+      },
+      {
+        "zona": 2,
+        "receta": "judias-verdes-con-almendras",
+        "plato": "Judías verdes con almendras",
+        "cantidad": "300 g de judías verdes finas despuntadas, con 30 g de almendra laminada",
+        "pesoG": 330,
+        "funcion": "air-fry",
+        "temperaturaC": 200,
+        "minutos": 9,
+        "avisos": [
+          {
+            "minuto": 5,
+            "accion": "remover",
+            "texto": "Remueve las judías verdes con unas pinzas o sacude su recipiente."
+          }
+        ],
+        "modificaciones": "Sin cambios respecto a la receta individual."
+      }
+    ],
+    "preparacion": [
+      "Empieza por el marinado: mezcla 15 ml de miel, 30 ml de salsa de soja, 1 diente de ajo rallado y 5 ml de jengibre fresco rallado. Aparta 15 ml en un cuenco limpio para el final.",
+      "Unta los 2 lomos de salmón con el resto y déjalos marinar 15 minutos en la nevera, con la piel hacia arriba.",
+      "Mientras, lava 300 g de judías verdes finas, sécalas bien y córtales las puntas. Mézclalas en un bol con 15 ml de aceite de oliva, 30 g de almendra laminada, sal y pimienta, de modo que la almendra se quede pegada a las judías.",
+      "Coloca la rejilla en el recipiente de la zona 2 y reparte las judías con la almendra en una capa.",
+      "Coloca la rejilla en el recipiente de la zona 1 y pon los lomos escurridos con la piel hacia abajo, en una capa y separados. Desecha la marinada que ha estado en contacto con el pescado crudo."
+    ],
+    "final": [
+      "Comprueba el salmón en el centro del lomo más grueso: 68 °C, carne opaca en lascas y glaseado oscuro y brillante, sin llegar a quemarse. Las judías deben estar tiernas pero firmes y la almendra, dorada.",
+      "Si a uno de los dos le falta, añade 2 o 3 minutos solo en esa zona con Time o «+1 min» y saca ya el otro recipiente.",
+      "Pincela el salmón con el glaseado que apartaste y termina con sésamo tostado. Pasa las judías a una fuente, recogiendo la almendra que haya quedado en la rejilla, y alíñalas con 5 ml de zumo de limón."
+    ],
+    "referencias": [
+      {
+        "fuente": "ninja-qsg-af300",
+        "dato": "Combinaciones SYNC de la guía: salmón glaseado con miso, 3 lomos de 170 g, Air Fry 200 °C, 15 min; judías verdes con almendra laminada, 500 g, Air Fry 200 °C, 8–10 min. Tabla Air Fry: 2 lomos de salmón (260 g) por zona, 200 °C, 8–10 min.",
+        "adaptacion": "Ajustes de las recetas individuales: 12 min para dos lomos de 150–170 g con glaseado de miel y soja en lugar de miso, y 9 min para 300 g de judías con 30 g de almendra."
+      },
+      {
+        "fuente": "ninja-guia-dd10x",
+        "dato": "Pasos de Smart Finish de la guía del DD102EU: cada zona se programa con su función, temperatura y tiempo, y la más corta espera en HOLD hasta que a las dos les queda el mismo tiempo.",
+        "adaptacion": "Sin cambios en los pasos. El salmón arranca primero y las judías esperan 3 minutos en HOLD."
+      },
+      {
+        "fuente": "aesan-2021-004",
+        "dato": "Pescado: 68 °C en el centro durante 15 segundos.",
+        "adaptacion": "Sin cambios."
+      }
+    ],
+    "verificacion": "orientativa",
+    "foto": "salmon-con-miel-y-soja"
+  },
+  {
+    "id": "M13",
+    "slug": "bacalao-con-champinones-al-ajillo",
+    "titulo": "Bacalao al pimentón con champiñones al ajillo",
+    "descripcion": "Bacalao fresco con pimentón de la Vera y ajo, y champiñones al ajillo en la otra zona. De lo más rápido del recetario: diez minutos de freidora.",
+    "raciones": 2,
+    "estrategia": "smart-finish",
+    "preparacionMin": 10,
+    "zonas": [
+      {
+        "zona": 1,
+        "receta": "bacalao-al-pimenton",
+        "plato": "Bacalao al pimentón",
+        "cantidad": "2 lomos de bacalao fresco de unos 130 g y 2,5 cm de grosor, pincelados con aceite, pimentón y ajo",
+        "pesoG": 260,
+        "funcion": "air-fry",
+        "temperaturaC": 200,
+        "minutos": 10,
+        "avisos": [],
+        "modificaciones": "Sin cambios respecto a la receta individual."
+      },
+      {
+        "zona": 2,
+        "receta": "champinones-al-ajillo",
+        "plato": "Champiñones al ajillo",
+        "cantidad": "250 g de champiñones limpios, en cuartos, con 2 dientes de ajo en láminas finas",
+        "pesoG": 250,
+        "funcion": "air-fry",
+        "temperaturaC": 200,
+        "minutos": 7,
+        "avisos": [
+          {
+            "minuto": 4,
+            "accion": "remover",
+            "texto": "Remueve los champiñones para que se doren por todos los lados."
+          }
+        ],
+        "modificaciones": "Sin cambios respecto a la receta individual."
+      }
+    ],
+    "preparacion": [
+      "Limpia 250 g de champiñones con un paño húmedo o papel de cocina, sin remojarlos, y córtalos en cuartos. Mézclalos en un bol con 15 ml de aceite de oliva, 2 dientes de ajo en láminas finas, sal y pimienta.",
+      "Seca muy bien los 2 lomos de bacalao con papel de cocina.",
+      "Mezcla otros 15 ml de aceite con 5 ml de pimentón de la Vera dulce y 1 diente de ajo rallado, y pincela el pescado por todas las caras. Sálalo con mesura; si el bacalao es desalado, pruébalo antes.",
+      "Coloca la rejilla en el recipiente de la zona 1 y pon los lomos en una capa, con la piel hacia abajo si la tienen y sin que se toquen.",
+      "Coloca la rejilla en el recipiente de la zona 2 y reparte los champiñones con el ajo en una capa.",
+      "Pica perejil fresco para servir: unos 15 ml para el bacalao y un puñado para los champiñones."
+    ],
+    "final": [
+      "Comprueba el bacalao en el centro: 68 °C, lascas blancas y opacas que se separan solas al presionar con un tenedor. Los champiñones deben estar dorados y jugosos, con el ajo dorado sin llegar a oscurecerse.",
+      "Si a uno de los dos le falta, añade 2 o 3 minutos solo en esa zona con Time o «+1 min» y saca ya el otro recipiente.",
+      "Saca el bacalao con una espátula, porque hecho se rompe con facilidad. Sírvelo con los champiñones, el perejil picado por encima de todo y, si quieres, un hilo de aceite en crudo sobre el pescado."
+    ],
+    "referencias": [
+      {
+        "fuente": "ninja-qsg-af300",
+        "dato": "Tabla Air Fry: 2 lomos de bacalao (240 g) por zona, 200 °C, 8–10 min; 225 g de champiñones en cuartos por zona, 200 °C, 7 min.",
+        "adaptacion": "Ajustes de las recetas individuales, con 260 g de bacalao y 250 g de champiñones y el aliño propio de cada una."
+      },
+      {
+        "fuente": "ninja-guia-dd10x",
+        "dato": "Pasos de Smart Finish de la guía del DD102EU: cada zona se programa con su función, temperatura y tiempo, y la más corta espera en HOLD hasta que a las dos les queda el mismo tiempo.",
+        "adaptacion": "Sin cambios en los pasos. El bacalao arranca primero y los champiñones esperan 3 minutos en HOLD."
+      },
+      {
+        "fuente": "aesan-2021-004",
+        "dato": "Pescado: 68 °C en el centro durante 15 segundos.",
+        "adaptacion": "Sin cambios."
+      }
+    ],
+    "verificacion": "orientativa",
+    "foto": "bacalao-al-pimenton"
+  },
+  {
+    "id": "M14",
+    "slug": "tofu-crujiente-con-brocoli",
+    "titulo": "Tofu crujiente con brócoli al ajo",
+    "descripcion": "Dados de tofu crujientes bañados en soja, miel y sésamo, con brócoli de puntas tostadas y ajo dorado. Con arroz blanco cocido aparte, cena resuelta.",
+    "raciones": 2,
+    "estrategia": "smart-finish",
+    "preparacionMin": 20,
+    "zonas": [
+      {
+        "zona": 1,
+        "receta": "tofu-crujiente",
+        "plato": "Tofu crujiente",
+        "cantidad": "400 g de tofu firme, prensado y seco, en dados de 2,5 cm rebozados en maicena",
+        "pesoG": 400,
+        "funcion": "air-fry",
+        "temperaturaC": 200,
+        "minutos": 20,
+        "avisos": [
+          {
+            "minuto": 5,
+            "accion": "remover",
+            "texto": "Sacude el recipiente del tofu para despegar y mover los dados."
+          },
+          {
+            "minuto": 13,
+            "accion": "remover",
+            "texto": "Vuelve a sacudir el recipiente del tofu para que se dore por todas las caras."
+          }
+        ],
+        "modificaciones": "Sin cambios respecto a la receta individual."
+      },
+      {
+        "zona": 2,
+        "receta": "brocoli-al-ajo",
+        "plato": "Brócoli al ajo",
+        "cantidad": "350 g de brócoli en ramilletes de 2,5 cm; 2 dientes de ajo laminados aparte, para añadir a media cocción",
+        "pesoG": 350,
+        "funcion": "air-fry",
+        "temperaturaC": 200,
+        "minutos": 9,
+        "avisos": [
+          {
+            "minuto": 5,
+            "accion": "remover",
+            "texto": "Remueve el brócoli y reparte el ajo laminado por encima."
+          }
+        ],
+        "modificaciones": "Sin cambios respecto a la receta individual."
+      }
+    ],
+    "preparacion": [
+      "Empieza por el tofu: envuelve el bloque de 400 g en papel de cocina y ponle peso encima 10 minutos para que suelte agua.",
+      "Mientras, corta 350 g de brócoli en ramilletes de unos 2,5 cm, lávalos y sécalos bien. Lamina 2 dientes de ajo, úntalos con unas gotas de aceite y resérvalos a temperatura ambiente: se añaden a media cocción para que no se quemen. Mezcla el brócoli con 15 ml de aceite de oliva, sal y pimienta.",
+      "Mezcla en un bol grande 30 ml de salsa de soja, 15 ml de miel y 1 diente pequeño de ajo rallado, y déjalo a temperatura ambiente: es la salsa del final.",
+      "Seca bien el tofu, córtalo en dados de 2,5 cm y rebózalos en 16 g de maicena hasta que queden cubiertos por todas las caras. Sacude el exceso.",
+      "Coloca la rejilla en el recipiente de la zona 1, reparte el tofu en una capa, sin amontonar, y pulverízalo con aceite, 3 o 4 pulverizaciones.",
+      "Coloca la rejilla en el recipiente de la zona 2 y reparte los ramilletes en una capa, con algo de hueco entre ellos."
+    ],
+    "final": [
+      "El tofu está cuando los dados se ven dorados, con la superficie seca y crujiente. El brócoli, cuando las puntas están tostadas, el tallo sigue verde y se pincha con facilidad, y el ajo está dorado, no oscuro.",
+      "Si a uno de los dos le falta, añade 2 o 3 minutos solo en esa zona con Time o «+1 min» y saca ya el otro recipiente.",
+      "Pasa el tofu caliente al bol de la salsa y mézclalo, fuera del recipiente, hasta que quede brillante. Termina con 10 g de sésamo tostado y 1 cebolleta en aros finos.",
+      "Sirve el brócoli al lado, con el ajo y 15 ml de zumo de limón por encima."
+    ],
+    "referencias": [
+      {
+        "fuente": "ninja-qsg-af300",
+        "dato": "Receta de la guía: 400 g de tofu firme en dados de 2,5 cm con maicena, Air Fry 200 °C, 20 min, agitando a los 5 y a los 13 min. Tabla Air Fry: 400 g de brócoli en ramilletes de 2,5 cm por zona, 200 °C, 9 min.",
+        "adaptacion": "Ajustes de las recetas individuales, con 350 g de brócoli y el ajo añadido al remover. La guía acompaña el tofu con verduras congeladas; aquí va con brócoli fresco y la salsa se mezcla fuera del recipiente."
+      },
+      {
+        "fuente": "ninja-guia-dd10x",
+        "dato": "Pasos de Smart Finish de la guía del DD102EU: cada zona se programa con su función, temperatura y tiempo, y la más corta espera en HOLD hasta que a las dos les queda el mismo tiempo.",
+        "adaptacion": "Sin cambios en los pasos. El tofu arranca primero y el brócoli espera 11 minutos en HOLD."
+      },
+      {
+        "fuente": "aesan-2021-004",
+        "dato": "Vegetales: 70 °C durante 2 minutos en el centro.",
+        "adaptacion": "Sin cambios."
+      }
+    ],
+    "verificacion": "orientativa",
+    "foto": "tofu-crujiente"
+  },
+  {
+    "id": "M15",
+    "slug": "garbanzos-con-coliflor-crujiente",
+    "titulo": "Garbanzos especiados con coliflor crujiente",
+    "descripcion": "Garbanzos de bote tostados hasta que crujen y coliflor con pimentón, los dos con los mismos ajustes. Se juntan en un bol sobre yogur, con pepino y tomate.",
+    "raciones": 2,
+    "estrategia": "match-cook",
+    "preparacionMin": 15,
+    "zonas": [
+      {
+        "zona": 1,
+        "receta": "garbanzos-especiados",
+        "plato": "Garbanzos especiados",
+        "cantidad": "400 g de garbanzos cocidos de bote, escurridos, enjuagados y muy bien secos",
+        "pesoG": 400,
+        "funcion": "air-fry",
+        "temperaturaC": 200,
+        "minutos": 18,
+        "avisos": [
+          {
+            "minuto": 9,
+            "accion": "remover",
+            "texto": "Sacude el recipiente de los garbanzos o remuévelos con una cuchara de madera."
+          }
+        ],
+        "modificaciones": "Sin cambios respecto a la receta individual."
+      },
+      {
+        "zona": 2,
+        "receta": "coliflor-crujiente",
+        "plato": "Coliflor crujiente",
+        "cantidad": "400 g de coliflor en ramilletes de 2,5 cm",
+        "pesoG": 400,
+        "funcion": "air-fry",
+        "temperaturaC": 200,
+        "minutos": 18,
+        "avisos": [
+          {
+            "minuto": 9,
+            "accion": "remover",
+            "texto": "Remueve los ramilletes de coliflor con una espátula o sacude su recipiente."
+          }
+        ],
+        "modificaciones": "Sin cambios respecto a la receta individual."
+      }
+    ],
+    "preparacion": [
+      "Escurre 400 g de garbanzos cocidos, enjuágalos y sécalos muy bien con un paño limpio o papel de cocina: cuanto más secos, más crujientes. Retira las pieles que se suelten.",
+      "Mézclalos en un bol con 10 ml de aceite de oliva, 5 ml de pimentón ahumado, 5 ml de comino molido, 2,5 ml de ajo en polvo y una pizca de sal.",
+      "Separa 400 g de coliflor en ramilletes de unos 2,5 cm y parte por la mitad los más grandes. Lávalos y sécalos muy bien: mojados no se tuestan. Mézclalos en otro bol con 20 ml de aceite, 5 ml de pimentón dulce, 5 ml de ajo en polvo, sal y pimienta.",
+      "Coloca la rejilla en el recipiente de la zona 1 y extiende los garbanzos en una capa lo más suelta posible.",
+      "Coloca la rejilla en el recipiente de la zona 2 y reparte la coliflor en una capa nivelada, con algo de hueco entre los ramilletes.",
+      "Corta en dados 1 pepino pequeño y 2 tomates medianos para los boles."
+    ],
+    "final": [
+      "Los garbanzos están cuando se ven dorados y secos, alguno se ha abierto y crujen al morderlos. La coliflor, cuando los bordes están bien tostados y el tallo se atraviesa con un cuchillo sin esfuerzo.",
+      "Si a los garbanzos les falta crujiente o a la coliflor tostado, añade 1 o 2 minutos solo en esa zona con Time o «+1 min» y saca ya el otro recipiente.",
+      "Pasa los garbanzos a un plato y déjalos 2 minutos: terminan de endurecerse al templarse. Aliña la coliflor con 15 ml de zumo de limón.",
+      "Reparte 250 g de yogur natural en dos boles, añade el pepino y el tomate y corona con la coliflor y los garbanzos recién hechos."
+    ],
+    "referencias": [
+      {
+        "fuente": "ninja-qsg-af300",
+        "dato": "Tabla Air Fry: 600 g de coliflor en ramilletes de 2,5 cm por zona, 2 cda de aceite, 200 °C, 15–20 min.",
+        "adaptacion": "Cargamos 400 g de coliflor con 20 ml de aceite y programamos 18 min, como en la receta individual; coincide con los ajustes de los garbanzos."
+      },
+      {
+        "fuente": "bbcgf-garbanzos",
+        "dato": "Una lata de 400 g de garbanzos escurrida, con media cucharada de aceite y especias: 200 °C, 15–20 min, con la freidora ya caliente.",
+        "adaptacion": "Como en la receta individual: sin precalentar, 18 min en la parte alta del intervalo, removiendo a mitad, con 10 ml de aceite y aliño propio."
+      },
+      {
+        "fuente": "ninja-guia-dd10x",
+        "dato": "Pasos de Match Cook de la guía del DD102EU: se programa la zona 1 y Match Cook copia función, temperatura y tiempo en la zona 2.",
+        "adaptacion": "Sin cambios en los pasos. La guía lo plantea para repartir una tanda grande; aquí cada recipiente lleva un plato distinto que pide los mismos ajustes."
+      },
+      {
+        "fuente": "aesan-2021-004",
+        "dato": "Vegetales: 70 °C durante 2 minutos en el centro.",
+        "adaptacion": "Sin cambios."
+      }
+    ],
+    "verificacion": "orientativa",
+    "foto": "garbanzos-especiados"
+  },
+  {
+    "id": "M16",
+    "slug": "pollo-a-la-mostaza-con-calabaza-asada",
+    "titulo": "Pollo con mostaza y miel y calabaza asada",
+    "descripcion": "Contramuslos deshuesados con glaseado de mostaza, miel y limón, y dados de calabaza con tomillo. Duran lo mismo, pero el pollo va diez grados por debajo para que la miel no se queme.",
+    "raciones": 2,
+    "estrategia": "smart-finish",
+    "preparacionMin": 20,
+    "zonas": [
+      {
+        "zona": 1,
+        "receta": "pollo-con-mostaza-y-miel",
+        "plato": "Pollo con mostaza y miel",
+        "cantidad": "4 contramuslos de pollo deshuesados (unos 550 g), abiertos, marinados 15 minutos y escurridos",
+        "pesoG": 550,
+        "funcion": "air-fry",
+        "temperaturaC": 190,
+        "minutos": 22,
+        "avisos": [
+          {
+            "minuto": 11,
+            "accion": "voltear",
+            "texto": "Da la vuelta a los contramuslos con unas pinzas."
+          }
+        ],
+        "modificaciones": "Sin cambios respecto a la receta individual."
+      },
+      {
+        "zona": 2,
+        "receta": "calabaza-asada",
+        "plato": "Calabaza asada",
+        "cantidad": "500 g de calabaza tipo cacahuete, pelada y sin semillas, en dados de 2,5 cm",
+        "pesoG": 500,
+        "funcion": "air-fry",
+        "temperaturaC": 200,
+        "minutos": 22,
+        "avisos": [
+          {
+            "minuto": 8,
+            "accion": "remover",
+            "texto": "Remueve los dados de calabaza con una espátula o sacude su recipiente."
+          },
+          {
+            "minuto": 15,
+            "accion": "remover",
+            "texto": "Remueve otra vez la calabaza con cuidado: ya está tierna y se rompe."
+          }
+        ],
+        "modificaciones": "Sin cambios respecto a la receta individual."
+      }
+    ],
+    "preparacion": [
+      "Empieza por el marinado: mezcla 30 ml de mostaza de Dijon, 15 ml de miel, 15 ml de zumo de limón, 15 ml de aceite de oliva, 1 diente de ajo rallado, 5 ml de tomillo seco, sal y pimienta.",
+      "Aparta una cuarta parte de la mezcla en un cuenco limpio para el final. Unta los 4 contramuslos con el resto y déjalos marinar 15 minutos.",
+      "Mientras, pela 500 g de calabaza, retira las semillas y córtala en dados de unos 2,5 cm, lo más parejos que puedas. Mézclalos en un bol con otros 15 ml de aceite, 5 ml de tomillo seco, una pizca de nuez moscada si te gusta, sal y pimienta.",
+      "Coloca la rejilla en el recipiente de la zona 2 y reparte la calabaza en una capa nivelada.",
+      "Coloca la rejilla en el recipiente de la zona 1 y pon los contramuslos escurridos y extendidos, en una capa."
+    ],
+    "final": [
+      "Comprueba el pollo en la parte más gruesa: 74 °C, sin rastro rosado y con el glaseado dorado y brillante, sin zonas negras. La calabaza está cuando tiene las aristas caramelizadas y se aplasta fácilmente con un tenedor.",
+      "Si a uno de los dos le falta, añade 2 o 3 minutos solo en esa zona con Time o «+1 min» y saca ya el otro recipiente.",
+      "Deja reposar el pollo 3 minutos fuera del recipiente y pincélalo con la mezcla de mostaza y miel que apartaste. Sírvelo con la calabaza caliente."
+    ],
+    "referencias": [
+      {
+        "fuente": "ninja-qsg-af300",
+        "dato": "Tabla Air Fry: 4 contramuslos de pollo deshuesados (600 g) por zona, 200 °C, 18–22 min; 500–750 g de calabaza en dados de 2,5 cm por zona, 200 °C, 20–25 min.",
+        "adaptacion": "Ajustes de las recetas individuales: el pollo baja a 190 °C para que la miel no se queme y la calabaza sigue a 200 °C, los dos con 22 min."
+      },
+      {
+        "fuente": "ninja-guia-dd10x",
+        "dato": "Pasos de Smart Finish de la guía del DD102EU: cada zona se programa con su función, temperatura y tiempo, y la más corta espera en HOLD hasta que a las dos les queda el mismo tiempo.",
+        "adaptacion": "Sin cambios en los pasos. Las dos zonas duran lo mismo, así que arrancan a la vez y ninguna espera en HOLD; Match Cook no sirve aquí porque la temperatura es distinta."
+      },
+      {
+        "fuente": "aesan-2021-004",
+        "dato": "Carne de aves: 74 °C en el centro del producto.",
+        "adaptacion": "Sin cambios."
+      }
+    ],
+    "verificacion": "orientativa",
+    "foto": "pollo-con-mostaza-y-miel"
+  }
+]

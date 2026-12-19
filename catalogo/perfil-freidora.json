@@ -1,0 +1,227 @@
+{
+  "version": 1,
+  "modelo": "Ninja CRISPi DualZone DD102EUBL1",
+  "serie": "DD102EU",
+  "color": "Azul oscuro metalizado",
+  "zonas": 2,
+  "capacidadZonaL": 3.8,
+  "capacidadTotalL": 7.6,
+  "potenciaW": 2860,
+  "tempMaximaC": 240,
+  "precalentamiento": false,
+  "pasoTemperaturaCatalogoC": 10,
+  "notaPasoTemperatura": "El paso real del selector no consta en la documentación leída. El catálogo usa solo múltiplos de 10 °C, que son válidos con cualquier paso habitual del dial. Pendiente de confirmar en el panel.",
+  "notaLimitesTiempo": "La guía del usuario no publica el tiempo máximo por función. El catálogo se limita a duraciones prudentes (campo maxMinCatalogo) hasta confirmarlas en el panel.",
+  "funciones": [
+    {
+      "id": "air-fry",
+      "panel": "Air Fry",
+      "castellano": "Freír con aire",
+      "uso": "Textura crujiente con muy poco aceite. Es la función de casi todo el recetario.",
+      "tempMinC": 150,
+      "tempMaxC": 200,
+      "tempFijaC": null,
+      "maxMinCatalogo": 60,
+      "enCatalogo": true,
+      "matchCook": true,
+      "zonasALaVez": 2,
+      "fuentes": ["ninja-guia-dd10x", "ninja-soporte-rangos"]
+    },
+    {
+      "id": "max-crisp",
+      "panel": "Max Crisp",
+      "castellano": "Gratinar",
+      "uso": "Calor máximo a temperatura fija para el toque final crujiente o para congelados preparados. Solo una zona a la vez.",
+      "tempMinC": 240,
+      "tempMaxC": 240,
+      "tempFijaC": 240,
+      "maxMinCatalogo": 30,
+      "enCatalogo": true,
+      "matchCook": false,
+      "zonasALaVez": 1,
+      "fuentes": ["ninja-guia-dd10x", "ninja-soporte-rangos", "ninja-faq-maxcrisp"]
+    },
+    {
+      "id": "bake",
+      "panel": "Bake",
+      "castellano": "Hornear",
+      "uso": "Postres y masas horneadas.",
+      "tempMinC": 120,
+      "tempMaxC": 210,
+      "tempFijaC": null,
+      "maxMinCatalogo": 60,
+      "enCatalogo": true,
+      "matchCook": true,
+      "zonasALaVez": 2,
+      "fuentes": ["ninja-guia-dd10x", "ninja-soporte-rangos"]
+    },
+    {
+      "id": "recrisp",
+      "panel": "Recrisp",
+      "castellano": "Recuperar el crujiente",
+      "uso": "Calienta con suavidad sobras ya cocinadas y les devuelve el crujiente.",
+      "tempMinC": 130,
+      "tempMaxC": 210,
+      "tempFijaC": null,
+      "maxMinCatalogo": 30,
+      "enCatalogo": true,
+      "matchCook": true,
+      "zonasALaVez": 2,
+      "fuentes": ["ninja-guia-dd10x", "ninja-soporte-rangos"]
+    },
+    {
+      "id": "roast",
+      "panel": "Roast",
+      "castellano": "Asar",
+      "uso": "Asados de carne, pescado y verduras, como en un horno pequeño.",
+      "tempMinC": 120,
+      "tempMaxC": 210,
+      "tempFijaC": null,
+      "maxMinCatalogo": 60,
+      "enCatalogo": true,
+      "matchCook": true,
+      "zonasALaVez": 2,
+      "fuentes": ["ninja-guia-dd10x", "ninja-soporte-rangos"]
+    },
+    {
+      "id": "dehydrate",
+      "panel": "Dehydrate",
+      "castellano": "Deshidratar",
+      "uso": "Aperitivos de fruta, verdura o carne deshidratada a baja temperatura durante horas.",
+      "tempMinC": 40,
+      "tempMaxC": 90,
+      "tempFijaC": null,
+      "maxMinCatalogo": 0,
+      "enCatalogo": false,
+      "matchCook": true,
+      "zonasALaVez": 2,
+      "fuentes": ["ninja-guia-dd10x", "ninja-soporte-rangos"]
+    },
+    {
+      "id": "keep-warm",
+      "panel": "Keep Warm",
+      "castellano": "Mantener la temperatura",
+      "uso": "Mantiene caliente un rato comida que ya está cocinada. No sirve para cocinar ni para recalentar sobras frías.",
+      "tempMinC": 60,
+      "tempMaxC": 60,
+      "tempFijaC": 60,
+      "maxMinCatalogo": 0,
+      "enCatalogo": false,
+      "matchCook": true,
+      "zonasALaVez": 2,
+      "fuentes": ["ninja-guia-dd10x", "ninja-soporte-rangos"]
+    },
+    {
+      "id": "prove",
+      "panel": "Prove",
+      "castellano": "Fermentar",
+      "uso": "Ambiente templado y controlado para que suban las masas.",
+      "tempMinC": 20,
+      "tempMaxC": 35,
+      "tempFijaC": null,
+      "maxMinCatalogo": 0,
+      "enCatalogo": false,
+      "matchCook": true,
+      "zonasALaVez": 2,
+      "fuentes": ["ninja-guia-dd10x", "ninja-soporte-rangos"]
+    }
+  ],
+  "smartFinish": {
+    "nombre": "Smart Finish",
+    "castellano": "Acabado inteligente",
+    "resumen": "Sincroniza el final de dos zonas con ajustes distintos. Empieza la zona más larga y la otra espera en HOLD hasta que a las dos les queda el mismo tiempo.",
+    "pasos": [
+      "Coloca los ingredientes en los dos recipientes e insértalos.",
+      "Zona 1: elige la función con el selector, pulsa Temp y ajusta la temperatura, pulsa Time y ajusta el tiempo.",
+      "Zona 2: pulsa su botón de zona y repite función, temperatura y tiempo.",
+      "Pulsa Smart Finish y después el selector para iniciar.",
+      "La zona más corta muestra HOLD. La freidora pita y la activa cuando a las dos les queda el mismo tiempo.",
+      "Al terminar pita y muestra End en las dos pantallas."
+    ],
+    "fuentes": ["ninja-guia-dd10x"]
+  },
+  "matchCook": {
+    "nombre": "Match Cook",
+    "castellano": "Cocción combinada",
+    "resumen": "Copia la función, la temperatura y el tiempo de la zona 1 a la zona 2 para repartir una tanda grande en los dos recipientes.",
+    "pasos": [
+      "Reparte los ingredientes en los dos recipientes e insértalos.",
+      "Programa la zona 1: función, Temp y Time.",
+      "Pulsa Match Cook para copiar los ajustes a la zona 2 y después el selector para iniciar en ambas.",
+      "Al terminar aparece End en las dos pantallas."
+    ],
+    "restricciones": [
+      "Max Crisp no está disponible en Match Cook y solo funciona en una zona a la vez."
+    ],
+    "fuentes": ["ninja-guia-dd10x", "ninja-faq-maxcrisp"]
+  },
+  "comportamiento": [
+    {
+      "titulo": "Sin precalentar",
+      "texto": "La guía indica que la unidad no necesita precalentarse. Los tiempos del recetario cuentan desde que pulsas el selector.",
+      "fuentes": ["ninja-guia-dd10x"]
+    },
+    {
+      "titulo": "Pausar",
+      "texto": "Al pulsar el selector o retirar un recipiente de la base, la cocción se pausa. Al volver a colocarlo se reanuda sola.",
+      "fuentes": ["ninja-guia-dd10x"]
+    },
+    {
+      "titulo": "Ajustar en marcha",
+      "texto": "Temperatura y tiempo se pueden cambiar durante la cocción con Temp o Time y el selector. El botón +1 min añade un minuto.",
+      "fuentes": ["ninja-guia-dd10x"]
+    },
+    {
+      "titulo": "Terminar una sola zona",
+      "texto": "Mantén pulsado el botón de esa zona durante 2 segundos.",
+      "fuentes": ["ninja-guia-dd10x"]
+    },
+    {
+      "titulo": "Una capa y rejilla",
+      "texto": "Coloca los alimentos en una capa nivelada sobre la rejilla base. Si se superponen, sacude el recipiente a mitad de cocción. Con verduras frescas y patatas usa al menos una cucharada de aceite.",
+      "fuentes": ["ninja-guia-dd10x"]
+    },
+    {
+      "titulo": "Un tipo de alimento por recipiente",
+      "texto": "Para obtener mejores resultados, la guía pide no mezclar ingredientes crudos, congelados o precocinados en el mismo recipiente.",
+      "fuentes": ["ninja-guia-dd10x"]
+    },
+    {
+      "titulo": "Cristal y cambios de temperatura",
+      "texto": "No añadas comida o líquido fríos a un recipiente de vidrio caliente ni apoyes el vidrio caliente sobre superficies frías o mojadas. Las tapas no son aptas para el horno ni deben cerrarse justo después de cocinar.",
+      "fuentes": ["ninja-guia-dd10x"]
+    },
+    {
+      "titulo": "Termómetro",
+      "texto": "La guía recomienda un termómetro instantáneo para controlar la temperatura interna de las proteínas.",
+      "fuentes": ["ninja-guia-dd10x"]
+    }
+  ],
+  "discrepancias": [
+    {
+      "dato": "Rango de temperatura",
+      "detalle": "La ficha comercial resume el aparato como «hasta 240 °C». Ese máximo solo corresponde a Max Crisp, que es de temperatura fija. Air Fry llega a 200 °C y Bake, Roast y Recrisp a 210 °C según el soporte. El catálogo valida cada receta contra el rango de su función.",
+      "fuentes": ["mediamarkt-1672720", "ninja-soporte-rangos"]
+    },
+    {
+      "dato": "Uso de Max Crisp",
+      "detalle": "La guía del DD102EU lo describe como el toque final crujiente o para fundir ingredientes. La guía rápida de la Foodi Dual Zone AF300 lo presenta como la función para congelados. El catálogo lo usa solo con congelados preparados de la tabla AF300 y siempre en una zona.",
+      "fuentes": ["ninja-guia-dd10x", "ninja-qsg-af300"]
+    },
+    {
+      "dato": "Keep Warm y mantenimiento en caliente",
+      "detalle": "Keep Warm trabaja a 60 °C fijos y AESAN recomienda conservar en caliente a 63 °C o más. Úsalo solo para esperas breves de comida recién cocinada; para sobras frías, Recrisp hasta alcanzar 74 °C en el centro.",
+      "fuentes": ["ninja-soporte-rangos", "aesan-2021-004"]
+    },
+    {
+      "dato": "Tiempos máximos e incrementos del dial",
+      "detalle": "No figuran en la guía del usuario leída. Una web independiente los lista (Air Fry y Recrisp 1 h, Max Crisp 30 min, Bake y Roast 4 h), pero no es documentación del fabricante, así que el catálogo no los da por confirmados.",
+      "fuentes": ["crispi-recipes-dualzone"]
+    },
+    {
+      "dato": "Guía de inicio rápido del DD102EU/DD103EU",
+      "detalle": "La copia indexada del documento DD10XEU 8 Functions_IG_QSG_MP_Mv6_LR rechazó la lectura automática (HTTP 403). Las cantidades y tiempos por recipiente proceden de la guía rápida oficial de la Ninja Foodi Dual Zone AF300UK, con dos cajones de 3,8 L, como preparación equivalente. Conviene contrastarlos con el recetario impreso de la caja.",
+      "fuentes": ["ninja-qsg-dd10x", "ninja-qsg-af300"]
+    }
+  ]
+}

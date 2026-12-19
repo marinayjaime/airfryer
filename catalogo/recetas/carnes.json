@@ -1,0 +1,1270 @@
+[
+  {
+    "id": "CA01",
+    "slug": "hamburguesas-de-ternera",
+    "titulo": "Hamburguesas de ternera",
+    "descripcion": "Hamburguesas de ternera de 125 g, solo con sal y pimienta para que mande la carne. Hechas hasta el centro y todavía jugosas.",
+    "categoria": "carnes",
+    "etiquetas": [
+      "basico"
+    ],
+    "raciones": {
+      "base": 2,
+      "min": 1,
+      "max": 4,
+      "maxPorZona": 4,
+      "reparto": "En un recipiente caben hasta cuatro hamburguesas en una capa, así que hasta 4 raciones se hacen en una sola zona. Si quedan muy juntas, repártelas entre los dos recipientes y usa Match Cook con los mismos ajustes."
+    },
+    "preparacionMin": 10,
+    "ingredientes": [
+      {
+        "nombre": "Carne picada de ternera",
+        "cantidad": 250,
+        "unidad": "g",
+        "escalable": true,
+        "origen": [
+          "carne"
+        ]
+      },
+      {
+        "nombre": "Sal y pimienta negra",
+        "cantidad": null,
+        "unidad": null,
+        "escalable": false,
+        "nota": "al gusto"
+      },
+      {
+        "nombre": "Panecillos redondos",
+        "cantidad": 2,
+        "unidad": "ud",
+        "escalable": true,
+        "nota": "abiertos por la mitad",
+        "formas": [
+          "Panecillo redondo",
+          "Panecillos redondos"
+        ]
+      },
+      {
+        "nombre": "Lonchas de queso",
+        "cantidad": 2,
+        "unidad": "ud",
+        "escalable": true,
+        "nota": "opcional; se pone al sacar la hamburguesa",
+        "origen": [
+          "lacteo"
+        ],
+        "formas": [
+          "Loncha de queso",
+          "Lonchas de queso"
+        ]
+      },
+      {
+        "nombre": "Tomate",
+        "cantidad": 1,
+        "unidad": "ud",
+        "escalable": true,
+        "nota": "en rodajas",
+        "formas": [
+          "Tomate",
+          "Tomates"
+        ]
+      },
+      {
+        "nombre": "Cebolla",
+        "cantidad": 0.5,
+        "unidad": "ud",
+        "escalable": true,
+        "nota": "en aros finos",
+        "formas": [
+          "Cebolla",
+          "Cebollas"
+        ]
+      },
+      {
+        "nombre": "Hojas de lechuga",
+        "cantidad": null,
+        "unidad": null,
+        "escalable": false,
+        "nota": "al gusto"
+      },
+      {
+        "nombre": "Kétchup o mostaza",
+        "cantidad": null,
+        "unidad": null,
+        "escalable": false,
+        "nota": "al gusto"
+      }
+    ],
+    "preparacion": [
+      "Divide la carne en porciones de 125 g, una por ración, y dales forma de hamburguesa de 2,5 cm de grosor sin apretar demasiado.",
+      "Hunde un poco el centro de cada una con el pulgar para que no se abomben y salpimiéntalas por las dos caras.",
+      "Coloca la rejilla en el recipiente y pon las hamburguesas en una capa, separadas."
+    ],
+    "coccion": {
+      "rejilla": true,
+      "carga": {
+        "pesoPorZonaG": 250,
+        "grosorCm": 2.5,
+        "colocacion": "Dos hamburguesas en una capa sobre la rejilla, separadas; caben hasta cuatro."
+      },
+      "fases": [
+        {
+          "funcion": "air-fry",
+          "temperaturaC": 190,
+          "minutos": 12,
+          "avisos": [
+            {
+              "minuto": 6,
+              "accion": "voltear",
+              "texto": "Da la vuelta a las hamburguesas sin aplastarlas."
+            }
+          ]
+        }
+      ]
+    },
+    "final": [
+      "Comprueba el punto en el centro de una hamburguesa: la carne picada no se sirve rosada.",
+      "Pon el queso encima nada más sacarlas para que se funda con el calor y móntalas en los panecillos con tomate, cebolla y lechuga."
+    ],
+    "criterio": {
+      "tipo": "carne-picada",
+      "senal": "La hamburguesa está firme al presionar y, al abrirla, el centro no tiene zonas rosadas y los jugos salen claros."
+    },
+    "referencias": [
+      {
+        "fuente": "ninja-qsg-af300",
+        "dato": "Tabla Air Fry: 4 hamburguesas de 125 g y 2,5 cm de grosor por zona, 190 °C, 12 min.",
+        "adaptacion": "Mismos ajustes. Cantidad base para dos: 2 hamburguesas formadas en casa; en un recipiente caben hasta 4."
+      },
+      {
+        "fuente": "aesan-stec-2025",
+        "dato": "Carne picada: cocinarla completamente, a 70 °C o más en el centro durante al menos 2 minutos.",
+        "adaptacion": "Sin cambios."
+      }
+    ],
+    "verificacion": "orientativa",
+    "foto": "hamburguesas-de-ternera"
+  },
+  {
+    "id": "CA02",
+    "slug": "albondigas-caseras",
+    "titulo": "Albóndigas caseras",
+    "descripcion": "Albóndigas de ternera y cerdo con ajo, perejil y pan rallado remojado en leche, doradas en la freidora en lugar de fritas. Luego van a la salsa que más te guste.",
+    "categoria": "carnes",
+    "etiquetas": [
+      "basico"
+    ],
+    "raciones": {
+      "base": 2,
+      "min": 1,
+      "max": 4,
+      "maxPorZona": 3,
+      "reparto": "En un recipiente caben hasta 3 raciones, 18 albóndigas, en una capa y sin tocarse. Para 4 raciones repártelas entre los dos recipientes y usa Match Cook con los mismos ajustes."
+    },
+    "preparacionMin": 15,
+    "ingredientes": [
+      {
+        "nombre": "Carne picada mixta de ternera y cerdo",
+        "cantidad": 300,
+        "unidad": "g",
+        "escalable": true,
+        "origen": [
+          "carne"
+        ]
+      },
+      {
+        "nombre": "Pan rallado",
+        "cantidad": 20,
+        "unidad": "g",
+        "escalable": true
+      },
+      {
+        "nombre": "Leche",
+        "cantidad": 30,
+        "unidad": "ml",
+        "escalable": true,
+        "origen": [
+          "lacteo"
+        ]
+      },
+      {
+        "nombre": "Ajo",
+        "cantidad": 1,
+        "unidad": "ud",
+        "escalable": true,
+        "nota": "rallado",
+        "formas": [
+          "Diente de ajo",
+          "Dientes de ajo"
+        ]
+      },
+      {
+        "nombre": "Perejil fresco picado",
+        "cantidad": 15,
+        "unidad": "ml",
+        "escalable": true
+      },
+      {
+        "nombre": "Aceite de oliva en espray",
+        "cantidad": null,
+        "unidad": null,
+        "escalable": false,
+        "nota": "2 o 3 pulverizaciones"
+      },
+      {
+        "nombre": "Sal y pimienta negra",
+        "cantidad": null,
+        "unidad": null,
+        "escalable": false,
+        "nota": "al gusto"
+      }
+    ],
+    "preparacion": [
+      "Mezcla el pan rallado con la leche y déjalo un par de minutos hasta que se empape.",
+      "Añade la carne picada, el ajo, el perejil, sal y pimienta y trabaja la mezcla lo justo para que se una.",
+      "Con las manos húmedas, forma albóndigas de unos 3 cm, seis por ración, bien prietas para que no se abran.",
+      "Coloca la rejilla en el recipiente, reparte las albóndigas en una capa sin que se toquen y pulverízalas con aceite."
+    ],
+    "coccion": {
+      "rejilla": true,
+      "carga": {
+        "pesoPorZonaG": 350,
+        "grosorCm": 3,
+        "colocacion": "Doce albóndigas en una capa sobre la rejilla, con hueco entre ellas."
+      },
+      "fases": [
+        {
+          "funcion": "air-fry",
+          "temperaturaC": 190,
+          "minutos": 12,
+          "revisarDesdeMin": 10,
+          "avisos": [
+            {
+              "minuto": 6,
+              "accion": "remover",
+              "texto": "Mueve las albóndigas con unas pinzas para que se doren por todos lados."
+            }
+          ]
+        }
+      ]
+    },
+    "final": [
+      "Abre una albóndiga para comprobar que no queda rosada por dentro.",
+      "Sírvelas tal cual o dales un hervor de un par de minutos en una salsa caliente hecha aparte, en una cazuela."
+    ],
+    "criterio": {
+      "tipo": "carne-picada",
+      "senal": "Están doradas por fuera y, al abrir una, el centro se ve hecho por igual, sin zonas rosadas y con jugos claros."
+    },
+    "referencias": [
+      {
+        "fuente": "ninja-qsg-af300",
+        "dato": "Tabla Air Fry: 4 hamburguesas de 125 g y 2,5 cm de grosor por zona, 190 °C, 12 min.",
+        "adaptacion": "El mismo picado en bolas de 3 cm en lugar de hamburguesas, con mezcla de ternera y cerdo: mismos 190 °C y 12 min, removiendo a mitad. Se revisa desde el minuto 10."
+      },
+      {
+        "fuente": "aesan-stec-2025",
+        "dato": "Carne picada: cocinarla completamente, a 70 °C o más en el centro durante al menos 2 minutos.",
+        "adaptacion": "Sin cambios."
+      }
+    ],
+    "verificacion": "orientativa",
+    "foto": "albondigas-caseras"
+  },
+  {
+    "id": "CA03",
+    "slug": "chuletas-de-cerdo",
+    "titulo": "Chuletas de cerdo con ajo y romero",
+    "descripcion": "Chuletas gruesas con hueso, untadas con ajo, romero y aceite de oliva. Doradas por fuera y jugosas después de un reposo corto.",
+    "categoria": "carnes",
+    "etiquetas": [
+      "basico"
+    ],
+    "raciones": {
+      "base": 2,
+      "min": 1,
+      "max": 4,
+      "maxPorZona": 2,
+      "reparto": "Dos chuletas gruesas ocupan un recipiente en una capa. Para 3 o 4 raciones repártelas entre los dos recipientes y usa Match Cook con los mismos ajustes."
+    },
+    "preparacionMin": 20,
+    "reposoMin": 3,
+    "ingredientes": [
+      {
+        "nombre": "Chuletas de cerdo con hueso",
+        "cantidad": 2,
+        "unidad": "ud",
+        "escalable": true,
+        "nota": "gruesas, de unos 250 g y 2,5 cm",
+        "origen": [
+          "carne"
+        ],
+        "formas": [
+          "Chuleta de cerdo con hueso",
+          "Chuletas de cerdo con hueso"
+        ]
+      },
+      {
+        "nombre": "Ajo en polvo",
+        "cantidad": 5,
+        "unidad": "ml",
+        "escalable": true
+      },
+      {
+        "nombre": "Romero seco",
+        "cantidad": 5,
+        "unidad": "ml",
+        "escalable": true
+      },
+      {
+        "nombre": "Aceite de oliva virgen extra",
+        "cantidad": 15,
+        "unidad": "ml",
+        "escalable": true
+      },
+      {
+        "nombre": "Sal y pimienta negra",
+        "cantidad": null,
+        "unidad": null,
+        "escalable": false,
+        "nota": "al gusto"
+      }
+    ],
+    "preparacion": [
+      "Saca las chuletas de la nevera 15 minutos antes y sécalas con papel de cocina. Haz dos o tres cortes en el borde de grasa para que no se curven.",
+      "Mezcla el aceite con el ajo en polvo, el romero, sal y pimienta y unta las chuletas por las dos caras.",
+      "Coloca la rejilla en el recipiente y pon las chuletas en una capa, sin que se monten."
+    ],
+    "coccion": {
+      "rejilla": true,
+      "carga": {
+        "pesoPorZonaG": 500,
+        "grosorCm": 2.5,
+        "colocacion": "Dos chuletas en una capa sobre la rejilla, sin montarse."
+      },
+      "fases": [
+        {
+          "funcion": "air-fry",
+          "temperaturaC": 200,
+          "minutos": 18,
+          "revisarDesdeMin": 16,
+          "rangoMin": [
+            18,
+            19
+          ],
+          "avisos": [
+            {
+              "minuto": 9,
+              "accion": "voltear",
+              "texto": "Da la vuelta a las chuletas con unas pinzas."
+            }
+          ]
+        }
+      ]
+    },
+    "final": [
+      "Deja reposar las chuletas 3 minutos fuera del recipiente antes de cortarlas.",
+      "Sírvelas con los jugos del reposo por encima."
+    ],
+    "criterio": {
+      "tipo": "pieza-entera",
+      "senal": "La chuleta está dorada, cede un poco al presionar y, al cortar junto al hueso tras el reposo, la carne se ve jugosa y sin zonas crudas."
+    },
+    "referencias": [
+      {
+        "fuente": "ninja-qsg-af300",
+        "dato": "Tabla Air Fry: 2 chuletas de cerdo gruesas con hueso de 250 g por zona, pinceladas con aceite, 200 °C, 18–19 min.",
+        "adaptacion": "Mismos ajustes con aliño propio de ajo y romero. Se programan 18 min con vuelta a mitad y se revisa desde el minuto 16."
+      },
+      {
+        "fuente": "aesan-2021-004",
+        "dato": "Filetes y chuletas de vacuno y cerdo: 63 °C en el centro y 3 minutos de reposo.",
+        "adaptacion": "Sin cambios."
+      }
+    ],
+    "verificacion": "orientativa",
+    "foto": "chuletas-de-cerdo"
+  },
+  {
+    "id": "CA04",
+    "slug": "cinta-de-lomo-adobada",
+    "titulo": "Cinta de lomo adobada",
+    "descripcion": "Filetes de cinta de lomo con un adobo casero de pimentón, ajo y orégano. Media hora de nevera y salen rojizos, tiernos y con mucho sabor.",
+    "categoria": "carnes",
+    "etiquetas": [
+      "marinado",
+      "especiado"
+    ],
+    "raciones": {
+      "base": 2,
+      "min": 1,
+      "max": 4,
+      "maxPorZona": 2,
+      "reparto": "Cuatro filetes llenan un recipiente en una capa. Para 3 o 4 raciones repártelos entre los dos recipientes y usa Match Cook con los mismos ajustes."
+    },
+    "preparacionMin": 40,
+    "reposoMin": 3,
+    "ingredientes": [
+      {
+        "nombre": "Filetes de cinta de lomo",
+        "cantidad": 4,
+        "unidad": "ud",
+        "escalable": true,
+        "nota": "de unos 100 g y 1,5 cm de grosor",
+        "origen": [
+          "carne"
+        ],
+        "formas": [
+          "Filete de cinta de lomo",
+          "Filetes de cinta de lomo"
+        ]
+      },
+      {
+        "nombre": "Pimentón dulce de la Vera",
+        "cantidad": 10,
+        "unidad": "ml",
+        "escalable": true
+      },
+      {
+        "nombre": "Ajo",
+        "cantidad": 2,
+        "unidad": "ud",
+        "escalable": true,
+        "nota": "rallados",
+        "formas": [
+          "Diente de ajo",
+          "Dientes de ajo"
+        ]
+      },
+      {
+        "nombre": "Orégano seco",
+        "cantidad": 5,
+        "unidad": "ml",
+        "escalable": true
+      },
+      {
+        "nombre": "Aceite de oliva virgen extra",
+        "cantidad": 30,
+        "unidad": "ml",
+        "escalable": true
+      },
+      {
+        "nombre": "Sal y pimienta negra",
+        "cantidad": null,
+        "unidad": null,
+        "escalable": false,
+        "nota": "al gusto"
+      }
+    ],
+    "preparacion": [
+      "Mezcla el aceite con el pimentón, el ajo, el orégano, sal y pimienta hasta tener una pasta.",
+      "Unta los filetes por las dos caras, tápalos y déjalos adobar 30 minutos en la nevera.",
+      "Coloca la rejilla en el recipiente y pon los filetes en una capa; pueden rozarse, pero no montarse."
+    ],
+    "coccion": {
+      "rejilla": true,
+      "carga": {
+        "pesoPorZonaG": 400,
+        "grosorCm": 1.5,
+        "colocacion": "Cuatro filetes adobados en una capa sobre la rejilla, sin montarse."
+      },
+      "fases": [
+        {
+          "funcion": "air-fry",
+          "temperaturaC": 200,
+          "minutos": 12,
+          "revisarDesdeMin": 12,
+          "rangoMin": [
+            12,
+            15
+          ],
+          "avisos": [
+            {
+              "minuto": 6,
+              "accion": "voltear",
+              "texto": "Da la vuelta a los filetes con unas pinzas."
+            }
+          ]
+        }
+      ]
+    },
+    "final": [
+      "Deja reposar los filetes 3 minutos fuera del recipiente.",
+      "Sírvelos con patatas, con pimientos asados o en bocadillo."
+    ],
+    "criterio": {
+      "tipo": "pieza-entera",
+      "senal": "El adobo está tostado, sin quemarse, y la carne cede un poco al presionar y se ve jugosa y sin zonas crudas al cortar el filete más grueso."
+    },
+    "referencias": [
+      {
+        "fuente": "ninja-qsg-af300",
+        "dato": "Tabla Air Fry: 4 chuletas de cerdo sin hueso de 100 g por zona, pinceladas con aceite, 200 °C, 12–15 min.",
+        "adaptacion": "Mismo peso por pieza en filetes de cinta de lomo de 1,5 cm, adobados en casa con pimentón, ajo, orégano y aceite. Se programa el extremo bajo, 12 min, con vuelta a mitad, y se revisa al terminar por si los filetes más gruesos piden algún minuto más."
+      },
+      {
+        "fuente": "aesan-2021-004",
+        "dato": "Filetes y chuletas de vacuno y cerdo: 63 °C en el centro y 3 minutos de reposo.",
+        "adaptacion": "Sin cambios."
+      }
+    ],
+    "verificacion": "orientativa",
+    "foto": "cinta-de-lomo-adobada"
+  },
+  {
+    "id": "CA05",
+    "slug": "solomillo-de-cerdo-a-la-mostaza",
+    "titulo": "Solomillo de cerdo a la mostaza",
+    "descripcion": "Un solomillo entero untado con dos mostazas y tomillo, que forma costra por fuera y queda tierno por dentro. Se sirve en medallones con una salsa fría de yogur.",
+    "categoria": "carnes",
+    "etiquetas": [
+      "con-salsa"
+    ],
+    "raciones": {
+      "base": 2,
+      "min": 1,
+      "max": 4,
+      "maxPorZona": 4,
+      "reparto": "Un solomillo da para dos raciones y en un recipiente caben dos, así que hasta 4 raciones se cocinan en una sola zona. Si los solomillos se tocan, repártelos entre los dos recipientes y usa Match Cook con los mismos ajustes."
+    },
+    "preparacionMin": 20,
+    "reposoMin": 5,
+    "ingredientes": [
+      {
+        "nombre": "Solomillo de cerdo",
+        "cantidad": 1,
+        "unidad": "ud",
+        "escalable": true,
+        "nota": "entero, de unos 400 g, limpio de telillas",
+        "origen": [
+          "carne"
+        ],
+        "formas": [
+          "Solomillo de cerdo",
+          "Solomillos de cerdo"
+        ]
+      },
+      {
+        "nombre": "Mostaza de Dijon",
+        "cantidad": 30,
+        "unidad": "ml",
+        "escalable": true,
+        "nota": "la mitad para untar y la mitad para la salsa"
+      },
+      {
+        "nombre": "Mostaza antigua",
+        "cantidad": 15,
+        "unidad": "ml",
+        "escalable": true,
+        "nota": "en grano"
+      },
+      {
+        "nombre": "Aceite de oliva virgen extra",
+        "cantidad": 15,
+        "unidad": "ml",
+        "escalable": true
+      },
+      {
+        "nombre": "Tomillo seco",
+        "cantidad": 5,
+        "unidad": "ml",
+        "escalable": true
+      },
+      {
+        "nombre": "Yogur griego natural",
+        "cantidad": 60,
+        "unidad": "g",
+        "escalable": true,
+        "nota": "para la salsa",
+        "origen": [
+          "lacteo"
+        ]
+      },
+      {
+        "nombre": "Miel",
+        "cantidad": 5,
+        "unidad": "ml",
+        "escalable": true,
+        "nota": "para la salsa",
+        "origen": [
+          "miel"
+        ]
+      },
+      {
+        "nombre": "Sal y pimienta negra",
+        "cantidad": null,
+        "unidad": null,
+        "escalable": false,
+        "nota": "al gusto"
+      }
+    ],
+    "preparacion": [
+      "Saca el solomillo de la nevera 15 minutos antes, sécalo y quítale las telillas. Si la punta es muy fina, dóblala hacia dentro para que el grosor sea parejo.",
+      "Mezcla la mostaza antigua con la mitad de la de Dijon, el aceite, el tomillo, sal y pimienta, y unta todo el solomillo.",
+      "Para la salsa, mezcla el yogur con el resto de la mostaza de Dijon y la miel, y guárdala en la nevera.",
+      "Coloca la rejilla en el recipiente y pon el solomillo en el centro; si no cabe a lo largo, córtalo en dos mitades y sepáralas."
+    ],
+    "coccion": {
+      "rejilla": true,
+      "carga": {
+        "pesoPorZonaG": 400,
+        "grosorCm": null,
+        "colocacion": "Un solomillo entero sobre la rejilla, o en dos mitades separadas si no cabe a lo largo."
+      },
+      "fases": [
+        {
+          "funcion": "air-fry",
+          "temperaturaC": 190,
+          "minutos": 22,
+          "revisarDesdeMin": 20,
+          "rangoMin": [
+            20,
+            27
+          ],
+          "avisos": [
+            {
+              "minuto": 11,
+              "accion": "voltear",
+              "texto": "Da la vuelta al solomillo con unas pinzas."
+            }
+          ]
+        }
+      ]
+    },
+    "final": [
+      "Deja reposar el solomillo 5 minutos fuera del recipiente.",
+      "Córtalo en medallones de un dedo de grosor y sírvelo con la salsa fría de yogur y mostaza."
+    ],
+    "criterio": {
+      "tipo": "pieza-entera",
+      "senal": "La costra de mostaza está dorada y el solomillo cede ligeramente al presionar; tras el reposo, el corte se ve jugoso y de color uniforme, sin el centro crudo."
+    },
+    "referencias": [
+      {
+        "fuente": "ninja-qsg-af300",
+        "dato": "Tabla Air Fry: 2 solomillos de cerdo de 350–500 g por zona, pincelados con aceite, 190 °C, 20–27 min.",
+        "adaptacion": "Mismos ajustes con un solo solomillo de unos 400 g para dos, untado con mostaza. Se programan 22 min con vuelta a mitad, se revisa desde el minuto 20 y reposa 5 min."
+      },
+      {
+        "fuente": "aesan-2021-004",
+        "dato": "Filetes y chuletas de vacuno y cerdo: 63 °C en el centro y 3 minutos de reposo.",
+        "adaptacion": "Sin cambios."
+      }
+    ],
+    "verificacion": "orientativa",
+    "foto": "solomillo-de-cerdo-a-la-mostaza"
+  },
+  {
+    "id": "CA06",
+    "slug": "salchichas-frescas",
+    "titulo": "Salchichas frescas doradas",
+    "descripcion": "Salchichas frescas de cerdo doradas por fuera y jugosas, sin pincharlas para que no pierdan el jugo. En bocadillo o con unas patatas.",
+    "categoria": "carnes",
+    "etiquetas": [
+      "basico"
+    ],
+    "raciones": {
+      "base": 2,
+      "min": 1,
+      "max": 4,
+      "maxPorZona": 2,
+      "reparto": "Seis salchichas finas caben en un recipiente en una capa y sin tocarse. Para 3 o 4 raciones repártelas entre los dos recipientes y usa Match Cook con los mismos ajustes."
+    },
+    "preparacionMin": 5,
+    "ingredientes": [
+      {
+        "nombre": "Salchichas frescas de cerdo",
+        "cantidad": 6,
+        "unidad": "ud",
+        "escalable": true,
+        "nota": "finas, unos 300 g en total",
+        "origen": [
+          "carne"
+        ],
+        "formas": [
+          "Salchicha fresca de cerdo",
+          "Salchichas frescas de cerdo"
+        ]
+      },
+      {
+        "nombre": "Aceite de oliva en espray",
+        "cantidad": null,
+        "unidad": null,
+        "escalable": false,
+        "nota": "1 o 2 pulverizaciones, solo si son muy magras"
+      },
+      {
+        "nombre": "Panecillos alargados",
+        "cantidad": 2,
+        "unidad": "ud",
+        "escalable": true,
+        "nota": "opcionales, para servir en bocadillo",
+        "formas": [
+          "Panecillo alargado",
+          "Panecillos alargados"
+        ]
+      },
+      {
+        "nombre": "Mostaza",
+        "cantidad": null,
+        "unidad": null,
+        "escalable": false,
+        "nota": "al gusto, para servir"
+      }
+    ],
+    "preparacion": [
+      "Separa las salchichas si vienen unidas, cortando la tripa entre una y otra, y sécalas con papel de cocina. No las pinches.",
+      "Coloca la rejilla en el recipiente y pon las salchichas en una capa, sin que se toquen. Si son muy magras, pulverízalas con un poco de aceite."
+    ],
+    "coccion": {
+      "rejilla": true,
+      "carga": {
+        "pesoPorZonaG": 300,
+        "grosorCm": null,
+        "colocacion": "Seis salchichas en una capa sobre la rejilla, sin tocarse."
+      },
+      "fases": [
+        {
+          "funcion": "air-fry",
+          "temperaturaC": 200,
+          "minutos": 9,
+          "revisarDesdeMin": 7,
+          "rangoMin": [
+            7,
+            9
+          ],
+          "avisos": [
+            {
+              "minuto": 5,
+              "accion": "voltear",
+              "texto": "Gira las salchichas para que se doren por el otro lado."
+            }
+          ]
+        }
+      ]
+    },
+    "final": [
+      "Abre una salchicha por la mitad para comprobar el punto: si el centro sigue rosado, déjalas un par de minutos más.",
+      "Sírvelas en los panecillos con mostaza o con la guarnición que prefieras."
+    ],
+    "criterio": {
+      "tipo": "carne-picada",
+      "senal": "La piel está dorada y tensa y, al abrir una, el interior se ve hecho por igual, sin zonas rosadas y con jugos claros."
+    },
+    "referencias": [
+      {
+        "fuente": "ninja-qsg-af300",
+        "dato": "Tabla Air Fry: 4 salchichas enteras por zona, 200 °C, 7–9 min.",
+        "adaptacion": "Seis salchichas frescas finas, unos 300 g, en lugar de cuatro. Se programa el extremo alto, 9 min, con vuelta en el minuto 5, y se revisa desde el minuto 7."
+      },
+      {
+        "fuente": "aesan-stec-2025",
+        "dato": "Carne picada: cocinarla completamente, a 70 °C o más en el centro durante al menos 2 minutos.",
+        "adaptacion": "Sin cambios."
+      }
+    ],
+    "verificacion": "orientativa",
+    "foto": "salchichas-frescas"
+  },
+  {
+    "id": "CA07",
+    "slug": "entrecot-de-ternera",
+    "titulo": "Entrecot de ternera",
+    "descripcion": "Entrecot atemperado, con aceite, pimienta y poco más. Se dora por las dos caras y reposa con una nuez de mantequilla antes de llegar a la mesa.",
+    "categoria": "carnes",
+    "etiquetas": [
+      "basico"
+    ],
+    "raciones": {
+      "base": 2,
+      "min": 1,
+      "max": 4,
+      "maxPorZona": 2,
+      "reparto": "Dos entrecots ocupan un recipiente en una capa. Para 3 o 4 raciones repártelos entre los dos recipientes y usa Match Cook con los mismos ajustes."
+    },
+    "preparacionMin": 35,
+    "reposoMin": 3,
+    "ingredientes": [
+      {
+        "nombre": "Entrecots de ternera",
+        "cantidad": 2,
+        "unidad": "ud",
+        "escalable": true,
+        "nota": "de unos 230 g y 2 cm de grosor",
+        "origen": [
+          "carne"
+        ],
+        "formas": [
+          "Entrecot de ternera",
+          "Entrecots de ternera"
+        ]
+      },
+      {
+        "nombre": "Aceite de oliva virgen extra",
+        "cantidad": 10,
+        "unidad": "ml",
+        "escalable": true
+      },
+      {
+        "nombre": "Mantequilla",
+        "cantidad": 20,
+        "unidad": "g",
+        "escalable": true,
+        "nota": "para el reposo",
+        "origen": [
+          "lacteo"
+        ]
+      },
+      {
+        "nombre": "Pimienta negra",
+        "cantidad": null,
+        "unidad": null,
+        "escalable": false,
+        "nota": "recién molida, al gusto"
+      },
+      {
+        "nombre": "Sal en escamas",
+        "cantidad": null,
+        "unidad": null,
+        "escalable": false,
+        "nota": "al gusto, al servir"
+      }
+    ],
+    "preparacion": [
+      "Saca los entrecots de la nevera 30 minutos antes para que se atemperen y sécalos muy bien con papel de cocina.",
+      "Úntalos con el aceite por las dos caras y ponles pimienta. La sal va al final.",
+      "Coloca la rejilla en el recipiente y pon los entrecots en una capa, sin que se monten."
+    ],
+    "coccion": {
+      "rejilla": true,
+      "carga": {
+        "pesoPorZonaG": 460,
+        "grosorCm": 2,
+        "colocacion": "Dos entrecots en una capa sobre la rejilla, sin montarse."
+      },
+      "fases": [
+        {
+          "funcion": "air-fry",
+          "temperaturaC": 200,
+          "minutos": 10,
+          "revisarDesdeMin": 8,
+          "rangoMin": [
+            8,
+            12
+          ],
+          "avisos": [
+            {
+              "minuto": 5,
+              "accion": "voltear",
+              "texto": "Da la vuelta a los entrecots con unas pinzas."
+            }
+          ]
+        }
+      ]
+    },
+    "final": [
+      "Pásalos a un plato templado, reparte la mantequilla por encima y déjalos reposar 3 minutos.",
+      "Ponles sal en escamas justo antes de servir."
+    ],
+    "criterio": {
+      "tipo": "pieza-entera",
+      "senal": "Está dorado por las dos caras, cede un poco al presionar el centro y, tras el reposo, el corte se ve jugoso y sin zonas crudas."
+    },
+    "referencias": [
+      {
+        "fuente": "ninja-qsg-af300",
+        "dato": "Tabla Air Fry: 2 filetes de vacuno de 230 g por zona, pincelados con aceite, 200 °C, 8–12 min.",
+        "adaptacion": "Mismos ajustes para entrecots de 2 cm a temperatura ambiente. Se programan 10 min con vuelta a mitad, se revisa desde el minuto 8 y reposan 3 min."
+      },
+      {
+        "fuente": "aesan-2021-004",
+        "dato": "Filetes y chuletas de vacuno y cerdo: 63 °C en el centro y 3 minutos de reposo.",
+        "adaptacion": "Sin cambios."
+      }
+    ],
+    "verificacion": "orientativa",
+    "foto": "entrecot-de-ternera"
+  },
+  {
+    "id": "CA08",
+    "slug": "pinchos-morunos",
+    "titulo": "Pinchos morunos",
+    "descripcion": "Dados de magro de cerdo adobados con comino, pimentón, ajo y limón, ensartados en pinchos cortos. El adobo pide una hora de nevera.",
+    "categoria": "carnes",
+    "etiquetas": [
+      "marinado",
+      "especiado"
+    ],
+    "raciones": {
+      "base": 2,
+      "min": 1,
+      "max": 4,
+      "maxPorZona": 2,
+      "reparto": "Cuatro pinchos cortos caben en un recipiente sin tocarse. Para 3 o 4 raciones repártelos entre los dos recipientes y usa Match Cook con los mismos ajustes."
+    },
+    "preparacionMin": 75,
+    "ingredientes": [
+      {
+        "nombre": "Magro de cerdo",
+        "cantidad": 350,
+        "unidad": "g",
+        "escalable": true,
+        "nota": "en dados de 2,5 cm",
+        "origen": [
+          "carne"
+        ]
+      },
+      {
+        "nombre": "Aceite de oliva virgen extra",
+        "cantidad": 30,
+        "unidad": "ml",
+        "escalable": true
+      },
+      {
+        "nombre": "Zumo de limón",
+        "cantidad": 15,
+        "unidad": "ml",
+        "escalable": true
+      },
+      {
+        "nombre": "Ajo",
+        "cantidad": 2,
+        "unidad": "ud",
+        "escalable": true,
+        "nota": "rallados",
+        "formas": [
+          "Diente de ajo",
+          "Dientes de ajo"
+        ]
+      },
+      {
+        "nombre": "Comino molido",
+        "cantidad": 5,
+        "unidad": "ml",
+        "escalable": true
+      },
+      {
+        "nombre": "Pimentón dulce",
+        "cantidad": 5,
+        "unidad": "ml",
+        "escalable": true
+      },
+      {
+        "nombre": "Orégano seco",
+        "cantidad": 5,
+        "unidad": "ml",
+        "escalable": true
+      },
+      {
+        "nombre": "Pimentón picante",
+        "cantidad": null,
+        "unidad": null,
+        "escalable": false,
+        "nota": "una pizca, opcional"
+      },
+      {
+        "nombre": "Sal y pimienta negra",
+        "cantidad": null,
+        "unidad": null,
+        "escalable": false,
+        "nota": "al gusto"
+      }
+    ],
+    "preparacion": [
+      "Mezcla el aceite con el zumo de limón, el ajo, el comino, el pimentón dulce, el orégano, sal, pimienta y, si te gusta, una pizca de pimentón picante.",
+      "Añade los dados de cerdo, remueve hasta que queden bien cubiertos, tápalos y déjalos adobar 1 hora en la nevera.",
+      "Ensarta la carne en pinchos cortos, de 15 cm como máximo para que quepan tumbados: salen dos por ración. Si son de madera, tenlos en remojo mientras se adoba la carne.",
+      "Coloca la rejilla en el recipiente y pon los pinchos escurridos en una capa, separados."
+    ],
+    "coccion": {
+      "rejilla": true,
+      "carga": {
+        "pesoPorZonaG": 350,
+        "grosorCm": 2.5,
+        "colocacion": "Cuatro pinchos de 15 cm como máximo, tumbados sobre la rejilla y sin tocarse."
+      },
+      "fases": [
+        {
+          "funcion": "air-fry",
+          "temperaturaC": 200,
+          "minutos": 12,
+          "revisarDesdeMin": 10,
+          "avisos": [
+            {
+              "minuto": 6,
+              "accion": "voltear",
+              "texto": "Da la vuelta a los pinchos con unas pinzas."
+            }
+          ]
+        }
+      ]
+    },
+    "final": [
+      "Abre un dado del centro de un pincho para comprobar el punto.",
+      "Sírvelos recién hechos, con pan."
+    ],
+    "criterio": {
+      "tipo": "carne",
+      "senal": "Los dados están tostados por fuera y, al abrir uno del centro del pincho, la carne se ve hecha por igual, sin rastro rosado."
+    },
+    "referencias": [
+      {
+        "fuente": "ninja-qsg-af300",
+        "dato": "Receta de la guía: dados de carne de 2,5 cm, Air Fry 200 °C, 12 min. Tabla Air Fry: 4 chuletas de cerdo sin hueso de 100 g por zona, 200 °C, 12–15 min.",
+        "adaptacion": "Magro de cerdo adobado en casa, en dados de 2,5 cm ensartados en pinchos cortos: 12 min a 200 °C con vuelta a mitad. Se revisa desde el minuto 10."
+      },
+      {
+        "fuente": "aesan-2021-004",
+        "dato": "Criterio general para carne: 70 °C en el centro del producto.",
+        "adaptacion": "Sin cambios."
+      }
+    ],
+    "verificacion": "orientativa",
+    "foto": "pinchos-morunos"
+  },
+  {
+    "id": "CA09",
+    "slug": "chuletas-de-cordero",
+    "titulo": "Chuletas de cordero al tomillo",
+    "descripcion": "Chuletas de cordero con tomillo, ajo y aceite de oliva, doradas y con la grasa del borde tostada. Mejor recién salidas, cuando aún crujen.",
+    "categoria": "carnes",
+    "etiquetas": [
+      "basico"
+    ],
+    "raciones": {
+      "base": 2,
+      "min": 1,
+      "max": 4,
+      "maxPorZona": 2,
+      "reparto": "Seis chuletas llenan un recipiente en una capa. Para 3 o 4 raciones repártelas entre los dos recipientes y usa Match Cook con los mismos ajustes."
+    },
+    "preparacionMin": 15,
+    "ingredientes": [
+      {
+        "nombre": "Chuletas de cordero",
+        "cantidad": 6,
+        "unidad": "ud",
+        "escalable": true,
+        "nota": "de palo o de riñonada, unos 340 g en total",
+        "origen": [
+          "carne"
+        ],
+        "formas": [
+          "Chuleta de cordero",
+          "Chuletas de cordero"
+        ]
+      },
+      {
+        "nombre": "Tomillo seco",
+        "cantidad": 5,
+        "unidad": "ml",
+        "escalable": true
+      },
+      {
+        "nombre": "Ajo",
+        "cantidad": 1,
+        "unidad": "ud",
+        "escalable": true,
+        "nota": "rallado",
+        "formas": [
+          "Diente de ajo",
+          "Dientes de ajo"
+        ]
+      },
+      {
+        "nombre": "Aceite de oliva virgen extra",
+        "cantidad": 15,
+        "unidad": "ml",
+        "escalable": true
+      },
+      {
+        "nombre": "Sal y pimienta negra",
+        "cantidad": null,
+        "unidad": null,
+        "escalable": false,
+        "nota": "al gusto"
+      }
+    ],
+    "preparacion": [
+      "Seca las chuletas con papel de cocina.",
+      "Mezcla el aceite con el tomillo, el ajo, sal y pimienta y unta las chuletas por las dos caras. Déjalas 10 minutos mientras preparas la guarnición.",
+      "Coloca la rejilla en el recipiente y pon las chuletas en una capa, con los palos hacia fuera y sin montarlas."
+    ],
+    "coccion": {
+      "rejilla": true,
+      "carga": {
+        "pesoPorZonaG": 340,
+        "grosorCm": null,
+        "colocacion": "Seis chuletas en una capa sobre la rejilla, sin montarse."
+      },
+      "fases": [
+        {
+          "funcion": "air-fry",
+          "temperaturaC": 180,
+          "minutos": 12,
+          "avisos": [
+            {
+              "minuto": 6,
+              "accion": "voltear",
+              "texto": "Da la vuelta a las chuletas con unas pinzas."
+            }
+          ]
+        }
+      ]
+    },
+    "final": [
+      "Comprueba el punto en la chuleta más gruesa, junto al hueso.",
+      "Sírvelas enseguida, con ensalada o patatas."
+    ],
+    "criterio": {
+      "tipo": "carne",
+      "senal": "Las chuletas están doradas, con la grasa del borde tostada, y junto al hueso la carne se ve hecha, sin zonas crudas."
+    },
+    "referencias": [
+      {
+        "fuente": "ninja-qsg-af300",
+        "dato": "Tabla Air Fry: 4 chuletas de cordero (340 g) por zona, pinceladas con aceite, 180 °C, 12 min.",
+        "adaptacion": "Mismo peso y mismos ajustes con 6 chuletas más pequeñas y aliño propio de tomillo y ajo. Vuelta a mitad."
+      },
+      {
+        "fuente": "aesan-2021-004",
+        "dato": "Criterio general para carne: 70 °C en el centro del producto.",
+        "adaptacion": "Sin cambios."
+      }
+    ],
+    "verificacion": "orientativa",
+    "foto": "chuletas-de-cordero"
+  },
+  {
+    "id": "CA10",
+    "slug": "lomo-empanado",
+    "titulo": "Lomo empanado crujiente",
+    "descripcion": "Filetes finos de lomo con harina, huevo y pan rallado, dorados con unas pulverizaciones de aceite. El clásico de bocadillo, sin sartén.",
+    "categoria": "carnes",
+    "etiquetas": [
+      "rebozado",
+      "basico"
+    ],
+    "raciones": {
+      "base": 2,
+      "min": 1,
+      "max": 4,
+      "maxPorZona": 2,
+      "reparto": "Cuatro filetes empanados ocupan un recipiente en una capa. Para 3 o 4 raciones repártelos entre los dos recipientes y usa Match Cook con los mismos ajustes."
+    },
+    "preparacionMin": 15,
+    "reposoMin": 3,
+    "ingredientes": [
+      {
+        "nombre": "Filetes de lomo de cerdo",
+        "cantidad": 4,
+        "unidad": "ud",
+        "escalable": true,
+        "nota": "de 1 cm de grosor, unos 300 g en total",
+        "origen": [
+          "carne"
+        ],
+        "formas": [
+          "Filete de lomo de cerdo",
+          "Filetes de lomo de cerdo"
+        ]
+      },
+      {
+        "nombre": "Harina de trigo",
+        "cantidad": 30,
+        "unidad": "g",
+        "escalable": true
+      },
+      {
+        "nombre": "Huevo",
+        "cantidad": 1,
+        "unidad": "ud",
+        "escalable": true,
+        "nota": "batido",
+        "origen": [
+          "huevo"
+        ],
+        "formas": [
+          "Huevo",
+          "Huevos"
+        ]
+      },
+      {
+        "nombre": "Pan rallado",
+        "cantidad": 60,
+        "unidad": "g",
+        "escalable": true
+      },
+      {
+        "nombre": "Ajo en polvo",
+        "cantidad": 5,
+        "unidad": "ml",
+        "escalable": true
+      },
+      {
+        "nombre": "Aceite de oliva en espray",
+        "cantidad": null,
+        "unidad": null,
+        "escalable": false,
+        "nota": "3 o 4 pulverizaciones por cara"
+      },
+      {
+        "nombre": "Sal y pimienta negra",
+        "cantidad": null,
+        "unidad": null,
+        "escalable": false,
+        "nota": "al gusto"
+      }
+    ],
+    "preparacion": [
+      "Si los filetes pasan de 1 cm, aplánalos un poco entre dos hojas de papel de horno. Sécalos y salpimiéntalos.",
+      "Bate el huevo con el ajo en polvo. Pasa los filetes por harina, por el huevo y por el pan rallado, apretando para que se pegue bien.",
+      "Coloca la rejilla en el recipiente, pon los filetes en una capa sin montarlos y pulverízalos con aceite."
+    ],
+    "coccion": {
+      "rejilla": true,
+      "carga": {
+        "pesoPorZonaG": 300,
+        "grosorCm": 1,
+        "colocacion": "Cuatro filetes empanados en una capa sobre la rejilla, sin montarse."
+      },
+      "fases": [
+        {
+          "funcion": "roast",
+          "temperaturaC": 200,
+          "minutos": 15,
+          "revisarDesdeMin": 13,
+          "avisos": [
+            {
+              "minuto": 8,
+              "accion": "voltear",
+              "texto": "Da la vuelta a los filetes y pulveriza con aceite la otra cara."
+            }
+          ]
+        }
+      ]
+    },
+    "final": [
+      "Deja reposar los filetes 3 minutos sobre un plato con papel de cocina, para que no se ablanden por debajo.",
+      "Sírvelos con ensalada, con pimientos o en bocadillo."
+    ],
+    "criterio": {
+      "tipo": "pieza-entera",
+      "senal": "El empanado está dorado y crujiente por las dos caras y, al cortar el filete más grueso, la carne se ve blanca y jugosa."
+    },
+    "referencias": [
+      {
+        "fuente": "ninja-qsg-af300",
+        "dato": "Receta de la guía: lomo de cerdo empanado (chuletas sin hueso abiertas, de 1 cm de grosor, con huevo y harina), Roast 200 °C, 15 min, con vuelta en el minuto 8.",
+        "adaptacion": "Mismos ajustes, con empanado de harina, huevo y pan rallado y cantidad para dos (4 filetes, unos 300 g). Se revisa desde el minuto 13 y reposa 3 min."
+      },
+      {
+        "fuente": "aesan-2021-004",
+        "dato": "Filetes y chuletas de vacuno y cerdo: 63 °C en el centro y 3 minutos de reposo.",
+        "adaptacion": "Sin cambios."
+      }
+    ],
+    "verificacion": "orientativa",
+    "foto": "lomo-empanado"
+  }
+]

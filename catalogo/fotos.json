@@ -1,0 +1,574 @@
+{
+  "albondigas-caseras": {
+    "archivo": "albondigas-caseras.webp",
+    "alt": "Albóndigas de carne con salsa de tomate y perejil picado en un plato blanco",
+    "autor": "Kent Wang from Barcelona, Spain",
+    "licencia": "CC BY-SA 2.0",
+    "origen": "https://commons.wikimedia.org/wiki/File:Andorra_(42695280575).jpg"
+  },
+  "albondigas-de-pavo": {
+    "archivo": "albondigas-de-pavo.webp",
+    "alt": "Albóndigas de pavo cubiertas de salsa de tomate con hojas de albahaca sobre espaguetis",
+    "autor": "alanagkelly from Salt Lake City, UT",
+    "licencia": "CC BY-SA 2.0",
+    "origen": "https://commons.wikimedia.org/wiki/File:Spaghetti_and_turkey_meatballs.jpg"
+  },
+  "alitas-crujientes": {
+    "archivo": "alitas-crujientes.webp",
+    "alt": "Alitas de pollo doradas y crujientes en un cuenco de cerámica, con perejil picado",
+    "autor": "Imagen generada con IA",
+    "licencia": "Generada para Al Punto",
+    "origen": "",
+    "generada": true
+  },
+  "aros-de-cebolla": {
+    "archivo": "aros-de-cebolla.webp",
+    "alt": "Aros de cebolla rebozados y fritos sobre una bandeja de madera, con un cuenco de salsa roja para mojar",
+    "autor": "Jess Sawrey from Los Angeles, California, USA",
+    "licencia": "CC BY 2.0",
+    "origen": "https://commons.wikimedia.org/wiki/File:Flickr_pancakejess_677476794--Onion_rings.jpg"
+  },
+  "bacalao-al-pimenton": {
+    "archivo": "bacalao-al-pimenton.webp",
+    "alt": "Lomo de bacalao asado con la superficie dorada sobre un lecho de verduras en un plato hondo blanco",
+    "autor": "Benoît Prieur",
+    "licencia": "CC0",
+    "origen": "https://commons.wikimedia.org/wiki/File:Dos_de_cabillaud_r%C3%B4ti_(avril_2022).JPG"
+  },
+  "bastones-de-halloumi": {
+    "archivo": "bastones-de-halloumi.webp",
+    "alt": "Bastones de halloumi fritos y dorados en un plato oscuro con un cuenco de salsa roja para mojar",
+    "autor": "Andy Li",
+    "licencia": "CC0",
+    "origen": "https://commons.wikimedia.org/wiki/File:HALLOUMI_FRIES_(small)_1_-_Jonny%27s_2025-05-27.jpg"
+  },
+  "berenjenas-glaseadas-con-miso": {
+    "archivo": "berenjenas-glaseadas-con-miso.webp",
+    "alt": "Media berenjena asada con la superficie glaseada y tostada, en una fuente blanca",
+    "autor": "RuinDig/Yuki Uchida",
+    "licencia": "CC BY 4.0",
+    "origen": "https://commons.wikimedia.org/wiki/File:Black-Beauty-Eggplant---Japan---2024-06-08_04.jpg"
+  },
+  "bizcocho-de-platano": {
+    "archivo": "bizcocho-de-platano.webp",
+    "alt": "Bizcocho de plátano con nueces, alargado y dorado, con dos rebanadas cortadas sobre una tabla de madera",
+    "autor": "Karen and Brad Emerson",
+    "licencia": "CC BY 2.0",
+    "origen": "https://commons.wikimedia.org/wiki/File:Banana_bread_(4656854472).jpg"
+  },
+  "boniato-asado-con-canela": {
+    "archivo": "boniato-asado-con-canela.webp",
+    "alt": "Boniato asado entero, abierto a lo largo y con la pulpa naranja a la vista, en un plato blanco",
+    "autor": "Helfmann",
+    "licencia": "CC BY-SA 4.0",
+    "origen": "https://commons.wikimedia.org/wiki/File:GebackeneSuesskartoffel.JPG_02.JPG"
+  },
+  "boniato-especiado": {
+    "archivo": "boniato-especiado.webp",
+    "alt": "Dados de boniato dorados y caramelizados con escamas de sal en un cuenco azul",
+    "autor": "Alikiiaa",
+    "licencia": "CC0",
+    "origen": "https://commons.wikimedia.org/wiki/File:Sweet_Potato_Sauteed_With_Honey.jpg"
+  },
+  "boniatos-rellenos": {
+    "archivo": "boniatos-rellenos.webp",
+    "alt": "Dos boniatos asados abiertos a lo largo, rellenos de alubias negras con cebolleta y una cucharada de yogur, en un plato oscuro",
+    "autor": "Imagen generada con IA",
+    "licencia": "Generada para Al Punto",
+    "origen": "",
+    "generada": true
+  },
+  "brochetas-de-pollo": {
+    "archivo": "brochetas-de-pollo.webp",
+    "alt": "Brochetas de pollo glaseadas con trozos de cebolleta en una fuente blanca, con rodajas de naranja",
+    "autor": "Chloe Lim from Seoul, South Korea",
+    "licencia": "CC BY 2.0",
+    "origen": "https://commons.wikimedia.org/wiki/File:Korean_spicy_chicken_skewers_(6325410086).jpg"
+  },
+  "brocoli-al-ajo": {
+    "archivo": "brocoli-al-ajo.webp",
+    "alt": "Ramilletes de brócoli salteados con ajo en una sartén",
+    "autor": "cyclonebill from Copenhagen, Denmark",
+    "licencia": "CC BY-SA 2.0",
+    "origen": "https://commons.wikimedia.org/wiki/File:Broccoli_med_hvidl%C3%B8g_og_hoisin-sauce_(6777636428).jpg"
+  },
+  "brownie-de-chocolate": {
+    "archivo": "brownie-de-chocolate.webp",
+    "alt": "Porciones rectangulares de brownie de chocolate apiladas sobre un plato blanco",
+    "autor": "Miansari66",
+    "licencia": "CC0",
+    "origen": "https://commons.wikimedia.org/wiki/File:Brownie_Dessert.jpg"
+  },
+  "calabacin-al-oregano": {
+    "archivo": "calabacin-al-oregano.webp",
+    "alt": "Bastones de calabacín a la plancha, dorados y cubiertos de hierbas picadas, en un plato blanco",
+    "autor": "Karen and Brad Emerson",
+    "licencia": "CC BY 2.0",
+    "origen": "https://commons.wikimedia.org/w/index.php?curid=103533816"
+  },
+  "calabaza-asada": {
+    "archivo": "calabaza-asada.webp",
+    "alt": "Dados de calabaza asada, anaranjados y brillantes, con semillas de cilantro por encima en un plato claro",
+    "autor": "Joey Doll",
+    "licencia": "CC BY 2.0",
+    "origen": "https://commons.wikimedia.org/wiki/File:Roasted_butternut_squash_(41368009070).jpg"
+  },
+  "camembert-fundido": {
+    "archivo": "camembert-fundido.webp",
+    "alt": "Camembert fundido en su caja de madera, con láminas de ajo y romero, una cuchara de madera y pan y picos alrededor",
+    "autor": "Imagen generada con IA",
+    "licencia": "Generada para Al Punto",
+    "origen": "",
+    "generada": true
+  },
+  "champinones-al-ajillo": {
+    "archivo": "champinones-al-ajillo.webp",
+    "alt": "Champiñones enteros salteados con perejil picado en una cazuela de barro sobre una mesa de madera",
+    "autor": "avlxyz",
+    "licencia": "CC BY-SA 2.0",
+    "origen": "https://www.flickr.com/photos/10559879@N00/3922205288"
+  },
+  "chuletas-de-cerdo": {
+    "archivo": "chuletas-de-cerdo.webp",
+    "alt": "Tres chuletas de cerdo asadas y bien doradas en un plato blanco sobre una mesa de madera",
+    "autor": "Shixart1985",
+    "licencia": "CC BY 2.0",
+    "origen": "https://commons.wikimedia.org/wiki/File:Three_grilled_pork_chops.jpg"
+  },
+  "chuletas-de-cordero": {
+    "archivo": "chuletas-de-cordero.webp",
+    "alt": "Chuletas de cordero a la parrilla con perejil picado en un plato blanco",
+    "autor": "Gatorfan252525",
+    "licencia": "CC BY-SA 4.0",
+    "origen": "https://commons.wikimedia.org/wiki/File:Lamb_Chops_from_a_Greek_restaurant_in_Fort_Lauderdale,_Florida.jpg"
+  },
+  "cinta-de-lomo-adobada": {
+    "archivo": "cinta-de-lomo-adobada.webp",
+    "alt": "Filetes de lomo de cerdo a la brasa con rodajas de patata en un plato blanco",
+    "autor": "Juan Emilio Prades Bel",
+    "licencia": "CC BY-SA 4.0",
+    "origen": "https://commons.wikimedia.org/wiki/File:Lomo_a_la_brasa.jpg"
+  },
+  "coles-de-bruselas": {
+    "archivo": "coles-de-bruselas.webp",
+    "alt": "Coles de Bruselas en mitades, asadas y con los bordes tostados, en una fuente de cerámica",
+    "autor": "Laurel Fan",
+    "licencia": "CC BY-SA 2.0",
+    "origen": "https://www.flickr.com/photos/18295242@N00/3178417437"
+  },
+  "coliflor-asada-con-tahini": {
+    "archivo": "coliflor-asada-con-tahini.webp",
+    "alt": "Ramilletes de coliflor asada sobre garbanzos, regados con salsa de tahini, en un plato de cerámica clara",
+    "autor": "Imagen generada con IA",
+    "licencia": "Generada para Al Punto",
+    "origen": "",
+    "generada": true
+  },
+  "coliflor-crujiente": {
+    "archivo": "coliflor-crujiente.webp",
+    "alt": "Ramilletes de coliflor asados con especias, con los bordes tostados, en un plato blanco",
+    "autor": "Deodora333",
+    "licencia": "CC BY-SA 4.0",
+    "origen": "https://commons.wikimedia.org/wiki/File:%D0%9F%D0%B5%D1%87%D0%B5%D0%BD_%D0%BA%D0%B0%D1%80%D1%84%D0%B8%D0%BE%D0%BB.jpg"
+  },
+  "coliflor-rebozada-picante": {
+    "archivo": "coliflor-rebozada-picante.webp",
+    "alt": "Ramilletes de coliflor rebozados y fritos, dorados y crujientes, en un plato negro",
+    "autor": "Hualianist",
+    "licencia": "CC BY-SA 4.0",
+    "origen": "https://commons.wikimedia.org/wiki/File:Gobi_Manchurian_2026.jpg"
+  },
+  "contramuslos-al-pimenton": {
+    "archivo": "contramuslos-al-pimenton.webp",
+    "alt": "Muslos y contramuslos de pollo asados con la piel dorada en una bandeja de cartón",
+    "autor": "Willis Lam",
+    "licencia": "CC BY-SA 2.0",
+    "origen": "https://commons.wikimedia.org/wiki/File:Roast_Chicken_Legs_and_Thighs_(31196736704).jpg"
+  },
+  "croquetas-congeladas": {
+    "archivo": "croquetas-congeladas.webp",
+    "alt": "Croquetas doradas en una fuente blanca alargada con un ramillete de canónigos en el centro",
+    "autor": "andynash (Flickr)",
+    "licencia": "CC BY-SA 2.0",
+    "origen": "https://commons.wikimedia.org/wiki/File:La_Ermita_Granada_2.jpg"
+  },
+  "croquetas-rapidas-de-merluza": {
+    "archivo": "croquetas-rapidas-de-merluza.webp",
+    "alt": "Croquetas de merluza empanadas y doradas, una abierta con el interior de pescado y perejil, con gajos de limón",
+    "autor": "Imagen generada con IA",
+    "licencia": "Generada para Al Punto",
+    "origen": "",
+    "generada": true
+  },
+  "empanadillas-de-atun": {
+    "archivo": "empanadillas-de-atun.webp",
+    "alt": "Empanadillas doradas y crujientes, de masa con burbujas, apiladas en un plato blanco sobre un mantel de cuadros azules",
+    "autor": "Fernand0",
+    "licencia": "CC BY-SA 2.0",
+    "origen": "https://commons.wikimedia.org/wiki/File:Empanadillas.jpg"
+  },
+  "entrecot-de-ternera": {
+    "archivo": "entrecot-de-ternera.webp",
+    "alt": "Entrecot de ternera a la brasa con marcas de parrilla, acompañado de patatas fritas y guisantes",
+    "autor": "Juan Emilio Prades Bel",
+    "licencia": "CC BY-SA 4.0",
+    "origen": "https://commons.wikimedia.org/wiki/File:Entrecot_cocinado_a_la_brasa.jpg"
+  },
+  "esparragos-verdes": {
+    "archivo": "esparragos-verdes.webp",
+    "alt": "Espárragos verdes a la plancha, con las yemas tostadas, sobre un plato blanco con filo azul",
+    "autor": "Lablascovegmenu from London",
+    "licencia": "CC BY 2.0",
+    "origen": "https://commons.wikimedia.org/wiki/File:Grilled_asparagus_(6722646999).jpg"
+  },
+  "fajitas-de-pollo": {
+    "archivo": "fajitas-de-pollo.webp",
+    "alt": "Tiras de pollo salteadas con pimiento rojo, pimiento verde y cebolla en una sartén de hierro humeante",
+    "autor": "Missvain",
+    "licencia": "CC BY 4.0",
+    "origen": "https://commons.wikimedia.org/wiki/File:Taqueria_La_Hacienda_-_Stierch_-_May_2019_05.jpg"
+  },
+  "falafel": {
+    "archivo": "falafel.webp",
+    "alt": "Cuatro bolas de falafel fritas en una fuente rectangular con ensalada, cebolla morada, encurtidos y triángulos de pan de pita",
+    "autor": "Bahnfrend",
+    "licencia": "CC BY-SA 4.0",
+    "origen": "https://commons.wikimedia.org/wiki/File:4pcs_Falafel,_Petra_Restaurant,_2026_(01).jpg"
+  },
+  "filetes-de-pollo-empanados": {
+    "archivo": "filetes-de-pollo-empanados.webp",
+    "alt": "Filetes de pollo empanados, dorados y crujientes, uno de ellos cortado, con ensalada de lechuga y tomate",
+    "autor": "Imagen generada con IA",
+    "licencia": "Generada para Al Punto",
+    "origen": "",
+    "generada": true
+  },
+  "galletas-con-chocolate": {
+    "archivo": "galletas-con-chocolate.webp",
+    "alt": "Dos galletas grandes con trozos de chocolate en un plato blanco de borde verde",
+    "autor": "stu_spivack",
+    "licencia": "CC BY-SA 2.0",
+    "origen": "https://commons.wikimedia.org/wiki/File:Chocolate_chip_cookie_(2061412680).jpg"
+  },
+  "garbanzos-especiados": {
+    "archivo": "garbanzos-especiados.webp",
+    "alt": "Garbanzos tostados y dorados esparcidos sobre una bandeja metálica perforada",
+    "autor": "A Healthier Michigan from Detroit, United States",
+    "licencia": "CC BY-SA 2.0",
+    "origen": "https://commons.wikimedia.org/wiki/File:Eating_Healthy_on_the_Run_Protein_Bites,_Roasted_Chickpeas_(35527731653).jpg"
+  },
+  "granola-casera": {
+    "archivo": "granola-casera.webp",
+    "alt": "Primer plano de granola de copos de avena tostados con almendra, nueces y pasas",
+    "autor": "Famartin",
+    "licencia": "CC BY-SA 4.0",
+    "origen": "https://commons.wikimedia.org/wiki/File:2023-04-29_10_06_23_A_sample_of_Erin_Baker%27s_Homestyle_Fruit_and_Nut_Granola_in_Ewing_Township,_Mercer_County,_New_Jersey.jpg"
+  },
+  "hamburguesas-de-pavo": {
+    "archivo": "hamburguesas-de-pavo.webp",
+    "alt": "Hamburguesa de pavo en panecillo de semillas con queso fundido, tomate, cebolla morada y lechuga",
+    "autor": "Ruth Hartnup from Vancouver, Canada",
+    "licencia": "CC BY 2.0",
+    "origen": "https://commons.wikimedia.org/wiki/File:Turkey_and_cranberry_burger_from_Ingrid%27s_in_Whistler_(12209834745).jpg"
+  },
+  "hamburguesas-de-ternera": {
+    "archivo": "hamburguesas-de-ternera.webp",
+    "alt": "Hamburguesa casera de ternera con beicon, cebolla morada y lechuga en pan con sésamo, junto a rodajas de patata asada",
+    "autor": "Håkan Dahlström from Malmö, Sweden",
+    "licencia": "CC BY 2.0",
+    "origen": "https://commons.wikimedia.org/wiki/File:Homemade_Hamburger_(16175781631).jpg"
+  },
+  "judias-verdes-con-almendras": {
+    "archivo": "judias-verdes-con-almendras.webp",
+    "alt": "Judías verdes finas salteadas con almendra laminada tostada y trocitos de apio en un plato blanco",
+    "autor": "wonderyort",
+    "licencia": "CC BY-SA 2.0",
+    "origen": "https://www.flickr.com/photos/11112304@N00/3816184711"
+  },
+  "langostinos-al-ajillo": {
+    "archivo": "langostinos-al-ajillo.webp",
+    "alt": "Langostinos pelados al ajillo con láminas de ajo en una cazuelita de hierro",
+    "autor": "Francesc Fort",
+    "licencia": "CC BY-SA 4.0",
+    "origen": "https://commons.wikimedia.org/wiki/File:Binhui_-_gambes_a_l%27all_(19598).jpg"
+  },
+  "langostinos-en-tempura": {
+    "archivo": "langostinos-en-tempura.webp",
+    "alt": "Langostinos en tempura crujientes con sésamo sobre una pizarra, con gajos de lima y salsa agridulce",
+    "autor": "Imagen generada con IA",
+    "licencia": "Generada para Al Punto",
+    "origen": "",
+    "generada": true
+  },
+  "lomo-empanado": {
+    "archivo": "lomo-empanado.webp",
+    "alt": "Filete de lomo de cerdo empanado y dorado en un plato con patatas cocidas, lechuga y tomate",
+    "autor": "Silar",
+    "licencia": "CC BY-SA 3.0",
+    "origen": "https://commons.wikimedia.org/wiki/File:0003_kotlet_schabowy_2013,_photo_by_Silar.JPG"
+  },
+  "lubina-al-limon": {
+    "archivo": "lubina-al-limon.webp",
+    "alt": "Lubina abierta a la parrilla con gajos de limón, rúcula y media patata asada en un plato blanco",
+    "autor": "E4024",
+    "licencia": "CC BY-SA 4.0",
+    "origen": "https://commons.wikimedia.org/wiki/File:Levrek_-_Efes.jpg"
+  },
+  "magdalenas-de-platano": {
+    "archivo": "magdalenas-de-platano.webp",
+    "alt": "Magdalenas de plátano doradas en cápsulas de papel rosa sobre un mantel azul",
+    "autor": "Mack Male from Edmonton, AB, Canada",
+    "licencia": "CC BY-SA 2.0",
+    "origen": "https://commons.wikimedia.org/wiki/File:Banana_Muffins_(2512110693).jpg"
+  },
+  "magdalenas-de-yogur-y-limon": {
+    "archivo": "magdalenas-de-yogur-y-limon.webp",
+    "alt": "Magdalenas caseras doradas con costra de azúcar, en cápsulas de papel blanco",
+    "autor": "Tamorlan",
+    "licencia": "CC BY 3.0",
+    "origen": "https://commons.wikimedia.org/wiki/File:Madalenas_caseras-Madrid.jpg"
+  },
+  "manzanas-asadas": {
+    "archivo": "manzanas-asadas.webp",
+    "alt": "Manzana asada entera, de piel dorada y arrugada, en un cuenco blanco",
+    "autor": "Andrey Korzun",
+    "licencia": "CC BY-SA 4.0",
+    "origen": "https://commons.wikimedia.org/wiki/File:Baked_apple_02.JPG"
+  },
+  "mazorcas-de-maiz": {
+    "archivo": "mazorcas-de-maiz.webp",
+    "alt": "Mazorcas de maíz asadas, con los granos tostados y hierbas picadas por encima, sobre una tabla de madera con hojas de albahaca y sal gruesa",
+    "autor": "Dragne Marius marius_dragne",
+    "licencia": "CC0",
+    "origen": "https://commons.wikimedia.org/wiki/File:Grilled_Corn_(Unsplash).jpg"
+  },
+  "merluza-con-costra": {
+    "archivo": "merluza-con-costra.webp",
+    "alt": "Lomo de pescado blanco con costra dorada de pan rallado y hierbas en un plato hondo, con patata y una salsa cremosa",
+    "autor": "Ewan Munro from London, UK",
+    "licencia": "CC BY-SA 2.0",
+    "origen": "https://commons.wikimedia.org/wiki/File:Ship,_Wandsworth,_London_(4829658903).jpg"
+  },
+  "merluza-empanada-congelada": {
+    "archivo": "merluza-empanada-congelada.webp",
+    "alt": "Filete de pescado blanco empanado y horneado, abierto para mostrar las lascas del interior",
+    "autor": "Famartin",
+    "licencia": "CC BY-SA 4.0",
+    "origen": "https://commons.wikimedia.org/wiki/File:2020-03-10_20_54_07_A_fillet_of_Alaska_pollock_cut_into_two_pieces_and_served_as_part_of_a_Stouffer%27s_Fish_Filet_Meal_after_heating_in_the_Franklin_Farm_section_of_Oak_Hill,_Fairfax_County,_Virginia.jpg"
+  },
+  "nuggets-de-pollo": {
+    "archivo": "nuggets-de-pollo.webp",
+    "alt": "Nuggets de pollo dorados y crujientes en un plato con papel, junto a un cuenco de salsa de mostaza y miel",
+    "autor": "Imagen generada con IA",
+    "licencia": "Generada para Al Punto",
+    "origen": "",
+    "generada": true
+  },
+  "pasteles-de-salmon": {
+    "archivo": "pasteles-de-salmon.webp",
+    "alt": "Pastelitos de pescado con salmón dorados a la plancha, con patatas nuevas con hierbas y una salsa remoulade en un plato blanco",
+    "autor": "cyclonebill from Copenhagen, Denmark",
+    "licencia": "CC BY-SA 2.0",
+    "origen": "https://commons.wikimedia.org/wiki/File:Hjemmelavet_remoulade,_kartofler_med_ramsl%C3%B8g_og_fiskefrikadeller_med_asparges,_laks_og_rejer_(5734178372).jpg"
+  },
+  "patatas-baby-al-limon-y-tomillo": {
+    "archivo": "patatas-baby-al-limon-y-tomillo.webp",
+    "alt": "Patatas nuevas pequeñas con piel, doradas y con hierbas, humeando en una gran sartén negra",
+    "autor": "Jean-Pol GRANDMONT",
+    "licencia": "CC BY 4.0",
+    "origen": "https://commons.wikimedia.org/wiki/File:Pommes_de_terre_primeur_de_Bretagne_rissol%C3%A9es.JPG"
+  },
+  "patatas-bravas": {
+    "archivo": "patatas-bravas.webp",
+    "alt": "Dados de patata dorados en un cuenco blanco con salsa roja picante, algo de alioli y dos palillos",
+    "autor": "Tamorlan",
+    "licencia": "CC BY 3.0",
+    "origen": "https://commons.wikimedia.org/wiki/File:Patatas_Bravas_-_Valencia_-2011.JPG"
+  },
+  "patatas-fritas-caseras": {
+    "archivo": "patatas-fritas-caseras.webp",
+    "alt": "Bastones de patata fritos caseros, dorados y con sal, amontonados en una fuente blanca",
+    "autor": "Richard Elzey from Spring Hill, Florida, USA",
+    "licencia": "CC BY 2.0",
+    "origen": "https://commons.wikimedia.org/wiki/File:Homemade_Fries_(5697770990).jpg"
+  },
+  "patatas-fritas-congeladas": {
+    "archivo": "patatas-fritas-congeladas.webp",
+    "alt": "Patatas fritas doradas en un plato blanco con un cuenco de kétchup",
+    "autor": "E4024",
+    "licencia": "CC BY-SA 4.0",
+    "origen": "https://commons.wikimedia.org/wiki/File:French_fries_and_ketchup.jpg"
+  },
+  "patatas-gajo": {
+    "archivo": "patatas-gajo.webp",
+    "alt": "Gajos de patata asados con piel, tostados y dorados, en un cuenco azul y blanco",
+    "autor": "Stefan Muth from Endingen Am Kaiserstuhl, Deutschland",
+    "licencia": "CC BY-SA 2.0",
+    "origen": "https://commons.wikimedia.org/wiki/File:DSC_0052_(40583959245).jpg"
+  },
+  "pavo-a-las-finas-hierbas": {
+    "archivo": "pavo-a-las-finas-hierbas.webp",
+    "alt": "Solomillo de pavo a las finas hierbas cortado en medallones jugosos, con ensalada verde al lado",
+    "autor": "Imagen generada con IA",
+    "licencia": "Generada para Al Punto",
+    "origen": "",
+    "generada": true
+  },
+  "pimientos-asados": {
+    "archivo": "pimientos-asados.webp",
+    "alt": "Pimientos rojos enteros asados al horno, con la piel arrugada y tostada, sobre una bandeja con papel de aluminio",
+    "autor": "Juan Emilio Prades Bel",
+    "licencia": "CC BY-SA 4.0",
+    "origen": "https://commons.wikimedia.org/wiki/File:Pimientos_rojos,_asados_al_horno_(Espa%C3%B1a).jpg"
+  },
+  "pimientos-de-padron": {
+    "archivo": "pimientos-de-padron.webp",
+    "alt": "Pimientos de Padrón fritos, arrugados y con sal gruesa, en una fuente blanca ovalada",
+    "autor": "Anagoria",
+    "licencia": "CC BY-SA 4.0",
+    "origen": "https://commons.wikimedia.org/wiki/File:20250720_Pimientos_de_padr%C3%B3n_at_Restaurant_O_Poleiro_in_Combarro_anagoria.jpg"
+  },
+  "pimientos-rellenos-de-arroz": {
+    "archivo": "pimientos-rellenos-de-arroz.webp",
+    "alt": "Pimientos rojos y amarillos enteros rellenos de arroz con alubias negras y maíz, en una cazuela",
+    "autor": "suavehouse113",
+    "licencia": "CC BY 2.0",
+    "origen": "https://www.flickr.com/photos/94513428@N00/3921374103"
+  },
+  "pinchos-morunos": {
+    "archivo": "pinchos-morunos.webp",
+    "alt": "Pinchos morunos de carne adobada a la plancha en una fuente rectangular con hojas de lechuga",
+    "autor": "Xemenendura",
+    "licencia": "CC BY-SA 4.0",
+    "origen": "https://commons.wikimedia.org/wiki/File:Pincho_moruna_brocheta.jpg"
+  },
+  "platano-asado-con-canela": {
+    "archivo": "platano-asado-con-canela.webp",
+    "alt": "Plátanos abiertos a lo largo y caramelizados, servidos con una bola de helado de vainilla en un plato blanco",
+    "autor": "Arnaud 25",
+    "licencia": "CC BY-SA 4.0",
+    "origen": "https://commons.wikimedia.org/wiki/File:Banane_flamb%C3%A9e_04.jpg"
+  },
+  "pollo-al-ajillo": {
+    "archivo": "pollo-al-ajillo.webp",
+    "alt": "Trozos de pollo al ajillo dorados con dientes de ajo enteros y patatas fritas en un plato blanco",
+    "autor": "Juan Emilio Prades Bel",
+    "licencia": "CC BY-SA 4.0",
+    "origen": "https://commons.wikimedia.org/wiki/File:Pollo_al_ajillo.jpg"
+  },
+  "pollo-al-limon": {
+    "archivo": "pollo-al-limon.webp",
+    "alt": "Pechuga de pollo dorada y cortada en lonchas, con rodajas de limón asado y tomillo en su salsa",
+    "autor": "Imagen generada con IA",
+    "licencia": "Generada para Al Punto",
+    "origen": "",
+    "generada": true
+  },
+  "pollo-con-mostaza-y-miel": {
+    "archivo": "pollo-con-mostaza-y-miel.webp",
+    "alt": "Dados de pollo glaseados con una salsa dorada de miel y mostaza en un plato blanco",
+    "autor": "Luca Nebuloni",
+    "licencia": "CC BY 2.0",
+    "origen": "https://commons.wikimedia.org/wiki/File:Chicken_delicacies_with_honey,_mustard_and_turmeric_(16717511506).jpg"
+  },
+  "portobellos-rellenos": {
+    "archivo": "portobellos-rellenos.webp",
+    "alt": "Champiñones portobello grandes gratinados con queso, pan rallado y perejil, junto a una ensalada de tomate y mozzarella",
+    "autor": "Sodanie Chea from Norwalk, Ca, United States",
+    "licencia": "CC BY 2.0",
+    "origen": "https://commons.wikimedia.org/wiki/File:Day_248-_Stuffed_Portobello_Mushrooms_(8052176587).jpg"
+  },
+  "quesadillas-de-queso": {
+    "archivo": "quesadillas-de-queso.webp",
+    "alt": "Quesadilla de tortilla de trigo cortada en triángulos con queso fundido, acompañada de ensalada con tomate y salsa blanca",
+    "autor": "Photograph by Mike Peel (www.mikepeel.net).",
+    "licencia": "CC BY-SA 4.0",
+    "origen": "https://commons.wikimedia.org/wiki/File:At_Long_Island_2023_267.jpg"
+  },
+  "salchichas-frescas": {
+    "archivo": "salchichas-frescas.webp",
+    "alt": "Salchichas frescas doradas en una bandeja metálica, adornadas con pimiento verde, rojo y amarillo",
+    "autor": "Globetrotter19",
+    "licencia": "CC BY-SA 3.0",
+    "origen": "https://commons.wikimedia.org/wiki/File:5._K%C3%BCrt%C3%B6skal%C3%A1cs_fesztiv%C3%A1l,_s%C3%BClt_kolb%C3%A1sz,_2017_N%C3%A9metv%C3%B6lgy.jpg"
+  },
+  "salmon-con-miel-y-soja": {
+    "archivo": "salmon-con-miel-y-soja.webp",
+    "alt": "Salmón glaseado con sésamo y copos de bonito sobre arroz blanco con brócoli en un cuenco negro",
+    "autor": "avlxyz",
+    "licencia": "CC BY-SA 2.0",
+    "origen": "https://www.flickr.com/photos/10559879@N00/2993613849"
+  },
+  "salmon-con-mostaza": {
+    "archivo": "salmon-con-mostaza.webp",
+    "alt": "Lomo de salmón asado con costra dorada sobre una tabla de madera, con limón, patata y brócoli",
+    "autor": "Prayitno / Thank you for (12 millions +) view from Los Angeles, USA",
+    "licencia": "CC BY 2.0",
+    "origen": "https://commons.wikimedia.org/wiki/File:Grilled_Salmon_on_a_plank_(15366337174).jpg"
+  },
+  "solomillo-de-cerdo-a-la-mostaza": {
+    "archivo": "solomillo-de-cerdo-a-la-mostaza.webp",
+    "alt": "Dos solomillos de cerdo asados con costra de pimienta sobre una tabla de madera, uno con medallones cortados",
+    "autor": "Taylorderek",
+    "licencia": "CC BY 4.0",
+    "origen": "https://commons.wikimedia.org/wiki/File:Pork_Tenderloin_on_cutting_board.jpg"
+  },
+  "tacos-de-bacalao": {
+    "archivo": "tacos-de-bacalao.webp",
+    "alt": "Tacos de tortilla de trigo con dados de bacalao especiado, col lombarda y salsa de yogur, con gajos de lima",
+    "autor": "Imagen generada con IA",
+    "licencia": "Generada para Al Punto",
+    "origen": "",
+    "generada": true
+  },
+  "tiras-de-pollo-con-panko": {
+    "archivo": "tiras-de-pollo-con-panko.webp",
+    "alt": "Tiras de pollo rebozadas en panko, horneadas y doradas, en un plato blanco con lechuga, rabanitos y una salsa anaranjada",
+    "autor": "TheCulinaryGeek",
+    "licencia": "CC BY 2.0",
+    "origen": "https://commons.wikimedia.org/wiki/File:Baked_Chicken_Tenders_with_Sweet_and_Sour_Sauce.jpg"
+  },
+  "tofu-crujiente": {
+    "archivo": "tofu-crujiente.webp",
+    "alt": "Dados de tofu dorados y glaseados con soja y miel, con sésamo y cebolleta, en un cuenco de gres oscuro",
+    "autor": "Imagen generada con IA",
+    "licencia": "Generada para Al Punto",
+    "origen": "",
+    "generada": true
+  },
+  "tomates-asados-con-feta": {
+    "archivo": "tomates-asados-con-feta.webp",
+    "alt": "Bloque de queso feta asado en una fuente de horno, rodeado de tomates cherry asados",
+    "autor": "Delicious Adventures",
+    "licencia": "CC BY 3.0",
+    "origen": "https://commons.wikimedia.org/wiki/File:Baked_feta_pasta.jpg"
+  },
+  "torrijas-rapidas-de-brioche": {
+    "archivo": "torrijas-rapidas-de-brioche.webp",
+    "alt": "Torrija gruesa dorada, espolvoreada con azúcar, sobre un plato blanco",
+    "autor": "Javier Lastras from España/Spain",
+    "licencia": "CC BY 2.0",
+    "origen": "https://commons.wikimedia.org/wiki/File:Torrija_con_az%C3%BAcar.jpg"
+  },
+  "varitas-de-merluza-caseras": {
+    "archivo": "varitas-de-merluza-caseras.webp",
+    "alt": "Tiras de pescado empanadas, doradas y crujientes, sobre papel de cocina",
+    "autor": "Judgefloro",
+    "licencia": "CC0",
+    "origen": "https://commons.wikimedia.org/wiki/File:0390jfFish_fillet_salad_pipino_tomatoes_mangoesfvf_03.jpg"
+  },
+  "varitas-de-pescado-congeladas": {
+    "archivo": "varitas-de-pescado-congeladas.webp",
+    "alt": "Varitas de pescado empanadas y doradas con una rodaja de lima y hojas verdes sobre fondo blanco",
+    "autor": "EHRENBERG Kommunikation",
+    "licencia": "CC BY-SA 2.0",
+    "origen": "https://commons.wikimedia.org/wiki/File:Fish_Sticks_(11833724893).jpg"
+  },
+  "zanahorias-al-comino": {
+    "archivo": "zanahorias-al-comino.webp",
+    "alt": "Trozos de zanahoria asada con sal gruesa en un plato amarillo, con hojas de zanahoria al fondo",
+    "autor": "Alabama Extension",
+    "licencia": "CC0",
+    "origen": "https://commons.wikimedia.org/wiki/File:Simply_Roasted_Carrots_-_50383827606.jpg"
+  }
+}

@@ -1,0 +1,102 @@
+[
+  {
+    "id": "aves",
+    "nombre": "Aves",
+    "tempInternaC": 74,
+    "mantenimiento": "al menos 1 segundo",
+    "reposoMin": null,
+    "texto": "Pollo y pavo, también picados: al menos 74 °C en el centro de la pieza más gruesa.",
+    "fuente": "aesan-2021-004",
+    "termometro": true
+  },
+  {
+    "id": "carne-picada",
+    "nombre": "Carne picada y preparados de carne",
+    "tempInternaC": 70,
+    "mantenimiento": "al menos 2 minutos",
+    "reposoMin": null,
+    "texto": "Hamburguesas, albóndigas y salchichas frescas: 70 °C o más en el centro durante al menos 2 minutos, sin zonas rosadas.",
+    "fuente": "aesan-stec-2025",
+    "termometro": true
+  },
+  {
+    "id": "pieza-entera",
+    "nombre": "Filetes y chuletas de vacuno o cerdo",
+    "tempInternaC": 63,
+    "mantenimiento": "al menos 1 segundo",
+    "reposoMin": 3,
+    "texto": "Piezas enteras de vacuno o cerdo: 63 °C en el centro y 3 minutos de reposo antes de cortar.",
+    "fuente": "aesan-2021-004",
+    "termometro": true
+  },
+  {
+    "id": "carne",
+    "nombre": "Otras carnes",
+    "tempInternaC": 70,
+    "mantenimiento": "al menos 1 segundo",
+    "reposoMin": null,
+    "texto": "Criterio general para carne: 70 °C en el centro del producto.",
+    "fuente": "aesan-2021-004",
+    "termometro": true
+  },
+  {
+    "id": "pescado",
+    "nombre": "Pescado",
+    "tempInternaC": 68,
+    "mantenimiento": "al menos 15 segundos",
+    "reposoMin": null,
+    "texto": "Pescado: 68 °C en el centro durante al menos 15 segundos.",
+    "fuente": "aesan-2021-004",
+    "termometro": true
+  },
+  {
+    "id": "crustaceos",
+    "nombre": "Langostinos y gambas",
+    "tempInternaC": 68,
+    "mantenimiento": "al menos 15 segundos",
+    "reposoMin": null,
+    "texto": "Las conclusiones de AESAN no fijan un valor propio para crustáceos. Aplicamos como referencia el del pescado: 68 °C en el centro durante 15 segundos.",
+    "fuente": "aesan-2021-004",
+    "termometro": true
+  },
+  {
+    "id": "huevo",
+    "nombre": "Platos con huevo",
+    "tempInternaC": 70,
+    "mantenimiento": "al menos 2 segundos",
+    "reposoMin": null,
+    "texto": "Preparaciones con huevo: 70 °C en el centro.",
+    "fuente": "aesan-2021-004",
+    "termometro": true
+  },
+  {
+    "id": "vegetales",
+    "nombre": "Verduras y hortalizas",
+    "tempInternaC": 70,
+    "mantenimiento": "al menos 2 minutos",
+    "reposoMin": null,
+    "texto": "Para vegetales cocinados AESAN considera adecuada la combinación de 70 °C durante 2 minutos en el centro.",
+    "fuente": "aesan-2021-004",
+    "termometro": false
+  },
+  {
+    "id": "sobras",
+    "nombre": "Sobras y recalentado",
+    "tempInternaC": 74,
+    "mantenimiento": "al menos 15 segundos",
+    "reposoMin": null,
+    "texto": "Comida ya cocinada y refrigerada: recalienta hasta 74 °C en el centro durante al menos 15 segundos.",
+    "fuente": "aesan-2021-004",
+    "termometro": true
+  },
+  {
+    "id": "punto",
+    "nombre": "Punto de cocción",
+    "tempInternaC": null,
+    "mantenimiento": null,
+    "reposoMin": null,
+    "texto": "Sin criterio de temperatura interna específico: guíate por la señal de punto de la receta.",
+    "fuente": null,
+    "termometro": false
+  }
+]

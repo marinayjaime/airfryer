@@ -1,0 +1,1511 @@
+[
+  {
+    "id": "PE01",
+    "slug": "salmon-con-mostaza",
+    "titulo": "Salmón con mostaza",
+    "descripcion": "Salmón con una capa fina de mostaza y limón que se dora por arriba mientras la piel protege la carne. No hay que darle la vuelta y está en diez minutos.",
+    "categoria": "pescado-marisco",
+    "etiquetas": [
+      "basico"
+    ],
+    "raciones": {
+      "base": 2,
+      "min": 1,
+      "max": 4,
+      "maxPorZona": 2,
+      "reparto": "En un recipiente caben bien dos lomos en una capa. Para 3 o 4 raciones repártelos entre los dos recipientes y usa Match Cook con los mismos ajustes."
+    },
+    "preparacionMin": 5,
+    "ingredientes": [
+      {
+        "nombre": "Lomos de salmón",
+        "cantidad": 2,
+        "unidad": "ud",
+        "escalable": true,
+        "nota": "con piel de unos 140 g y 2,5–3 cm de grosor",
+        "origen": [
+          "pescado"
+        ],
+        "formas": [
+          "Lomo de salmón",
+          "Lomos de salmón"
+        ]
+      },
+      {
+        "nombre": "Mostaza de Dijon",
+        "cantidad": 15,
+        "unidad": "ml",
+        "escalable": true
+      },
+      {
+        "nombre": "Zumo de limón",
+        "cantidad": 5,
+        "unidad": "ml",
+        "escalable": true
+      },
+      {
+        "nombre": "Aceite de oliva virgen extra",
+        "cantidad": 5,
+        "unidad": "ml",
+        "escalable": true
+      },
+      {
+        "nombre": "Eneldo",
+        "cantidad": null,
+        "unidad": null,
+        "escalable": false,
+        "nota": "fresco o seco, al gusto, para servir"
+      },
+      {
+        "nombre": "Sal y pimienta negra",
+        "cantidad": null,
+        "unidad": null,
+        "escalable": false,
+        "nota": "al gusto"
+      }
+    ],
+    "preparacion": [
+      "Seca bien el salmón con papel de cocina y sálalo ligeramente.",
+      "Mezcla la mostaza con el zumo de limón, el aceite y un poco de pimienta. Unta con la mezcla la parte de arriba y los lados de cada lomo, sin tocar la piel.",
+      "Coloca la rejilla en el recipiente y pon los lomos con la piel hacia abajo, en una capa y sin que se toquen."
+    ],
+    "coccion": {
+      "rejilla": true,
+      "carga": {
+        "pesoPorZonaG": 280,
+        "grosorCm": 3,
+        "colocacion": "Dos lomos con la piel hacia abajo sobre la rejilla, separados entre sí."
+      },
+      "fases": [
+        {
+          "funcion": "air-fry",
+          "temperaturaC": 200,
+          "minutos": 10,
+          "revisarDesdeMin": 8,
+          "rangoMin": [
+            8,
+            10
+          ],
+          "avisos": []
+        }
+      ]
+    },
+    "final": [
+      "Comprueba el punto en el centro del lomo más grueso y saca el salmón con una espátula, deslizándola entre la piel y la rejilla.",
+      "Sírvelo con eneldo y unas gotas de limón."
+    ],
+    "criterio": {
+      "tipo": "pescado",
+      "senal": "La mostaza está dorada y la carne, opaca hasta el centro, se separa en lascas con un tenedor."
+    },
+    "referencias": [
+      {
+        "fuente": "ninja-qsg-af300",
+        "dato": "Tabla Air Fry: 2 lomos de salmón (260 g) por zona, pincelados con aceite, 200 °C, 8–10 min.",
+        "adaptacion": "Mismos ajustes, con una capa de mostaza y limón. Se programa el extremo alto del intervalo, sin dar la vuelta, y se revisa desde el minuto 8."
+      },
+      {
+        "fuente": "aesan-2021-004",
+        "dato": "Pescado: 68 °C en el centro durante 15 segundos.",
+        "adaptacion": "Sin cambios."
+      }
+    ],
+    "verificacion": "orientativa",
+    "foto": "salmon-con-mostaza"
+  },
+  {
+    "id": "PE02",
+    "slug": "merluza-con-costra",
+    "titulo": "Merluza con costra de ajo y perejil",
+    "descripcion": "Merluza jugosa bajo una costra crujiente de pan rallado, ajo, perejil y limón. Se hace sin darle la vuelta, así que la costra llega entera al plato.",
+    "categoria": "pescado-marisco",
+    "etiquetas": [
+      "basico"
+    ],
+    "raciones": {
+      "base": 2,
+      "min": 1,
+      "max": 4,
+      "maxPorZona": 2,
+      "reparto": "En un recipiente caben bien dos lomos en una capa. Para 3 o 4 raciones repártelos entre los dos recipientes y usa Match Cook con los mismos ajustes."
+    },
+    "preparacionMin": 8,
+    "ingredientes": [
+      {
+        "nombre": "Lomos de merluza",
+        "cantidad": 2,
+        "unidad": "ud",
+        "escalable": true,
+        "nota": "sin espinas de unos 140 g y 2,5 cm de grosor",
+        "origen": [
+          "pescado"
+        ],
+        "formas": [
+          "Lomo de merluza",
+          "Lomos de merluza"
+        ]
+      },
+      {
+        "nombre": "Pan rallado",
+        "cantidad": 30,
+        "unidad": "g",
+        "escalable": true
+      },
+      {
+        "nombre": "Ajo",
+        "cantidad": 1,
+        "unidad": "ud",
+        "escalable": true,
+        "nota": "rallado o muy picado",
+        "formas": [
+          "Diente de ajo",
+          "Dientes de ajo"
+        ]
+      },
+      {
+        "nombre": "Perejil fresco picado",
+        "cantidad": 15,
+        "unidad": "ml",
+        "escalable": true
+      },
+      {
+        "nombre": "Aceite de oliva virgen extra",
+        "cantidad": 15,
+        "unidad": "ml",
+        "escalable": true
+      },
+      {
+        "nombre": "Ralladura de limón",
+        "cantidad": null,
+        "unidad": null,
+        "escalable": false,
+        "nota": "la de medio limón, al gusto; guarda el limón para servir"
+      },
+      {
+        "nombre": "Sal y pimienta negra",
+        "cantidad": null,
+        "unidad": null,
+        "escalable": false,
+        "nota": "al gusto"
+      }
+    ],
+    "preparacion": [
+      "Seca la merluza con papel de cocina y salpimiéntala.",
+      "Mezcla el pan rallado con el ajo, el perejil, la ralladura de limón y el aceite hasta que parezca arena húmeda.",
+      "Coloca la rejilla en el recipiente y pon los lomos en una capa, separados. Reparte la costra por encima y apriétala con los dedos para que el aire no la levante."
+    ],
+    "coccion": {
+      "rejilla": true,
+      "carga": {
+        "pesoPorZonaG": 280,
+        "grosorCm": 2.5,
+        "colocacion": "Dos lomos en una capa sobre la rejilla, con la costra hacia arriba y sin tocarse."
+      },
+      "fases": [
+        {
+          "funcion": "air-fry",
+          "temperaturaC": 200,
+          "minutos": 10,
+          "revisarDesdeMin": 8,
+          "rangoMin": [
+            8,
+            10
+          ],
+          "avisos": []
+        }
+      ]
+    },
+    "final": [
+      "Comprueba el punto en el centro y saca los lomos con una espátula ancha para no romper la costra.",
+      "Sírvelos con unos gajos de limón."
+    ],
+    "criterio": {
+      "tipo": "pescado",
+      "senal": "La costra está dorada y la merluza, blanca y opaca, se separa en lascas hasta el centro."
+    },
+    "referencias": [
+      {
+        "fuente": "ninja-qsg-af300",
+        "dato": "Tabla Air Fry: 2 lomos de bacalao (240 g) por zona, pincelados con aceite, 200 °C, 8–10 min.",
+        "adaptacion": "Merluza en lugar de bacalao, un pescado blanco de grosor similar, con una costra de pan rallado, ajo y perejil. Se programa el extremo alto del intervalo y se revisa desde el minuto 8."
+      },
+      {
+        "fuente": "aesan-2021-004",
+        "dato": "Pescado: 68 °C en el centro durante 15 segundos.",
+        "adaptacion": "Sin cambios."
+      }
+    ],
+    "verificacion": "orientativa",
+    "foto": "merluza-con-costra"
+  },
+  {
+    "id": "PE03",
+    "slug": "bacalao-al-pimenton",
+    "titulo": "Bacalao fresco al pimentón",
+    "descripcion": "Bacalao fresco con un aliño rápido de pimentón de la Vera, ajo y aceite de oliva. Queda jugoso, con las lascas bien marcadas y un fondo ahumado.",
+    "categoria": "pescado-marisco",
+    "etiquetas": [
+      "especiado",
+      "basico"
+    ],
+    "raciones": {
+      "base": 2,
+      "min": 1,
+      "max": 4,
+      "maxPorZona": 2,
+      "reparto": "En un recipiente caben bien dos lomos en una capa. Para 3 o 4 raciones repártelos entre los dos recipientes y usa Match Cook con los mismos ajustes."
+    },
+    "preparacionMin": 5,
+    "ingredientes": [
+      {
+        "nombre": "Lomos de bacalao fresco",
+        "cantidad": 2,
+        "unidad": "ud",
+        "escalable": true,
+        "nota": "de unos 130 g y 2,5 cm de grosor; también vale desalado",
+        "origen": [
+          "pescado"
+        ],
+        "formas": [
+          "Lomo de bacalao fresco",
+          "Lomos de bacalao fresco"
+        ]
+      },
+      {
+        "nombre": "Aceite de oliva virgen extra",
+        "cantidad": 15,
+        "unidad": "ml",
+        "escalable": true
+      },
+      {
+        "nombre": "Pimentón de la Vera dulce",
+        "cantidad": 5,
+        "unidad": "ml",
+        "escalable": true
+      },
+      {
+        "nombre": "Ajo",
+        "cantidad": 1,
+        "unidad": "ud",
+        "escalable": true,
+        "nota": "rallado",
+        "formas": [
+          "Diente de ajo",
+          "Dientes de ajo"
+        ]
+      },
+      {
+        "nombre": "Perejil fresco picado",
+        "cantidad": 15,
+        "unidad": "ml",
+        "escalable": true,
+        "nota": "para servir"
+      },
+      {
+        "nombre": "Sal",
+        "cantidad": null,
+        "unidad": null,
+        "escalable": false,
+        "nota": "al gusto; si el bacalao es desalado, pruébalo antes de añadirla"
+      }
+    ],
+    "preparacion": [
+      "Seca muy bien el bacalao con papel de cocina.",
+      "Mezcla el aceite con el pimentón y el ajo y pincela el pescado por todas las caras. Sálalo con mesura.",
+      "Coloca la rejilla en el recipiente y pon los lomos en una capa, con la piel hacia abajo si la tienen y sin que se toquen."
+    ],
+    "coccion": {
+      "rejilla": true,
+      "carga": {
+        "pesoPorZonaG": 260,
+        "grosorCm": 2.5,
+        "colocacion": "Dos lomos en una capa sobre la rejilla, separados entre sí."
+      },
+      "fases": [
+        {
+          "funcion": "air-fry",
+          "temperaturaC": 200,
+          "minutos": 10,
+          "revisarDesdeMin": 8,
+          "rangoMin": [
+            8,
+            10
+          ],
+          "avisos": []
+        }
+      ]
+    },
+    "final": [
+      "Comprueba el punto en el centro y saca el bacalao con una espátula: cuando está hecho se rompe con facilidad.",
+      "Sírvelo con el perejil y, si quieres, un hilo de aceite en crudo."
+    ],
+    "criterio": {
+      "tipo": "pescado",
+      "senal": "Las lascas se separan solas al presionar con un tenedor y están blancas y opacas hasta el centro."
+    },
+    "referencias": [
+      {
+        "fuente": "ninja-qsg-af300",
+        "dato": "Tabla Air Fry: 2 lomos de bacalao (240 g) por zona, pincelados con aceite, 200 °C, 8–10 min.",
+        "adaptacion": "Mismos ajustes, con el aceite aliñado con pimentón y ajo. Se programa el extremo alto del intervalo y se revisa desde el minuto 8."
+      },
+      {
+        "fuente": "aesan-2021-004",
+        "dato": "Pescado: 68 °C en el centro durante 15 segundos.",
+        "adaptacion": "Sin cambios."
+      }
+    ],
+    "verificacion": "orientativa",
+    "foto": "bacalao-al-pimenton"
+  },
+  {
+    "id": "PE04",
+    "slug": "salmon-con-miel-y-soja",
+    "titulo": "Salmón glaseado con miel y soja",
+    "descripcion": "Salmón marinado un cuarto de hora en miel, soja, ajo y jengibre, con la superficie oscura y brillante. Una cucharada de glaseado sin usar se guarda para pincelarlo al servir.",
+    "categoria": "pescado-marisco",
+    "etiquetas": [
+      "marinado",
+      "con-salsa"
+    ],
+    "raciones": {
+      "base": 2,
+      "min": 1,
+      "max": 4,
+      "maxPorZona": 2,
+      "reparto": "En un recipiente caben bien dos lomos en una capa. Para 3 o 4 raciones repártelos entre los dos recipientes y usa Match Cook con los mismos ajustes."
+    },
+    "preparacionMin": 20,
+    "ingredientes": [
+      {
+        "nombre": "Lomos de salmón",
+        "cantidad": 2,
+        "unidad": "ud",
+        "escalable": true,
+        "nota": "con piel de 150–170 g y unos 3 cm de grosor",
+        "origen": [
+          "pescado"
+        ],
+        "formas": [
+          "Lomo de salmón",
+          "Lomos de salmón"
+        ]
+      },
+      {
+        "nombre": "Miel",
+        "cantidad": 15,
+        "unidad": "ml",
+        "escalable": true,
+        "origen": [
+          "miel"
+        ]
+      },
+      {
+        "nombre": "Salsa de soja",
+        "cantidad": 30,
+        "unidad": "ml",
+        "escalable": true
+      },
+      {
+        "nombre": "Ajo",
+        "cantidad": 1,
+        "unidad": "ud",
+        "escalable": true,
+        "nota": "rallado",
+        "formas": [
+          "Diente de ajo",
+          "Dientes de ajo"
+        ]
+      },
+      {
+        "nombre": "Jengibre fresco rallado",
+        "cantidad": 5,
+        "unidad": "ml",
+        "escalable": true
+      },
+      {
+        "nombre": "Sésamo tostado",
+        "cantidad": null,
+        "unidad": null,
+        "escalable": false,
+        "nota": "al gusto, para servir"
+      }
+    ],
+    "preparacion": [
+      "Mezcla la miel, la salsa de soja, el ajo y el jengibre. Aparta una cucharada en un cuenco limpio para el final.",
+      "Unta el salmón con el resto y déjalo marinar 15 minutos en la nevera, con la piel hacia arriba.",
+      "Coloca la rejilla en el recipiente y pon los lomos escurridos con la piel hacia abajo, en una capa y separados. Desecha la marinada que ha estado en contacto con el pescado crudo."
+    ],
+    "coccion": {
+      "rejilla": true,
+      "carga": {
+        "pesoPorZonaG": 320,
+        "grosorCm": 3,
+        "colocacion": "Dos lomos escurridos con la piel hacia abajo sobre la rejilla, separados entre sí."
+      },
+      "fases": [
+        {
+          "funcion": "air-fry",
+          "temperaturaC": 200,
+          "minutos": 12,
+          "revisarDesdeMin": 10,
+          "avisos": []
+        }
+      ]
+    },
+    "final": [
+      "Comprueba el punto en el centro del lomo más grueso: el glaseado debe quedar oscuro y brillante, sin llegar a quemarse.",
+      "Pincela el salmón con el glaseado reservado y termina con sésamo tostado."
+    ],
+    "criterio": {
+      "tipo": "pescado",
+      "senal": "Glaseado oscuro y brillante, y carne opaca que se separa en lascas hasta el centro."
+    },
+    "referencias": [
+      {
+        "fuente": "ninja-qsg-af300",
+        "dato": "Combinación SYNC de salmón glaseado con miso: 3 lomos de 170 g, Air Fry 200 °C, 15 min. Tabla Air Fry: 2 lomos de salmón (260 g) por zona, 200 °C, 8–10 min.",
+        "adaptacion": "Dos lomos de 150–170 g: se programan 12 min y se revisa desde el minuto 10. Glaseado propio de miel y soja en lugar de miso."
+      },
+      {
+        "fuente": "aesan-2021-004",
+        "dato": "Pescado: 68 °C en el centro durante 15 segundos.",
+        "adaptacion": "Sin cambios."
+      }
+    ],
+    "verificacion": "orientativa",
+    "foto": "salmon-con-miel-y-soja"
+  },
+  {
+    "id": "PE05",
+    "slug": "lubina-al-limon",
+    "titulo": "Lubina al limón",
+    "descripcion": "Filetes de lubina con la piel hacia abajo, aceite de oliva, limón y perejil. Son finos y se hacen enseguida, sin darles la vuelta.",
+    "categoria": "pescado-marisco",
+    "etiquetas": [
+      "basico"
+    ],
+    "raciones": {
+      "base": 2,
+      "min": 1,
+      "max": 4,
+      "maxPorZona": 2,
+      "reparto": "En un recipiente caben dos filetes en una capa, sin montarse. Para 3 o 4 raciones repártelos entre los dos recipientes y usa Match Cook con los mismos ajustes."
+    },
+    "preparacionMin": 5,
+    "ingredientes": [
+      {
+        "nombre": "Filetes de lubina",
+        "cantidad": 2,
+        "unidad": "ud",
+        "escalable": true,
+        "nota": "con piel de unos 120 g y 1,5 cm de grosor",
+        "origen": [
+          "pescado"
+        ],
+        "formas": [
+          "Filete de lubina",
+          "Filetes de lubina"
+        ]
+      },
+      {
+        "nombre": "Aceite de oliva virgen extra",
+        "cantidad": 10,
+        "unidad": "ml",
+        "escalable": true
+      },
+      {
+        "nombre": "Zumo de limón",
+        "cantidad": 15,
+        "unidad": "ml",
+        "escalable": true,
+        "nota": "para servir"
+      },
+      {
+        "nombre": "Ralladura de limón",
+        "cantidad": null,
+        "unidad": null,
+        "escalable": false,
+        "nota": "la de medio limón, al gusto"
+      },
+      {
+        "nombre": "Perejil fresco picado",
+        "cantidad": 15,
+        "unidad": "ml",
+        "escalable": true,
+        "nota": "para servir"
+      },
+      {
+        "nombre": "Sal y pimienta negra",
+        "cantidad": null,
+        "unidad": null,
+        "escalable": false,
+        "nota": "al gusto"
+      }
+    ],
+    "preparacion": [
+      "Seca los filetes con papel de cocina y repasa con los dedos que no queden espinas.",
+      "Pincélalos con el aceite por las dos caras, salpimienta el lado de la carne y reparte la ralladura de limón por encima.",
+      "Coloca la rejilla en el recipiente y pon los filetes con la piel hacia abajo, en una capa y sin montarlos."
+    ],
+    "coccion": {
+      "rejilla": true,
+      "carga": {
+        "pesoPorZonaG": 240,
+        "grosorCm": 1.5,
+        "colocacion": "Dos filetes con la piel hacia abajo sobre la rejilla, en una capa y sin montarse."
+      },
+      "fases": [
+        {
+          "funcion": "air-fry",
+          "temperaturaC": 200,
+          "minutos": 8,
+          "revisarDesdeMin": 6,
+          "rangoMin": [
+            8,
+            10
+          ],
+          "avisos": []
+        }
+      ]
+    },
+    "final": [
+      "Comprueba el punto en la parte más gruesa del filete y sácalo con una espátula para que no se rompa.",
+      "Riega la lubina con el zumo de limón y el perejil justo antes de servir."
+    ],
+    "criterio": {
+      "tipo": "pescado",
+      "senal": "La carne está blanca y opaca y se separa en lascas al tocarla con un tenedor."
+    },
+    "referencias": [
+      {
+        "fuente": "ninja-qsg-af300",
+        "dato": "Tabla Air Fry: 2 lomos de bacalao (240 g) por zona, pincelados con aceite, 200 °C, 8–10 min.",
+        "adaptacion": "Filetes de lubina, más finos que un lomo de bacalao: se programa el extremo bajo del intervalo y se revisa desde el minuto 6."
+      },
+      {
+        "fuente": "aesan-2021-004",
+        "dato": "Pescado: 68 °C en el centro durante 15 segundos.",
+        "adaptacion": "Sin cambios."
+      }
+    ],
+    "verificacion": "orientativa",
+    "foto": "lubina-al-limon"
+  },
+  {
+    "id": "PE06",
+    "slug": "varitas-de-merluza-caseras",
+    "titulo": "Varitas de merluza caseras",
+    "descripcion": "Tiras de merluza empanadas en casa con harina, huevo y pan rallado al pimentón. Crujientes por fuera y jugosas por dentro con solo unas pulverizaciones de aceite.",
+    "categoria": "pescado-marisco",
+    "etiquetas": [
+      "rebozado"
+    ],
+    "raciones": {
+      "base": 2,
+      "min": 1,
+      "max": 4,
+      "maxPorZona": 2,
+      "reparto": "En un recipiente caben 300 g de varitas en una capa, sin tocarse. Para 3 o 4 raciones repártelas entre los dos recipientes y usa Match Cook con los mismos ajustes."
+    },
+    "preparacionMin": 15,
+    "ingredientes": [
+      {
+        "nombre": "Merluza",
+        "cantidad": 300,
+        "unidad": "g",
+        "escalable": true,
+        "nota": "sin piel ni espinas, en tiras de 2,5 × 10 cm",
+        "origen": [
+          "pescado"
+        ]
+      },
+      {
+        "nombre": "Harina de trigo",
+        "cantidad": 30,
+        "unidad": "g",
+        "escalable": true
+      },
+      {
+        "nombre": "Huevo",
+        "cantidad": 1,
+        "unidad": "ud",
+        "escalable": true,
+        "nota": "batido",
+        "origen": [
+          "huevo"
+        ],
+        "formas": [
+          "Huevo",
+          "Huevos"
+        ]
+      },
+      {
+        "nombre": "Pan rallado",
+        "cantidad": 60,
+        "unidad": "g",
+        "escalable": true
+      },
+      {
+        "nombre": "Pimentón dulce",
+        "cantidad": 5,
+        "unidad": "ml",
+        "escalable": true
+      },
+      {
+        "nombre": "Sal y pimienta negra",
+        "cantidad": null,
+        "unidad": null,
+        "escalable": false,
+        "nota": "al gusto"
+      },
+      {
+        "nombre": "Aceite de oliva en espray",
+        "cantidad": null,
+        "unidad": null,
+        "escalable": false,
+        "nota": "2 o 3 pulverizaciones por cada cara"
+      },
+      {
+        "nombre": "Limón",
+        "cantidad": 1,
+        "unidad": "ud",
+        "escalable": true,
+        "nota": "en gajos, para servir",
+        "formas": [
+          "Limón",
+          "Limones"
+        ]
+      }
+    ],
+    "preparacion": [
+      "Seca las tiras de merluza con papel de cocina y salpimiéntalas. Mezcla el pan rallado con el pimentón.",
+      "Pasa cada tira por harina y sacude el exceso; después por el huevo batido y por el pan rallado, apretando para que se adhiera.",
+      "Coloca la rejilla en el recipiente y pon las varitas en una capa, sin que se toquen. Pulverízalas con aceite."
+    ],
+    "coccion": {
+      "rejilla": true,
+      "carga": {
+        "pesoPorZonaG": 300,
+        "grosorCm": 2.5,
+        "colocacion": "Varitas empanadas en una sola capa sobre la rejilla, con espacio entre ellas."
+      },
+      "fases": [
+        {
+          "funcion": "air-fry",
+          "temperaturaC": 200,
+          "minutos": 15,
+          "revisarDesdeMin": 12,
+          "avisos": [
+            {
+              "minuto": 8,
+              "accion": "voltear",
+              "texto": "Da la vuelta a las varitas con unas pinzas y pulverízalas con aceite."
+            }
+          ]
+        }
+      ]
+    },
+    "final": [
+      "Comprueba el punto abriendo la varita más gruesa por el centro.",
+      "Sírvelas recién hechas con gajos de limón."
+    ],
+    "criterio": {
+      "tipo": "pescado",
+      "senal": "Empanado dorado y crujiente por las dos caras, y merluza blanca y opaca hasta el centro."
+    },
+    "referencias": [
+      {
+        "fuente": "ninja-qsg-af300",
+        "dato": "Receta de la guía: varitas de pescado caseras con 400 g de bacalao en tiras de 2,5 × 10 cm, harina, huevo y pan rallado, Air Fry 210 °C, 15 min, con una vuelta durante la cocción.",
+        "adaptacion": "300 g de merluza para dos raciones. Se programa a 200 °C porque es el máximo de Air Fry en el DD102EU, y la vuelta se da a mitad, en el minuto 8."
+      },
+      {
+        "fuente": "aesan-2021-004",
+        "dato": "Pescado: 68 °C en el centro durante 15 segundos.",
+        "adaptacion": "Sin cambios."
+      }
+    ],
+    "verificacion": "orientativa",
+    "foto": "varitas-de-merluza-caseras"
+  },
+  {
+    "id": "PE07",
+    "slug": "croquetas-rapidas-de-merluza",
+    "titulo": "Croquetas rápidas de merluza",
+    "descripcion": "No llevan bechamel: son bocados de merluza fresca desmigada con pan rallado, huevo y perejil, empanados y dorados en diez minutos. Para picar con limón o como cena ligera.",
+    "categoria": "pescado-marisco",
+    "etiquetas": [
+      "rebozado",
+      "para-compartir"
+    ],
+    "raciones": {
+      "base": 2,
+      "min": 1,
+      "max": 4,
+      "maxPorZona": 2,
+      "reparto": "En un recipiente caben 8 croquetas en una capa, sin tocarse. Para 3 o 4 raciones repártelas entre los dos recipientes y usa Match Cook con los mismos ajustes."
+    },
+    "preparacionMin": 20,
+    "ingredientes": [
+      {
+        "nombre": "Merluza",
+        "cantidad": 250,
+        "unidad": "g",
+        "escalable": true,
+        "nota": "cruda, sin piel ni espinas, desmigada o picada a cuchillo",
+        "origen": [
+          "pescado"
+        ]
+      },
+      {
+        "nombre": "Pan rallado",
+        "cantidad": 80,
+        "unidad": "g",
+        "escalable": true,
+        "nota": "la mitad para la masa y el resto para empanar"
+      },
+      {
+        "nombre": "Huevo",
+        "cantidad": 1,
+        "unidad": "ud",
+        "escalable": true,
+        "origen": [
+          "huevo"
+        ],
+        "formas": [
+          "Huevo",
+          "Huevos"
+        ]
+      },
+      {
+        "nombre": "Perejil fresco picado",
+        "cantidad": 15,
+        "unidad": "ml",
+        "escalable": true
+      },
+      {
+        "nombre": "Ajo",
+        "cantidad": 1,
+        "unidad": "ud",
+        "escalable": true,
+        "nota": "pequeño, rallado",
+        "formas": [
+          "Diente de ajo",
+          "Dientes de ajo"
+        ]
+      },
+      {
+        "nombre": "Sal y pimienta negra",
+        "cantidad": null,
+        "unidad": null,
+        "escalable": false,
+        "nota": "al gusto"
+      },
+      {
+        "nombre": "Aceite de oliva en espray",
+        "cantidad": null,
+        "unidad": null,
+        "escalable": false,
+        "nota": "para la rejilla y 2 o 3 pulverizaciones sobre las croquetas"
+      },
+      {
+        "nombre": "Limón",
+        "cantidad": 1,
+        "unidad": "ud",
+        "escalable": true,
+        "nota": "en gajos, para servir",
+        "formas": [
+          "Limón",
+          "Limones"
+        ]
+      }
+    ],
+    "preparacion": [
+      "Mezcla la merluza desmigada con la mitad del pan rallado, el huevo, el perejil, el ajo, sal y pimienta hasta tener una masa que se pueda moldear. Si queda blanda, añade un poco más de pan rallado.",
+      "Con las manos húmedas forma croquetas de 5–7 cm (salen 8 con las cantidades para dos) y pásalas por el resto del pan rallado.",
+      "Coloca la rejilla en el recipiente y pulverízala con aceite. Pon las croquetas en una capa, sin que se toquen, y pulverízalas también."
+    ],
+    "coccion": {
+      "rejilla": true,
+      "carga": {
+        "pesoPorZonaG": 350,
+        "grosorCm": null,
+        "colocacion": "Ocho croquetas de 5–7 cm en una capa sobre la rejilla pulverizada con aceite, sin tocarse."
+      },
+      "fases": [
+        {
+          "funcion": "air-fry",
+          "temperaturaC": 200,
+          "minutos": 10,
+          "avisos": [
+            {
+              "minuto": 5,
+              "accion": "voltear",
+              "texto": "Da la vuelta a las croquetas con cuidado, con unas pinzas."
+            }
+          ]
+        }
+      ]
+    },
+    "final": [
+      "Abre una croqueta para comprobar el punto en el centro.",
+      "Sírvelas calientes con gajos de limón."
+    ],
+    "criterio": {
+      "tipo": "pescado",
+      "senal": "Doradas y firmes por fuera y, al abrir una, la merluza está blanca y opaca hasta el centro, sin zonas translúcidas."
+    },
+    "referencias": [
+      {
+        "fuente": "ninja-qsg-af300",
+        "dato": "Receta de la guía: croquetas de pescado crudo desmigado (500 g) con pan rallado y huevo, de 5–7 cm y empanadas, Air Fry 200 °C, 10 min, con la rejilla pulverizada con aceite.",
+        "adaptacion": "Media cantidad, con merluza, en un solo recipiente y con una vuelta a mitad de cocción."
+      },
+      {
+        "fuente": "aesan-2021-004",
+        "dato": "Pescado: 68 °C en el centro durante 15 segundos.",
+        "adaptacion": "Sin cambios."
+      }
+    ],
+    "verificacion": "orientativa",
+    "foto": "croquetas-rapidas-de-merluza"
+  },
+  {
+    "id": "PE08",
+    "slug": "langostinos-al-ajillo",
+    "titulo": "Langostinos al ajillo",
+    "descripcion": "Langostinos pelados con aceite de oliva, ajo y guindilla, hechos en cuatro minutos. El sabor del ajillo de siempre, sin cazuela ni salpicaduras.",
+    "categoria": "pescado-marisco",
+    "etiquetas": [
+      "picante",
+      "para-compartir"
+    ],
+    "raciones": {
+      "base": 2,
+      "min": 1,
+      "max": 4,
+      "maxPorZona": 2,
+      "reparto": "En un recipiente caben 200 g de langostinos en una capa. Para 3 o 4 raciones repártelos entre los dos recipientes y usa Match Cook con los mismos ajustes."
+    },
+    "preparacionMin": 8,
+    "ingredientes": [
+      {
+        "nombre": "Langostinos crudos pelados",
+        "cantidad": 200,
+        "unidad": "g",
+        "escalable": true,
+        "nota": "unos 16 grandes; si eran congelados, ya descongelados y bien secos",
+        "origen": [
+          "marisco"
+        ]
+      },
+      {
+        "nombre": "Aceite de oliva virgen extra",
+        "cantidad": 15,
+        "unidad": "ml",
+        "escalable": true
+      },
+      {
+        "nombre": "Ajo",
+        "cantidad": 2,
+        "unidad": "ud",
+        "escalable": true,
+        "nota": "picados muy finos",
+        "formas": [
+          "Diente de ajo",
+          "Dientes de ajo"
+        ]
+      },
+      {
+        "nombre": "Guindilla seca",
+        "cantidad": 1,
+        "unidad": "ud",
+        "escalable": true,
+        "nota": "desmenuzada, o una pizca de copos de chile",
+        "formas": [
+          "Guindilla seca",
+          "Guindillas secas"
+        ]
+      },
+      {
+        "nombre": "Perejil fresco picado",
+        "cantidad": 15,
+        "unidad": "ml",
+        "escalable": true,
+        "nota": "para servir"
+      },
+      {
+        "nombre": "Sal",
+        "cantidad": null,
+        "unidad": null,
+        "escalable": false,
+        "nota": "al gusto"
+      }
+    ],
+    "preparacion": [
+      "Seca muy bien los langostinos con papel de cocina.",
+      "Mézclalos en un cuenco con el aceite, el ajo, la guindilla y una pizca de sal, hasta que queden bien impregnados.",
+      "Coloca la rejilla en el recipiente y reparte los langostinos en una capa, sin amontonarlos."
+    ],
+    "coccion": {
+      "rejilla": true,
+      "carga": {
+        "pesoPorZonaG": 200,
+        "grosorCm": null,
+        "colocacion": "Langostinos en una sola capa sobre la rejilla, sin amontonar."
+      },
+      "fases": [
+        {
+          "funcion": "air-fry",
+          "temperaturaC": 200,
+          "minutos": 4,
+          "revisarDesdeMin": 3,
+          "rangoMin": [
+            3,
+            4
+          ],
+          "avisos": [
+            {
+              "minuto": 2,
+              "accion": "remover",
+              "texto": "Remueve los langostinos o sacude el recipiente."
+            }
+          ]
+        }
+      ]
+    },
+    "final": [
+      "Comprueba el punto y pásalos enseguida a un plato: dentro del recipiente caliente siguen haciéndose.",
+      "Sírvelos con el perejil por encima y pan para mojar."
+    ],
+    "criterio": {
+      "tipo": "crustaceos",
+      "senal": "Rosados por fuera, blancos y opacos por dentro, firmes al tacto y curvados en forma de C."
+    },
+    "referencias": [
+      {
+        "fuente": "ninja-qsg-af300",
+        "dato": "Tabla Air Fry: 16 langostinos jumbo enteros y pelados (165 g) por zona, con 1 cucharada de aceite, 200 °C, 3–4 min.",
+        "adaptacion": "200 g de langostinos pelados con ajo y guindilla. Se programa el extremo alto del intervalo, se remueve a mitad y se revisa desde el minuto 3."
+      },
+      {
+        "fuente": "aesan-2021-004",
+        "dato": "Pescado: 68 °C en el centro durante 15 segundos. El informe no fija un valor propio para crustáceos y este se aplica como referencia.",
+        "adaptacion": "Sin cambios."
+      }
+    ],
+    "verificacion": "orientativa",
+    "foto": "langostinos-al-ajillo"
+  },
+  {
+    "id": "PE09",
+    "slug": "pasteles-de-salmon",
+    "titulo": "Pastelitos de salmón y patata",
+    "descripcion": "Salmón fresco picado a cuchillo con patata cocida y cebollino, en pastelitos dorados por fuera y tiernos por dentro. Buena salida para una patata cocida del día anterior.",
+    "categoria": "pescado-marisco",
+    "etiquetas": [
+      "basico"
+    ],
+    "raciones": {
+      "base": 2,
+      "min": 1,
+      "max": 4,
+      "maxPorZona": 2,
+      "reparto": "En un recipiente caben dos pastelitos de 150 g, separados. Para 3 o 4 raciones repártelos entre los dos recipientes y usa Match Cook con los mismos ajustes."
+    },
+    "preparacionMin": 40,
+    "ingredientes": [
+      {
+        "nombre": "Salmón fresco",
+        "cantidad": 180,
+        "unidad": "g",
+        "escalable": true,
+        "nota": "sin piel ni espinas, picado a cuchillo",
+        "origen": [
+          "pescado"
+        ]
+      },
+      {
+        "nombre": "Patata cocida",
+        "cantidad": 120,
+        "unidad": "g",
+        "escalable": true,
+        "nota": "una mediana, pelada y chafada; cuécela tú o usa una ya cocida"
+      },
+      {
+        "nombre": "Cebollino picado",
+        "cantidad": 15,
+        "unidad": "ml",
+        "escalable": true
+      },
+      {
+        "nombre": "Ralladura de limón",
+        "cantidad": null,
+        "unidad": null,
+        "escalable": false,
+        "nota": "la de medio limón, al gusto"
+      },
+      {
+        "nombre": "Aceite de oliva virgen extra",
+        "cantidad": 10,
+        "unidad": "ml",
+        "escalable": true,
+        "nota": "para pincelar"
+      },
+      {
+        "nombre": "Sal y pimienta negra",
+        "cantidad": null,
+        "unidad": null,
+        "escalable": false,
+        "nota": "al gusto"
+      }
+    ],
+    "preparacion": [
+      "Si no tienes patata cocida, cuécela entera y con piel unos 20 minutos, hasta que esté tierna. Pélala, cháfala con un tenedor y deja que se temple. Con una patata ya cocida la preparación se queda en unos 20 minutos.",
+      "Mezcla la patata con el salmón picado, el cebollino, la ralladura de limón, sal y pimienta. Forma pastelitos de unos 150 g y 2,5 cm de grosor, uno por ración, y déjalos 10 minutos en la nevera para que cojan cuerpo.",
+      "Pincélalos con el aceite por las dos caras. Coloca la rejilla en el recipiente y ponlos en una capa, separados."
+    ],
+    "coccion": {
+      "rejilla": true,
+      "carga": {
+        "pesoPorZonaG": 300,
+        "grosorCm": 2.5,
+        "colocacion": "Dos pastelitos de 150 g pincelados con aceite, separados sobre la rejilla."
+      },
+      "fases": [
+        {
+          "funcion": "air-fry",
+          "temperaturaC": 200,
+          "minutos": 14,
+          "revisarDesdeMin": 12,
+          "rangoMin": [
+            12,
+            15
+          ],
+          "avisos": [
+            {
+              "minuto": 7,
+              "accion": "voltear",
+              "texto": "Da la vuelta a los pastelitos con una espátula, con cuidado."
+            }
+          ]
+        }
+      ]
+    },
+    "final": [
+      "Comprueba el punto en el centro de un pastelito.",
+      "Sírvelos con una ensalada verde y unas gotas de limón."
+    ],
+    "criterio": {
+      "tipo": "pescado",
+      "senal": "Dorados por las dos caras, firmes al presionarlos y con el salmón opaco hasta el centro."
+    },
+    "referencias": [
+      {
+        "fuente": "ninja-qsg-af300",
+        "dato": "Tabla Air Fry: 2 pasteles de pescado (fish cakes) de 150 g por zona, pincelados con aceite, 200 °C, 12–15 min.",
+        "adaptacion": "Pastelitos caseros de salmón fresco y patata cocida, del mismo peso. Se programan 14 min con una vuelta a mitad y se revisa desde el minuto 12."
+      },
+      {
+        "fuente": "aesan-2021-004",
+        "dato": "Pescado: 68 °C en el centro durante 15 segundos.",
+        "adaptacion": "Sin cambios."
+      }
+    ],
+    "verificacion": "orientativa",
+    "foto": "pasteles-de-salmon"
+  },
+  {
+    "id": "PE10",
+    "slug": "merluza-empanada-congelada",
+    "titulo": "Filetes de merluza empanados (congelados)",
+    "descripcion": "Filetes de merluza empanados que van directos del congelador a la freidora, sin aceite añadido. Se acompañan con una salsa fría de yogur y pepinillos.",
+    "categoria": "pescado-marisco",
+    "etiquetas": [
+      "congelado",
+      "rebozado"
+    ],
+    "raciones": {
+      "base": 2,
+      "min": 1,
+      "max": 4,
+      "maxPorZona": 2,
+      "reparto": "En un recipiente caben cuatro filetes en una capa (2 raciones). Para 3 o 4 raciones repártelos entre los dos recipientes y usa Match Cook con los mismos ajustes."
+    },
+    "preparacionMin": 5,
+    "ingredientes": [
+      {
+        "nombre": "Filetes de merluza empanados congelados",
+        "cantidad": 4,
+        "unidad": "ud",
+        "escalable": true,
+        "nota": "unos 450 g en total, sin descongelar",
+        "origen": [
+          "pescado"
+        ],
+        "formas": [
+          "Filete de merluza empanado congelado",
+          "Filetes de merluza empanados congelados"
+        ]
+      },
+      {
+        "nombre": "Yogur natural",
+        "cantidad": 60,
+        "unidad": "g",
+        "escalable": true,
+        "nota": "sin azúcar",
+        "origen": [
+          "lacteo"
+        ]
+      },
+      {
+        "nombre": "Pepinillos en vinagre",
+        "cantidad": 20,
+        "unidad": "g",
+        "escalable": true,
+        "nota": "picados"
+      },
+      {
+        "nombre": "Limón",
+        "cantidad": 1,
+        "unidad": "ud",
+        "escalable": true,
+        "nota": "unas gotas para la salsa y el resto en gajos",
+        "formas": [
+          "Limón",
+          "Limones"
+        ]
+      },
+      {
+        "nombre": "Sal y pimienta negra",
+        "cantidad": null,
+        "unidad": null,
+        "escalable": false,
+        "nota": "al gusto, para la salsa"
+      }
+    ],
+    "preparacion": [
+      "Lee las instrucciones del envase: si el fabricante da ajustes propios para freidora de aire, mandan los suyos.",
+      "Mezcla el yogur con los pepinillos, unas gotas de limón, sal y pimienta, y guarda la salsa en la nevera.",
+      "Coloca la rejilla en el recipiente y pon los filetes congelados en una capa, sin montarlos."
+    ],
+    "coccion": {
+      "rejilla": true,
+      "carga": {
+        "pesoPorZonaG": 450,
+        "grosorCm": null,
+        "colocacion": "Cuatro filetes congelados en una capa sobre la rejilla, sin montarse."
+      },
+      "fases": [
+        {
+          "funcion": "air-fry",
+          "temperaturaC": 200,
+          "minutos": 20,
+          "revisarDesdeMin": 18,
+          "rangoMin": [
+            20,
+            22
+          ],
+          "avisos": [
+            {
+              "minuto": 10,
+              "accion": "voltear",
+              "texto": "Da la vuelta a los filetes con una espátula."
+            }
+          ]
+        }
+      ]
+    },
+    "final": [
+      "Comprueba el punto abriendo el filete más grueso por el centro.",
+      "Sírvelos con la salsa de yogur y gajos de limón."
+    ],
+    "criterio": {
+      "tipo": "pescado",
+      "senal": "Empanado dorado y crujiente por las dos caras, y pescado blanco, opaco y muy caliente en el centro.",
+      "fabricante": true
+    },
+    "referencias": [
+      {
+        "fuente": "ninja-qsg-af300",
+        "dato": "Tabla de congelados (Air Fry): 4 filetes de pescado empanados (500 g) por zona, 200 °C, 20–22 min, con vuelta a mitad.",
+        "adaptacion": "Mismos ajustes para unos 450 g. Se programa el extremo bajo del intervalo, se revisa desde el minuto 18 y prevalecen las indicaciones del envase."
+      },
+      {
+        "fuente": "aesan-2021-004",
+        "dato": "Pescado: 68 °C en el centro durante 15 segundos.",
+        "adaptacion": "Sin cambios."
+      }
+    ],
+    "verificacion": "orientativa",
+    "foto": "merluza-empanada-congelada"
+  },
+  {
+    "id": "PE11",
+    "slug": "langostinos-en-tempura",
+    "titulo": "Langostinos en tempura (congelados)",
+    "descripcion": "Langostinos en tempura de bolsa, ligeros y crujientes en menos de diez minutos. Un entrante para dos con salsa agridulce y lima.",
+    "categoria": "pescado-marisco",
+    "etiquetas": [
+      "congelado",
+      "rebozado",
+      "para-compartir"
+    ],
+    "raciones": {
+      "base": 2,
+      "min": 1,
+      "max": 4,
+      "maxPorZona": 2,
+      "reparto": "Ocho langostinos, el entrante para dos, caben en una capa en un recipiente. Para 3 o 4 raciones repártelos entre los dos recipientes y usa Match Cook con los mismos ajustes."
+    },
+    "preparacionMin": 3,
+    "ingredientes": [
+      {
+        "nombre": "Langostinos en tempura congelados",
+        "cantidad": 8,
+        "unidad": "ud",
+        "escalable": true,
+        "nota": "unos 140 g, sin descongelar",
+        "origen": [
+          "marisco"
+        ],
+        "formas": [
+          "Langostino en tempura congelado",
+          "Langostinos en tempura congelados"
+        ]
+      },
+      {
+        "nombre": "Salsa agridulce",
+        "cantidad": 30,
+        "unidad": "ml",
+        "escalable": true,
+        "nota": "para mojar"
+      },
+      {
+        "nombre": "Lima",
+        "cantidad": 1,
+        "unidad": "ud",
+        "escalable": true,
+        "nota": "en gajos",
+        "formas": [
+          "Lima",
+          "Limas"
+        ]
+      },
+      {
+        "nombre": "Sésamo tostado",
+        "cantidad": null,
+        "unidad": null,
+        "escalable": false,
+        "nota": "al gusto, para servir"
+      }
+    ],
+    "preparacion": [
+      "Comprueba las instrucciones del envase: si el fabricante indica otros ajustes para freidora de aire, sigue los suyos.",
+      "Coloca la rejilla en el recipiente y reparte los langostinos congelados en una capa, sin que se toquen."
+    ],
+    "coccion": {
+      "rejilla": true,
+      "carga": {
+        "pesoPorZonaG": 140,
+        "grosorCm": null,
+        "colocacion": "Ocho langostinos congelados en una capa sobre la rejilla, sin tocarse."
+      },
+      "fases": [
+        {
+          "funcion": "air-fry",
+          "temperaturaC": 190,
+          "minutos": 9,
+          "revisarDesdeMin": 8,
+          "rangoMin": [
+            8,
+            9
+          ],
+          "avisos": [
+            {
+              "minuto": 5,
+              "accion": "voltear",
+              "texto": "Da la vuelta a los langostinos con unas pinzas."
+            }
+          ]
+        }
+      ]
+    },
+    "final": [
+      "Abre un langostino para comprobar que está muy caliente por dentro.",
+      "Sírvelos enseguida con sésamo, la salsa agridulce y gajos de lima."
+    ],
+    "criterio": {
+      "tipo": "crustaceos",
+      "senal": "Tempura dorada y crujiente, y langostino rosado, opaco y muy caliente en el centro.",
+      "fabricante": true
+    },
+    "referencias": [
+      {
+        "fuente": "ninja-qsg-af300",
+        "dato": "Tabla de congelados (Air Fry): 8 langostinos en tempura (140 g) por zona, 190 °C, 8–9 min, con vuelta a mitad.",
+        "adaptacion": "Mismos ajustes. Se programa el extremo alto del intervalo, se revisa desde el minuto 8 y prevalecen las indicaciones del envase."
+      },
+      {
+        "fuente": "aesan-2021-004",
+        "dato": "Pescado: 68 °C en el centro durante 15 segundos. El informe no fija un valor propio para crustáceos y este se aplica como referencia.",
+        "adaptacion": "Sin cambios."
+      }
+    ],
+    "verificacion": "orientativa",
+    "foto": "langostinos-en-tempura"
+  },
+  {
+    "id": "PE12",
+    "slug": "tacos-de-bacalao",
+    "titulo": "Tacos de bacalao especiado",
+    "descripcion": "Dados de bacalao con pimentón y comino, dorados en ocho minutos, para montar tacos con col crujiente y una salsa fría de yogur y lima.",
+    "categoria": "pescado-marisco",
+    "etiquetas": [
+      "especiado",
+      "con-salsa",
+      "para-compartir"
+    ],
+    "raciones": {
+      "base": 2,
+      "min": 1,
+      "max": 4,
+      "maxPorZona": 2,
+      "reparto": "En un recipiente caben 250 g de bacalao en dados, en una capa y con espacio entre ellos. Para 3 o 4 raciones repártelos entre los dos recipientes y usa Match Cook con los mismos ajustes."
+    },
+    "preparacionMin": 15,
+    "ingredientes": [
+      {
+        "nombre": "Bacalao fresco",
+        "cantidad": 250,
+        "unidad": "g",
+        "escalable": true,
+        "nota": "sin piel ni espinas, en dados de 3 cm",
+        "origen": [
+          "pescado"
+        ]
+      },
+      {
+        "nombre": "Aceite de oliva virgen extra",
+        "cantidad": 15,
+        "unidad": "ml",
+        "escalable": true
+      },
+      {
+        "nombre": "Pimentón dulce",
+        "cantidad": 5,
+        "unidad": "ml",
+        "escalable": true
+      },
+      {
+        "nombre": "Comino molido",
+        "cantidad": null,
+        "unidad": null,
+        "escalable": false,
+        "nota": "una pizca, al gusto"
+      },
+      {
+        "nombre": "Tortillas de trigo",
+        "cantidad": 4,
+        "unidad": "ud",
+        "escalable": true,
+        "nota": "pequeñas, para tacos",
+        "formas": [
+          "Tortilla de trigo",
+          "Tortillas de trigo"
+        ]
+      },
+      {
+        "nombre": "Col lombarda",
+        "cantidad": 100,
+        "unidad": "g",
+        "escalable": true,
+        "nota": "en juliana fina"
+      },
+      {
+        "nombre": "Yogur natural",
+        "cantidad": 60,
+        "unidad": "g",
+        "escalable": true,
+        "nota": "sin azúcar",
+        "origen": [
+          "lacteo"
+        ]
+      },
+      {
+        "nombre": "Lima",
+        "cantidad": 1,
+        "unidad": "ud",
+        "escalable": true,
+        "nota": "zumo para la salsa y la col, y el resto en gajos",
+        "formas": [
+          "Lima",
+          "Limas"
+        ]
+      },
+      {
+        "nombre": "Sal",
+        "cantidad": null,
+        "unidad": null,
+        "escalable": false,
+        "nota": "al gusto"
+      }
+    ],
+    "preparacion": [
+      "Mezcla el yogur con un chorrito de zumo de lima y una pizca de sal, y aliña la col con otro poco de lima. Guarda las dos cosas en frío.",
+      "Seca los dados de bacalao y mézclalos con el aceite, el pimentón, el comino y sal.",
+      "Coloca la rejilla en el recipiente y reparte los dados en una capa, con espacio entre ellos."
+    ],
+    "coccion": {
+      "rejilla": true,
+      "carga": {
+        "pesoPorZonaG": 250,
+        "grosorCm": 3,
+        "colocacion": "Dados de bacalao de 3 cm en una sola capa sobre la rejilla, con espacio entre ellos."
+      },
+      "fases": [
+        {
+          "funcion": "air-fry",
+          "temperaturaC": 200,
+          "minutos": 8,
+          "revisarDesdeMin": 6,
+          "rangoMin": [
+            8,
+            10
+          ],
+          "avisos": [
+            {
+              "minuto": 4,
+              "accion": "voltear",
+              "texto": "Da la vuelta a los dados con unas pinzas o una espátula, con cuidado de no romperlos."
+            }
+          ]
+        }
+      ]
+    },
+    "final": [
+      "Comprueba el punto en el dado más grande.",
+      "Templa las tortillas unos segundos en una sartén, o sírvelas tal cual, y rellénalas con la col, el bacalao y la salsa de yogur.",
+      "Acompaña con gajos de lima."
+    ],
+    "criterio": {
+      "tipo": "pescado",
+      "senal": "Dados dorados por fuera, blancos y opacos por dentro, que se separan en lascas al presionarlos."
+    },
+    "referencias": [
+      {
+        "fuente": "ninja-qsg-af300",
+        "dato": "Tabla Air Fry: 2 lomos de bacalao (240 g) por zona, pincelados con aceite, 200 °C, 8–10 min.",
+        "adaptacion": "Bacalao en dados de 3 cm con especias en lugar de lomos enteros: se programa el extremo bajo del intervalo, con una vuelta a mitad, y se revisa desde el minuto 6."
+      },
+      {
+        "fuente": "aesan-2021-004",
+        "dato": "Pescado: 68 °C en el centro durante 15 segundos.",
+        "adaptacion": "Sin cambios."
+      }
+    ],
+    "verificacion": "orientativa",
+    "foto": "tacos-de-bacalao"
+  }
+]

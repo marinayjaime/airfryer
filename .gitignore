@@ -1,0 +1,16 @@
+node_modules/
+dist/
+dev-dist/
+*.local
+.DS_Store
+.env
+.env.*
+npm-debug.log*
+/test-results/
+/playwright-report/
+/e2e/capturas/
+.claude/
+.impeccable/
+# Encargos y material de diseño: se quedan en local.
+/PROMPT_CLAUDE_CODE.md
+/propuesta-al-punto/

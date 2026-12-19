@@ -1,0 +1,1775 @@
+[
+  {
+    "id": "VE01",
+    "slug": "boniato-especiado",
+    "titulo": "Boniato especiado",
+    "descripcion": "Dados de boniato tostados por fuera y tiernos por dentro, con pimentón, comino y ajo. El contrapunto dulce de un plato salado.",
+    "categoria": "verduras-guarniciones",
+    "etiquetas": [
+      "especiado"
+    ],
+    "raciones": {
+      "base": 2,
+      "min": 1,
+      "max": 4,
+      "maxPorZona": 3,
+      "reparto": "En un recipiente caben bien hasta 3 raciones (unos 750 g) en una capa. Para 4, reparte los dados entre los dos recipientes y usa Match Cook con los mismos ajustes."
+    },
+    "preparacionMin": 10,
+    "ingredientes": [
+      {
+        "nombre": "Boniato",
+        "cantidad": 500,
+        "unidad": "g",
+        "escalable": true,
+        "nota": "pelado, en dados de 2,5 cm"
+      },
+      {
+        "nombre": "Aceite de oliva virgen extra",
+        "cantidad": 15,
+        "unidad": "ml",
+        "escalable": true
+      },
+      {
+        "nombre": "Pimentón dulce",
+        "cantidad": 5,
+        "unidad": "ml",
+        "escalable": true
+      },
+      {
+        "nombre": "Comino molido",
+        "cantidad": 5,
+        "unidad": "ml",
+        "escalable": true
+      },
+      {
+        "nombre": "Ajo en polvo",
+        "cantidad": 5,
+        "unidad": "ml",
+        "escalable": true
+      },
+      {
+        "nombre": "Sal y pimienta negra",
+        "cantidad": null,
+        "unidad": null,
+        "escalable": false,
+        "nota": "al gusto"
+      }
+    ],
+    "preparacion": [
+      "Pela el boniato y córtalo en dados de unos 2,5 cm, lo más parejos que puedas para que se hagan a la vez.",
+      "Mézclalos en un bol con el aceite, el pimentón, el comino, el ajo en polvo, sal y pimienta hasta que queden bien impregnados.",
+      "Coloca la rejilla en el recipiente y reparte los dados en una capa nivelada."
+    ],
+    "coccion": {
+      "rejilla": true,
+      "carga": {
+        "pesoPorZonaG": 500,
+        "grosorCm": 2.5,
+        "colocacion": "Dados en una capa nivelada sobre la rejilla; pueden tocarse, pero no amontonarse."
+      },
+      "fases": [
+        {
+          "funcion": "air-fry",
+          "temperaturaC": 200,
+          "minutos": 18,
+          "revisarDesdeMin": 15,
+          "rangoMin": [
+            15,
+            20
+          ],
+          "avisos": [
+            {
+              "minuto": 6,
+              "accion": "remover",
+              "texto": "Remueve los dados con una espátula o sacude el recipiente."
+            },
+            {
+              "minuto": 12,
+              "accion": "remover",
+              "texto": "Remueve otra vez para que se doren por todas las caras."
+            }
+          ]
+        }
+      ]
+    },
+    "final": [
+      "Sirve el boniato recién hecho, con una pizca más de sal si hace falta: al enfriarse pierde el tostado."
+    ],
+    "criterio": {
+      "tipo": "vegetales",
+      "senal": "Los dados están dorados en los bordes y un cuchillo entra hasta el centro sin resistencia."
+    },
+    "referencias": [
+      {
+        "fuente": "ninja-qsg-af300",
+        "dato": "Tabla Air Fry: 750 g de boniato en dados de 2,5 cm por zona, 1 cda de aceite, 200 °C, 15–20 min.",
+        "adaptacion": "Mismos ajustes y mismo corte. Cargamos 500 g para dos raciones con un aliño propio de especias; programamos 18 min y revisamos desde el 15."
+      },
+      {
+        "fuente": "aesan-2021-004",
+        "dato": "Vegetales: 70 °C durante 2 minutos en el centro.",
+        "adaptacion": "Sin cambios."
+      }
+    ],
+    "verificacion": "orientativa",
+    "foto": "boniato-especiado"
+  },
+  {
+    "id": "VE02",
+    "slug": "patatas-bravas",
+    "titulo": "Patatas bravas",
+    "descripcion": "Dados de patata crujientes con una salsa brava rápida de tomate y pimentón picante, hecha aparte en un cazo. La tapa de bar, en casa.",
+    "categoria": "verduras-guarniciones",
+    "etiquetas": [
+      "picante",
+      "con-salsa",
+      "para-compartir"
+    ],
+    "raciones": {
+      "base": 2,
+      "min": 1,
+      "max": 4,
+      "maxPorZona": 3,
+      "reparto": "En un recipiente caben bien hasta 3 raciones (unos 750 g de patata) en una capa. Para 4, reparte las patatas entre los dos recipientes y usa Match Cook con los mismos ajustes."
+    },
+    "preparacionMin": 15,
+    "ingredientes": [
+      {
+        "nombre": "Patatas",
+        "cantidad": 500,
+        "unidad": "g",
+        "escalable": true,
+        "nota": "peladas, en dados irregulares de 2,5 cm"
+      },
+      {
+        "nombre": "Aceite de oliva virgen extra",
+        "cantidad": 30,
+        "unidad": "ml",
+        "escalable": true,
+        "nota": "la mitad para las patatas y la mitad para la salsa"
+      },
+      {
+        "nombre": "Tomate triturado",
+        "cantidad": 200,
+        "unidad": "g",
+        "escalable": true
+      },
+      {
+        "nombre": "Ajo",
+        "cantidad": 1,
+        "unidad": "ud",
+        "escalable": true,
+        "nota": "picado fino",
+        "formas": [
+          "Diente de ajo",
+          "Dientes de ajo"
+        ]
+      },
+      {
+        "nombre": "Pimentón picante",
+        "cantidad": 5,
+        "unidad": "ml",
+        "escalable": true,
+        "nota": "menos si no os gusta muy brava"
+      },
+      {
+        "nombre": "Pimentón dulce",
+        "cantidad": 5,
+        "unidad": "ml",
+        "escalable": true
+      },
+      {
+        "nombre": "Vinagre de Jerez",
+        "cantidad": 5,
+        "unidad": "ml",
+        "escalable": true
+      },
+      {
+        "nombre": "Sal",
+        "cantidad": null,
+        "unidad": null,
+        "escalable": false,
+        "nota": "al gusto"
+      }
+    ],
+    "preparacion": [
+      "Pela las patatas y córtalas en dados irregulares de unos 2,5 cm. Sécalas con un paño y mézclalas con la mitad del aceite y sal.",
+      "Empieza la salsa aparte, en un cazo: dora el ajo un minuto a fuego suave en el resto del aceite, retíralo del fuego y remueve dentro los dos pimentones. Añade el tomate, el vinagre y sal, y deja que cueza a fuego bajo unos 10 minutos, hasta que espese; puede terminar mientras se hacen las patatas.",
+      "Coloca la rejilla en el recipiente y reparte las patatas en una capa nivelada."
+    ],
+    "coccion": {
+      "rejilla": true,
+      "carga": {
+        "pesoPorZonaG": 500,
+        "grosorCm": 2.5,
+        "colocacion": "Dados en una capa nivelada sobre la rejilla, sin amontonar."
+      },
+      "fases": [
+        {
+          "funcion": "air-fry",
+          "temperaturaC": 200,
+          "minutos": 20,
+          "revisarDesdeMin": 18,
+          "rangoMin": [
+            18,
+            20
+          ],
+          "avisos": [
+            {
+              "minuto": 7,
+              "accion": "remover",
+              "texto": "Remueve las patatas con una espátula o sacude el recipiente."
+            },
+            {
+              "minuto": 14,
+              "accion": "remover",
+              "texto": "Remueve de nuevo para que se doren por todos los lados."
+            }
+          ]
+        }
+      ]
+    },
+    "final": [
+      "Pasa las patatas a una fuente y rectifica de sal.",
+      "Reparte la salsa brava caliente por encima, o sírvela aparte para que cada uno se ponga la que quiera."
+    ],
+    "criterio": {
+      "tipo": "vegetales",
+      "senal": "Las patatas están doradas y crujientes por fuera y un cuchillo entra en el centro sin resistencia."
+    },
+    "referencias": [
+      {
+        "fuente": "ninja-qsg-af300",
+        "dato": "Tabla Air Fry: 750 g de patata en gajos de 2,5 cm por zona, 1 cda de aceite, 200 °C, 18–20 min.",
+        "adaptacion": "Mismos ajustes. Cortamos la patata en dados irregulares del mismo grosor, cargamos 500 g para dos y añadimos una salsa brava propia que se hace aparte, fuera de la freidora."
+      },
+      {
+        "fuente": "aesan-2021-004",
+        "dato": "Vegetales: 70 °C durante 2 minutos en el centro.",
+        "adaptacion": "Sin cambios."
+      }
+    ],
+    "verificacion": "orientativa",
+    "foto": "patatas-bravas"
+  },
+  {
+    "id": "VE03",
+    "slug": "coliflor-crujiente",
+    "titulo": "Coliflor crujiente",
+    "descripcion": "Ramilletes de coliflor con los bordes tostados y el punto ahumado del pimentón. Nada que ver con la coliflor hervida.",
+    "categoria": "verduras-guarniciones",
+    "etiquetas": [
+      "especiado"
+    ],
+    "raciones": {
+      "base": 2,
+      "min": 1,
+      "max": 4,
+      "maxPorZona": 3,
+      "reparto": "En un recipiente caben bien hasta 3 raciones (unos 600 g de coliflor) en una capa. Para 4, reparte los ramilletes entre los dos recipientes y usa Match Cook con los mismos ajustes."
+    },
+    "preparacionMin": 8,
+    "ingredientes": [
+      {
+        "nombre": "Coliflor",
+        "cantidad": 400,
+        "unidad": "g",
+        "escalable": true,
+        "nota": "en ramilletes de 2,5 cm"
+      },
+      {
+        "nombre": "Aceite de oliva virgen extra",
+        "cantidad": 20,
+        "unidad": "ml",
+        "escalable": true
+      },
+      {
+        "nombre": "Pimentón dulce",
+        "cantidad": 5,
+        "unidad": "ml",
+        "escalable": true,
+        "nota": "o ahumado"
+      },
+      {
+        "nombre": "Ajo en polvo",
+        "cantidad": 5,
+        "unidad": "ml",
+        "escalable": true
+      },
+      {
+        "nombre": "Zumo de limón",
+        "cantidad": 15,
+        "unidad": "ml",
+        "escalable": true,
+        "nota": "para servir"
+      },
+      {
+        "nombre": "Sal y pimienta negra",
+        "cantidad": null,
+        "unidad": null,
+        "escalable": false,
+        "nota": "al gusto"
+      }
+    ],
+    "preparacion": [
+      "Separa la coliflor en ramilletes de unos 2,5 cm y parte por la mitad los más grandes. Lávalos y sécalos muy bien: mojados no se tuestan.",
+      "Mézclalos en un bol con el aceite, el pimentón, el ajo en polvo, sal y pimienta.",
+      "Coloca la rejilla en el recipiente y reparte los ramilletes en una capa nivelada."
+    ],
+    "coccion": {
+      "rejilla": true,
+      "carga": {
+        "pesoPorZonaG": 400,
+        "grosorCm": 2.5,
+        "colocacion": "Ramilletes en una capa nivelada sobre la rejilla, con algo de hueco entre ellos."
+      },
+      "fases": [
+        {
+          "funcion": "air-fry",
+          "temperaturaC": 200,
+          "minutos": 18,
+          "revisarDesdeMin": 15,
+          "rangoMin": [
+            15,
+            20
+          ],
+          "avisos": [
+            {
+              "minuto": 9,
+              "accion": "remover",
+              "texto": "Remueve los ramilletes con una espátula o sacude el recipiente."
+            }
+          ]
+        }
+      ]
+    },
+    "final": [
+      "Sirve la coliflor enseguida, con el zumo de limón por encima."
+    ],
+    "criterio": {
+      "tipo": "vegetales",
+      "senal": "Los bordes de los ramilletes están bien tostados y el tallo se atraviesa con un cuchillo sin esfuerzo."
+    },
+    "referencias": [
+      {
+        "fuente": "ninja-qsg-af300",
+        "dato": "Tabla Air Fry: 600 g de coliflor en ramilletes de 2,5 cm por zona, 2 cda de aceite, 200 °C, 15–20 min.",
+        "adaptacion": "Mismos ajustes y mismo corte. Cargamos 400 g para dos con 20 ml de aceite, en proporción a la tabla, y un aliño propio; programamos 18 min y revisamos desde el 15."
+      },
+      {
+        "fuente": "aesan-2021-004",
+        "dato": "Vegetales: 70 °C durante 2 minutos en el centro.",
+        "adaptacion": "Sin cambios."
+      }
+    ],
+    "verificacion": "orientativa",
+    "foto": "coliflor-crujiente"
+  },
+  {
+    "id": "VE04",
+    "slug": "patatas-fritas-caseras",
+    "titulo": "Patatas fritas caseras",
+    "descripcion": "Bastones finos, dorados y crujientes con una sola cucharada de aceite. El remojo y un buen secado marcan la diferencia.",
+    "categoria": "verduras-guarniciones",
+    "etiquetas": [
+      "basico",
+      "para-compartir"
+    ],
+    "raciones": {
+      "base": 2,
+      "min": 1,
+      "max": 4,
+      "maxPorZona": 2,
+      "reparto": "En un recipiente caben 450 g de bastones, dos raciones. Para 3 o 4, reparte las patatas entre los dos recipientes y usa Match Cook con los mismos ajustes."
+    },
+    "preparacionMin": 40,
+    "ingredientes": [
+      {
+        "nombre": "Patatas",
+        "cantidad": 450,
+        "unidad": "g",
+        "escalable": true,
+        "nota": "para freír, peladas y en bastones finos de 1 cm"
+      },
+      {
+        "nombre": "Aceite de oliva virgen extra",
+        "cantidad": 15,
+        "unidad": "ml",
+        "escalable": true
+      },
+      {
+        "nombre": "Sal",
+        "cantidad": null,
+        "unidad": null,
+        "escalable": false,
+        "nota": "al gusto, al servir"
+      },
+      {
+        "nombre": "Pimentón dulce",
+        "cantidad": null,
+        "unidad": null,
+        "escalable": false,
+        "nota": "una pizca al servir, opcional"
+      }
+    ],
+    "preparacion": [
+      "Pela las patatas y córtalas en bastones finos de 1 cm de lado, todos parecidos.",
+      "Déjalas 30 minutos en un bol con agua fría para que suelten almidón. Escúrrelas y sécalas a conciencia con un paño limpio: cuanto más secas, más crujientes.",
+      "Mézclalas con el aceite hasta que brillen todas. Coloca la rejilla en el recipiente y repártelas sueltas, sin apelmazarlas."
+    ],
+    "coccion": {
+      "rejilla": true,
+      "carga": {
+        "pesoPorZonaG": 450,
+        "grosorCm": 1,
+        "colocacion": "Bastones sueltos sobre la rejilla, lo más nivelados posible; se montan algo, por eso se remueven dos veces."
+      },
+      "fases": [
+        {
+          "funcion": "air-fry",
+          "temperaturaC": 200,
+          "minutos": 22,
+          "revisarDesdeMin": 20,
+          "rangoMin": [
+            20,
+            24
+          ],
+          "avisos": [
+            {
+              "minuto": 8,
+              "accion": "remover",
+              "texto": "Remueve bien las patatas o sacude el recipiente para soltarlas."
+            },
+            {
+              "minuto": 15,
+              "accion": "remover",
+              "texto": "Remueve otra vez, llevando al centro las de los bordes."
+            }
+          ]
+        }
+      ]
+    },
+    "final": [
+      "Sálalas nada más sacarlas, con una pizca de pimentón si te gusta, y sírvelas al momento."
+    ],
+    "criterio": {
+      "tipo": "vegetales",
+      "senal": "Los bastones tienen un dorado claro y uniforme, crujen por fuera y están tiernos al partirlos."
+    },
+    "referencias": [
+      {
+        "fuente": "ninja-qsg-af300",
+        "dato": "Tabla Air Fry: 450 g de patatas en bastones finos cortados a mano por zona, con remojo de 30 min en agua fría y secado, ½–3 cda de aceite, 200 °C, 20–24 min.",
+        "adaptacion": "Mismos ajustes, misma cantidad y mismo remojo. Usamos 15 ml de aceite, programamos 22 min y revisamos desde el 20."
+      },
+      {
+        "fuente": "aesan-2021-004",
+        "dato": "Vegetales: 70 °C durante 2 minutos en el centro.",
+        "adaptacion": "Sin cambios."
+      }
+    ],
+    "verificacion": "orientativa",
+    "foto": "patatas-fritas-caseras"
+  },
+  {
+    "id": "VE05",
+    "slug": "patatas-gajo",
+    "titulo": "Patatas gajo con ajo y pimentón",
+    "descripcion": "Gajos con piel, tostados por fuera y cremosos por dentro, con ajo y pimentón. Sin pelar y sin remojo.",
+    "categoria": "verduras-guarniciones",
+    "etiquetas": [
+      "especiado",
+      "para-compartir"
+    ],
+    "raciones": {
+      "base": 2,
+      "min": 1,
+      "max": 4,
+      "maxPorZona": 3,
+      "reparto": "En un recipiente caben bien hasta 3 raciones (unos 750 g) en una capa. Para 4, reparte los gajos entre los dos recipientes y usa Match Cook con los mismos ajustes."
+    },
+    "preparacionMin": 8,
+    "ingredientes": [
+      {
+        "nombre": "Patatas",
+        "cantidad": 500,
+        "unidad": "g",
+        "escalable": true,
+        "nota": "medianas, con piel, en gajos de 2,5 cm"
+      },
+      {
+        "nombre": "Aceite de oliva virgen extra",
+        "cantidad": 15,
+        "unidad": "ml",
+        "escalable": true
+      },
+      {
+        "nombre": "Ajo en polvo",
+        "cantidad": 5,
+        "unidad": "ml",
+        "escalable": true
+      },
+      {
+        "nombre": "Pimentón dulce",
+        "cantidad": 5,
+        "unidad": "ml",
+        "escalable": true,
+        "nota": "o ahumado"
+      },
+      {
+        "nombre": "Sal y pimienta negra",
+        "cantidad": null,
+        "unidad": null,
+        "escalable": false,
+        "nota": "al gusto"
+      }
+    ],
+    "preparacion": [
+      "Lava bien las patatas, que van con piel, y sécalas. Córtalas a lo largo en gajos de unos 2,5 cm por la parte más gruesa.",
+      "Mézclalas en un bol con el aceite, el ajo en polvo, el pimentón, sal y pimienta.",
+      "Coloca la rejilla en el recipiente y reparte los gajos en una capa nivelada, con la piel hacia abajo los que puedas."
+    ],
+    "coccion": {
+      "rejilla": true,
+      "carga": {
+        "pesoPorZonaG": 500,
+        "grosorCm": 2.5,
+        "colocacion": "Gajos en una capa nivelada sobre la rejilla, sin amontonar."
+      },
+      "fases": [
+        {
+          "funcion": "air-fry",
+          "temperaturaC": 200,
+          "minutos": 20,
+          "revisarDesdeMin": 18,
+          "rangoMin": [
+            18,
+            20
+          ],
+          "avisos": [
+            {
+              "minuto": 7,
+              "accion": "remover",
+              "texto": "Remueve los gajos con una espátula o sacude el recipiente."
+            },
+            {
+              "minuto": 14,
+              "accion": "remover",
+              "texto": "Remueve de nuevo para que se tuesten por los dos cortes."
+            }
+          ]
+        }
+      ]
+    },
+    "final": [
+      "Sírvelas recién hechas, con un poco más de sal si hace falta."
+    ],
+    "criterio": {
+      "tipo": "vegetales",
+      "senal": "Los cortes están dorados, la piel algo arrugada y un cuchillo entra sin resistencia en el gajo más grueso."
+    },
+    "referencias": [
+      {
+        "fuente": "ninja-qsg-af300",
+        "dato": "Tabla Air Fry: 750 g de patata en gajos de 2,5 cm por zona, 1 cda de aceite, 200 °C, 18–20 min.",
+        "adaptacion": "Mismos ajustes y mismo corte. Cargamos 500 g para dos raciones, dejamos la piel y añadimos un aliño propio de ajo y pimentón."
+      },
+      {
+        "fuente": "aesan-2021-004",
+        "dato": "Vegetales: 70 °C durante 2 minutos en el centro.",
+        "adaptacion": "Sin cambios."
+      }
+    ],
+    "verificacion": "orientativa",
+    "foto": "patatas-gajo"
+  },
+  {
+    "id": "VE06",
+    "slug": "esparragos-verdes",
+    "titulo": "Espárragos verdes",
+    "descripcion": "Espárragos tiernos con las yemas tostadas, listos en diez minutos. Aceite, sal y un chorrito de limón, nada más.",
+    "categoria": "verduras-guarniciones",
+    "etiquetas": [
+      "basico"
+    ],
+    "raciones": {
+      "base": 2,
+      "min": 1,
+      "max": 4,
+      "maxPorZona": 2,
+      "reparto": "En un recipiente cabe un manojo en una capa, dos raciones. Para 3 o 4, reparte los espárragos entre los dos recipientes y usa Match Cook con los mismos ajustes."
+    },
+    "preparacionMin": 5,
+    "ingredientes": [
+      {
+        "nombre": "Espárragos verdes",
+        "cantidad": 250,
+        "unidad": "g",
+        "escalable": true,
+        "nota": "un manojo, sin la base leñosa"
+      },
+      {
+        "nombre": "Aceite de oliva virgen extra",
+        "cantidad": 15,
+        "unidad": "ml",
+        "escalable": true
+      },
+      {
+        "nombre": "Zumo de limón",
+        "cantidad": 15,
+        "unidad": "ml",
+        "escalable": true,
+        "nota": "para servir"
+      },
+      {
+        "nombre": "Sal y pimienta negra",
+        "cantidad": null,
+        "unidad": null,
+        "escalable": false,
+        "nota": "al gusto"
+      }
+    ],
+    "preparacion": [
+      "Lava los espárragos, sécalos y quítales la base leñosa: al doblarlos por el extremo se parten solos donde empieza la parte tierna.",
+      "Úntalos con el aceite, sal y pimienta.",
+      "Coloca la rejilla en el recipiente y extiende los espárragos en una capa; si no caben a lo largo, córtalos por la mitad."
+    ],
+    "coccion": {
+      "rejilla": true,
+      "carga": {
+        "pesoPorZonaG": 250,
+        "grosorCm": null,
+        "colocacion": "Espárragos tumbados en una capa sobre la rejilla, todos en el mismo sentido."
+      },
+      "fases": [
+        {
+          "funcion": "air-fry",
+          "temperaturaC": 200,
+          "minutos": 10,
+          "revisarDesdeMin": 8,
+          "rangoMin": [
+            8,
+            12
+          ],
+          "avisos": [
+            {
+              "minuto": 5,
+              "accion": "remover",
+              "texto": "Mueve los espárragos con unas pinzas para que se doren por igual."
+            }
+          ]
+        }
+      ]
+    },
+    "final": [
+      "Sírvelos al momento, con el zumo de limón por encima."
+    ],
+    "criterio": {
+      "tipo": "vegetales",
+      "senal": "Las yemas están ligeramente tostadas y el tallo se dobla sin partirse, tierno pero con algo de mordida."
+    },
+    "referencias": [
+      {
+        "fuente": "ninja-qsg-af300",
+        "dato": "Tabla Air Fry: 200 g de espárragos enteros (un manojo) por zona, sin la base, 2 cdta de aceite, 200 °C, 8–12 min.",
+        "adaptacion": "Mismos ajustes. Cargamos un manojo de unos 250 g y subimos el aceite a 15 ml, el mínimo que pide la guía de la freidora con verduras frescas. Programamos 10 min y revisamos desde el 8: los espárragos finos pueden estar antes."
+      },
+      {
+        "fuente": "aesan-2021-004",
+        "dato": "Vegetales: 70 °C durante 2 minutos en el centro.",
+        "adaptacion": "Sin cambios."
+      }
+    ],
+    "verificacion": "orientativa",
+    "foto": "esparragos-verdes"
+  },
+  {
+    "id": "VE07",
+    "slug": "brocoli-al-ajo",
+    "titulo": "Brócoli al ajo",
+    "descripcion": "Ramilletes de brócoli con las puntas tostadas y láminas de ajo dorado. El ajo entra a media cocción para que no amargue.",
+    "categoria": "verduras-guarniciones",
+    "etiquetas": [
+      "basico"
+    ],
+    "raciones": {
+      "base": 2,
+      "min": 1,
+      "max": 4,
+      "maxPorZona": 2,
+      "reparto": "En un recipiente caben bien dos raciones en una capa. Para 3 o 4, reparte el brócoli y el ajo entre los dos recipientes y usa Match Cook con los mismos ajustes."
+    },
+    "preparacionMin": 6,
+    "ingredientes": [
+      {
+        "nombre": "Brócoli",
+        "cantidad": 350,
+        "unidad": "g",
+        "escalable": true,
+        "nota": "en ramilletes de 2,5 cm"
+      },
+      {
+        "nombre": "Aceite de oliva virgen extra",
+        "cantidad": 15,
+        "unidad": "ml",
+        "escalable": true
+      },
+      {
+        "nombre": "Ajo",
+        "cantidad": 2,
+        "unidad": "ud",
+        "escalable": true,
+        "nota": "en láminas finas",
+        "formas": [
+          "Diente de ajo",
+          "Dientes de ajo"
+        ]
+      },
+      {
+        "nombre": "Zumo de limón",
+        "cantidad": 15,
+        "unidad": "ml",
+        "escalable": true,
+        "nota": "para servir"
+      },
+      {
+        "nombre": "Sal y pimienta negra",
+        "cantidad": null,
+        "unidad": null,
+        "escalable": false,
+        "nota": "al gusto"
+      }
+    ],
+    "preparacion": [
+      "Corta el brócoli en ramilletes de unos 2,5 cm, lávalos y sécalos bien.",
+      "Lamina los ajos, úntalos con unas gotas del aceite y resérvalos a temperatura ambiente: se añaden a media cocción para que no se quemen. Mezcla el brócoli con el resto del aceite, sal y pimienta.",
+      "Coloca la rejilla en el recipiente y reparte los ramilletes en una capa."
+    ],
+    "coccion": {
+      "rejilla": true,
+      "carga": {
+        "pesoPorZonaG": 350,
+        "grosorCm": 2.5,
+        "colocacion": "Ramilletes en una capa sobre la rejilla, con algo de hueco entre ellos."
+      },
+      "fases": [
+        {
+          "funcion": "air-fry",
+          "temperaturaC": 200,
+          "minutos": 9,
+          "revisarDesdeMin": 7,
+          "avisos": [
+            {
+              "minuto": 5,
+              "accion": "remover",
+              "texto": "Remueve el brócoli y reparte el ajo laminado por encima."
+            }
+          ]
+        }
+      ]
+    },
+    "final": [
+      "Sirve el brócoli enseguida, con el ajo y el zumo de limón por encima."
+    ],
+    "criterio": {
+      "tipo": "vegetales",
+      "senal": "Las puntas de los ramilletes están tostadas, el tallo sigue verde y se pincha con facilidad, y el ajo está dorado, no oscuro."
+    },
+    "referencias": [
+      {
+        "fuente": "ninja-qsg-af300",
+        "dato": "Tabla Air Fry: 400 g de brócoli en ramilletes de 2,5 cm por zona, 1 cda de aceite, 200 °C, 9 min.",
+        "adaptacion": "Mismos ajustes y mismo corte. Cargamos 350 g para dos y añadimos ajo laminado al remover, a media cocción, para que no se queme. Revisamos desde el minuto 7."
+      },
+      {
+        "fuente": "aesan-2021-004",
+        "dato": "Vegetales: 70 °C durante 2 minutos en el centro.",
+        "adaptacion": "Sin cambios."
+      }
+    ],
+    "verificacion": "orientativa",
+    "foto": "brocoli-al-ajo"
+  },
+  {
+    "id": "VE08",
+    "slug": "zanahorias-al-comino",
+    "titulo": "Zanahorias al comino",
+    "descripcion": "Zanahorias tiernas y caramelizadas en los bordes, con el punto cálido del comino. Buenas calientes o templadas.",
+    "categoria": "verduras-guarniciones",
+    "etiquetas": [
+      "especiado"
+    ],
+    "raciones": {
+      "base": 2,
+      "min": 1,
+      "max": 4,
+      "maxPorZona": 2,
+      "reparto": "En un recipiente caben bien dos raciones en una capa. Para 3 o 4, reparte las zanahorias entre los dos recipientes y usa Match Cook con los mismos ajustes."
+    },
+    "preparacionMin": 8,
+    "ingredientes": [
+      {
+        "nombre": "Zanahorias",
+        "cantidad": 400,
+        "unidad": "g",
+        "escalable": true,
+        "nota": "peladas, en trozos de 1,5 cm"
+      },
+      {
+        "nombre": "Aceite de oliva virgen extra",
+        "cantidad": 15,
+        "unidad": "ml",
+        "escalable": true
+      },
+      {
+        "nombre": "Comino molido",
+        "cantidad": 5,
+        "unidad": "ml",
+        "escalable": true
+      },
+      {
+        "nombre": "Perejil fresco",
+        "cantidad": null,
+        "unidad": null,
+        "escalable": false,
+        "nota": "un puñado picado, para servir"
+      },
+      {
+        "nombre": "Sal y pimienta negra",
+        "cantidad": null,
+        "unidad": null,
+        "escalable": false,
+        "nota": "al gusto"
+      }
+    ],
+    "preparacion": [
+      "Pela las zanahorias y córtalas en trozos de 1,5 cm; si son muy gruesas, ábrelas antes a lo largo.",
+      "Mézclalas en un bol con el aceite, el comino, sal y pimienta.",
+      "Coloca la rejilla en el recipiente y reparte las zanahorias en una capa nivelada."
+    ],
+    "coccion": {
+      "rejilla": true,
+      "carga": {
+        "pesoPorZonaG": 400,
+        "grosorCm": 1.5,
+        "colocacion": "Trozos en una capa nivelada sobre la rejilla."
+      },
+      "fases": [
+        {
+          "funcion": "air-fry",
+          "temperaturaC": 200,
+          "minutos": 15,
+          "revisarDesdeMin": 13,
+          "rangoMin": [
+            13,
+            16
+          ],
+          "avisos": [
+            {
+              "minuto": 8,
+              "accion": "remover",
+              "texto": "Remueve las zanahorias con una espátula o sacude el recipiente."
+            }
+          ]
+        }
+      ]
+    },
+    "final": [
+      "Sírvelas calientes o templadas, con el perejil picado por encima."
+    ],
+    "criterio": {
+      "tipo": "vegetales",
+      "senal": "Los trozos están caramelizados en los bordes y un cuchillo los atraviesa sin resistencia."
+    },
+    "referencias": [
+      {
+        "fuente": "ninja-qsg-af300",
+        "dato": "Tabla Air Fry: 500 g de zanahoria pelada en trozos de 1,5 cm por zona, 1 cda de aceite, 200 °C, 13–16 min.",
+        "adaptacion": "Mismos ajustes y mismo corte. Cargamos 400 g para dos, con comino como aliño propio; programamos 15 min y revisamos desde el 13."
+      },
+      {
+        "fuente": "aesan-2021-004",
+        "dato": "Vegetales: 70 °C durante 2 minutos en el centro.",
+        "adaptacion": "Sin cambios."
+      }
+    ],
+    "verificacion": "orientativa",
+    "foto": "zanahorias-al-comino"
+  },
+  {
+    "id": "VE09",
+    "slug": "calabacin-al-oregano",
+    "titulo": "Calabacín al orégano",
+    "descripcion": "Trozos de calabacín dorados y tiernos con orégano. Una guarnición ligera que se prepara en cinco minutos.",
+    "categoria": "verduras-guarniciones",
+    "etiquetas": [
+      "basico"
+    ],
+    "raciones": {
+      "base": 2,
+      "min": 1,
+      "max": 4,
+      "maxPorZona": 2,
+      "reparto": "En un recipiente caben bien dos raciones en una capa. Para 3 o 4, reparte el calabacín entre los dos recipientes y usa Match Cook con los mismos ajustes."
+    },
+    "preparacionMin": 5,
+    "ingredientes": [
+      {
+        "nombre": "Calabacín",
+        "cantidad": 450,
+        "unidad": "g",
+        "escalable": true,
+        "nota": "dos medianos, en cuartos a lo largo y trozos de 2,5 cm"
+      },
+      {
+        "nombre": "Aceite de oliva virgen extra",
+        "cantidad": 15,
+        "unidad": "ml",
+        "escalable": true
+      },
+      {
+        "nombre": "Orégano seco",
+        "cantidad": 5,
+        "unidad": "ml",
+        "escalable": true
+      },
+      {
+        "nombre": "Sal y pimienta negra",
+        "cantidad": null,
+        "unidad": null,
+        "escalable": false,
+        "nota": "al gusto; la sal, al servir"
+      }
+    ],
+    "preparacion": [
+      "Lava los calabacines, sécalos y, sin pelarlos, córtalos en cuartos a lo largo y después en trozos de unos 2,5 cm.",
+      "Mézclalos con el aceite, el orégano y pimienta. Deja la sal para el final: si salas antes, sueltan agua y se cuecen en lugar de dorarse.",
+      "Coloca la rejilla en el recipiente y reparte el calabacín en una capa nivelada."
+    ],
+    "coccion": {
+      "rejilla": true,
+      "carga": {
+        "pesoPorZonaG": 450,
+        "grosorCm": 2.5,
+        "colocacion": "Trozos en una capa nivelada sobre la rejilla, con la piel hacia abajo los que puedas."
+      },
+      "fases": [
+        {
+          "funcion": "air-fry",
+          "temperaturaC": 200,
+          "minutos": 16,
+          "revisarDesdeMin": 15,
+          "rangoMin": [
+            15,
+            18
+          ],
+          "avisos": [
+            {
+              "minuto": 8,
+              "accion": "remover",
+              "texto": "Remueve el calabacín con cuidado para que no se rompa."
+            }
+          ]
+        }
+      ]
+    },
+    "final": [
+      "Sala el calabacín al sacarlo y sírvelo enseguida."
+    ],
+    "criterio": {
+      "tipo": "vegetales",
+      "senal": "Los trozos están dorados en los cantos y tiernos al pincharlos, pero mantienen la forma."
+    },
+    "referencias": [
+      {
+        "fuente": "ninja-qsg-af300",
+        "dato": "Tabla Air Fry: 500 g de calabacín en cuartos a lo largo y trozos de 2,5 cm por zona, 1 cda de aceite, 200 °C, 15–18 min.",
+        "adaptacion": "Mismos ajustes y mismo corte. Cargamos 450 g para dos, con orégano; programamos 16 min y revisamos desde el 15."
+      },
+      {
+        "fuente": "aesan-2021-004",
+        "dato": "Vegetales: 70 °C durante 2 minutos en el centro.",
+        "adaptacion": "Sin cambios."
+      }
+    ],
+    "verificacion": "orientativa",
+    "foto": "calabacin-al-oregano"
+  },
+  {
+    "id": "VE10",
+    "slug": "champinones-al-ajillo",
+    "titulo": "Champiñones al ajillo",
+    "descripcion": "Champiñones en cuartos con ajo laminado y perejil, dorados en siete minutos. Guarnición o tapa, según el día.",
+    "categoria": "verduras-guarniciones",
+    "etiquetas": [
+      "basico",
+      "para-compartir"
+    ],
+    "raciones": {
+      "base": 2,
+      "min": 1,
+      "max": 4,
+      "maxPorZona": 2,
+      "reparto": "En un recipiente cabe una bandeja de 250 g en una capa, dos raciones. Para 3 o 4, reparte los champiñones entre los dos recipientes y usa Match Cook con los mismos ajustes."
+    },
+    "preparacionMin": 6,
+    "ingredientes": [
+      {
+        "nombre": "Champiñones",
+        "cantidad": 250,
+        "unidad": "g",
+        "escalable": true,
+        "nota": "limpios, en cuartos"
+      },
+      {
+        "nombre": "Aceite de oliva virgen extra",
+        "cantidad": 15,
+        "unidad": "ml",
+        "escalable": true
+      },
+      {
+        "nombre": "Ajo",
+        "cantidad": 2,
+        "unidad": "ud",
+        "escalable": true,
+        "nota": "en láminas finas",
+        "formas": [
+          "Diente de ajo",
+          "Dientes de ajo"
+        ]
+      },
+      {
+        "nombre": "Perejil fresco",
+        "cantidad": null,
+        "unidad": null,
+        "escalable": false,
+        "nota": "un puñado picado, para servir"
+      },
+      {
+        "nombre": "Sal y pimienta negra",
+        "cantidad": null,
+        "unidad": null,
+        "escalable": false,
+        "nota": "al gusto"
+      }
+    ],
+    "preparacion": [
+      "Limpia los champiñones con un paño húmedo o papel de cocina, sin remojarlos, y córtalos en cuartos.",
+      "Mézclalos en un bol con el aceite, el ajo en láminas, sal y pimienta.",
+      "Coloca la rejilla en el recipiente y reparte los champiñones con el ajo en una capa."
+    ],
+    "coccion": {
+      "rejilla": true,
+      "carga": {
+        "pesoPorZonaG": 250,
+        "grosorCm": null,
+        "colocacion": "Cuartos de champiñón en una capa sobre la rejilla, con el ajo repartido por encima."
+      },
+      "fases": [
+        {
+          "funcion": "air-fry",
+          "temperaturaC": 200,
+          "minutos": 7,
+          "revisarDesdeMin": 6,
+          "avisos": [
+            {
+              "minuto": 4,
+              "accion": "remover",
+              "texto": "Remueve los champiñones para que se doren por todos los lados."
+            }
+          ]
+        }
+      ]
+    },
+    "final": [
+      "Sírvelos al momento, con el perejil picado por encima."
+    ],
+    "criterio": {
+      "tipo": "vegetales",
+      "senal": "Los champiñones han encogido y están dorados y jugosos, y el ajo está dorado sin llegar a oscurecerse."
+    },
+    "referencias": [
+      {
+        "fuente": "ninja-qsg-af300",
+        "dato": "Tabla Air Fry: 225 g de champiñones en cuartos por zona, 1 cda de aceite, 200 °C, 7 min.",
+        "adaptacion": "Mismos ajustes y mismo corte. Cargamos 250 g, una bandeja de supermercado, y añadimos ajo y perejil. Revisamos desde el minuto 6."
+      },
+      {
+        "fuente": "aesan-2021-004",
+        "dato": "Vegetales: 70 °C durante 2 minutos en el centro.",
+        "adaptacion": "Sin cambios."
+      }
+    ],
+    "verificacion": "orientativa",
+    "foto": "champinones-al-ajillo"
+  },
+  {
+    "id": "VE11",
+    "slug": "judias-verdes-con-almendras",
+    "titulo": "Judías verdes con almendras",
+    "descripcion": "Judías verdes finas, tiernas pero con mordida, y almendra laminada que se tuesta a la vez en el mismo recipiente.",
+    "categoria": "verduras-guarniciones",
+    "etiquetas": [
+      "basico"
+    ],
+    "raciones": {
+      "base": 2,
+      "min": 1,
+      "max": 4,
+      "maxPorZona": 3,
+      "reparto": "En un recipiente caben bien hasta 3 raciones (unos 450 g de judías). Para 4, reparte las judías y la almendra entre los dos recipientes y usa Match Cook con los mismos ajustes."
+    },
+    "preparacionMin": 6,
+    "ingredientes": [
+      {
+        "nombre": "Judías verdes finas",
+        "cantidad": 300,
+        "unidad": "g",
+        "escalable": true,
+        "nota": "redondas, despuntadas"
+      },
+      {
+        "nombre": "Almendra laminada",
+        "cantidad": 30,
+        "unidad": "g",
+        "escalable": true
+      },
+      {
+        "nombre": "Aceite de oliva virgen extra",
+        "cantidad": 15,
+        "unidad": "ml",
+        "escalable": true
+      },
+      {
+        "nombre": "Zumo de limón",
+        "cantidad": 5,
+        "unidad": "ml",
+        "escalable": true,
+        "nota": "para servir"
+      },
+      {
+        "nombre": "Sal y pimienta negra",
+        "cantidad": null,
+        "unidad": null,
+        "escalable": false,
+        "nota": "al gusto"
+      }
+    ],
+    "preparacion": [
+      "Lava las judías, sécalas bien y córtales las puntas.",
+      "Mézclalas en un bol con el aceite, la almendra laminada, sal y pimienta, de modo que la almendra se quede pegada a las judías.",
+      "Coloca la rejilla en el recipiente y reparte las judías con la almendra en una capa."
+    ],
+    "coccion": {
+      "rejilla": true,
+      "carga": {
+        "pesoPorZonaG": 330,
+        "grosorCm": null,
+        "colocacion": "Judías extendidas sobre la rejilla en una capa, con la almendra repartida por encima."
+      },
+      "fases": [
+        {
+          "funcion": "air-fry",
+          "temperaturaC": 200,
+          "minutos": 9,
+          "revisarDesdeMin": 8,
+          "rangoMin": [
+            8,
+            10
+          ],
+          "avisos": [
+            {
+              "minuto": 5,
+              "accion": "remover",
+              "texto": "Remueve las judías con unas pinzas o sacude el recipiente."
+            }
+          ]
+        }
+      ]
+    },
+    "final": [
+      "Pásalas a una fuente, recogiendo la almendra que haya quedado en la rejilla.",
+      "Alíñalas con el zumo de limón y sírvelas enseguida."
+    ],
+    "criterio": {
+      "tipo": "vegetales",
+      "senal": "Las judías están tiernas pero firmes, con alguna ampolla tostada, y la almendra está dorada."
+    },
+    "referencias": [
+      {
+        "fuente": "ninja-qsg-af300",
+        "dato": "Tabla Air Fry: 200 g de judías verdes finas despuntadas por zona, 1 cda de aceite, 200 °C, 8 min. Combinación SYNC de la guía: 500 g de judías verdes con 60 g de almendra laminada y 2 cda de aceite, Air Fry 200 °C, 8–10 min.",
+        "adaptacion": "Mismos ajustes. Cargamos 300 g de judías con 30 g de almendra, en la proporción de la combinación de la guía; programamos 9 min y revisamos desde el 8."
+      },
+      {
+        "fuente": "aesan-2021-004",
+        "dato": "Vegetales: 70 °C durante 2 minutos en el centro.",
+        "adaptacion": "Sin cambios."
+      }
+    ],
+    "verificacion": "orientativa",
+    "foto": "judias-verdes-con-almendras"
+  },
+  {
+    "id": "VE12",
+    "slug": "coles-de-bruselas",
+    "titulo": "Coles de Bruselas tostadas",
+    "descripcion": "Coles de Bruselas en mitades, con las hojas de fuera crujientes y el corazón tierno. Un toque de balsámico al final las redondea.",
+    "categoria": "verduras-guarniciones",
+    "etiquetas": [
+      "basico"
+    ],
+    "raciones": {
+      "base": 2,
+      "min": 1,
+      "max": 4,
+      "maxPorZona": 2,
+      "reparto": "En un recipiente caben bien dos raciones en una capa. Para 3 o 4, reparte las coles entre los dos recipientes y usa Match Cook con los mismos ajustes."
+    },
+    "preparacionMin": 8,
+    "ingredientes": [
+      {
+        "nombre": "Coles de Bruselas",
+        "cantidad": 400,
+        "unidad": "g",
+        "escalable": true,
+        "nota": "limpias, en mitades"
+      },
+      {
+        "nombre": "Aceite de oliva virgen extra",
+        "cantidad": 15,
+        "unidad": "ml",
+        "escalable": true
+      },
+      {
+        "nombre": "Vinagre balsámico de Módena",
+        "cantidad": 5,
+        "unidad": "ml",
+        "escalable": true,
+        "nota": "para servir"
+      },
+      {
+        "nombre": "Sal y pimienta negra",
+        "cantidad": null,
+        "unidad": null,
+        "escalable": false,
+        "nota": "al gusto"
+      }
+    ],
+    "preparacion": [
+      "Quita a las coles las hojas exteriores estropeadas, recorta la base y córtalas por la mitad a lo largo.",
+      "Mézclalas en un bol con el aceite, sal y pimienta.",
+      "Coloca la rejilla en el recipiente y reparte las coles en una capa, con el corte hacia abajo las que puedas."
+    ],
+    "coccion": {
+      "rejilla": true,
+      "carga": {
+        "pesoPorZonaG": 400,
+        "grosorCm": null,
+        "colocacion": "Mitades en una capa sobre la rejilla, con el corte hacia abajo."
+      },
+      "fases": [
+        {
+          "funcion": "air-fry",
+          "temperaturaC": 200,
+          "minutos": 18,
+          "revisarDesdeMin": 15,
+          "rangoMin": [
+            15,
+            20
+          ],
+          "avisos": [
+            {
+              "minuto": 9,
+              "accion": "remover",
+              "texto": "Remueve las coles con una espátula o sacude el recipiente."
+            }
+          ]
+        }
+      ]
+    },
+    "final": [
+      "Alíñalas con el vinagre balsámico nada más sacarlas y sírvelas calientes."
+    ],
+    "criterio": {
+      "tipo": "vegetales",
+      "senal": "Las hojas exteriores están tostadas y crujientes y el corazón se atraviesa con un cuchillo sin esfuerzo."
+    },
+    "referencias": [
+      {
+        "fuente": "ninja-qsg-af300",
+        "dato": "Tabla Air Fry: 500 g de coles de Bruselas en mitades por zona, 1 cda de aceite, 200 °C, 15–20 min.",
+        "adaptacion": "Mismos ajustes y mismo corte. Cargamos 400 g para dos y las aliñamos con balsámico al servir; programamos 18 min y revisamos desde el 15."
+      },
+      {
+        "fuente": "aesan-2021-004",
+        "dato": "Vegetales: 70 °C durante 2 minutos en el centro.",
+        "adaptacion": "Sin cambios."
+      }
+    ],
+    "verificacion": "orientativa",
+    "foto": "coles-de-bruselas"
+  },
+  {
+    "id": "VE13",
+    "slug": "calabaza-asada",
+    "titulo": "Calabaza asada",
+    "descripcion": "Dados de calabaza dulces y tostados, con tomillo. Van igual de bien como guarnición que sobre una ensalada templada.",
+    "categoria": "verduras-guarniciones",
+    "etiquetas": [
+      "basico"
+    ],
+    "raciones": {
+      "base": 2,
+      "min": 1,
+      "max": 4,
+      "maxPorZona": 3,
+      "reparto": "En un recipiente caben bien hasta 3 raciones (unos 750 g) en una capa. Para 4, reparte los dados entre los dos recipientes y usa Match Cook con los mismos ajustes."
+    },
+    "preparacionMin": 12,
+    "ingredientes": [
+      {
+        "nombre": "Calabaza",
+        "cantidad": 500,
+        "unidad": "g",
+        "escalable": true,
+        "nota": "tipo cacahuete, pelada y sin semillas, en dados de 2,5 cm"
+      },
+      {
+        "nombre": "Aceite de oliva virgen extra",
+        "cantidad": 15,
+        "unidad": "ml",
+        "escalable": true
+      },
+      {
+        "nombre": "Tomillo seco",
+        "cantidad": 5,
+        "unidad": "ml",
+        "escalable": true
+      },
+      {
+        "nombre": "Nuez moscada",
+        "cantidad": null,
+        "unidad": null,
+        "escalable": false,
+        "nota": "una pizca, opcional"
+      },
+      {
+        "nombre": "Sal y pimienta negra",
+        "cantidad": null,
+        "unidad": null,
+        "escalable": false,
+        "nota": "al gusto"
+      }
+    ],
+    "preparacion": [
+      "Pela la calabaza, retira las semillas y córtala en dados de unos 2,5 cm, lo más parejos que puedas.",
+      "Mézclalos en un bol con el aceite, el tomillo, la nuez moscada, sal y pimienta.",
+      "Coloca la rejilla en el recipiente y reparte los dados en una capa nivelada."
+    ],
+    "coccion": {
+      "rejilla": true,
+      "carga": {
+        "pesoPorZonaG": 500,
+        "grosorCm": 2.5,
+        "colocacion": "Dados en una capa nivelada sobre la rejilla; pueden tocarse, pero no amontonarse."
+      },
+      "fases": [
+        {
+          "funcion": "air-fry",
+          "temperaturaC": 200,
+          "minutos": 22,
+          "revisarDesdeMin": 20,
+          "rangoMin": [
+            20,
+            25
+          ],
+          "avisos": [
+            {
+              "minuto": 8,
+              "accion": "remover",
+              "texto": "Remueve los dados con una espátula o sacude el recipiente."
+            },
+            {
+              "minuto": 15,
+              "accion": "remover",
+              "texto": "Remueve otra vez con cuidado: ya están tiernos y se rompen."
+            }
+          ]
+        }
+      ]
+    },
+    "final": [
+      "Sírvela caliente como guarnición, o déjala templar para añadirla a una ensalada."
+    ],
+    "criterio": {
+      "tipo": "vegetales",
+      "senal": "Los dados están caramelizados en las aristas y se aplastan fácilmente con un tenedor."
+    },
+    "referencias": [
+      {
+        "fuente": "ninja-qsg-af300",
+        "dato": "Tabla Air Fry: 500–750 g de calabaza en dados de 2,5 cm por zona, 1 cda de aceite, 200 °C, 20–25 min.",
+        "adaptacion": "Mismos ajustes y mismo corte. Cargamos 500 g para dos, el extremo bajo de la tabla, con tomillo; programamos 22 min y revisamos desde el 20."
+      },
+      {
+        "fuente": "aesan-2021-004",
+        "dato": "Vegetales: 70 °C durante 2 minutos en el centro.",
+        "adaptacion": "Sin cambios."
+      }
+    ],
+    "verificacion": "orientativa",
+    "foto": "calabaza-asada"
+  },
+  {
+    "id": "VE14",
+    "slug": "pimientos-asados",
+    "titulo": "Pimientos asados",
+    "descripcion": "Pimientos rojos asados enteros, pelados y aliñados con aceite, ajo y sal. Sirven de guarnición, para tostas o para una ensalada.",
+    "categoria": "verduras-guarniciones",
+    "etiquetas": [
+      "basico"
+    ],
+    "raciones": {
+      "base": 2,
+      "min": 1,
+      "max": 4,
+      "maxPorZona": 2,
+      "reparto": "En un recipiente caben dos pimientos enteros sin montarse, dos raciones. Para 3 o 4, pon dos pimientos en cada recipiente y usa Match Cook con los mismos ajustes."
+    },
+    "preparacionMin": 5,
+    "reposoMin": 10,
+    "ingredientes": [
+      {
+        "nombre": "Pimientos rojos",
+        "cantidad": 2,
+        "unidad": "ud",
+        "escalable": true,
+        "nota": "enteros, de unos 200 g, de pared gruesa",
+        "formas": [
+          "Pimiento rojo",
+          "Pimientos rojos"
+        ]
+      },
+      {
+        "nombre": "Aceite de oliva virgen extra",
+        "cantidad": 30,
+        "unidad": "ml",
+        "escalable": true,
+        "nota": "la mitad para untarlos y la mitad para aliñar"
+      },
+      {
+        "nombre": "Ajo",
+        "cantidad": 1,
+        "unidad": "ud",
+        "escalable": true,
+        "nota": "en láminas muy finas",
+        "formas": [
+          "Diente de ajo",
+          "Dientes de ajo"
+        ]
+      },
+      {
+        "nombre": "Vinagre de Jerez",
+        "cantidad": 5,
+        "unidad": "ml",
+        "escalable": true,
+        "nota": "opcional"
+      },
+      {
+        "nombre": "Sal",
+        "cantidad": null,
+        "unidad": null,
+        "escalable": false,
+        "nota": "al gusto"
+      }
+    ],
+    "preparacion": [
+      "Lava los pimientos, sécalos y úntalos enteros, con el rabo, con la mitad del aceite.",
+      "Coloca la rejilla en el recipiente y pon los pimientos tumbados, uno junto al otro, sin que se monten."
+    ],
+    "coccion": {
+      "rejilla": true,
+      "carga": {
+        "pesoPorZonaG": null,
+        "grosorCm": null,
+        "colocacion": "Dos pimientos enteros tumbados sobre la rejilla, sin montarse."
+      },
+      "fases": [
+        {
+          "funcion": "air-fry",
+          "temperaturaC": 200,
+          "minutos": 16,
+          "revisarDesdeMin": 14,
+          "avisos": [
+            {
+              "minuto": 8,
+              "accion": "voltear",
+              "texto": "Da la vuelta a los pimientos con unas pinzas."
+            }
+          ]
+        }
+      ]
+    },
+    "final": [
+      "Pasa los pimientos a un bol, tápalo con un plato y déjalos sudar 10 minutos: así la piel se despega sola.",
+      "Pélalos, quítales el rabo y las semillas y córtalos en tiras.",
+      "Alíñalos con el resto del aceite, el ajo, el vinagre y sal. Templados o fríos están igual de buenos."
+    ],
+    "criterio": {
+      "tipo": "vegetales",
+      "senal": "La piel está arrugada, con ampollas tostadas, y el pimiento cede al apretarlo con las pinzas."
+    },
+    "referencias": [
+      {
+        "fuente": "ninja-qsg-af300",
+        "dato": "Tabla Air Fry: 2 pimientos enteros por zona, sin aceite, 200 °C, 16 min.",
+        "adaptacion": "Mismos ajustes y misma cantidad. Los untamos con una cucharada de aceite, como pide la guía de la freidora con verduras frescas, los dejamos sudar 10 min tapados para pelarlos y añadimos un aliño propio. Revisamos desde el minuto 14."
+      },
+      {
+        "fuente": "aesan-2021-004",
+        "dato": "Vegetales: 70 °C durante 2 minutos en el centro.",
+        "adaptacion": "Sin cambios."
+      }
+    ],
+    "verificacion": "orientativa",
+    "foto": "pimientos-asados"
+  },
+  {
+    "id": "VE15",
+    "slug": "patatas-baby-al-limon-y-tomillo",
+    "titulo": "Patatas baby al limón y tomillo",
+    "descripcion": "Patatas nuevas con piel, asadas con limón, tomillo y ajo. Doradas por fuera, mantecosas por dentro y sin pelar nada.",
+    "categoria": "verduras-guarniciones",
+    "etiquetas": [
+      "basico"
+    ],
+    "raciones": {
+      "base": 2,
+      "min": 1,
+      "max": 4,
+      "maxPorZona": 2,
+      "reparto": "En un recipiente caben 500 g de patatas en una capa, dos raciones. Para 3 o 4, reparte las patatas entre los dos recipientes y usa Match Cook con los mismos ajustes."
+    },
+    "preparacionMin": 8,
+    "ingredientes": [
+      {
+        "nombre": "Patatas nuevas pequeñas",
+        "cantidad": 500,
+        "unidad": "g",
+        "escalable": true,
+        "nota": "con piel; las grandes, en mitades"
+      },
+      {
+        "nombre": "Aceite de oliva virgen extra",
+        "cantidad": 30,
+        "unidad": "ml",
+        "escalable": true
+      },
+      {
+        "nombre": "Zumo de limón",
+        "cantidad": 15,
+        "unidad": "ml",
+        "escalable": true,
+        "nota": "medio limón pequeño"
+      },
+      {
+        "nombre": "Ralladura de limón",
+        "cantidad": null,
+        "unidad": null,
+        "escalable": false,
+        "nota": "la de medio limón, al gusto"
+      },
+      {
+        "nombre": "Tomillo seco",
+        "cantidad": 5,
+        "unidad": "ml",
+        "escalable": true,
+        "nota": "o las hojas de unas ramitas de tomillo fresco"
+      },
+      {
+        "nombre": "Ajo",
+        "cantidad": 2,
+        "unidad": "ud",
+        "escalable": true,
+        "nota": "enteros, con piel y aplastados",
+        "formas": [
+          "Diente de ajo",
+          "Dientes de ajo"
+        ]
+      },
+      {
+        "nombre": "Sal y pimienta negra",
+        "cantidad": null,
+        "unidad": null,
+        "escalable": false,
+        "nota": "al gusto"
+      }
+    ],
+    "preparacion": [
+      "Lava las patatas y sécalas; van con piel. Corta por la mitad las que pasen de unos 3 cm para que todas tengan un tamaño parecido.",
+      "Mézclalas en un bol con el aceite, el zumo y la ralladura de limón, el tomillo, los ajos aplastados, sal y pimienta.",
+      "Coloca la rejilla en el recipiente y reparte las patatas y los ajos en una capa, dejando en el bol el aliño que sobre."
+    ],
+    "coccion": {
+      "rejilla": true,
+      "carga": {
+        "pesoPorZonaG": 500,
+        "grosorCm": null,
+        "colocacion": "Patatas en una capa sobre la rejilla, con el corte hacia abajo las que vayan en mitades."
+      },
+      "fases": [
+        {
+          "funcion": "roast",
+          "temperaturaC": 180,
+          "minutos": 20,
+          "revisarDesdeMin": 18,
+          "avisos": [
+            {
+              "minuto": 10,
+              "accion": "remover",
+              "texto": "Remueve las patatas con una espátula o sacude el recipiente."
+            }
+          ]
+        }
+      ]
+    },
+    "final": [
+      "Sírvelas calientes junto con los ajos asados y, si quieres, un poco más de ralladura de limón."
+    ],
+    "criterio": {
+      "tipo": "vegetales",
+      "senal": "La piel está dorada y algo arrugada y un cuchillo entra hasta el centro de la patata más grande sin resistencia."
+    },
+    "referencias": [
+      {
+        "fuente": "ninja-qsg-af300",
+        "dato": "Receta de la guía: 500 g de patatas nuevas con piel, 2 cda de aceite, limón y tomillo, Roast 180 °C, 20 min, agitando a los 10 min.",
+        "adaptacion": "Mismos ajustes y misma cantidad. Las patatas más grandes van en mitades y añadimos ajo con piel; revisamos desde el minuto 18."
+      },
+      {
+        "fuente": "aesan-2021-004",
+        "dato": "Vegetales: 70 °C durante 2 minutos en el centro.",
+        "adaptacion": "Sin cambios."
+      }
+    ],
+    "verificacion": "orientativa",
+    "foto": "patatas-baby-al-limon-y-tomillo"
+  },
+  {
+    "id": "VE16",
+    "slug": "mazorcas-de-maiz",
+    "titulo": "Mazorcas con mantequilla de pimentón",
+    "descripcion": "Mazorcas tostadas y jugosas con una mantequilla de pimentón que se funde al untarla. Para comer con las manos.",
+    "categoria": "verduras-guarniciones",
+    "etiquetas": [
+      "para-compartir"
+    ],
+    "raciones": {
+      "base": 2,
+      "min": 1,
+      "max": 4,
+      "maxPorZona": 4,
+      "reparto": "En un recipiente caben hasta cuatro mazorcas en una capa, así que no hace falta repartir. Si son muy grandes y se montan, pásalas a los dos recipientes y usa Match Cook con los mismos ajustes."
+    },
+    "preparacionMin": 8,
+    "ingredientes": [
+      {
+        "nombre": "Mazorcas de maíz frescas",
+        "cantidad": 2,
+        "unidad": "ud",
+        "escalable": true,
+        "nota": "enteras, sin hojas ni barbas; o partidas en dos medias",
+        "formas": [
+          "Mazorca de maíz fresca",
+          "Mazorcas de maíz frescas"
+        ]
+      },
+      {
+        "nombre": "Aceite de oliva suave",
+        "cantidad": 15,
+        "unidad": "ml",
+        "escalable": true
+      },
+      {
+        "nombre": "Mantequilla",
+        "cantidad": 30,
+        "unidad": "g",
+        "escalable": true,
+        "nota": "blanda, a temperatura ambiente",
+        "origen": [
+          "lacteo"
+        ]
+      },
+      {
+        "nombre": "Pimentón dulce",
+        "cantidad": 5,
+        "unidad": "ml",
+        "escalable": true,
+        "nota": "o ahumado"
+      },
+      {
+        "nombre": "Sal",
+        "cantidad": null,
+        "unidad": null,
+        "escalable": false,
+        "nota": "al gusto"
+      }
+    ],
+    "preparacion": [
+      "Saca la mantequilla de la nevera con tiempo y trabájala con un tenedor junto con el pimentón y una pizca de sal hasta tener una pasta. Resérvala a temperatura ambiente.",
+      "Quita a las mazorcas las hojas y las barbas, sécalas y úntalas con el aceite.",
+      "Coloca la rejilla en el recipiente y pon las mazorcas tumbadas en una capa; si no caben enteras, pártelas por la mitad."
+    ],
+    "coccion": {
+      "rejilla": true,
+      "carga": {
+        "pesoPorZonaG": null,
+        "grosorCm": null,
+        "colocacion": "Mazorcas tumbadas en una capa sobre la rejilla, sin montarse."
+      },
+      "fases": [
+        {
+          "funcion": "air-fry",
+          "temperaturaC": 200,
+          "minutos": 14,
+          "revisarDesdeMin": 12,
+          "rangoMin": [
+            12,
+            15
+          ],
+          "avisos": [
+            {
+              "minuto": 7,
+              "accion": "voltear",
+              "texto": "Da la vuelta a las mazorcas con unas pinzas."
+            }
+          ]
+        }
+      ]
+    },
+    "final": [
+      "Pasa las mazorcas a un plato y úntalas, aún calientes, con la mantequilla de pimentón para que se funda encima.",
+      "Sírvelas enseguida, con un poco más de sal si hace falta."
+    ],
+    "criterio": {
+      "tipo": "vegetales",
+      "senal": "Los granos están hinchados, de un amarillo intenso y con algunas zonas tostadas, y sueltan jugo al pincharlos."
+    },
+    "referencias": [
+      {
+        "fuente": "ninja-qsg-af300",
+        "dato": "Tabla Air Fry: 4 mazorcas enteras sin hojas por zona, 1 cda de aceite, 200 °C, 12–15 min.",
+        "adaptacion": "Mismos ajustes. Cargamos 2 mazorcas para dos raciones y las servimos con una mantequilla de pimentón propia que se unta fuera de la freidora; programamos 14 min y revisamos desde el 12."
+      },
+      {
+        "fuente": "aesan-2021-004",
+        "dato": "Vegetales: 70 °C durante 2 minutos en el centro.",
+        "adaptacion": "Sin cambios."
+      }
+    ],
+    "verificacion": "orientativa",
+    "foto": "mazorcas-de-maiz"
+  }
+]

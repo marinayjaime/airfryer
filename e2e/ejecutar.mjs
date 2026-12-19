@@ -1,0 +1,711 @@
+// Comprobaciones de extremo a extremo sobre el build de producción.
+//
+//   npm run build && npm run e2e            (Chromium y WebKit)
+//   npm run e2e -- chromium                 (solo un navegador)
+//
+// Sirve `dist` con `vite preview` bajo /airfryer/, recorre la app a 320, 390 y
+// 1440 px y comprueba búsqueda, filtros, raciones, persistencia, teclado, modo
+// oscuro, el reloj de dos zonas y el funcionamiento sin conexión. WebKit aquí
+// es el motor de Playwright en el ordenador: no equivale a probar un iPhone.
+
+import { spawn, spawnSync } from 'node:child_process';
+import { mkdirSync, readFileSync, readdirSync } from 'node:fs';
+import { dirname, join } from 'node:path';
+import { fileURLToPath } from 'node:url';
+import { chromium, webkit } from 'playwright';
+
+const raiz = join(dirname(fileURLToPath(import.meta.url)), '..');
+const capturas = join(raiz, 'e2e', 'capturas');
+const PUERTO = 4319;
+const BASE = `http://localhost:${PUERTO}/airfryer/`;
+const MIN = 60_000;
+const motores = { chromium, webkit };
+const elegidos = process.argv.slice(2).filter((a) => a in motores);
+const lista = elegidos.length > 0 ? elegidos : Object.keys(motores);
+
+mkdirSync(capturas, { recursive: true });
+
+function compilar(sello) {
+  const r = spawnSync('npx', ['vite', 'build'], { cwd: raiz, env: { ...process.env, SELLO: sello }, encoding: 'utf8' });
+  if (r.status !== 0) throw new Error(`No se pudo compilar:\n${r.stdout}\n${r.stderr}`);
+}
+
+async function servir() {
+  const proceso = spawn('npx', ['vite', 'preview', '--port', String(PUERTO), '--strictPort'], { cwd: raiz, stdio: 'pipe' });
+  for (let i = 0; i < 60; i += 1) {
+    try {
+      const r = await fetch(BASE);
+      if (r.ok) return proceso;
+    } catch {
+      // todavía arrancando
+    }
+    await new Promise((ok) => setTimeout(ok, 250));
+  }
+  proceso.kill();
+  throw new Error('El servidor de vista previa no ha arrancado');
+}
+
+/**
+ * Título visible → «título|ingredientes» normalizado, leído del catálogo. Sirve
+ * para comprobar que cada resultado de una búsqueda la justifica de verdad.
+ */
+const sinTildes = (t) =>
+  t
+    .toLowerCase()
+    .normalize('NFD')
+    .replace(/[\u0300-\u036f]/g, '');
+const TEXTO_DE_FICHA = (() => {
+  const dir = join(raiz, 'catalogo', 'recetas');
+  const recetas = readdirSync(dir).flatMap((f) => JSON.parse(readFileSync(join(dir, f), 'utf8')));
+  const menus = JSON.parse(readFileSync(join(raiz, 'catalogo', 'menus.json'), 'utf8'));
+  const ingredientes = (slug) => recetas.find((r) => r.slug === slug)?.ingredientes.map((i) => i.nombre) ?? [];
+  const mapa = new Map();
+  for (const r of recetas) mapa.set(r.titulo, sinTildes(`${r.titulo}|${ingredientes(r.slug).join(', ')}`));
+  for (const m of menus) {
+    const todos = m.zonas.flatMap((z) => ingredientes(z.receta));
+    mapa.set(m.titulo, sinTildes(`${m.titulo} ${m.zonas.map((z) => z.plato).join(' ')}|${todos.join(', ')}`));
+  }
+  return mapa;
+})();
+
+const resultados = [];
+function afirmar(condicion, mensaje) {
+  if (!condicion) throw new Error(mensaje);
+}
+
+async function prueba(motor, nombre, fn) {
+  const inicio = performance.now();
+  try {
+    await fn();
+    resultados.push({ motor, nombre, ok: true });
+    console.log(`  ✓ ${nombre} (${Math.round(performance.now() - inicio)} ms)`);
+  } catch (e) {
+    resultados.push({ motor, nombre, ok: false, error: String(e?.message ?? e).split('\n')[0] });
+    console.log(`  ✗ ${nombre}\n      ${String(e?.message ?? e).split('\n').slice(0, 3).join('\n      ')}`);
+  }
+}
+
+/** Página nueva que registra errores de consola y respuestas fallidas. */
+async function abrir(navegador, opciones = {}) {
+  const contexto = await navegador.newContext({
+    viewport: { width: 390, height: 844 },
+    locale: 'es-ES',
+    serviceWorkers: 'block',
+    ...opciones,
+  });
+  const pagina = await contexto.newPage();
+  const fallos = [];
+  pagina.on('pageerror', (e) => fallos.push(`error: ${e.message}`));
+  pagina.on('response', (r) => {
+    if (r.status() >= 400) fallos.push(`${r.status()} ${r.url()}`);
+  });
+  return { contexto, pagina, fallos };
+}
+
+const ir = async (pagina, hash) => {
+  await pagina.goto(BASE + hash);
+  await pagina.locator('#contenido h1').first().waitFor();
+};
+const desborde = (pagina) => pagina.evaluate(() => document.documentElement.scrollWidth - window.innerWidth);
+
+/** Avanza por el modo cocina hasta llegar al paso del reloj. */
+async function hastaElReloj(pagina) {
+  for (let i = 0; i < 15; i += 1) {
+    if (await pagina.locator('.reloj').count()) return;
+    await pagina.getByRole('button', { name: 'Siguiente' }).click();
+  }
+  throw new Error('No se llegó al paso de cocción');
+}
+
+const zona = (pagina, n) => pagina.locator('.zona-reloj').nth(n - 1);
+const estado = (pagina, n) => zona(pagina, n).locator('.estado').innerText();
+const tiempo = (pagina, n) => zona(pagina, n).locator('.tiempo').innerText();
+async function esperarTiempo(pagina, n, valor) {
+  await zona(pagina, n).locator('.tiempo', { hasText: valor }).waitFor({ timeout: 4000 });
+}
+
+async function recorrer(nombreMotor) {
+  const navegador = await motores[nombreMotor].launch();
+  console.log(`\n${nombreMotor} ${navegador.version()}`);
+  const P = (nombre, fn) => prueba(nombreMotor, nombre, fn);
+
+  // 1. Navegación y enlace directo en tres anchos ---------------------------
+  for (const [ancho, alto] of [
+    [320, 640],
+    [390, 844],
+    [1440, 900],
+  ]) {
+    await P(`navegación y enlace directo a ${ancho} px`, async () => {
+      const { contexto, pagina, fallos } = await abrir(navegador, { viewport: { width: ancho, height: alto } });
+      await ir(pagina, '#/recetas/pollo-al-limon');
+      afirmar((await pagina.locator('h1').innerText()) === 'Pollo al limón', 'el enlace directo no abre la ficha');
+      for (const hash of [
+        '#/',
+        '#/recetas',
+        '#/recetas/pollo-al-limon',
+        '#/dos-zonas',
+        '#/dos-zonas/tiras-de-pollo-con-patatas-fritas',
+        '#/guardadas',
+        '#/mi-freidora',
+        '#/cocina',
+      ]) {
+        await ir(pagina, hash);
+        const sobra = await desborde(pagina);
+        afirmar(sobra <= 0, `desborde horizontal de ${sobra} px en ${hash}`);
+        if (nombreMotor === 'chromium' || ancho !== 320) {
+          await pagina.screenshot({
+            path: join(capturas, `${nombreMotor}-${ancho}-${hash.replace(/[#/]+/g, '_') || 'inicio'}.png`),
+            fullPage: false,
+          });
+        }
+      }
+      // Navegación principal.
+      await ir(pagina, '#/');
+      const nav = pagina.getByRole('navigation', { name: 'Principal' });
+      for (const [enlace, titulo] of [
+        ['Recetas', '¿Qué tienes'],
+        ['Dos zonas', 'zonas'],
+        ['Guardadas', 'repetir'],
+        ['Inicio', '¿Qué toca'],
+      ]) {
+        await nav.getByRole('link', { name: enlace, exact: true }).click();
+        await pagina.locator('h1', { hasText: titulo }).waitFor();
+      }
+      // Objetivos táctiles de al menos 44 × 44 px.
+      for (const hash of ['#/', '#/recetas', '#/recetas/pollo-al-limon', '#/dos-zonas']) {
+        await ir(pagina, hash);
+        const pequenos = await pagina.evaluate(() =>
+          [...document.querySelectorAll('button, select, .boton, .boton-icono, .boton-flotante, .chip, .nav-enlace, .tarjeta-enlace, .fila-menu, summary, label.ingrediente, .volver, .enlace-seccion, input[type=search]')]
+            .map((el) => ({ el, r: el.getBoundingClientRect() }))
+            .filter(({ r }) => r.width > 0 && r.height > 0 && (r.height < 43.5 || r.width < 43.5))
+            .map(({ el, r }) => `${el.className || el.tagName} ${Math.round(r.width)}×${Math.round(r.height)}`),
+        );
+        afirmar(pequenos.length === 0, `objetivos táctiles pequeños en ${hash}: ${pequenos.slice(0, 4).join(', ')}`);
+      }
+      // Una ruta que no existe muestra una salida, no una pantalla en blanco.
+      await ir(pagina, '#/recetas/no-existe');
+      await pagina.getByRole('link', { name: 'Ver todas las recetas' }).waitFor();
+      afirmar(fallos.length === 0, `errores o respuestas fallidas: ${fallos.join(' | ')}`);
+      await contexto.close();
+    });
+  }
+
+  // 2. Búsqueda, filtros, ficha, raciones y persistencia --------------------
+  await P('«salmon» encuentra «salmón» y los filtros se combinan', async () => {
+    const { contexto, pagina } = await abrir(navegador);
+    await ir(pagina, '#/recetas');
+    const total = Number.parseInt(await pagina.getByRole('status').first().innerText(), 10);
+    afirmar(total === 96, `se esperaban 96 fichas y hay ${total}`);
+    await pagina.getByRole('searchbox').fill('salmon');
+    await pagina.locator('.tarjeta-titulo', { hasText: 'Salmón con mostaza' }).first().waitFor();
+    const titulos = await pagina.locator('.tarjeta-titulo').allInnerTexts();
+    afirmar(titulos.length >= 3, 'sin resultados para salmon');
+    // Cada resultado lleva salmón en el título o entre sus ingredientes.
+    const ajenos = titulos.filter((t) => !/salmon/.test(TEXTO_DE_FICHA.get(t) ?? ''));
+    afirmar(ajenos.length === 0, `resultados sin salmón: ${ajenos.join(', ')}`);
+    afirmar(titulos.some((t) => t.includes('Salmón')), '«salmon» no encuentra «Salmón»');
+    const conSalmon = titulos.length;
+    // Los filtros viven en una hoja inferior: se abre, se combinan y se cierra.
+    const botonFiltros = pagina.getByRole('button', { name: /^Filtros/ });
+    await botonFiltros.click();
+    const hoja = pagina.getByRole('dialog', { name: 'Filtros' });
+    await hoja.getByRole('button', { name: 'Hasta 20 min' }).click();
+    await hoja.getByRole('button', { name: 'Una zona' }).click();
+    const filtrados = await pagina.locator('.tarjeta').count();
+    afirmar(filtrados > 0 && filtrados < conSalmon, `los filtros no acotan (${conSalmon} → ${filtrados})`);
+    afirmar(
+      (await hoja.getByRole('button', { name: /^Ver \d+ resultados?$/ }).innerText()) ===
+        `Ver ${filtrados} ${filtrados === 1 ? 'resultado' : 'resultados'}`,
+      'la hoja no muestra el recuento',
+    );
+    afirmar(pagina.url().includes('tiempo=20') && pagina.url().includes('q=salmon'), 'los filtros no quedan en la URL');
+    // Escape cierra la hoja y devuelve el foco al botón que la abrió.
+    await pagina.keyboard.press('Escape');
+    await hoja.waitFor({ state: 'hidden' });
+    afirmar(
+      await botonFiltros.evaluate((el) => el === document.activeElement),
+      'el foco no vuelve al botón de filtros',
+    );
+    afirmar((await botonFiltros.getAttribute('aria-label')) === 'Filtros, 2 activos', 'el botón no indica los filtros activos');
+    await pagina.getByRole('button', { name: 'Quitar filtros' }).click();
+    afirmar((await pagina.locator('.tarjeta').count()) === 96, 'quitar filtros no restaura la lista');
+    // Búsqueda por ingrediente y categoría.
+    await pagina.getByRole('searchbox').fill('OREGANO');
+    await botonFiltros.click();
+    await hoja.getByRole('button', { name: 'Pollo y pavo' }).click();
+    await hoja.getByRole('button', { name: /^Ver \d+ resultado/ }).click();
+    await hoja.waitFor({ state: 'hidden' });
+    await pagina.locator('.tarjeta-titulo', { hasText: 'Pollo al limón' }).first().waitFor();
+    // Estado vacío con acción.
+    await pagina.getByRole('searchbox').fill('zzzz');
+    await pagina.getByRole('button', { name: 'Ver todas las recetas' }).click();
+    afirmar((await pagina.locator('.tarjeta').count()) === 96, 'el estado vacío no devuelve al listado');
+    // Dieta verificable.
+    await botonFiltros.click();
+    await hoja.getByRole('button', { name: 'Vegana' }).click();
+    await hoja.getByRole('button', { name: 'Cerrar filtros' }).click();
+    const veganas = await pagina.locator('.tarjeta-titulo').allInnerTexts();
+    afirmar(veganas.length > 0 && !veganas.some((t) => /pollo|salm|queso|croquetas/i.test(t)), 'filtro vegano dudoso');
+    // Enlace antiguo, sin los parámetros nuevos.
+    await ir(pagina, '#/recetas?categoria=postres-desayunos&tiempo=30');
+    const postres = await pagina.locator('.tarjeta').count();
+    afirmar(postres > 0 && postres < 10, `el enlace antiguo no filtra (${postres})`);
+    await contexto.close();
+  });
+
+  await P('selector de ingredientes, orden, favorito en la tarjeta y enlace compartido', async () => {
+    const { contexto, pagina } = await abrir(navegador, { viewport: { width: 426, height: 923 } });
+    // El estado de la referencia se abre con un enlace.
+    await ir(pagina, '#/recetas?ingrediente=pollo&orden=tiempo');
+    const boton = (nombre) => pagina.locator('.selector').getByRole('button', { name: nombre, exact: true });
+    afirmar((await boton('Pollo').getAttribute('aria-pressed')) === 'true', 'Pollo no aparece seleccionado');
+    await pagina.getByRole('heading', { name: 'Con pollo', exact: true }).waitFor();
+    const orden = pagina.getByRole('button', { name: /^Ordenar por/ });
+    const ordenActual = async () => (await orden.innerText()).trim();
+    afirmar((await ordenActual()) === 'Menos tiempo', 'el orden del enlace no se aplica');
+    const minutos = async () =>
+      (await pagina.locator('.tarjeta-tiempo .cifras').allInnerTexts()).map((t) => {
+        const h = /(\d+) h/.exec(t);
+        const m = /(\d+) min/.exec(t);
+        return (h ? Number(h[1]) * 60 : 0) + (m ? Number(m[1]) : 0);
+      });
+    const conPollo = await minutos();
+    afirmar(conPollo.length >= 8, `pocas fichas con pollo: ${conPollo.length}`);
+    afirmar(conPollo.every((m, i) => i === 0 || m >= conPollo[i - 1]), `no está ordenado por tiempo: ${conPollo.join(', ')}`);
+    const titulosPollo = await pagina.locator('.tarjeta-titulo').allInnerTexts();
+    afirmar(
+      titulosPollo.every((t) => /\bpollo\b/.test(TEXTO_DE_FICHA.get(t)?.split('|')[1] ?? '')),
+      'hay fichas sin pollo entre los ingredientes',
+    );
+    afirmar(!titulosPollo.some((t) => /pavo/i.test(t)), 'el pavo se cuela entre el pollo');
+    afirmar(titulosPollo.some((t) => t.includes(' con ')), 'no aparecen menús de dos zonas con pollo');
+    // Sin desborde: las cuatro opciones caben y la segunda fila asoma.
+    afirmar((await desborde(pagina)) <= 0, 'desborde horizontal en Recetas');
+    // Deseleccionar devuelve el catálogo completo.
+    await boton('Pollo').click();
+    afirmar((await boton('Pollo').getAttribute('aria-pressed')) === 'false', 'Pollo sigue seleccionado');
+    await pagina.getByRole('heading', { name: 'Todas', exact: true }).waitFor();
+    afirmar((await pagina.locator('.tarjeta').count()) === 96, 'deseleccionar no devuelve la lista completa');
+    afirmar(!pagina.url().includes('ingrediente='), 'el ingrediente sigue en la URL');
+    // Patata encuentra patatas; el orden por nombre queda en la URL.
+    await boton('Patata').click();
+    await pagina.getByRole('heading', { name: 'Con patata', exact: true }).waitFor();
+    const conPatata = await pagina.locator('.tarjeta-titulo').allInnerTexts();
+    afirmar(conPatata.includes('Patatas bravas'), '«Patata» no encuentra «Patatas bravas»');
+    afirmar(!conPatata.some((t) => /^Boniato/.test(t)), 'el boniato aparece como patata');
+    // El desplegable es propio: se abre, se recorre con las flechas y se cierra con Escape.
+    await orden.click();
+    const opciones = pagina.getByRole('listbox', { name: 'Ordenar por' });
+    afirmar((await opciones.getByRole('option').count()) === 3, 'faltan opciones de orden');
+    afirmar(
+      (await opciones.getByRole('option', { selected: true }).innerText()).trim() === 'Menos tiempo',
+      'la opción elegida no está marcada',
+    );
+    await pagina.keyboard.press('Escape');
+    await opciones.waitFor({ state: 'hidden' });
+    afirmar(await orden.evaluate((el) => el === document.activeElement), 'el foco no vuelve al desplegable');
+    await pagina.keyboard.press('ArrowDown');
+    await opciones.waitFor();
+    await pagina.keyboard.press('End');
+    await pagina.keyboard.press('Enter');
+    await opciones.waitFor({ state: 'hidden' });
+    afirmar((await ordenActual()) === 'Nombre', 'no se elige el orden con el teclado');
+    const porNombre = await pagina.locator('.tarjeta-titulo').allInnerTexts();
+    afirmar(
+      porNombre.join('|') === [...porNombre].sort((a, b) => a.localeCompare(b, 'es', { sensitivity: 'base' })).join('|'),
+      'no ordena por nombre',
+    );
+    afirmar(pagina.url().includes('ingrediente=patata') && pagina.url().includes('orden=nombre'), 'la URL no refleja el estado');
+    // El corazón guarda sin navegar.
+    const urlLista = pagina.url();
+    const corazon = pagina.getByRole('button', { name: 'Guardar Patatas bravas' });
+    await corazon.click();
+    afirmar((await corazon.getAttribute('aria-pressed')) === 'true', 'el corazón no guarda');
+    afirmar(pagina.url() === urlLista, 'el corazón ha navegado');
+    // Abrir una ficha desde abajo y volver: misma consulta, selección, orden y desplazamiento.
+    const ultima = pagina.locator('.tarjeta-enlace').last();
+    await ultima.scrollIntoViewIfNeeded();
+    const antes = await pagina.evaluate(() => window.scrollY);
+    afirmar(antes > 200, `la lista no se desplaza lo suficiente (${antes})`);
+    await ultima.click();
+    await pagina.locator('.ficha h1').waitFor();
+    afirmar((await pagina.evaluate(() => window.scrollY)) === 0, 'la ficha no empieza arriba');
+    await pagina.getByRole('link', { name: 'Volver', exact: true }).click();
+    await pagina.getByRole('heading', { name: 'Con patata', exact: true }).waitFor();
+    afirmar(pagina.url() === urlLista, `al volver cambia la URL: ${pagina.url()}`);
+    afirmar((await ordenActual()) === 'Nombre', 'al volver se pierde el orden');
+    afirmar((await boton('Patata').getAttribute('aria-pressed')) === 'true', 'al volver se pierde la selección');
+    await pagina.waitForFunction((y) => Math.abs(window.scrollY - y) <= 4, antes, { timeout: 3000 });
+    // El favorito sigue tras recargar.
+    await pagina.reload();
+    await pagina.locator('#contenido h1').waitFor();
+    afirmar(
+      (await pagina.getByRole('button', { name: 'Guardar Patatas bravas' }).getAttribute('aria-pressed')) === 'true',
+      'el favorito de la tarjeta no persiste',
+    );
+    await contexto.close();
+  });
+
+  await P('ficha: raciones, favoritos e ingredientes marcados sobreviven a la recarga', async () => {
+    const { contexto, pagina } = await abrir(navegador);
+    await ir(pagina, '#/recetas/pollo-al-limon');
+    const primero = pagina.locator('.ingrediente').first();
+    afirmar((await primero.innerText()).includes('2 pechugas'), 'cantidad base inesperada');
+    const tiempoAntes = await pagina.locator('.zona-ajustes .ajustes').innerText();
+    await pagina.getByRole('button', { name: 'Más raciones' }).click();
+    await pagina.getByRole('button', { name: 'Más raciones' }).click();
+    afirmar((await primero.innerText()).includes('4 pechugas'), 'las cantidades no se escalan');
+    afirmar((await pagina.locator('.reparto').innerText()).includes('Match Cook'), 'no explica el reparto en dos zonas');
+    afirmar(
+      (await pagina.locator('.zona-ajustes .ajustes').innerText()) === tiempoAntes,
+      'el tiempo o la temperatura cambian con las raciones',
+    );
+    await primero.locator('input').check();
+    await pagina.locator('.ingrediente').nth(3).locator('input').check();
+    await pagina.getByRole('button', { name: 'Guardar', exact: true }).click();
+    await pagina.getByRole('button', { name: 'Guardar', exact: true, pressed: true }).waitFor();
+    await pagina.reload();
+    await pagina.locator('h1').waitFor();
+    afirmar(await pagina.locator('.ingrediente input').first().isChecked(), 'el ingrediente marcado se pierde');
+    afirmar(await pagina.locator('.ingrediente input').nth(3).isChecked(), 'el segundo ingrediente marcado se pierde');
+    afirmar(!(await pagina.locator('.ingrediente input').nth(1).isChecked()), 'aparece marcado uno que no lo estaba');
+    afirmar((await pagina.locator('.raciones-valor').innerText()).startsWith('4'), 'las raciones no se conservan');
+    await pagina.getByRole('button', { name: 'Guardar', exact: true, pressed: true }).waitFor();
+    await ir(pagina, '#/guardadas');
+    await pagina.locator('.tarjeta-titulo', { hasText: 'Pollo al limón' }).waitFor();
+    // Almacenamiento dañado: la app se recupera con los valores por defecto.
+    await pagina.evaluate(() => {
+      localStorage.setItem('alpunto.v1.favoritos', '{esto no es json');
+      localStorage.setItem('alpunto.v1.cocina', '{"v":1,"paso":"x"}');
+      localStorage.setItem('alpunto.v1.ingredientes-marcados', '[1,2,3]');
+    });
+    await pagina.reload();
+    await pagina.getByRole('heading', { name: 'Aún no has guardado nada' }).waitFor();
+    await ir(pagina, '#/recetas/pollo-al-limon');
+    afirmar(!(await pagina.locator('.ingrediente input').first().isChecked()), 'no se recupera de marcas dañadas');
+    // Max Crisp: nunca en dos zonas ni con Match Cook.
+    await ir(pagina, '#/recetas/patatas-fritas-congeladas');
+    for (let i = 0; i < 2; i += 1) await pagina.getByRole('button', { name: 'Más raciones' }).click();
+    const reparto = await pagina.locator('.reparto').innerText();
+    afirmar(/Max Crisp solo funciona en una zona a la vez y no admite Match Cook/.test(reparto), `reparto: ${reparto}`);
+    afirmar((await pagina.locator('.zona-ajustes .sobretitulo').innerText()) === 'Zona 1', 'ofrece Max Crisp en dos zonas');
+    await contexto.close();
+  });
+
+  await P('teclado y modo oscuro', async () => {
+    const { contexto, pagina } = await abrir(navegador, { viewport: { width: 1280, height: 800 }, colorScheme: 'dark' });
+    await ir(pagina, '#/');
+    const fondo = await pagina.evaluate(() => getComputedStyle(document.body).backgroundColor);
+    afirmar(fondo === 'rgb(17, 17, 19)', `fondo oscuro inesperado: ${fondo}`);
+    const tinta = await pagina.evaluate(() => getComputedStyle(document.body).color);
+    afirmar(tinta === 'rgb(245, 245, 246)', `texto oscuro inesperado: ${tinta}`);
+    await pagina.screenshot({ path: join(capturas, `${nombreMotor}-oscuro-inicio.png`) });
+    // En WebKit, Tab solo recorre enlaces con Alt (preferencia de macOS).
+    const tab = nombreMotor === 'webkit' ? 'Alt+Tab' : 'Tab';
+    await pagina.keyboard.press(tab);
+    afirmar(
+      (await pagina.evaluate(() => document.activeElement?.textContent?.trim())) === 'Saltar al contenido',
+      'el primer foco no es el enlace de salto',
+    );
+    let llego = false;
+    for (let i = 0; i < 8 && !llego; i += 1) {
+      await pagina.keyboard.press(tab);
+      llego = (await pagina.evaluate(() => document.activeElement?.textContent?.trim())) === 'Recetas';
+    }
+    afirmar(llego, 'no se llega a «Recetas» con el teclado');
+    const contorno = await pagina.evaluate(() => getComputedStyle(document.activeElement).outlineStyle);
+    afirmar(contorno !== 'none', 'el foco no es visible');
+    await pagina.keyboard.press('Enter');
+    await pagina.locator('h1', { hasText: '¿Qué tienes' }).waitFor();
+    afirmar(await pagina.evaluate(() => document.activeElement?.tagName === 'H1'), 'el foco no pasa al título de la página');
+    // Buscar y abrir una ficha solo con teclado.
+    await pagina.getByRole('searchbox').focus();
+    await pagina.keyboard.type('merluza con costra');
+    await pagina.locator('.tarjeta-enlace').first().focus();
+    await pagina.keyboard.press('Enter');
+    await pagina.locator('h1', { hasText: 'Merluza con costra' }).waitFor();
+    await pagina.getByRole('button', { name: 'Guardar', exact: true }).focus();
+    await pagina.keyboard.press('Space');
+    await pagina.getByRole('button', { name: 'Guardar', exact: true, pressed: true }).waitFor();
+    await pagina.locator('.ingrediente input').first().focus();
+    await pagina.keyboard.press('Space');
+    afirmar(await pagina.locator('.ingrediente input').first().isChecked(), 'no se marca un ingrediente con el teclado');
+    await pagina.screenshot({ path: join(capturas, `${nombreMotor}-oscuro-ficha.png`) });
+    await contexto.close();
+  });
+
+  // 3. Reloj de dos zonas ---------------------------------------------------
+  await P('menú M01: 35 min en total, 20 de cocción, pollo 18 min con 2 de espera', async () => {
+    const { contexto, pagina } = await abrir(navegador);
+    await ir(pagina, '#/dos-zonas');
+    const tarjeta = pagina.locator('.tarjeta-menu', { hasText: 'Pollo al limón con patatas baby' });
+    afirmar((await tarjeta.locator('.tarjeta-tiempo .cifras').innerText()) === '35 min', 'el menú no dura 35 min en la lista');
+    const zonas = await tarjeta.locator('.zona-breve').allInnerTexts();
+    afirmar(zonas.length === 2, `preparaciones en la tarjeta: ${zonas.length}`);
+    afirmar(/Pollo al limón/.test(zonas[0]) && /18 min · espera 2 min/.test(zonas[0]), `zona 1: ${zonas[0]}`);
+    afirmar(/Patatas baby/.test(zonas[1]) && /20 min/.test(zonas[1]) && !/espera/.test(zonas[1]), `zona 2: ${zonas[1]}`);
+    await tarjeta.getByRole('link').click();
+    await pagina.locator('h1', { hasText: 'Pollo al limón con patatas baby' }).waitFor();
+    afirmar((await pagina.locator('.ficha-cabecera .tarjeta-tiempo').innerText()).includes('35 min en total'), 'total distinto de 35 min');
+    const datos = await pagina.locator('.datos').innerText();
+    afirmar(/Cocción\s+20 min/.test(datos), `cocción: ${datos}`);
+    const pie = await pagina.locator('.barras figcaption').innerText();
+    afirmar(/empieza la zona 2; la zona 1 se activa a los 2 min\. Total, 20 min/.test(pie), `Smart Finish: ${pie}`);
+    // Las barras acaban juntas: la del pollo lleva un tramo de espera delante.
+    const barras = await pagina.locator('.barra-fila').evaluateAll((filas) =>
+      filas.map((f) => {
+        const pista = f.querySelector('.barra-pista').getBoundingClientRect();
+        const coccion = f.querySelector('.barra-coccion').getBoundingClientRect();
+        return { fin: Math.round(pista.right - coccion.right), ancho: coccion.width, espera: !!f.querySelector('.barra-espera') };
+      }),
+    );
+    afirmar(barras.every((b) => b.fin === 0), 'las barras no acaban a la vez');
+    afirmar(barras[0].espera && !barras[1].espera && barras[0].ancho < barras[1].ancho, 'la espera no está en la zona 1');
+    await contexto.close();
+  });
+
+  await P('Smart Finish 22 y 14: espera de 8 min, mismo final, avisos, pausa, ajuste y restauración', async () => {
+    const { contexto, pagina, fallos } = await abrir(navegador);
+    await pagina.clock.install({ time: new Date('2026-12-19T20:00:00') });
+    await ir(pagina, '#/dos-zonas/tiras-de-pollo-con-patatas-fritas');
+    const resumen = await pagina.locator('.barras figcaption').innerText();
+    afirmar(/empieza la zona 2; la zona 1 se activa a los 8 min\. Total, 22 min/.test(resumen), `resumen: ${resumen}`);
+    await pagina.getByRole('button', { name: 'Empezar a cocinar' }).click();
+    await pagina.locator('.cocina').waitFor();
+    // Anterior y Siguiente.
+    await pagina.getByRole('button', { name: 'Siguiente' }).click();
+    await pagina.getByText('Paso 2 de').waitFor();
+    await pagina.getByRole('button', { name: 'Anterior' }).click();
+    await pagina.getByText('Paso 1 de').waitFor();
+    await hastaElReloj(pagina);
+    afirmar((await estado(pagina, 1)) === 'Sin iniciar', 'estado inicial');
+    await pagina.getByRole('button', { name: 'Iniciar' }).click();
+    await esperarTiempo(pagina, 2, '22:00');
+    afirmar((await estado(pagina, 1)) === 'En espera', `zona 1: ${await estado(pagina, 1)}`);
+    afirmar((await estado(pagina, 2)) === 'Cocinando', `zona 2: ${await estado(pagina, 2)}`);
+    afirmar((await zona(pagina, 1).innerText()).includes('Empieza en 08:00'), 'no indica la espera de 8 min');
+
+    // A los 8 min arranca la zona 1 y a las dos les queda lo mismo.
+    await pagina.clock.fastForward(8 * MIN);
+    await esperarTiempo(pagina, 1, '14:00');
+    await esperarTiempo(pagina, 2, '14:00');
+    afirmar((await estado(pagina, 1)) === 'Cocinando', 'la zona 1 no arranca a los 8 min');
+    // Aviso del minuto 8 de la zona 2 (cuenta desde su inicio).
+    const avisos = pagina.locator('.cocina-avisos .aviso-cocina');
+    await avisos.first().waitFor();
+    afirmar((await avisos.count()) === 1, `avisos a los 8 min: ${await avisos.count()}`);
+    afirmar((await avisos.first().innerText()).includes('Zona 2'), 'el aviso no es de la zona 2');
+    await pagina.screenshot({ path: join(capturas, `${nombreMotor}-cocina-reloj.png`), fullPage: true });
+    await avisos.first().getByRole('button', { name: 'Hecho' }).click();
+    await pagina.waitForFunction(() => document.querySelectorAll('.cocina-avisos .aviso-cocina').length === 0);
+
+    // Pausa y reanudación: el tiempo en pausa no cuenta.
+    await pagina.getByRole('button', { name: 'Pausar' }).click();
+    await pagina.clock.fastForward(5 * MIN);
+    await pagina.waitForTimeout(400);
+    afirmar((await tiempo(pagina, 2)) === '14:00', `en pausa avanza: ${await tiempo(pagina, 2)}`);
+    afirmar((await estado(pagina, 2)) === 'En pausa', 'no muestra la pausa');
+    await pagina.getByRole('button', { name: 'Reanudar' }).click();
+
+    // Segundo plano: 7 min sin que nadie «cuente» y una recarga en medio.
+    await pagina.clock.fastForward(7 * MIN);
+    await pagina.evaluate(() => document.dispatchEvent(new Event('visibilitychange')));
+    await esperarTiempo(pagina, 2, '07:00');
+    // Minuto 15 del plan: aviso del minuto 7 de la zona 1 (8 de espera + 7) y del 15 de la zona 2.
+    await pagina.waitForFunction(() => document.querySelectorAll('.cocina-avisos .aviso-cocina').length === 2);
+    const textos = await avisos.allInnerTexts();
+    afirmar(textos.some((t) => t.includes('Zona 1') && t.includes('minuto 7')), `falta el aviso de la zona 1: ${textos}`);
+    afirmar(textos.some((t) => t.includes('Zona 2') && t.includes('minuto 15')), `falta el aviso de la zona 2: ${textos}`);
+
+    // Sesión restaurada tras recargar: mismos tiempos y avisos pendientes.
+    await pagina.reload();
+    await pagina.locator('.reloj').waitFor();
+    await esperarTiempo(pagina, 1, '07:00');
+    afirmar((await estado(pagina, 1)) === 'Cocinando', 'tras recargar no sigue cocinando');
+    afirmar((await avisos.count()) === 2, 'los avisos pendientes se pierden al recargar');
+    for (let i = 0; i < 2; i += 1) await avisos.first().getByRole('button', { name: 'Hecho' }).click();
+
+    // Ajuste de minutos por zona.
+    await zona(pagina, 1).getByRole('button', { name: '+1 min' }).click();
+    await esperarTiempo(pagina, 1, '08:00');
+    afirmar((await tiempo(pagina, 2)) === '07:00', 'el ajuste toca la otra zona');
+    await zona(pagina, 1).getByRole('button', { name: '−1 min' }).click();
+    await esperarTiempo(pagina, 1, '07:00');
+
+    // Desde otra pantalla se puede retomar.
+    await ir(pagina, '#/guardadas');
+    await pagina.getByRole('link', { name: /Retomar|Estás cocinando/ }).first().click();
+    await pagina.locator('.reloj').waitFor();
+
+    // Final: tiempo cumplido y comprobación del punto.
+    await pagina.clock.fastForward(7 * MIN + 2000);
+    await pagina.locator('.comprobacion-activa').waitFor();
+    afirmar((await estado(pagina, 1)) === 'Terminada' && (await estado(pagina, 2)) === 'Terminada', 'no terminan a la vez');
+    const comprobacion = await pagina.locator('.comprobacion').innerText();
+    afirmar(comprobacion.includes('74 °C'), 'la comprobación final no cita el criterio de aves');
+    await pagina.screenshot({ path: join(capturas, `${nombreMotor}-cocina-final.png`), fullPage: true });
+    // +1 min con el reloj terminado lo vuelve a poner en marcha.
+    await zona(pagina, 2).getByRole('button', { name: '+1 min' }).click();
+    await pagina.waitForFunction(() => document.querySelectorAll('.zona-reloj .estado')[1]?.textContent === 'Cocinando');
+    afirmar((await estado(pagina, 1)) === 'Terminada', 'la otra zona no debería reactivarse');
+    // Reiniciar pide confirmación.
+    await pagina.getByRole('button', { name: 'Reiniciar' }).click();
+    await pagina.getByRole('button', { name: 'Sí, reiniciar' }).click();
+    await esperarTiempo(pagina, 2, '22:00');
+    afirmar((await estado(pagina, 2)) === 'Sin iniciar', 'reiniciar no vuelve al principio');
+    afirmar(fallos.length === 0, `errores: ${fallos.join(' | ')}`);
+    await contexto.close();
+  });
+
+  await P('empate en Smart Finish, Match Cook y receta individual', async () => {
+    const { contexto, pagina } = await abrir(navegador);
+    await pagina.clock.install({ time: new Date('2026-12-19T20:00:00') });
+    // Empate: 22 y 22 con temperaturas distintas.
+    await ir(pagina, '#/dos-zonas/pollo-a-la-mostaza-con-calabaza-asada');
+    afirmar((await pagina.locator('.barras figcaption').innerText()).includes('empiezan a la vez'), 'no explica el empate');
+    await pagina.getByRole('button', { name: 'Empezar a cocinar' }).click();
+    await hastaElReloj(pagina);
+    await pagina.getByRole('button', { name: 'Iniciar' }).click();
+    await esperarTiempo(pagina, 1, '22:00');
+    afirmar((await estado(pagina, 1)) === 'Cocinando' && (await estado(pagina, 2)) === 'Cocinando', 'en empate no arrancan las dos');
+    // Match Cook: mismos ajustes, sin espera. Empezar otra sesión pide confirmación.
+    await ir(pagina, '#/dos-zonas/salmon-con-mostaza-y-esparragos');
+    await pagina.getByRole('button', { name: 'Empezar a cocinar' }).click();
+    await pagina.getByRole('alertdialog').getByRole('button', { name: 'Empezar esta' }).click();
+    await pagina.locator('.cocina').waitFor();
+    for (let i = 0; i < 12 && !(await pagina.getByText('Pulsa Match Cook para copiar').count()); i += 1) {
+      await pagina.getByRole('button', { name: 'Siguiente' }).click();
+    }
+    await pagina.getByText('Pulsa Match Cook para copiar').waitFor();
+    await hastaElReloj(pagina);
+    await pagina.getByRole('button', { name: 'Iniciar' }).click();
+    await esperarTiempo(pagina, 2, '10:00');
+    afirmar((await estado(pagina, 1)) === 'Cocinando' && (await estado(pagina, 2)) === 'Cocinando', 'Match Cook con espera');
+    // Receta individual: un solo reloj, aviso a mitad y fin.
+    await ir(pagina, '#/recetas/pollo-al-limon');
+    await pagina.getByRole('button', { name: 'Empezar a cocinar' }).click();
+    await pagina.getByRole('alertdialog').getByRole('button', { name: 'Empezar esta' }).click();
+    await hastaElReloj(pagina);
+    afirmar((await pagina.locator('.zona-reloj').count()) === 1, 'una receta individual debe tener un reloj');
+    await pagina.getByRole('button', { name: 'Iniciar' }).click();
+    await pagina.clock.fastForward(9 * MIN);
+    await pagina.locator('.cocina-avisos .aviso-cocina').waitFor();
+    await pagina.clock.fastForward(9 * MIN + 1000);
+    await pagina.locator('.comprobacion-activa').waitFor();
+    // Hasta el final y terminar: la sesión se cierra.
+    for (let i = 0; i < 8 && (await pagina.getByRole('button', { name: 'Siguiente' }).count()); i += 1) {
+      await pagina.getByRole('button', { name: 'Siguiente' }).click();
+    }
+    await pagina.locator('.cocina-nav').getByRole('link', { name: 'Terminar' }).click();
+    await pagina.locator('h1', { hasText: 'Pollo al limón' }).waitFor();
+    await ir(pagina, '#/cocina');
+    await pagina.getByRole('heading', { name: 'No hay nada en marcha' }).waitFor();
+    await contexto.close();
+  });
+
+  // 4. PWA: manifest, iconos, sin conexión y actualización -------------------
+  await P('manifest, iconos y rutas bajo /airfryer/', async () => {
+    const { contexto, pagina } = await abrir(navegador);
+    await ir(pagina, '#/');
+    afirmar((await pagina.locator('html').getAttribute('lang')) === 'es-ES', 'lang distinto de es-ES');
+    const enlace = await pagina.locator('link[rel=manifest]').getAttribute('href');
+    const manifest = await (await pagina.request.get(new URL(enlace, BASE).href)).json();
+    afirmar(manifest.start_url === '/airfryer/' && manifest.scope === '/airfryer/', 'start_url o scope incorrectos');
+    afirmar(manifest.display === 'standalone' && manifest.lang === 'es-ES', 'display o lang incorrectos');
+    const esperados = { 'icons/icon-192.png': ['192x192', 'any'], 'icons/icon-512.png': ['512x512', 'any'], 'icons/icon-maskable-512.png': ['512x512', 'maskable'] };
+    afirmar(manifest.icons.length === 3, 'número de iconos inesperado');
+    for (const icono of manifest.icons) {
+      const [tamano, proposito] = esperados[icono.src] ?? [];
+      afirmar(icono.sizes === tamano && icono.purpose === proposito, `icono mal declarado: ${JSON.stringify(icono)}`);
+      const r = await pagina.request.get(new URL(icono.src, new URL(enlace, BASE)).href);
+      afirmar(r.ok() && r.headers()['content-type'] === 'image/png', `no carga ${icono.src}`);
+    }
+    const apple = pagina.locator('link[rel=apple-touch-icon]');
+    afirmar((await apple.getAttribute('href')) === '/airfryer/icons/apple-touch-icon.png', 'apple-touch-icon mal enlazado');
+    afirmar((await apple.getAttribute('sizes')) === '180x180', 'apple-touch-icon sin tamaño');
+    for (const ruta of ['icons/apple-touch-icon.png', 'favicon.ico', 'sw.js']) {
+      afirmar((await pagina.request.get(BASE + ruta)).ok(), `no carga ${ruta}`);
+    }
+    await contexto.close();
+  });
+
+  await P('sin conexión: aviso de disponibilidad, recarga, ficha no visitada, favoritos y reloj', async () => {
+    const { contexto, pagina } = await abrir(navegador, { serviceWorkers: 'allow' });
+    await ir(pagina, '#/');
+    await pagina.getByText('Lista para usarse sin conexión.').waitFor({ timeout: 20_000 });
+    await pagina.evaluate(() => navigator.serviceWorker.ready);
+    await contexto.setOffline(true);
+    await pagina.reload();
+    await pagina.locator('h1', { hasText: '¿Qué toca' }).waitFor();
+    // Ficha que no se ha visitado antes, por enlace directo y sin red.
+    await pagina.goto(`${BASE}#/recetas/merluza-con-costra`);
+    await pagina.reload();
+    await pagina.locator('h1', { hasText: 'Merluza con costra' }).waitFor();
+    afirmar((await pagina.locator('.pasos li').count()) > 3, 'faltan los pasos sin conexión');
+    await pagina.getByRole('button', { name: 'Guardar', exact: true }).click();
+    await pagina.reload();
+    await pagina.getByRole('button', { name: 'Guardar', exact: true, pressed: true }).waitFor();
+    await pagina.getByRole('button', { name: 'Empezar a cocinar' }).click();
+    await hastaElReloj(pagina);
+    await pagina.getByRole('button', { name: 'Iniciar' }).click();
+    await pagina.locator('.estado', { hasText: 'Cocinando' }).waitFor();
+    await pagina.reload();
+    await pagina.locator('.estado', { hasText: 'Cocinando' }).waitFor();
+    await pagina.goto(`${BASE}#/mi-freidora`);
+    await pagina.getByText('funciona sin conexión').waitFor();
+    await contexto.setOffline(false);
+    await contexto.close();
+  });
+
+  await P('actualización: se ofrece al terminar la sesión de cocina, no durante', async () => {
+    compilar('prueba-A');
+    const { contexto, pagina } = await abrir(navegador, { serviceWorkers: 'allow' });
+    await ir(pagina, '#/mi-freidora');
+    await pagina.locator('[data-sello]', { hasText: 'prueba-A' }).waitFor();
+    await pagina.evaluate(() => navigator.serviceWorker.ready);
+    await pagina.getByText('Lista para usarse sin conexión.').waitFor({ timeout: 20_000 });
+    // Segunda visita: la página ya está controlada por el service worker.
+    await pagina.reload();
+    await pagina.waitForFunction(() => navigator.serviceWorker.controller !== null);
+    // Empieza a cocinar y llega una versión nueva.
+    await ir(pagina, '#/recetas/pollo-al-limon');
+    await pagina.getByRole('button', { name: 'Empezar a cocinar' }).click();
+    await hastaElReloj(pagina);
+    await pagina.getByRole('button', { name: 'Iniciar' }).click();
+    compilar('prueba-B');
+    await pagina.evaluate(async () => (await navigator.serviceWorker.getRegistration())?.update());
+    await pagina.getByText('Podrás aplicarla cuando termines de cocinar').waitFor({ timeout: 20_000 });
+    afirmar((await pagina.getByRole('button', { name: 'Actualizar' }).count()) === 0, 'ofrece actualizar a media cocción');
+    afirmar((await estado(pagina, 1)) === 'Cocinando', 'la actualización interrumpe la sesión');
+    // Al terminar la sesión aparece el botón y se aplica.
+    await ir(pagina, '#/guardadas');
+    await pagina.getByRole('button', { name: 'Terminar la sesión' }).click();
+    // Aplicar la actualización recarga la página: se espera a esa carga antes de seguir.
+    await Promise.all([
+      pagina.waitForEvent('load', { timeout: 20_000 }),
+      pagina.getByRole('button', { name: 'Actualizar' }).click(),
+    ]);
+    await pagina.locator('#contenido h1').first().waitFor();
+    await pagina.goto(`${BASE}#/mi-freidora`);
+    await pagina.locator('[data-sello]', { hasText: 'prueba-B' }).waitFor({ timeout: 20_000 });
+    await contexto.close();
+  });
+
+  await navegador.close();
+}
+
+let servidor;
+try {
+  compilar('e2e');
+  servidor = await servir();
+  for (const nombre of lista) await recorrer(nombre);
+} finally {
+  servidor?.kill();
+  // Deja `dist` como un build normal.
+  spawnSync('npx', ['vite', 'build'], { cwd: raiz });
+}
+
+const fallidas = resultados.filter((r) => !r.ok);
+console.log(`\n${resultados.length - fallidas.length} de ${resultados.length} comprobaciones superadas.`);
+for (const f of fallidas) console.log(`  ✗ [${f.motor}] ${f.nombre}: ${f.error}`);
+process.exit(fallidas.length > 0 ? 1 : 0);

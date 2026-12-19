@@ -1,0 +1,1624 @@
+[
+  {
+    "id": "PP01",
+    "slug": "pollo-al-limon",
+    "titulo": "Pollo al limón",
+    "descripcion": "Pechugas jugosas con ajo, limón y orégano. Diez minutos de marinado mientras preparas la guarnición y a la freidora.",
+    "categoria": "pollo-pavo",
+    "etiquetas": [
+      "marinado",
+      "basico"
+    ],
+    "raciones": {
+      "base": 2,
+      "min": 1,
+      "max": 4,
+      "maxPorZona": 2,
+      "reparto": "En un recipiente caben bien dos pechugas en una capa. Para 3 o 4 raciones reparte las pechugas entre los dos recipientes y usa Match Cook con los mismos ajustes."
+    },
+    "preparacionMin": 12,
+    "reposoMin": 3,
+    "ingredientes": [
+      {
+        "nombre": "Pechugas de pollo",
+        "cantidad": 2,
+        "unidad": "ud",
+        "escalable": true,
+        "nota": "de unos 150 g y 2,5 cm de grosor",
+        "origen": [
+          "carne"
+        ],
+        "formas": [
+          "Pechuga de pollo",
+          "Pechugas de pollo"
+        ]
+      },
+      {
+        "nombre": "Zumo de limón",
+        "cantidad": 30,
+        "unidad": "ml",
+        "escalable": true,
+        "nota": "medio limón"
+      },
+      {
+        "nombre": "Ralladura de limón",
+        "cantidad": null,
+        "unidad": null,
+        "escalable": false,
+        "nota": "la de medio limón, al gusto"
+      },
+      {
+        "nombre": "Ajo",
+        "cantidad": 1,
+        "unidad": "ud",
+        "escalable": true,
+        "nota": "rallado",
+        "formas": [
+          "Diente de ajo",
+          "Dientes de ajo"
+        ]
+      },
+      {
+        "nombre": "Aceite de oliva virgen extra",
+        "cantidad": 15,
+        "unidad": "ml",
+        "escalable": true
+      },
+      {
+        "nombre": "Orégano seco",
+        "cantidad": 5,
+        "unidad": "ml",
+        "escalable": true
+      },
+      {
+        "nombre": "Sal y pimienta negra",
+        "cantidad": null,
+        "unidad": null,
+        "escalable": false,
+        "nota": "al gusto"
+      }
+    ],
+    "preparacion": [
+      "Si las pechugas son muy gruesas por un extremo, aplánalas un poco con la mano para que tengan un grosor parejo de unos 2,5 cm.",
+      "Mezcla el zumo y la ralladura de limón con el ajo, el aceite, el orégano, sal y pimienta. Unta las pechugas y déjalas marinar 10 minutos.",
+      "Coloca la rejilla en el recipiente y pon las pechugas escurridas en una sola capa, sin que se toquen."
+    ],
+    "coccion": {
+      "rejilla": true,
+      "carga": {
+        "pesoPorZonaG": 300,
+        "grosorCm": 2.5,
+        "colocacion": "Dos pechugas en una capa sobre la rejilla, separadas entre sí."
+      },
+      "fases": [
+        {
+          "funcion": "air-fry",
+          "temperaturaC": 200,
+          "minutos": 18,
+          "revisarDesdeMin": 15,
+          "rangoMin": [
+            15,
+            18
+          ],
+          "avisos": [
+            {
+              "minuto": 9,
+              "accion": "voltear",
+              "texto": "Da la vuelta a las pechugas con unas pinzas."
+            }
+          ]
+        }
+      ]
+    },
+    "final": [
+      "Deja reposar las pechugas 3 minutos fuera del recipiente antes de cortarlas.",
+      "Sírvelas en lonchas con un chorrito de limón fresco."
+    ],
+    "criterio": {
+      "tipo": "aves",
+      "senal": "La carne está blanca y firme hasta el centro y los jugos salen transparentes."
+    },
+    "referencias": [
+      {
+        "fuente": "ninja-qsg-af300",
+        "dato": "Tabla Air Fry: 2 pechugas de pollo de 150 g por zona, pinceladas con aceite, 200 °C, 15–18 min.",
+        "adaptacion": "Mismos ajustes. Se programa el extremo alto del intervalo por el marinado húmedo y se revisa desde el minuto 15."
+      },
+      {
+        "fuente": "aesan-2021-004",
+        "dato": "Carne de aves: 74 °C en el centro del producto.",
+        "adaptacion": "Sin cambios."
+      }
+    ],
+    "verificacion": "orientativa",
+    "foto": "pollo-al-limon"
+  },
+  {
+    "id": "PP02",
+    "slug": "contramuslos-al-pimenton",
+    "titulo": "Contramuslos al pimentón",
+    "descripcion": "Contramuslos con hueso y piel, untados con pimentón de la Vera, ajo y orégano. La piel sale tostada y la carne, jugosa junto al hueso.",
+    "categoria": "pollo-pavo",
+    "etiquetas": [
+      "especiado",
+      "basico"
+    ],
+    "raciones": {
+      "base": 2,
+      "min": 1,
+      "max": 4,
+      "maxPorZona": 2,
+      "reparto": "En un recipiente caben cuatro contramuslos en una capa, que son dos raciones. Para 3 o 4 raciones repártelos entre los dos recipientes y usa Match Cook con los mismos ajustes."
+    },
+    "preparacionMin": 10,
+    "reposoMin": 3,
+    "ingredientes": [
+      {
+        "nombre": "Contramuslos de pollo con hueso y piel",
+        "cantidad": 4,
+        "unidad": "ud",
+        "escalable": true,
+        "nota": "unos 750 g en total",
+        "origen": [
+          "carne"
+        ],
+        "formas": [
+          "Contramuslo de pollo con hueso y piel",
+          "Contramuslos de pollo con hueso y piel"
+        ]
+      },
+      {
+        "nombre": "Pimentón dulce de la Vera",
+        "cantidad": 10,
+        "unidad": "ml",
+        "escalable": true
+      },
+      {
+        "nombre": "Ajo en polvo",
+        "cantidad": 5,
+        "unidad": "ml",
+        "escalable": true
+      },
+      {
+        "nombre": "Orégano seco",
+        "cantidad": 5,
+        "unidad": "ml",
+        "escalable": true
+      },
+      {
+        "nombre": "Aceite de oliva virgen extra",
+        "cantidad": 15,
+        "unidad": "ml",
+        "escalable": true
+      },
+      {
+        "nombre": "Sal y pimienta negra",
+        "cantidad": null,
+        "unidad": null,
+        "escalable": false,
+        "nota": "al gusto"
+      }
+    ],
+    "preparacion": [
+      "Seca bien los contramuslos con papel de cocina, sobre todo la piel: cuanto más seca, mejor se tuesta.",
+      "Mezcla el aceite con el pimentón, el ajo en polvo, el orégano, sal y pimienta. Unta los contramuslos por todas partes, también por debajo de la piel si se deja.",
+      "Coloca la rejilla en el recipiente y pon los contramuslos con la piel hacia abajo, en una capa y sin amontonar."
+    ],
+    "coccion": {
+      "rejilla": true,
+      "carga": {
+        "pesoPorZonaG": 750,
+        "grosorCm": null,
+        "colocacion": "Cuatro contramuslos en una capa sobre la rejilla, primero con la piel hacia abajo."
+      },
+      "fases": [
+        {
+          "funcion": "air-fry",
+          "temperaturaC": 200,
+          "minutos": 26,
+          "revisarDesdeMin": 22,
+          "rangoMin": [
+            22,
+            28
+          ],
+          "avisos": [
+            {
+              "minuto": 13,
+              "accion": "voltear",
+              "texto": "Da la vuelta a los contramuslos para que la piel quede hacia arriba."
+            }
+          ]
+        }
+      ]
+    },
+    "final": [
+      "Deja reposar los contramuslos 3 minutos fuera del recipiente.",
+      "Sírvelos con una ensalada verde o unas patatas."
+    ],
+    "criterio": {
+      "tipo": "aves",
+      "senal": "La piel está tostada y, al pinchar junto al hueso, la carne se separa con facilidad y los jugos salen transparentes, sin rastro rosado."
+    },
+    "referencias": [
+      {
+        "fuente": "ninja-qsg-af300",
+        "dato": "Tabla Air Fry: 4 contramuslos de pollo con hueso (800 g) por zona, pincelados con aceite, 200 °C, 22–28 min.",
+        "adaptacion": "Mismos ajustes con unos 750 g y adobo seco de pimentón. Se programan 26 min con vuelta a mitad y se revisa desde el minuto 22."
+      },
+      {
+        "fuente": "aesan-2021-004",
+        "dato": "Carne de aves: 74 °C en el centro del producto.",
+        "adaptacion": "Sin cambios."
+      }
+    ],
+    "verificacion": "orientativa",
+    "foto": "contramuslos-al-pimenton"
+  },
+  {
+    "id": "PP03",
+    "slug": "pollo-al-ajillo",
+    "titulo": "Pollo al ajillo sin sartén",
+    "descripcion": "Contramuslos deshuesados con ajo laminado, tomillo y aceite de oliva. El ajo entra a media cocción para que se dore sin amargar.",
+    "categoria": "pollo-pavo",
+    "etiquetas": [
+      "basico"
+    ],
+    "raciones": {
+      "base": 2,
+      "min": 1,
+      "max": 4,
+      "maxPorZona": 2,
+      "reparto": "Cuatro contramuslos deshuesados y extendidos llenan un recipiente en una capa. Para 3 o 4 raciones repártelos entre los dos recipientes, con su parte de ajo en cada uno, y usa Match Cook con los mismos ajustes."
+    },
+    "preparacionMin": 10,
+    "reposoMin": 3,
+    "ingredientes": [
+      {
+        "nombre": "Contramuslos de pollo deshuesados",
+        "cantidad": 4,
+        "unidad": "ud",
+        "escalable": true,
+        "nota": "unos 550 g en total",
+        "origen": [
+          "carne"
+        ],
+        "formas": [
+          "Contramuslo de pollo deshuesado",
+          "Contramuslos de pollo deshuesados"
+        ]
+      },
+      {
+        "nombre": "Ajo",
+        "cantidad": 4,
+        "unidad": "ud",
+        "escalable": true,
+        "nota": "en láminas finas",
+        "formas": [
+          "Diente de ajo",
+          "Dientes de ajo"
+        ]
+      },
+      {
+        "nombre": "Aceite de oliva virgen extra",
+        "cantidad": 30,
+        "unidad": "ml",
+        "escalable": true,
+        "nota": "la mitad para el pollo y la mitad para el ajo"
+      },
+      {
+        "nombre": "Tomillo seco",
+        "cantidad": 5,
+        "unidad": "ml",
+        "escalable": true
+      },
+      {
+        "nombre": "Perejil fresco",
+        "cantidad": null,
+        "unidad": null,
+        "escalable": false,
+        "nota": "picado, al gusto, para servir"
+      },
+      {
+        "nombre": "Sal y pimienta negra",
+        "cantidad": null,
+        "unidad": null,
+        "escalable": false,
+        "nota": "al gusto"
+      }
+    ],
+    "preparacion": [
+      "Lamina los ajos y déjalos en un cuenco pequeño con la mitad del aceite y el tomillo, a temperatura ambiente: se añaden a media cocción para que no se quemen.",
+      "Seca los contramuslos, ábrelos para que queden planos y úntalos con el resto del aceite, sal y pimienta.",
+      "Coloca la rejilla en el recipiente y pon los contramuslos extendidos en una capa."
+    ],
+    "coccion": {
+      "rejilla": true,
+      "carga": {
+        "pesoPorZonaG": 550,
+        "grosorCm": null,
+        "colocacion": "Cuatro contramuslos deshuesados, abiertos y en una capa sobre la rejilla."
+      },
+      "fases": [
+        {
+          "funcion": "air-fry",
+          "temperaturaC": 200,
+          "minutos": 20,
+          "revisarDesdeMin": 18,
+          "rangoMin": [
+            18,
+            22
+          ],
+          "avisos": [
+            {
+              "minuto": 10,
+              "accion": "voltear",
+              "texto": "Da la vuelta al pollo y reparte por encima el ajo laminado con su aceite."
+            }
+          ]
+        }
+      ]
+    },
+    "final": [
+      "Deja reposar el pollo 3 minutos y espolvoréalo con perejil picado.",
+      "Sírvelo con el ajo dorado por encima y pan para acompañar."
+    ],
+    "criterio": {
+      "tipo": "aves",
+      "senal": "El pollo está dorado y firme, sin zonas rosadas al cortar la parte más gruesa, y el ajo queda de color dorado claro."
+    },
+    "referencias": [
+      {
+        "fuente": "ninja-qsg-af300",
+        "dato": "Tabla Air Fry: 4 contramuslos de pollo deshuesados (600 g) por zona, pincelados con aceite, 200 °C, 18–22 min.",
+        "adaptacion": "Mismos ajustes con unos 550 g. Se programan 20 min y el ajo laminado, con su aceite a temperatura ambiente, se añade al dar la vuelta en el minuto 10 para que no se queme. Se revisa desde el minuto 18."
+      },
+      {
+        "fuente": "aesan-2021-004",
+        "dato": "Carne de aves: 74 °C en el centro del producto.",
+        "adaptacion": "Sin cambios."
+      }
+    ],
+    "verificacion": "orientativa",
+    "foto": "pollo-al-ajillo"
+  },
+  {
+    "id": "PP04",
+    "slug": "alitas-crujientes",
+    "titulo": "Alitas de pollo crujientes",
+    "descripcion": "Alitas partidas con pimentón y ajo, removidas dos veces para que se doren por todos lados. Para comer con las manos.",
+    "categoria": "pollo-pavo",
+    "etiquetas": [
+      "para-compartir",
+      "especiado"
+    ],
+    "raciones": {
+      "base": 2,
+      "min": 1,
+      "max": 4,
+      "maxPorZona": 3,
+      "reparto": "En un recipiente caben hasta 3 raciones, unos 900 g de alitas, si las remueves bien. Para 4 raciones repártelas entre los dos recipientes y usa Match Cook con los mismos ajustes."
+    },
+    "preparacionMin": 10,
+    "ingredientes": [
+      {
+        "nombre": "Alitas de pollo partidas",
+        "cantidad": 600,
+        "unidad": "g",
+        "escalable": true,
+        "nota": "muslitos y medias alas, sin las puntas",
+        "origen": [
+          "carne"
+        ]
+      },
+      {
+        "nombre": "Aceite de oliva virgen extra",
+        "cantidad": 10,
+        "unidad": "ml",
+        "escalable": true
+      },
+      {
+        "nombre": "Pimentón dulce",
+        "cantidad": 5,
+        "unidad": "ml",
+        "escalable": true
+      },
+      {
+        "nombre": "Ajo en polvo",
+        "cantidad": 5,
+        "unidad": "ml",
+        "escalable": true
+      },
+      {
+        "nombre": "Sal y pimienta negra",
+        "cantidad": null,
+        "unidad": null,
+        "escalable": false,
+        "nota": "al gusto"
+      },
+      {
+        "nombre": "Limón",
+        "cantidad": 1,
+        "unidad": "ud",
+        "escalable": false,
+        "nota": "en gajos, para servir; con uno hay de sobra",
+        "formas": [
+          "Limón",
+          "Limones"
+        ]
+      }
+    ],
+    "preparacion": [
+      "Si las alitas vienen enteras, córtalas por la articulación y desecha las puntas. Sécalas muy bien con papel de cocina.",
+      "Mézclalas en un cuenco con el aceite, el pimentón, el ajo en polvo, sal y pimienta hasta que queden cubiertas por igual.",
+      "Coloca la rejilla en el recipiente y reparte las alitas en una capa, lo más separadas que puedas."
+    ],
+    "coccion": {
+      "rejilla": true,
+      "carga": {
+        "pesoPorZonaG": 600,
+        "grosorCm": null,
+        "colocacion": "Alitas partidas en una capa sobre la rejilla, con algo de hueco entre ellas."
+      },
+      "fases": [
+        {
+          "funcion": "air-fry",
+          "temperaturaC": 200,
+          "minutos": 30,
+          "revisarDesdeMin": 26,
+          "rangoMin": [
+            30,
+            33
+          ],
+          "avisos": [
+            {
+              "minuto": 10,
+              "accion": "remover",
+              "texto": "Remueve las alitas con unas pinzas y sepáralas."
+            },
+            {
+              "minuto": 20,
+              "accion": "remover",
+              "texto": "Remueve otra vez y deja arriba las menos doradas."
+            }
+          ]
+        }
+      ]
+    },
+    "final": [
+      "Comprueba el punto en la pieza más gruesa, junto al hueso.",
+      "Sírvelas enseguida, con los gajos de limón."
+    ],
+    "criterio": {
+      "tipo": "aves",
+      "senal": "La piel está dorada y crujiente y la carne se despega del hueso sin esfuerzo, sin jugos rosados."
+    },
+    "referencias": [
+      {
+        "fuente": "ninja-qsg-af300",
+        "dato": "Tabla Air Fry: 1 kg de alitas de pollo (muslitos y medias alas) por zona con 1 cucharada de aceite, 200 °C, 30–33 min.",
+        "adaptacion": "Se cocinan 600 g para dos en lugar de 1 kg, con aliño seco propio. Se mantienen los 30 min de la tabla, pero al ir el recipiente menos cargado se revisa desde el minuto 26."
+      },
+      {
+        "fuente": "aesan-2021-004",
+        "dato": "Carne de aves: 74 °C en el centro del producto.",
+        "adaptacion": "Sin cambios."
+      }
+    ],
+    "verificacion": "orientativa",
+    "foto": "alitas-crujientes"
+  },
+  {
+    "id": "PP05",
+    "slug": "filetes-de-pollo-empanados",
+    "titulo": "Filetes de pollo empanados",
+    "descripcion": "Filetes finos de pechuga con el empanado de siempre: harina, huevo y pan rallado. Unas pulverizaciones de aceite bastan para que se doren.",
+    "categoria": "pollo-pavo",
+    "etiquetas": [
+      "rebozado",
+      "basico"
+    ],
+    "raciones": {
+      "base": 2,
+      "min": 1,
+      "max": 4,
+      "maxPorZona": 2,
+      "reparto": "Cuatro filetes finos ocupan todo el recipiente en una capa. Para 3 o 4 raciones repártelos entre los dos recipientes y usa Match Cook con los mismos ajustes."
+    },
+    "preparacionMin": 15,
+    "ingredientes": [
+      {
+        "nombre": "Pechugas de pollo",
+        "cantidad": 2,
+        "unidad": "ud",
+        "escalable": true,
+        "nota": "de unos 150 g, abiertas en dos filetes de 1 cm cada una",
+        "origen": [
+          "carne"
+        ],
+        "formas": [
+          "Pechuga de pollo",
+          "Pechugas de pollo"
+        ]
+      },
+      {
+        "nombre": "Harina de trigo",
+        "cantidad": 30,
+        "unidad": "g",
+        "escalable": true
+      },
+      {
+        "nombre": "Huevo",
+        "cantidad": 1,
+        "unidad": "ud",
+        "escalable": true,
+        "nota": "batido",
+        "origen": [
+          "huevo"
+        ],
+        "formas": [
+          "Huevo",
+          "Huevos"
+        ]
+      },
+      {
+        "nombre": "Pan rallado",
+        "cantidad": 60,
+        "unidad": "g",
+        "escalable": true
+      },
+      {
+        "nombre": "Ajo en polvo",
+        "cantidad": 5,
+        "unidad": "ml",
+        "escalable": true
+      },
+      {
+        "nombre": "Aceite de oliva en espray",
+        "cantidad": null,
+        "unidad": null,
+        "escalable": false,
+        "nota": "3 o 4 pulverizaciones por cara"
+      },
+      {
+        "nombre": "Sal y pimienta negra",
+        "cantidad": null,
+        "unidad": null,
+        "escalable": false,
+        "nota": "al gusto"
+      }
+    ],
+    "preparacion": [
+      "Abre cada pechuga por la mitad a lo largo para sacar dos filetes y aplánalos entre dos hojas de papel de horno hasta dejarlos de 1 cm. Salpimiéntalos.",
+      "Mezcla el pan rallado con el ajo en polvo. Pasa los filetes por harina, por el huevo batido y por el pan rallado, apretando para que el empanado se pegue.",
+      "Coloca la rejilla en el recipiente, pon los filetes en una capa sin montarlos y pulverízalos con aceite por arriba."
+    ],
+    "coccion": {
+      "rejilla": true,
+      "carga": {
+        "pesoPorZonaG": 300,
+        "grosorCm": 1,
+        "colocacion": "Cuatro filetes empanados en una capa sobre la rejilla, sin montarse."
+      },
+      "fases": [
+        {
+          "funcion": "air-fry",
+          "temperaturaC": 200,
+          "minutos": 14,
+          "revisarDesdeMin": 12,
+          "avisos": [
+            {
+              "minuto": 7,
+              "accion": "voltear",
+              "texto": "Da la vuelta a los filetes y pulveriza con aceite la otra cara."
+            }
+          ]
+        }
+      ]
+    },
+    "final": [
+      "Pásalos un minuto a un plato con papel de cocina para que no se ablanden por debajo.",
+      "Sírvelos recién hechos, con una ensalada."
+    ],
+    "criterio": {
+      "tipo": "aves",
+      "senal": "El empanado está dorado y seco por las dos caras y la carne, blanca y firme al cortar el filete más grueso."
+    },
+    "referencias": [
+      {
+        "fuente": "ninja-qsg-af300",
+        "dato": "Tabla Air Fry: 2 pechugas de pollo de 150 g por zona, 200 °C, 15–18 min. Receta de la guía: lomo de cerdo empanado de 1 cm de grosor, Roast 200 °C, 15 min, con vuelta en el minuto 8.",
+        "adaptacion": "Filete fino de pollo de 1 cm, empanado, en Air Fry a 200 °C: 14 min con vuelta a mitad, por ser más fino que una pechuga entera. Se revisa desde el minuto 12."
+      },
+      {
+        "fuente": "aesan-2021-004",
+        "dato": "Carne de aves: 74 °C en el centro del producto.",
+        "adaptacion": "Sin cambios."
+      }
+    ],
+    "verificacion": "orientativa",
+    "foto": "filetes-de-pollo-empanados"
+  },
+  {
+    "id": "PP06",
+    "slug": "tiras-de-pollo-con-panko",
+    "titulo": "Tiras de pollo crujientes con panko",
+    "descripcion": "Tiras de pechuga rebozadas en panko con un punto de pimentón, crujientes por fuera y tiernas por dentro. Se mojan en una salsa fría de yogur y mostaza.",
+    "categoria": "pollo-pavo",
+    "etiquetas": [
+      "rebozado",
+      "con-salsa",
+      "para-compartir"
+    ],
+    "raciones": {
+      "base": 2,
+      "min": 1,
+      "max": 4,
+      "maxPorZona": 2,
+      "reparto": "Las tiras de dos raciones llenan el recipiente en una capa. Para 3 o 4 raciones repártelas entre los dos recipientes y usa Match Cook con los mismos ajustes."
+    },
+    "preparacionMin": 15,
+    "ingredientes": [
+      {
+        "nombre": "Pechuga de pollo",
+        "cantidad": 300,
+        "unidad": "g",
+        "escalable": true,
+        "nota": "en tiras de 2 cm de grosor",
+        "origen": [
+          "carne"
+        ]
+      },
+      {
+        "nombre": "Harina de trigo",
+        "cantidad": 30,
+        "unidad": "g",
+        "escalable": true
+      },
+      {
+        "nombre": "Huevo",
+        "cantidad": 1,
+        "unidad": "ud",
+        "escalable": true,
+        "nota": "batido",
+        "origen": [
+          "huevo"
+        ],
+        "formas": [
+          "Huevo",
+          "Huevos"
+        ]
+      },
+      {
+        "nombre": "Panko",
+        "cantidad": 60,
+        "unidad": "g",
+        "escalable": true
+      },
+      {
+        "nombre": "Pimentón dulce",
+        "cantidad": 5,
+        "unidad": "ml",
+        "escalable": true
+      },
+      {
+        "nombre": "Aceite de oliva en espray",
+        "cantidad": null,
+        "unidad": null,
+        "escalable": false,
+        "nota": "3 o 4 pulverizaciones por cara"
+      },
+      {
+        "nombre": "Yogur natural",
+        "cantidad": 125,
+        "unidad": "g",
+        "escalable": true,
+        "nota": "sin azúcar, para la salsa",
+        "origen": [
+          "lacteo"
+        ]
+      },
+      {
+        "nombre": "Mostaza de Dijon",
+        "cantidad": 10,
+        "unidad": "ml",
+        "escalable": true,
+        "nota": "para la salsa"
+      },
+      {
+        "nombre": "Sal y pimienta negra",
+        "cantidad": null,
+        "unidad": null,
+        "escalable": false,
+        "nota": "al gusto"
+      }
+    ],
+    "preparacion": [
+      "Corta la pechuga en tiras de unos 2 cm de grosor y salpimiéntalas. Mezcla el panko con el pimentón.",
+      "Pasa las tiras por harina, por el huevo batido y por el panko, apretando un poco para que se adhiera.",
+      "Mezcla el yogur con la mostaza y una pizca de sal y guarda la salsa en la nevera.",
+      "Coloca la rejilla en el recipiente, reparte las tiras en una capa sin que se toquen y pulverízalas con aceite."
+    ],
+    "coccion": {
+      "rejilla": true,
+      "carga": {
+        "pesoPorZonaG": 300,
+        "grosorCm": 2,
+        "colocacion": "Tiras rebozadas en una capa sobre la rejilla, sin tocarse."
+      },
+      "fases": [
+        {
+          "funcion": "air-fry",
+          "temperaturaC": 200,
+          "minutos": 14,
+          "revisarDesdeMin": 12,
+          "avisos": [
+            {
+              "minuto": 7,
+              "accion": "voltear",
+              "texto": "Da la vuelta a las tiras y pulveriza con aceite la otra cara."
+            }
+          ]
+        }
+      ]
+    },
+    "final": [
+      "Parte la tira más gruesa para comprobar el punto.",
+      "Sírvelas recién hechas con la salsa de yogur y mostaza para mojar."
+    ],
+    "criterio": {
+      "tipo": "aves",
+      "senal": "El panko está dorado y crujiente y, al partir la tira más gruesa, la carne se ve blanca y jugosa, sin zonas rosadas."
+    },
+    "referencias": [
+      {
+        "fuente": "ninja-qsg-af300",
+        "dato": "Receta de la guía: varitas de pescado caseras empanadas, en tiras de 2,5 × 10 cm, Air Fry 210 °C, 15 min con vuelta. Tabla Air Fry: 2 pechugas de pollo de 150 g por zona, 200 °C, 15–18 min.",
+        "adaptacion": "Pollo en tiras de 2 cm en lugar de pescado, rebozado en panko. Se cocina a 200 °C porque es el máximo de Air Fry en el DD102EU: 14 min con vuelta a mitad, revisando desde el minuto 12."
+      },
+      {
+        "fuente": "aesan-2021-004",
+        "dato": "Carne de aves: 74 °C en el centro del producto.",
+        "adaptacion": "Sin cambios."
+      }
+    ],
+    "verificacion": "orientativa",
+    "foto": "tiras-de-pollo-con-panko"
+  },
+  {
+    "id": "PP07",
+    "slug": "fajitas-de-pollo",
+    "titulo": "Fajitas de pollo",
+    "descripcion": "Tiras de pollo, pimiento y cebolla con comino y pimentón, todo junto en el recipiente. Las tortillas se templan aparte y cada uno se monta la suya en la mesa.",
+    "categoria": "pollo-pavo",
+    "etiquetas": [
+      "especiado",
+      "para-compartir"
+    ],
+    "raciones": {
+      "base": 2,
+      "min": 1,
+      "max": 4,
+      "maxPorZona": 2,
+      "reparto": "El relleno de dos raciones ocupa un recipiente sin amontonarse. Para 3 o 4 raciones repártelo entre los dos recipientes y usa Match Cook con los mismos ajustes."
+    },
+    "preparacionMin": 15,
+    "ingredientes": [
+      {
+        "nombre": "Pechuga de pollo",
+        "cantidad": 300,
+        "unidad": "g",
+        "escalable": true,
+        "nota": "en tiras de 1 cm",
+        "origen": [
+          "carne"
+        ]
+      },
+      {
+        "nombre": "Pimiento rojo",
+        "cantidad": 1,
+        "unidad": "ud",
+        "escalable": true,
+        "nota": "en tiras",
+        "formas": [
+          "Pimiento rojo",
+          "Pimientos rojos"
+        ]
+      },
+      {
+        "nombre": "Cebolla",
+        "cantidad": 0.5,
+        "unidad": "ud",
+        "escalable": true,
+        "nota": "en tiras",
+        "formas": [
+          "Cebolla",
+          "Cebollas"
+        ]
+      },
+      {
+        "nombre": "Aceite de oliva virgen extra",
+        "cantidad": 15,
+        "unidad": "ml",
+        "escalable": true
+      },
+      {
+        "nombre": "Pimentón dulce",
+        "cantidad": 5,
+        "unidad": "ml",
+        "escalable": true
+      },
+      {
+        "nombre": "Comino molido",
+        "cantidad": 5,
+        "unidad": "ml",
+        "escalable": true
+      },
+      {
+        "nombre": "Ajo en polvo",
+        "cantidad": 5,
+        "unidad": "ml",
+        "escalable": true
+      },
+      {
+        "nombre": "Zumo de limón",
+        "cantidad": 15,
+        "unidad": "ml",
+        "escalable": true,
+        "nota": "para aliñar al final, fuera del recipiente"
+      },
+      {
+        "nombre": "Tortillas de trigo",
+        "cantidad": 4,
+        "unidad": "ud",
+        "escalable": true,
+        "nota": "pequeñas, templadas fuera de la freidora",
+        "formas": [
+          "Tortilla de trigo",
+          "Tortillas de trigo"
+        ]
+      },
+      {
+        "nombre": "Sal y pimienta negra",
+        "cantidad": null,
+        "unidad": null,
+        "escalable": false,
+        "nota": "al gusto"
+      }
+    ],
+    "preparacion": [
+      "Corta la pechuga, el pimiento y la cebolla en tiras de un grosor parecido, de 1 cm más o menos.",
+      "Mézclalo todo en un cuenco con el aceite, el pimentón, el comino, el ajo en polvo, sal y pimienta.",
+      "Coloca la rejilla en el recipiente y reparte la mezcla en una capa lo más uniforme posible."
+    ],
+    "coccion": {
+      "rejilla": true,
+      "carga": {
+        "pesoPorZonaG": 550,
+        "grosorCm": null,
+        "colocacion": "Pollo y verduras mezclados y extendidos sobre la rejilla en una capa uniforme."
+      },
+      "fases": [
+        {
+          "funcion": "air-fry",
+          "temperaturaC": 200,
+          "minutos": 20,
+          "avisos": [
+            {
+              "minuto": 10,
+              "accion": "remover",
+              "texto": "Remueve bien para que el pollo y la verdura cambien de sitio."
+            },
+            {
+              "minuto": 15,
+              "accion": "remover",
+              "texto": "Remueve de nuevo y vuelve a extender la mezcla."
+            }
+          ]
+        }
+      ]
+    },
+    "final": [
+      "Comprueba el punto en las tiras de pollo más gruesas, pasa el relleno a una fuente y alíñalo con el zumo de limón.",
+      "Templa las tortillas fuera de la freidora: en una sartén sin aceite o unos segundos en el microondas.",
+      "Lleva la fuente a la mesa y rellena las tortillas al momento."
+    ],
+    "criterio": {
+      "tipo": "aves",
+      "senal": "El pollo está blanco hasta el centro y con los bordes dorados, y el pimiento y la cebolla quedan tiernos y algo tostados."
+    },
+    "referencias": [
+      {
+        "fuente": "ninja-qsg-af300",
+        "dato": "Receta de la guía: fajitas de pollo con tiras de 3 pechugas, cebolla y 2 pimientos, 4 cucharadas de aceite, Air Fry 200 °C, 20 min, removiendo a los 10 y a los 15 min.",
+        "adaptacion": "Mismos ajustes con cantidad para dos (300 g de pechuga, 1 pimiento y media cebolla, unos 550 g) y mezcla de especias propia. Las tortillas se templan fuera de la freidora."
+      },
+      {
+        "fuente": "aesan-2021-004",
+        "dato": "Carne de aves: 74 °C en el centro del producto.",
+        "adaptacion": "Sin cambios."
+      }
+    ],
+    "verificacion": "orientativa",
+    "foto": "fajitas-de-pollo"
+  },
+  {
+    "id": "PP08",
+    "slug": "brochetas-de-pollo",
+    "titulo": "Brochetas de pollo y pimiento",
+    "descripcion": "Dados de pechuga marinados con limón, pimentón y orégano, ensartados con pimiento en brochetas cortas que caben tumbadas en el recipiente.",
+    "categoria": "pollo-pavo",
+    "etiquetas": [
+      "marinado"
+    ],
+    "raciones": {
+      "base": 2,
+      "min": 1,
+      "max": 4,
+      "maxPorZona": 2,
+      "reparto": "Cuatro brochetas cortas caben en un recipiente sin tocarse. Para 3 o 4 raciones repártelas entre los dos recipientes y usa Match Cook con los mismos ajustes."
+    },
+    "preparacionMin": 25,
+    "ingredientes": [
+      {
+        "nombre": "Pechuga de pollo",
+        "cantidad": 300,
+        "unidad": "g",
+        "escalable": true,
+        "nota": "en dados de 2,5 cm",
+        "origen": [
+          "carne"
+        ]
+      },
+      {
+        "nombre": "Pimiento rojo",
+        "cantidad": 1,
+        "unidad": "ud",
+        "escalable": true,
+        "nota": "en trozos de 2,5 cm",
+        "formas": [
+          "Pimiento rojo",
+          "Pimientos rojos"
+        ]
+      },
+      {
+        "nombre": "Aceite de oliva virgen extra",
+        "cantidad": 15,
+        "unidad": "ml",
+        "escalable": true
+      },
+      {
+        "nombre": "Zumo de limón",
+        "cantidad": 15,
+        "unidad": "ml",
+        "escalable": true
+      },
+      {
+        "nombre": "Pimentón dulce",
+        "cantidad": 5,
+        "unidad": "ml",
+        "escalable": true
+      },
+      {
+        "nombre": "Orégano seco",
+        "cantidad": 5,
+        "unidad": "ml",
+        "escalable": true
+      },
+      {
+        "nombre": "Ajo",
+        "cantidad": 1,
+        "unidad": "ud",
+        "escalable": true,
+        "nota": "rallado",
+        "formas": [
+          "Diente de ajo",
+          "Dientes de ajo"
+        ]
+      },
+      {
+        "nombre": "Sal y pimienta negra",
+        "cantidad": null,
+        "unidad": null,
+        "escalable": false,
+        "nota": "al gusto"
+      }
+    ],
+    "preparacion": [
+      "Comprueba que las brochetas no pasan de 15 cm para que quepan tumbadas en el recipiente; si hace falta, córtalas. Si son de madera, déjalas en remojo mientras se marina el pollo.",
+      "Mezcla los dados de pollo con el aceite, el zumo de limón, el pimentón, el orégano, el ajo, sal y pimienta y déjalos marinar 15 minutos.",
+      "Ensarta el pollo alternándolo con el pimiento, sin apretar demasiado las piezas: salen dos brochetas por ración.",
+      "Coloca la rejilla en el recipiente y pon las brochetas en una capa, separadas."
+    ],
+    "coccion": {
+      "rejilla": true,
+      "carga": {
+        "pesoPorZonaG": 450,
+        "grosorCm": 2.5,
+        "colocacion": "Cuatro brochetas de 15 cm como máximo, tumbadas sobre la rejilla y sin tocarse."
+      },
+      "fases": [
+        {
+          "funcion": "air-fry",
+          "temperaturaC": 200,
+          "minutos": 14,
+          "revisarDesdeMin": 12,
+          "avisos": [
+            {
+              "minuto": 7,
+              "accion": "voltear",
+              "texto": "Da la vuelta a las brochetas con unas pinzas."
+            }
+          ]
+        }
+      ]
+    },
+    "final": [
+      "Abre un dado del centro de una brocheta para comprobar el punto.",
+      "Sírvelas tal cual, con arroz blanco o una ensalada."
+    ],
+    "criterio": {
+      "tipo": "aves",
+      "senal": "El pollo está dorado por fuera y blanco y firme al abrir un dado del centro de la brocheta."
+    },
+    "referencias": [
+      {
+        "fuente": "ninja-qsg-af300",
+        "dato": "Tabla Air Fry: 2 pechugas de pollo de 150 g por zona, 200 °C, 15–18 min. Receta de la guía: dados de carne de 2,5 cm, Air Fry 200 °C, 12 min.",
+        "adaptacion": "Dados de pollo de 2,5 cm marinados y ensartados con pimiento: 14 min a 200 °C con vuelta a mitad. Se revisa desde el minuto 12."
+      },
+      {
+        "fuente": "aesan-2021-004",
+        "dato": "Carne de aves: 74 °C en el centro del producto.",
+        "adaptacion": "Sin cambios."
+      }
+    ],
+    "verificacion": "orientativa",
+    "foto": "brochetas-de-pollo"
+  },
+  {
+    "id": "PP09",
+    "slug": "pollo-con-mostaza-y-miel",
+    "titulo": "Pollo con mostaza y miel",
+    "descripcion": "Contramuslos deshuesados con un glaseado de mostaza, miel y limón que se dora despacio, sin llegar a quemarse.",
+    "categoria": "pollo-pavo",
+    "etiquetas": [
+      "marinado",
+      "con-salsa"
+    ],
+    "raciones": {
+      "base": 2,
+      "min": 1,
+      "max": 4,
+      "maxPorZona": 2,
+      "reparto": "Cuatro contramuslos deshuesados y extendidos llenan un recipiente en una capa. Para 3 o 4 raciones repártelos entre los dos recipientes y usa Match Cook con los mismos ajustes."
+    },
+    "preparacionMin": 20,
+    "reposoMin": 3,
+    "ingredientes": [
+      {
+        "nombre": "Contramuslos de pollo deshuesados",
+        "cantidad": 4,
+        "unidad": "ud",
+        "escalable": true,
+        "nota": "unos 550 g en total",
+        "origen": [
+          "carne"
+        ],
+        "formas": [
+          "Contramuslo de pollo deshuesado",
+          "Contramuslos de pollo deshuesados"
+        ]
+      },
+      {
+        "nombre": "Mostaza de Dijon",
+        "cantidad": 30,
+        "unidad": "ml",
+        "escalable": true
+      },
+      {
+        "nombre": "Miel",
+        "cantidad": 15,
+        "unidad": "ml",
+        "escalable": true,
+        "origen": [
+          "miel"
+        ]
+      },
+      {
+        "nombre": "Zumo de limón",
+        "cantidad": 15,
+        "unidad": "ml",
+        "escalable": true
+      },
+      {
+        "nombre": "Aceite de oliva virgen extra",
+        "cantidad": 15,
+        "unidad": "ml",
+        "escalable": true
+      },
+      {
+        "nombre": "Ajo",
+        "cantidad": 1,
+        "unidad": "ud",
+        "escalable": true,
+        "nota": "rallado",
+        "formas": [
+          "Diente de ajo",
+          "Dientes de ajo"
+        ]
+      },
+      {
+        "nombre": "Tomillo seco",
+        "cantidad": 5,
+        "unidad": "ml",
+        "escalable": true
+      },
+      {
+        "nombre": "Sal y pimienta negra",
+        "cantidad": null,
+        "unidad": null,
+        "escalable": false,
+        "nota": "al gusto"
+      }
+    ],
+    "preparacion": [
+      "Mezcla la mostaza con la miel, el zumo de limón, el aceite, el ajo, el tomillo, sal y pimienta.",
+      "Aparta una cuarta parte de la mezcla en un cuenco limpio para el final. Unta los contramuslos con el resto y déjalos marinar 15 minutos.",
+      "Coloca la rejilla en el recipiente y pon los contramuslos escurridos y extendidos en una capa."
+    ],
+    "coccion": {
+      "rejilla": true,
+      "carga": {
+        "pesoPorZonaG": 550,
+        "grosorCm": null,
+        "colocacion": "Cuatro contramuslos deshuesados, abiertos y en una capa sobre la rejilla."
+      },
+      "fases": [
+        {
+          "funcion": "air-fry",
+          "temperaturaC": 190,
+          "minutos": 22,
+          "revisarDesdeMin": 18,
+          "avisos": [
+            {
+              "minuto": 11,
+              "accion": "voltear",
+              "texto": "Da la vuelta a los contramuslos con unas pinzas."
+            }
+          ]
+        }
+      ]
+    },
+    "final": [
+      "Deja reposar el pollo 3 minutos fuera del recipiente.",
+      "Pincélalo con la mezcla de mostaza y miel que apartaste y sírvelo con arroz o verduras."
+    ],
+    "criterio": {
+      "tipo": "aves",
+      "senal": "El glaseado está dorado y brillante, sin zonas negras, y la carne se ve hecha y sin rastro rosado al cortar la parte más gruesa."
+    },
+    "referencias": [
+      {
+        "fuente": "ninja-qsg-af300",
+        "dato": "Tabla Air Fry: 4 contramuslos de pollo deshuesados (600 g) por zona, pincelados con aceite, 200 °C, 18–22 min.",
+        "adaptacion": "Se bajan 10 °C, a 190 °C, para que la miel no se queme, y se programa el extremo alto del tiempo, 22 min, con vuelta a mitad. Se revisa desde el minuto 18."
+      },
+      {
+        "fuente": "aesan-2021-004",
+        "dato": "Carne de aves: 74 °C en el centro del producto.",
+        "adaptacion": "Sin cambios."
+      }
+    ],
+    "verificacion": "orientativa",
+    "foto": "pollo-con-mostaza-y-miel"
+  },
+  {
+    "id": "PP10",
+    "slug": "hamburguesas-de-pavo",
+    "titulo": "Hamburguesas de pavo",
+    "descripcion": "Hamburguesas de pavo picado con mostaza, ajo y perejil, formadas en casa. Quedan jugosas si no las aplastas al darles la vuelta.",
+    "categoria": "pollo-pavo",
+    "etiquetas": [
+      "basico"
+    ],
+    "raciones": {
+      "base": 2,
+      "min": 1,
+      "max": 4,
+      "maxPorZona": 4,
+      "reparto": "En un recipiente caben hasta cuatro hamburguesas en una capa, así que hasta 4 raciones se hacen en una sola zona. Si quedan muy juntas, repártelas entre los dos recipientes y usa Match Cook con los mismos ajustes."
+    },
+    "preparacionMin": 10,
+    "ingredientes": [
+      {
+        "nombre": "Pavo picado",
+        "cantidad": 250,
+        "unidad": "g",
+        "escalable": true,
+        "origen": [
+          "carne"
+        ]
+      },
+      {
+        "nombre": "Mostaza de Dijon",
+        "cantidad": 5,
+        "unidad": "ml",
+        "escalable": true
+      },
+      {
+        "nombre": "Ajo en polvo",
+        "cantidad": 5,
+        "unidad": "ml",
+        "escalable": true
+      },
+      {
+        "nombre": "Perejil fresco picado",
+        "cantidad": 15,
+        "unidad": "ml",
+        "escalable": true
+      },
+      {
+        "nombre": "Aceite de oliva virgen extra",
+        "cantidad": 5,
+        "unidad": "ml",
+        "escalable": true
+      },
+      {
+        "nombre": "Sal y pimienta negra",
+        "cantidad": null,
+        "unidad": null,
+        "escalable": false,
+        "nota": "al gusto"
+      },
+      {
+        "nombre": "Panecillos redondos",
+        "cantidad": 2,
+        "unidad": "ud",
+        "escalable": true,
+        "nota": "abiertos por la mitad",
+        "formas": [
+          "Panecillo redondo",
+          "Panecillos redondos"
+        ]
+      },
+      {
+        "nombre": "Tomate",
+        "cantidad": 1,
+        "unidad": "ud",
+        "escalable": true,
+        "nota": "en rodajas",
+        "formas": [
+          "Tomate",
+          "Tomates"
+        ]
+      },
+      {
+        "nombre": "Hojas de lechuga",
+        "cantidad": null,
+        "unidad": null,
+        "escalable": false,
+        "nota": "al gusto"
+      }
+    ],
+    "preparacion": [
+      "Mezcla el pavo picado con la mostaza, el ajo en polvo, el perejil, el aceite, sal y pimienta, lo justo para que se integre, sin amasar de más.",
+      "Forma una hamburguesa por ración, de 125 g y 2,5 cm de grosor, y hunde un poco el centro con el pulgar para que no se abombe.",
+      "Coloca la rejilla en el recipiente y pon las hamburguesas en una capa, separadas."
+    ],
+    "coccion": {
+      "rejilla": true,
+      "carga": {
+        "pesoPorZonaG": 250,
+        "grosorCm": 2.5,
+        "colocacion": "Dos hamburguesas en una capa sobre la rejilla, separadas; caben hasta cuatro."
+      },
+      "fases": [
+        {
+          "funcion": "air-fry",
+          "temperaturaC": 190,
+          "minutos": 12,
+          "avisos": [
+            {
+              "minuto": 6,
+              "accion": "voltear",
+              "texto": "Da la vuelta a las hamburguesas sin aplastarlas."
+            }
+          ]
+        }
+      ]
+    },
+    "final": [
+      "Comprueba el punto en el centro de una hamburguesa antes de servir: no debe quedar nada rosado.",
+      "Móntalas en los panecillos con el tomate y la lechuga."
+    ],
+    "criterio": {
+      "tipo": "aves",
+      "senal": "La hamburguesa está firme al presionar, dorada por fuera y sin ninguna zona rosada en el centro; los jugos salen claros."
+    },
+    "referencias": [
+      {
+        "fuente": "ninja-qsg-af300",
+        "dato": "Tabla Air Fry: 4 hamburguesas de 125 g y 2,5 cm de grosor por zona, 190 °C, 12 min.",
+        "adaptacion": "Mismo peso, grosor y ajustes, con carne de pavo picada y aliñada en casa; al ser ave, se aplica el criterio de las aves. Cantidad base para dos: 2 hamburguesas."
+      },
+      {
+        "fuente": "aesan-2021-004",
+        "dato": "Carne de aves: 74 °C en el centro del producto.",
+        "adaptacion": "Sin cambios."
+      }
+    ],
+    "verificacion": "orientativa",
+    "foto": "hamburguesas-de-pavo"
+  },
+  {
+    "id": "PP11",
+    "slug": "albondigas-de-pavo",
+    "titulo": "Albóndigas de pavo",
+    "descripcion": "Albóndigas de pavo con ajo, perejil y un poco de pan rallado remojado en leche para que queden tiernas. Se doran sin freír y se sirven con tomate caliente.",
+    "categoria": "pollo-pavo",
+    "etiquetas": [
+      "basico",
+      "con-salsa"
+    ],
+    "raciones": {
+      "base": 2,
+      "min": 1,
+      "max": 4,
+      "maxPorZona": 3,
+      "reparto": "En un recipiente caben hasta 3 raciones, 18 albóndigas, en una capa y sin tocarse. Para 4 raciones repártelas entre los dos recipientes y usa Match Cook con los mismos ajustes."
+    },
+    "preparacionMin": 15,
+    "ingredientes": [
+      {
+        "nombre": "Pavo picado",
+        "cantidad": 300,
+        "unidad": "g",
+        "escalable": true,
+        "origen": [
+          "carne"
+        ]
+      },
+      {
+        "nombre": "Pan rallado",
+        "cantidad": 20,
+        "unidad": "g",
+        "escalable": true
+      },
+      {
+        "nombre": "Leche",
+        "cantidad": 30,
+        "unidad": "ml",
+        "escalable": true,
+        "origen": [
+          "lacteo"
+        ]
+      },
+      {
+        "nombre": "Ajo",
+        "cantidad": 1,
+        "unidad": "ud",
+        "escalable": true,
+        "nota": "rallado",
+        "formas": [
+          "Diente de ajo",
+          "Dientes de ajo"
+        ]
+      },
+      {
+        "nombre": "Perejil fresco picado",
+        "cantidad": 15,
+        "unidad": "ml",
+        "escalable": true
+      },
+      {
+        "nombre": "Aceite de oliva en espray",
+        "cantidad": null,
+        "unidad": null,
+        "escalable": false,
+        "nota": "2 o 3 pulverizaciones"
+      },
+      {
+        "nombre": "Sal y pimienta negra",
+        "cantidad": null,
+        "unidad": null,
+        "escalable": false,
+        "nota": "al gusto"
+      },
+      {
+        "nombre": "Tomate frito",
+        "cantidad": 200,
+        "unidad": "g",
+        "escalable": true,
+        "nota": "para servir, calentado aparte"
+      }
+    ],
+    "preparacion": [
+      "Moja el pan rallado con la leche y espera un par de minutos a que la absorba.",
+      "Añade el pavo, el ajo, el perejil, sal y pimienta y mezcla sin amasar demasiado.",
+      "Con las manos húmedas, forma albóndigas de unos 3 cm, seis por ración.",
+      "Coloca la rejilla en el recipiente, reparte las albóndigas en una capa sin que se toquen y pulverízalas con aceite."
+    ],
+    "coccion": {
+      "rejilla": true,
+      "carga": {
+        "pesoPorZonaG": 350,
+        "grosorCm": 3,
+        "colocacion": "Doce albóndigas en una capa sobre la rejilla, con hueco entre ellas."
+      },
+      "fases": [
+        {
+          "funcion": "air-fry",
+          "temperaturaC": 190,
+          "minutos": 12,
+          "revisarDesdeMin": 10,
+          "avisos": [
+            {
+              "minuto": 6,
+              "accion": "remover",
+              "texto": "Mueve las albóndigas con unas pinzas para que se doren por todos lados."
+            }
+          ]
+        }
+      ]
+    },
+    "final": [
+      "Abre una albóndiga para comprobar el punto.",
+      "Calienta el tomate frito en un cazo o en el microondas y sirve las albóndigas en una fuente con el tomate por encima o al lado."
+    ],
+    "criterio": {
+      "tipo": "aves",
+      "senal": "Están doradas y firmes y, al abrir una, el centro se ve hecho por igual, sin zonas rosadas."
+    },
+    "referencias": [
+      {
+        "fuente": "ninja-qsg-af300",
+        "dato": "Tabla Air Fry: 4 hamburguesas de 125 g y 2,5 cm de grosor por zona, 190 °C, 12 min.",
+        "adaptacion": "El mismo tipo de picado, en pavo y en bolas de 3 cm en lugar de hamburguesas: mismos 190 °C y 12 min, removiendo a mitad. Se revisa desde el minuto 10."
+      },
+      {
+        "fuente": "aesan-2021-004",
+        "dato": "Carne de aves: 74 °C en el centro del producto.",
+        "adaptacion": "Sin cambios."
+      }
+    ],
+    "verificacion": "orientativa",
+    "foto": "albondigas-de-pavo"
+  },
+  {
+    "id": "PP12",
+    "slug": "pavo-a-las-finas-hierbas",
+    "titulo": "Solomillos de pavo a las finas hierbas",
+    "descripcion": "Solomillos de pavo untados con tomillo, romero, orégano, ajo y aceite de oliva. Un plato sencillo que agradece un reposo corto antes de cortarlo.",
+    "categoria": "pollo-pavo",
+    "etiquetas": [
+      "basico"
+    ],
+    "raciones": {
+      "base": 2,
+      "min": 1,
+      "max": 4,
+      "maxPorZona": 2,
+      "reparto": "En un recipiente caben bien dos solomillos en una capa. Para 3 o 4 raciones repártelos entre los dos recipientes y usa Match Cook con los mismos ajustes."
+    },
+    "preparacionMin": 15,
+    "reposoMin": 3,
+    "ingredientes": [
+      {
+        "nombre": "Solomillos de pavo",
+        "cantidad": 2,
+        "unidad": "ud",
+        "escalable": true,
+        "nota": "o filetes gruesos, de unos 150 g y 2,5 cm de grosor",
+        "origen": [
+          "carne"
+        ],
+        "formas": [
+          "Solomillo de pavo",
+          "Solomillos de pavo"
+        ]
+      },
+      {
+        "nombre": "Aceite de oliva virgen extra",
+        "cantidad": 15,
+        "unidad": "ml",
+        "escalable": true
+      },
+      {
+        "nombre": "Zumo de limón",
+        "cantidad": 15,
+        "unidad": "ml",
+        "escalable": true
+      },
+      {
+        "nombre": "Tomillo seco",
+        "cantidad": 5,
+        "unidad": "ml",
+        "escalable": true
+      },
+      {
+        "nombre": "Romero seco",
+        "cantidad": 5,
+        "unidad": "ml",
+        "escalable": true
+      },
+      {
+        "nombre": "Orégano seco",
+        "cantidad": 5,
+        "unidad": "ml",
+        "escalable": true
+      },
+      {
+        "nombre": "Ajo",
+        "cantidad": 1,
+        "unidad": "ud",
+        "escalable": true,
+        "nota": "rallado",
+        "formas": [
+          "Diente de ajo",
+          "Dientes de ajo"
+        ]
+      },
+      {
+        "nombre": "Sal y pimienta negra",
+        "cantidad": null,
+        "unidad": null,
+        "escalable": false,
+        "nota": "al gusto"
+      }
+    ],
+    "preparacion": [
+      "Mezcla el aceite con el zumo de limón, el ajo, el tomillo, el romero, el orégano, sal y pimienta.",
+      "Unta los solomillos por todas partes y déjalos 10 minutos para que cojan sabor. Si alguno pasa de 2,5 cm de grosor, aplánalo un poco con la mano.",
+      "Coloca la rejilla en el recipiente y pon los solomillos escurridos en una capa, sin que se toquen."
+    ],
+    "coccion": {
+      "rejilla": true,
+      "carga": {
+        "pesoPorZonaG": 300,
+        "grosorCm": 2.5,
+        "colocacion": "Dos solomillos en una capa sobre la rejilla, separados entre sí."
+      },
+      "fases": [
+        {
+          "funcion": "air-fry",
+          "temperaturaC": 200,
+          "minutos": 18,
+          "revisarDesdeMin": 15,
+          "rangoMin": [
+            15,
+            18
+          ],
+          "avisos": [
+            {
+              "minuto": 9,
+              "accion": "voltear",
+              "texto": "Da la vuelta a los solomillos con unas pinzas."
+            }
+          ]
+        }
+      ]
+    },
+    "final": [
+      "Deja reposar los solomillos 3 minutos fuera del recipiente.",
+      "Córtalos en medallones y sírvelos con una ensalada o verduras asadas."
+    ],
+    "criterio": {
+      "tipo": "aves",
+      "senal": "La carne está blanca y firme hasta el centro, sin zonas rosadas, y suelta jugos transparentes al cortarla."
+    },
+    "referencias": [
+      {
+        "fuente": "ninja-qsg-af300",
+        "dato": "Tabla Air Fry: 2 pechugas de pollo de 150 g por zona, pinceladas con aceite, 200 °C, 15–18 min.",
+        "adaptacion": "Solomillo o filete grueso de pavo en lugar de pechuga de pollo, con el mismo peso y grosor. Se programan 18 min con vuelta a mitad y se revisa desde el minuto 15."
+      },
+      {
+        "fuente": "aesan-2021-004",
+        "dato": "Carne de aves: 74 °C en el centro del producto.",
+        "adaptacion": "Sin cambios."
+      }
+    ],
+    "verificacion": "orientativa",
+    "foto": "pavo-a-las-finas-hierbas"
+  }
+]
