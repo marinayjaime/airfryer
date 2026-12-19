@@ -68,6 +68,9 @@ const TEXTO_DE_FICHA = (() => {
   return mapa;
 })();
 
+/** Recetas más menús: lo que enseña Recetas sin filtros. */
+const TOTAL_FICHAS = TEXTO_DE_FICHA.size;
+
 const resultados = [];
 function afirmar(condicion, mensaje) {
   if (!condicion) throw new Error(mensaje);
@@ -195,7 +198,7 @@ async function recorrer(nombreMotor) {
     const { contexto, pagina } = await abrir(navegador);
     await ir(pagina, '#/recetas');
     const total = Number.parseInt(await pagina.getByRole('status').first().innerText(), 10);
-    afirmar(total === 96, `se esperaban 96 fichas y hay ${total}`);
+    afirmar(total === TOTAL_FICHAS, `se esperaban ${TOTAL_FICHAS} fichas y hay ${total}`);
     await pagina.getByRole('searchbox').fill('salmon');
     await pagina.locator('.tarjeta-titulo', { hasText: 'Salmón con mostaza' }).first().waitFor();
     const titulos = await pagina.locator('.tarjeta-titulo').allInnerTexts();
@@ -228,7 +231,7 @@ async function recorrer(nombreMotor) {
     );
     afirmar((await botonFiltros.getAttribute('aria-label')) === 'Filtros, 2 activos', 'el botón no indica los filtros activos');
     await pagina.getByRole('button', { name: 'Quitar filtros' }).click();
-    afirmar((await pagina.locator('.tarjeta').count()) === 96, 'quitar filtros no restaura la lista');
+    afirmar((await pagina.locator('.tarjeta').count()) === TOTAL_FICHAS, 'quitar filtros no restaura la lista');
     // Búsqueda por ingrediente y categoría.
     await pagina.getByRole('searchbox').fill('OREGANO');
     await botonFiltros.click();
@@ -239,7 +242,7 @@ async function recorrer(nombreMotor) {
     // Estado vacío con acción.
     await pagina.getByRole('searchbox').fill('zzzz');
     await pagina.getByRole('button', { name: 'Ver todas las recetas' }).click();
-    afirmar((await pagina.locator('.tarjeta').count()) === 96, 'el estado vacío no devuelve al listado');
+    afirmar((await pagina.locator('.tarjeta').count()) === TOTAL_FICHAS, 'el estado vacío no devuelve al listado');
     // Dieta verificable.
     await botonFiltros.click();
     await hoja.getByRole('button', { name: 'Vegana' }).click();
@@ -285,7 +288,7 @@ async function recorrer(nombreMotor) {
     await boton('Pollo').click();
     afirmar((await boton('Pollo').getAttribute('aria-pressed')) === 'false', 'Pollo sigue seleccionado');
     await pagina.getByRole('heading', { name: 'Todas', exact: true }).waitFor();
-    afirmar((await pagina.locator('.tarjeta').count()) === 96, 'deseleccionar no devuelve la lista completa');
+    afirmar((await pagina.locator('.tarjeta').count()) === TOTAL_FICHAS, 'deseleccionar no devuelve la lista completa');
     afirmar(!pagina.url().includes('ingrediente='), 'el ingrediente sigue en la URL');
     // Patata encuentra patatas; el orden por nombre queda en la URL.
     await boton('Patata').click();

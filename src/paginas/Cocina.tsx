@@ -380,14 +380,7 @@ function ContenidoPaso({
       <h1 ref={refTitulo} tabIndex={-1} className="paso-texto">
         ¡Listo! Buen provecho.
       </h1>
-      <p>
-        Si el plato ha salido a vuestro gusto con estos ajustes, apuntadlo: las fichas pasan a «Probada en nuestra
-        freidora» cuando lo confirméis.
-      </p>
-      <p className="texto-secundario">
-        Deja enfriar los recipientes de vidrio antes de lavarlos: no les sientan bien los cambios bruscos de
-        temperatura.
-      </p>
+      <p className="texto-secundario">Deja enfriar los recipientes de vidrio antes de lavarlos.</p>
       <a className="boton boton-primario boton-grande" href={rutaFicha(sesion.tipo, sesion.slug)} onClick={alTerminar}>
         Terminar la sesión
       </a>
@@ -540,7 +533,7 @@ function PanelReloj({
         <h2 id="t-comprobacion">{paso.ultima ? 'Comprobación final' : 'Al terminar esta fase'}</h2>
         {paso.zonas.some((z) => z.revisarDesdeMin !== undefined && z.revisarDesdeMin < z.minutos) && (
           <p className="cifras">
-            Primera revisión en el minuto {paso.zonas.find((z) => z.revisarDesdeMin !== undefined)?.revisarDesdeMin}: si
+            Revisa desde el minuto {paso.zonas.find((z) => z.revisarDesdeMin !== undefined)?.revisarDesdeMin}: si
             ya está en su punto, sácalo.
           </p>
         )}

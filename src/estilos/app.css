@@ -933,7 +933,7 @@ button {
   place-items: center;
   width: min(116px, 114.3%);
   aspect-ratio: 1;
-  margin-inline: -8px;
+  margin: -1px -8px -1.5px;
   border-radius: 50%;
   transition: background-color 0.15s;
 }
@@ -1380,6 +1380,8 @@ button {
   }
 
   .ficha-foto .portada {
+    aspect-ratio: 16 / 9;
+    max-height: 460px;
     border-radius: var(--radio);
   }
 
