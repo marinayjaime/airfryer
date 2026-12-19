@@ -2,7 +2,7 @@
 // La app no controla la freidora: el reloj que manda es el del aparato.
 
 import { useEffect, useRef, useState } from 'react';
-import { BloqueCriterio, TarjetaZona } from '../componentes/Comunes.tsx';
+import { BloqueCriterio, Confirmacion, TarjetaZona } from '../componentes/Comunes.tsx';
 import { Icono } from '../componentes/Icono.tsx';
 import {
   MINUTO,
@@ -147,10 +147,11 @@ function CocinaActiva({
   });
 
   // Avisos pendientes de todos los relojes, aunque se esté viendo otro paso.
-  const pendientes = relojes.flatMap(([id, reloj]) =>
-    avisosPendientes(reloj, ahora).map((aviso) => ({ id, aviso, reloj })),
-  );
   const terminados = relojes.filter(([, r]) => sincronizar(r, ahora).estado === 'terminado').map(([id]) => id);
+  // Con el tiempo ya cumplido, un «remueve» sin atender no pinta nada.
+  const pendientes = relojes
+    .filter(([id]) => !terminados.includes(id))
+    .flatMap(([id, reloj]) => avisosPendientes(reloj, ahora).map((aviso) => ({ id, aviso, reloj })));
   const señales = [...pendientes.map((p) => `${p.id}:${p.aviso.id}`), ...terminados.map((id) => `${id}:fin`)];
   const vistas = useRef<Set<string> | null>(null);
   useEffect(() => {
@@ -160,8 +161,9 @@ function CocinaActiva({
       return;
     }
     const nuevas = señales.filter((s) => !vistas.current?.has(s));
+    // Solo se recuerdan las señales vigentes: tras «Reiniciar» o «+1 min», el final vuelve a avisar.
+    vistas.current = new Set(señales);
     if (nuevas.length === 0) return;
-    for (const s of nuevas) vistas.current.add(s);
     if (preferencias.sonido) pitido(nuevas.some((s) => s.endsWith(':fin')) ? 3 : 2);
     vibrar();
   });
@@ -172,7 +174,29 @@ function CocinaActiva({
     fijarPreferencias((p) => ({ ...p, sonido: activar }));
   };
 
-  const pasoCoccion = plan.pasos.findIndex((p) => p.tipo === 'coccion' && terminados.includes(p.relojId));
+  // Tras recargar o reabrir, el navegador exige un gesto antes de dejar sonar:
+  // cualquier toque en el modo cocina vuelve a preparar el sonido.
+  useEffect(() => {
+    if (!preferencias.sonido) return;
+    const preparar = () => void prepararSonido();
+    document.addEventListener('pointerdown', preparar);
+    document.addEventListener('keydown', preparar);
+    return () => {
+      document.removeEventListener('pointerdown', preparar);
+      document.removeEventListener('keydown', preparar);
+    };
+  }, [preferencias.sonido]);
+
+  // «Tiempo cumplido» se enseña mientras no se haya pasado por el paso de esa cocción.
+  const coccionesTerminadas = plan.pasos.flatMap((p, i) =>
+    p.tipo === 'coccion' && terminados.includes(p.relojId) ? [i] : [],
+  );
+  const atendidas = useRef<Set<number> | null>(null);
+  atendidas.current ??= new Set(coccionesTerminadas.filter((i) => i < sesion.paso));
+  for (const i of [...atendidas.current]) if (!coccionesTerminadas.includes(i)) atendidas.current.delete(i);
+  if (coccionesTerminadas.includes(sesion.paso)) atendidas.current.add(sesion.paso);
+  const sinAtender = coccionesTerminadas.filter((i) => !atendidas.current?.has(i));
+  const pasoCoccion = sinAtender.length > 0 ? sinAtender[sinAtender.length - 1] : -1;
 
   return (
     <div className="pagina cocina">
@@ -199,7 +223,7 @@ function CocinaActiva({
             onHecho={() => cambiarReloj(id, (r) => atenderAviso(r, aviso.id))}
           />
         ))}
-        {pasoCoccion >= 0 && pasoCoccion !== sesion.paso && (
+        {pasoCoccion >= 0 && (
           <div className="aviso-cocina aviso-fin">
             <Icono nombre="campana" />
             <p>
@@ -222,7 +246,6 @@ function CocinaActiva({
           alIniciar={() => {
             if (preferencias.sonido) prepararSonido();
           }}
-          alTerminar={() => fijar(null)}
         />
       </div>
 
@@ -244,9 +267,7 @@ function CocinaActiva({
             ? 'Este navegador no permite mantener la pantalla encendida: ajusta el bloqueo automático del teléfono.'
             : pantalla === 'error'
               ? 'No se ha podido mantener la pantalla encendida (puede ser el modo de bajo consumo).'
-              : pantalla === 'activa'
-                ? 'La pantalla seguirá encendida mientras tengas abierto el modo cocina.'
-                : 'Si la pantalla se apaga, el tiempo se recalcula al volver.'}
+              : ''}
         </p>
       </section>
 
@@ -297,7 +318,6 @@ function ContenidoPaso({
   refTitulo,
   cambiarReloj,
   alIniciar,
-  alTerminar,
 }: {
   paso: Paso;
   sesion: Sesion;
@@ -305,7 +325,6 @@ function ContenidoPaso({
   refTitulo: React.RefObject<HTMLHeadingElement | null>;
   cambiarReloj: (id: string, cambio: (r: Reloj, ahora: number) => Reloj) => void;
   alIniciar: () => void;
-  alTerminar: () => void;
 }) {
   if (paso.tipo === 'preparacion' || paso.tipo === 'final') {
     return (
@@ -337,6 +356,7 @@ function ContenidoPaso({
               key={ajuste.zona}
               ajuste={ajuste}
               conAvisos={false}
+              nivel={2}
               titulo={
                 ajuste.ambas
                   ? 'Zonas 1 y 2'
@@ -381,9 +401,6 @@ function ContenidoPaso({
         ¡Listo! Buen provecho.
       </h1>
       <p className="texto-secundario">Deja enfriar los recipientes de vidrio antes de lavarlos.</p>
-      <a className="boton boton-primario boton-grande" href={rutaFicha(sesion.tipo, sesion.slug)} onClick={alTerminar}>
-        Terminar la sesión
-      </a>
     </>
   );
 }
@@ -492,7 +509,7 @@ function PanelReloj({
         )}
         {reloj.estado !== 'sin-iniciar' &&
           (confirmarReinicio ? (
-            <div className="confirmacion" role="alertdialog" aria-label="Reiniciar el recordatorio">
+            <Confirmacion etiqueta="Reiniciar el recordatorio">
               <p>¿Poner el recordatorio otra vez a cero?</p>
               <div className="confirmacion-acciones">
                 <button
@@ -509,7 +526,7 @@ function PanelReloj({
                   No
                 </button>
               </div>
-            </div>
+            </Confirmacion>
           ) : (
             <button type="button" className="boton boton-secundario" onClick={() => setConfirmarReinicio(true)}>
               <Icono nombre="reiniciar" tamano={20} />

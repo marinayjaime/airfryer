@@ -53,7 +53,7 @@ export function TarjetaFicha({ ficha, prioridad = false, titulo }: { ficha: Fich
         <p className="tarjeta-tiempo">
           <Icono nombre="reloj" tamano={20} grosor={2.1} />
           <span className="cifras">{minutosTexto(ficha.minutos)}</span>
-          {ficha.zonas === 2 && <span className="tarjeta-zonas">· 2 zonas</span>}
+          {ficha.zonas === 2 && <span className="tarjeta-zonas">2 zonas</span>}
         </p>
       </a>
       <Corazon clave={claveFicha(ficha.tipo, ficha.slug)} titulo={ficha.titulo} />

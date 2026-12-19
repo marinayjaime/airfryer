@@ -14,16 +14,16 @@
       "min": 1,
       "max": 4,
       "maxPorZona": 2,
-      "reparto": "En un recipiente caben 400 g de garbanzos en una capa suelta. Para 3 o 4 raciones repártelos entre los dos recipientes y usa Match Cook con los mismos ajustes."
+      "reparto": "En un recipiente cabe un bote de garbanzos (240 g escurridos) en una capa suelta. Para 3 o 4 raciones repártelos entre los dos recipientes y usa Match Cook con los mismos ajustes."
     },
     "preparacionMin": 10,
     "ingredientes": [
       {
         "nombre": "Garbanzos cocidos de bote",
-        "cantidad": 400,
+        "cantidad": 240,
         "unidad": "g",
         "escalable": true,
-        "nota": "escurridos, enjuagados y muy bien secos"
+        "nota": "peso escurrido (un bote de 400 g), enjuagados y muy bien secos"
       },
       {
         "nombre": "Aceite de oliva virgen extra",
@@ -98,7 +98,7 @@
     "coccion": {
       "rejilla": true,
       "carga": {
-        "pesoPorZonaG": 400,
+        "pesoPorZonaG": 240,
         "grosorCm": null,
         "colocacion": "Garbanzos extendidos sobre la rejilla en una capa suelta, sin amontonar."
       },
@@ -134,7 +134,7 @@
       {
         "fuente": "bbcgf-garbanzos",
         "dato": "Una lata de 400 g de garbanzos escurrida, con media cucharada de aceite y especias: 200 °C, 15–20 min, con la freidora ya caliente.",
-        "adaptacion": "Misma temperatura, con 400 g de garbanzos escurridos, 10 ml de aceite y aliño propio. Aquí no se precalienta: se programan 18 min, en la parte alta del intervalo, se remueven a mitad y se revisan desde el minuto 15; si les falta crujiente, se añade tiempo con «+1 min»."
+        "adaptacion": "Misma temperatura y misma cantidad: un bote de 400 g, unos 240 g escurridos, con 10 ml de aceite y aliño propio. Aquí no se precalienta: se programan 18 min, en la parte alta del intervalo, se remueven a mitad y se revisan desde el minuto 15; si les falta crujiente, se añade tiempo con «+1 min»."
       },
       {
         "fuente": "aesan-2021-004",
@@ -241,7 +241,7 @@
           "funcion": "roast",
           "temperaturaC": 180,
           "minutos": 22,
-          "revisarDesdeMin": 20,
+          "revisarDesdeMin": 22,
           "rangoMin": [
             22,
             25
@@ -257,7 +257,7 @@
       ]
     },
     "final": [
-      "Comprueba el punto: el pimiento debe ceder al pincharlo y el queso estar dorado.",
+      "Comprueba el punto: el pimiento debe ceder al pincharlo y el queso estar dorado. Si sigue firme, añade hasta 3 minutos con el botón +1 min.",
       "Sácalos con una espátula y déjalos templar 2 o 3 minutos antes de servirlos, con una ensalada verde."
     ],
     "criterio": {
@@ -267,8 +267,8 @@
     "referencias": [
       {
         "fuente": "ninja-qsg-af300",
-        "dato": "Receta de la guía: 4 pimientos en mitades rellenos de 500 g de arroz cocido, pesto y queso, sin rejilla, Roast 180 °C, 22–25 min con Match Cook; el queso de cubrir se añade cuando quedan 15 min.",
-        "adaptacion": "Mitad de cantidad en un solo recipiente, con tomates secos en el relleno. Mismos ajustes: se programan 22 min, el queso se añade en el minuto 7 y se revisa desde el minuto 20; si el pimiento sigue firme, se añade tiempo con «+1 min»."
+        "dato": "Receta de la guía: 4 pimientos en mitades rellenos de 500 g de arroz cocido, pesto y queso, sin rejilla, Roast 180 °C, 22–25 min con Match Cook; el queso de cubrir se añade cuando quedan 15 min. Se programan 22 min, se comprueba al terminar y, si hace falta, se dejan 3 min más.",
+        "adaptacion": "Mitad de cantidad en un solo recipiente, con tomates secos en el relleno. Mismos ajustes: se programan 22 min, el queso se añade en el minuto 7 y el punto se comprueba al terminar; si el pimiento sigue firme, se añaden hasta 3 min con «+1 min»."
       },
       {
         "fuente": "aesan-2021-004",
@@ -283,7 +283,7 @@
     "id": "VG03",
     "slug": "tofu-crujiente",
     "titulo": "Tofu crujiente con soja y sésamo",
-    "descripcion": "Dados de tofu firme rebozados en maicena, dorados y crujientes, que se bañan al final en una salsa rápida de soja y miel con sésamo.",
+    "descripcion": "Dados de tofu firme rebozados en maicena, dorados y crujientes, que se bañan al final en una salsa de soja y miel reducida en un cazo, con sésamo.",
     "categoria": "vegetarianas",
     "etiquetas": [
       "rebozado",
@@ -366,7 +366,7 @@
     ],
     "preparacion": [
       "Envuelve el bloque de tofu en papel de cocina y ponle peso encima 10 minutos para que suelte agua. Sécalo bien y córtalo en dados de 2,5 cm.",
-      "Mezcla en un bol grande la salsa de soja, la miel y el ajo rallado, y resérvalo a temperatura ambiente: es la salsa del final.",
+      "Prepara la salsa aparte, en un cazo pequeño: hierve la salsa de soja con la miel y el ajo rallado 1 o 2 minutos a fuego medio, removiendo, hasta que espese un poco y brille. Así el ajo pierde fuerza y la salsa se agarra al tofu. Pásala a un bol grande y déjala a temperatura ambiente.",
       "Reboza los dados en la maicena hasta que queden cubiertos por todas las caras y sacude el exceso.",
       "Coloca la rejilla en el recipiente, reparte el tofu en una capa, sin amontonar, y pulverízalo con aceite."
     ],
@@ -410,7 +410,7 @@
       {
         "fuente": "ninja-qsg-af300",
         "dato": "Receta de la guía: 400 g de tofu firme en dados de 2,5 cm con 2 cucharadas de maicena, Air Fry 200 °C, 20 min, agitando a los 5 y a los 13 min.",
-        "adaptacion": "Mismos ajustes y misma carga. La salsa de soja, miel y sésamo es propia y se mezcla al final, fuera del recipiente."
+        "adaptacion": "Mismos ajustes y misma carga. La guía baña el tofu al final en una salsa agridulce comprada; la nuestra, de soja, miel y ajo, se reduce antes en un cazo para que no quede líquida ni sepa a ajo crudo, y se mezcla igual, fuera del recipiente."
       }
     ],
     "verificacion": "orientativa",
@@ -419,8 +419,8 @@
   {
     "id": "VG04",
     "slug": "coliflor-rebozada-picante",
-    "titulo": "Bocados de coliflor rebozada",
-    "descripcion": "Ramilletes de coliflor con un rebozado especiado y panko, crujientes por fuera y tiernos por dentro, pincelados con salsa picante a media cocción.",
+    "titulo": "Bocados picantes de coliflor rebozada",
+    "descripcion": "Ramilletes de coliflor con un rebozado especiado y panko, crujientes por fuera y tiernos por dentro, pincelados a media cocción con salsa picante rebajada con aceite.",
     "categoria": "vegetarianas",
     "etiquetas": [
       "rebozado",
@@ -477,10 +477,17 @@
       },
       {
         "nombre": "Salsa picante",
-        "cantidad": 45,
+        "cantidad": 20,
         "unidad": "ml",
         "escalable": true,
-        "nota": "tipo sriracha o de cayena, a temperatura ambiente"
+        "nota": "tipo sriracha, a temperatura ambiente; si es salsa Buffalo, más suave, pon el doble"
+      },
+      {
+        "nombre": "Aceite de girasol",
+        "cantidad": 15,
+        "unidad": "ml",
+        "escalable": true,
+        "nota": "para rebajar la salsa"
       },
       {
         "nombre": "Aceite en espray",
@@ -501,7 +508,7 @@
       "Corta la coliflor en ramilletes de unos 2,5 cm, todos de tamaño parecido, y sécalos bien.",
       "Bate en un bol la harina con la leche, el pimentón, el ajo en polvo y sal hasta tener una masa lisa que cubra la cuchara. Pon el panko en un plato hondo.",
       "Pasa cada ramillete por la masa, deja que escurra el exceso y rebózalo en el panko apretando con los dedos.",
-      "Coloca la rejilla en el recipiente, reparte los bocados en una capa, sin que se monten, y pulverízalos con aceite. Deja la salsa picante en un cuenco fuera de la nevera, con un pincel."
+      "Coloca la rejilla en el recipiente, reparte los bocados en una capa, sin que se monten, y pulverízalos con aceite. Mezcla la salsa picante con el aceite de girasol en un cuenco y déjalo fuera de la nevera, con un pincel."
     ],
     "coccion": {
       "rejilla": true,
@@ -520,7 +527,7 @@
             {
               "minuto": 10,
               "accion": "anadir",
-              "texto": "Pincela los bocados con la salsa picante, a temperatura ambiente."
+              "texto": "Pincela los bocados con la salsa picante rebajada, a temperatura ambiente."
             }
           ]
         }
@@ -528,7 +535,7 @@
     },
     "final": [
       "Comprueba el punto pinchando un bocado grueso: el cuchillo debe entrar sin resistencia.",
-      "Sírvelos recién hechos, con más salsa picante aparte para mojar."
+      "Sírvelos recién hechos y lleva la salsa picante a la mesa, para quien los quiera más fuertes."
     ],
     "criterio": {
       "tipo": "vegetales",
@@ -537,8 +544,8 @@
     "referencias": [
       {
         "fuente": "ninja-qsg-af300",
-        "dato": "Receta de la guía: 400 g de coliflor rebozada en una masa de harina y leche y empanada en panko, Air Fry 180 °C, 25 min, pincelada con salsa picante en el minuto 10.",
-        "adaptacion": "Mismos ajustes y misma carga, con especias propias en la masa. La salsa se pincela a temperatura ambiente y se revisa desde el minuto 22."
+        "dato": "Receta de la guía: 400 g de coliflor rebozada en una masa de harina y leche y empanada en panko, Air Fry 180 °C, 25 min, pincelada en el minuto 10 con 90 ml de salsa Buffalo rebajada con 30 ml de aceite.",
+        "adaptacion": "Mismos ajustes y misma carga, con especias propias en la masa. Usamos mucha menos salsa: 20 ml de una picante tipo sriracha, más fuerte que la Buffalo, rebajada con 15 ml de aceite. Se pincela a temperatura ambiente y se revisa desde el minuto 22."
       },
       {
         "fuente": "aesan-2021-004",
@@ -678,7 +685,7 @@
     "id": "VG06",
     "slug": "boniatos-rellenos",
     "titulo": "Boniatos asados rellenos",
-    "descripcion": "Boniatos asados enteros, de piel tostada y pulpa melosa, que se abren y se rellenan con alubias negras aliñadas, yogur, cebolleta y lima.",
+    "descripcion": "Boniatos asados enteros, de piel tostada y pulpa melosa, que se abren y se rellenan con alubias negras o rojas aliñadas, yogur, cebolleta y lima.",
     "categoria": "vegetarianas",
     "etiquetas": [
       "basico"
@@ -708,11 +715,11 @@
         "cantidad": 200,
         "unidad": "g",
         "escalable": true,
-        "nota": "escurridas y enjuagadas"
+        "nota": "escurridas y enjuagadas; o alubias rojas"
       },
       {
         "nombre": "Yogur griego natural",
-        "cantidad": 100,
+        "cantidad": 60,
         "unidad": "g",
         "escalable": true,
         "nota": "o queso fresco batido",
@@ -792,7 +799,7 @@
     "final": [
       "Comprueba el punto: un cuchillo debe llegar al centro sin resistencia. Si son más gruesos, añade tiempo con el botón +1 min.",
       "Pásalos a los platos, ábrelos a lo largo y ahueca la pulpa con un tenedor.",
-      "Rellénalos con las alubias aliñadas y termina con una cucharada de yogur."
+      "Rellénalos con las alubias aliñadas y termina cada uno con un par de cucharadas de yogur."
     ],
     "criterio": {
       "tipo": "vegetales",
@@ -888,19 +895,19 @@
         "cantidad": 200,
         "unidad": "g",
         "escalable": true,
-        "nota": "escurridos y enjuagados; o 2 panes de pita"
+        "nota": "escurridos y enjuagados; o un pan de pita por persona"
       }
     ],
     "preparacion": [
       "Corta la coliflor en ramilletes de unos 2 cm y sécalos bien. Mézclalos con el aceite, el comino, el pimentón y sal.",
-      "Bate el tahini con el zumo de limón y el agua hasta tener una salsa fluida; ajusta de sal y resérvala.",
+      "Bate el tahini con el zumo de limón y el agua hasta tener una salsa fluida; ajusta de sal y resérvala. Escurre y enjuaga los garbanzos.",
       "Coloca la rejilla en el recipiente y extiende la coliflor en una capa lo más suelta posible."
     ],
     "coccion": {
       "rejilla": true,
       "carga": {
         "pesoPorZonaG": 500,
-        "grosorCm": null,
+        "grosorCm": 2,
         "colocacion": "Ramilletes de 2 cm extendidos sobre la rejilla en una capa suelta."
       },
       "fases": [
@@ -924,7 +931,7 @@
       ]
     },
     "final": [
-      "Reparte los garbanzos escurridos en los platos y pon la coliflor caliente encima.",
+      "Templa los garbanzos 1 minuto en el microondas, o en un cazo con una cucharada de agua, repártelos en los platos y pon la coliflor caliente encima. Si has elegido pan de pita, caliéntalo unos segundos y sírvelo al lado.",
       "Riega con la salsa de tahini justo antes de servir."
     ],
     "criterio": {
@@ -1016,7 +1023,7 @@
         "cantidad": 4,
         "unidad": "ud",
         "escalable": true,
-        "nota": "tostadas; o 160 g de pasta cocida aparte",
+        "nota": "para tostar; o 160 g de pasta corta, pesada en seco y cocida aparte",
         "formas": [
           "Rebanada de pan de hogaza",
           "Rebanadas de pan de hogaza"
@@ -1024,6 +1031,7 @@
       }
     ],
     "preparacion": [
+      "Si vas a servirlo con pasta, pon antes agua con sal a hervir: la pasta se cuece mientras se asan los tomates.",
       "Lava y seca los tomates. Retira la rejilla del recipiente.",
       "Pon el bloque de feta en el centro del recipiente y rodéalo con los tomates y el ajo laminado, en una capa.",
       "Riega con el aceite y espolvorea el orégano y pimienta. No añadas sal: el feta ya aporta la suya."
@@ -1046,8 +1054,9 @@
       ]
     },
     "final": [
+      "Tuesta las rebanadas de pan en la tostadora o en una sartén sin aceite. Si has optado por la pasta, escúrrela.",
       "Chafa el feta y los tomates con un tenedor hasta tener una salsa cremosa con tropezones.",
-      "Sírvela sobre el pan tostado o mézclala en una fuente con pasta recién cocida aparte."
+      "Sírvela sobre el pan tostado o mézclala en una fuente con la pasta recién cocida."
     ],
     "criterio": {
       "tipo": "punto",
@@ -1162,7 +1171,13 @@
             25,
             35
           ],
-          "avisos": []
+          "avisos": [
+            {
+              "minuto": 15,
+              "accion": "comprobar",
+              "texto": "Mira el glaseado en los dos recipientes: si ya está muy oscuro, cubre las mitades con papel de aluminio, bien remetido por debajo para que el aire no lo levante."
+            }
+          ]
         }
       ]
     },
@@ -1178,7 +1193,7 @@
       {
         "fuente": "bbcgf-berenjena-miso",
         "dato": "2 berenjenas en mitades, con la pulpa cortada en rejilla y glaseadas con miso: 180 °C, 25–35 min, hasta que estén blandas y ligeramente tostadas.",
-        "adaptacion": "Una berenjena por recipiente con Match Cook y glaseado propio. Se programan 30 min y se revisa desde el minuto 25. Aquí no se precalienta: si la pulpa sigue firme, se añade tiempo con «+1 min»."
+        "adaptacion": "Una berenjena por recipiente con Match Cook y glaseado propio, que se pincela desde el principio, como en la receta de referencia. Como lleva miel, se mira en el minuto 15 y se tapa con aluminio si se oscurece antes de que la pulpa esté blanda. Se programan 30 min y se revisa desde el minuto 25. Aquí no se precalienta: si la pulpa sigue firme, se añade tiempo con «+1 min»."
       },
       {
         "fuente": "aesan-2021-004",
@@ -1279,16 +1294,27 @@
         ]
       },
       {
-        "nombre": "Tomate y lechuga",
+        "nombre": "Tomate",
+        "cantidad": 1,
+        "unidad": "ud",
+        "escalable": true,
+        "nota": "en rodajas, para el relleno",
+        "formas": [
+          "Tomate",
+          "Tomates"
+        ]
+      },
+      {
+        "nombre": "Lechuga",
         "cantidad": null,
         "unidad": null,
         "escalable": false,
-        "nota": "para acompañar, al gusto"
+        "nota": "unas hojas, para el relleno"
       }
     ],
     "preparacion": [
       "Escurre los garbanzos, enjuágalos y sécalos muy bien con papel de cocina.",
-      "Tritúralos a golpes con el ajo, el comino, el perejil, la harina de garbanzo y sal, hasta tener una masa gruesa que se compacte al apretarla; no hace falta que quede fina.",
+      "Tritúralos en una picadora, o en un vaso alto con la batidora de brazo, a golpes cortos, junto con el ajo, el comino, el perejil, la harina de garbanzo y sal, hasta tener una masa gruesa que se compacte al apretarla; no hace falta que quede fina.",
       "Forma 8 bolas con las manos húmedas y aplástalas un poco, hasta unos 2 cm de grosor.",
       "Coloca la rejilla en el recipiente, pulverízala con aceite, reparte los falafel sin que se toquen y pulverízalos también por encima."
     ],
@@ -1321,7 +1347,7 @@
     },
     "final": [
       "Mezcla el yogur con una pizca de sal para la salsa.",
-      "Abre los panes de pita y rellénalos con los falafel, tomate, lechuga y la salsa de yogur."
+      "Abre los panes de pita y rellénalos con los falafel, el tomate en rodajas, unas hojas de lechuga y la salsa de yogur."
     ],
     "criterio": {
       "tipo": "vegetales",
@@ -1426,6 +1452,7 @@
           "funcion": "air-fry",
           "temperaturaC": 180,
           "minutos": 10,
+          "revisarDesdeMin": 8,
           "avisos": [
             {
               "minuto": 5,
@@ -1448,7 +1475,7 @@
       {
         "fuente": "bbcgf-quesadillas",
         "dato": "Tortillas de trigo rellenas y dobladas, en una capa: 180 °C, unos 10 min, con vuelta a los 5.",
-        "adaptacion": "Relleno propio de queso y pimiento asado, sin chorizo. Mismos ajustes, 2 quesadillas por recipiente. Aquí no se precalienta: si les falta color, se añade tiempo con «+1 min»."
+        "adaptacion": "Relleno propio de queso y pimiento asado, sin chorizo. Mismos ajustes, 2 quesadillas por recipiente; se revisa desde el minuto 8. Aquí no se precalienta: si les falta color, se añade tiempo con «+1 min»."
       }
     ],
     "verificacion": "orientativa",
@@ -1548,6 +1575,7 @@
           "funcion": "air-fry",
           "temperaturaC": 200,
           "minutos": 15,
+          "revisarDesdeMin": 13,
           "avisos": [
             {
               "minuto": 7,
@@ -1570,10 +1598,497 @@
       {
         "fuente": "happyfoodie-portobello",
         "dato": "4 portobellos grandes boca arriba: 200 °C, 7 min; se rellenan y se cocinan otros 8 min.",
-        "adaptacion": "Mismos tiempos en una sola fase de 15 min, con aviso para rellenar en el minuto 7. Relleno propio, a temperatura ambiente. Aquí no se precalienta: si al terminar le falta gratinado, se añade tiempo con «+1 min»."
+        "adaptacion": "Mismos tiempos en una sola fase de 15 min, con aviso para rellenar en el minuto 7. Relleno propio, a temperatura ambiente. Se revisa desde el minuto 13, por si el queso se dora antes. Aquí no se precalienta: si al terminar le falta gratinado, se añade tiempo con «+1 min»."
       }
     ],
     "verificacion": "orientativa",
     "foto": "portobellos-rellenos"
+  },
+  {
+    "id": "VG13",
+    "slug": "macarrones-gratinados",
+    "titulo": "Macarrones gratinados con tomate y mozzarella",
+    "descripcion": "Macarrones cocidos aparte, mezclados con tomate y mozzarella y gratinados en el propio recipiente, sin rejilla, hasta que burbujean bajo una costra dorada.",
+    "categoria": "vegetarianas",
+    "etiquetas": [
+      "sin-rejilla",
+      "basico"
+    ],
+    "raciones": {
+      "base": 2,
+      "min": 1,
+      "max": 4,
+      "maxPorZona": 2,
+      "reparto": "En un recipiente cabe la pasta de dos raciones. Para 3 o 4, prepara lo mismo en el segundo recipiente, también sin rejilla, y usa Match Cook con los mismos ajustes."
+    },
+    "preparacionMin": 15,
+    "ingredientes": [
+      {
+        "nombre": "Macarrones",
+        "cantidad": 160,
+        "unidad": "g",
+        "escalable": true,
+        "nota": "secos; se cuecen aparte"
+      },
+      {
+        "nombre": "Tomate frito",
+        "cantidad": 300,
+        "unidad": "g",
+        "escalable": true
+      },
+      {
+        "nombre": "Mozzarella fresca",
+        "cantidad": 125,
+        "unidad": "g",
+        "escalable": true,
+        "nota": "una bola, bien escurrida y en dados",
+        "origen": [
+          "lacteo"
+        ]
+      },
+      {
+        "nombre": "Queso rallado para gratinar",
+        "cantidad": 40,
+        "unidad": "g",
+        "escalable": true,
+        "origen": [
+          "lacteo"
+        ]
+      },
+      {
+        "nombre": "Pan rallado",
+        "cantidad": 15,
+        "unidad": "g",
+        "escalable": true
+      },
+      {
+        "nombre": "Orégano seco",
+        "cantidad": 2.5,
+        "unidad": "ml",
+        "escalable": true
+      },
+      {
+        "nombre": "Aceite de oliva virgen extra",
+        "cantidad": 5,
+        "unidad": "ml",
+        "escalable": true,
+        "nota": "para engrasar el recipiente"
+      },
+      {
+        "nombre": "Sal",
+        "cantidad": null,
+        "unidad": null,
+        "escalable": false,
+        "nota": "para el agua de cocer la pasta"
+      },
+      {
+        "nombre": "Albahaca fresca",
+        "cantidad": null,
+        "unidad": null,
+        "escalable": false,
+        "nota": "unas hojas para servir, opcional"
+      }
+    ],
+    "preparacion": [
+      "Cuece los macarrones en agua con sal un minuto menos de lo que indique el paquete y escúrrelos bien.",
+      "Mézclalos en la misma olla con el tomate frito, el orégano y la mozzarella en dados.",
+      "Retira la rejilla y engrasa el fondo del recipiente con el aceite. Vierte la pasta y nivélala sin apretarla.",
+      "Mezcla el queso rallado con el pan rallado y repártelo por encima."
+    ],
+    "coccion": {
+      "rejilla": false,
+      "carga": {
+        "pesoPorZonaG": 850,
+        "grosorCm": null,
+        "colocacion": "Pasta con su salsa, nivelada directamente en el recipiente sin rejilla, con el queso y el pan rallado por encima."
+      },
+      "fases": [
+        {
+          "funcion": "roast",
+          "temperaturaC": 180,
+          "minutos": 18,
+          "revisarDesdeMin": 15,
+          "rangoMin": [
+            15,
+            20
+          ],
+          "avisos": []
+        }
+      ]
+    },
+    "final": [
+      "Saca el recipiente y apóyalo sobre un salvamanteles seco: el vidrio sale muy caliente.",
+      "Deja reposar la pasta 3 minutos y sírvela con una cuchara grande, con la albahaca por encima."
+    ],
+    "criterio": {
+      "tipo": "punto",
+      "senal": "El queso está dorado, la salsa burbujea por los bordes y el centro humea al hundir una cuchara."
+    },
+    "referencias": [
+      {
+        "fuente": "bbcgf-mac-cheese",
+        "dato": "250 g de macarrones cocidos, para 3 raciones, mezclados con una salsa de queso en una fuente apta para horno y cubiertos con 30 g de pan rallado y queso: 180 °C, 15–20 min, hasta que la costra esté dorada y la salsa burbujee.",
+        "adaptacion": "Misma temperatura y mismo intervalo para 160 g de pasta, con tomate frito y mozzarella en lugar de la salsa de queso. Se gratina directamente en el recipiente de vidrio, sin rejilla. Programamos 18 min y revisamos desde el 15."
+      },
+      {
+        "fuente": "ninja-qsg-af300",
+        "dato": "Receta de la guía: pimientos rellenos de arroz cubiertos de queso, sin rejilla, Roast 180 °C, 22–25 min.",
+        "adaptacion": "De aquí tomamos la función Roast y la colocación sin rejilla para gratinar en el recipiente."
+      }
+    ],
+    "verificacion": "orientativa",
+    "foto": "macarrones-gratinados"
+  },
+  {
+    "id": "VG14",
+    "slug": "hamburguesas-de-alubias-blancas",
+    "titulo": "Hamburguesas de alubias blancas",
+    "descripcion": "Hamburguesas vegetales de alubias de bote, avena y pimiento, doradas por fuera y tiernas por dentro. Se hacen con un tenedor, sin picadora, y van con una salsa de yogur y mostaza.",
+    "categoria": "vegetarianas",
+    "etiquetas": [
+      "especiado",
+      "con-salsa"
+    ],
+    "raciones": {
+      "base": 2,
+      "min": 1,
+      "max": 4,
+      "maxPorZona": 2,
+      "reparto": "En un recipiente caben 4 hamburguesas en una capa, sin tocarse, que son dos raciones. Para 3 o 4, repártelas entre los dos recipientes y usa Match Cook con los mismos ajustes."
+    },
+    "preparacionMin": 15,
+    "ingredientes": [
+      {
+        "nombre": "Alubias blancas cocidas de bote",
+        "cantidad": 250,
+        "unidad": "g",
+        "escalable": true,
+        "nota": "peso escurrido (un bote de 400 g), enjuagadas y bien secas"
+      },
+      {
+        "nombre": "Copos de avena",
+        "cantidad": 65,
+        "unidad": "g",
+        "escalable": true,
+        "nota": "finos"
+      },
+      {
+        "nombre": "Cebolla",
+        "cantidad": 0.5,
+        "unidad": "ud",
+        "escalable": true,
+        "nota": "pequeña, rallada o picada muy fina",
+        "formas": [
+          "Cebolla",
+          "Cebollas"
+        ]
+      },
+      {
+        "nombre": "Pimiento rojo",
+        "cantidad": 0.5,
+        "unidad": "ud",
+        "escalable": true,
+        "nota": "picado muy fino",
+        "formas": [
+          "Pimiento rojo",
+          "Pimientos rojos"
+        ]
+      },
+      {
+        "nombre": "Tomate frito",
+        "cantidad": 45,
+        "unidad": "ml",
+        "escalable": true
+      },
+      {
+        "nombre": "Zumo de limón",
+        "cantidad": 15,
+        "unidad": "ml",
+        "escalable": true
+      },
+      {
+        "nombre": "Comino molido",
+        "cantidad": 5,
+        "unidad": "ml",
+        "escalable": true
+      },
+      {
+        "nombre": "Orégano seco",
+        "cantidad": 5,
+        "unidad": "ml",
+        "escalable": true
+      },
+      {
+        "nombre": "Pimentón ahumado",
+        "cantidad": 2.5,
+        "unidad": "ml",
+        "escalable": true
+      },
+      {
+        "nombre": "Ajo en polvo",
+        "cantidad": 2.5,
+        "unidad": "ml",
+        "escalable": true
+      },
+      {
+        "nombre": "Perejil fresco",
+        "cantidad": 15,
+        "unidad": "g",
+        "escalable": true,
+        "nota": "un puñado, picado fino"
+      },
+      {
+        "nombre": "Sal",
+        "cantidad": null,
+        "unidad": null,
+        "escalable": false,
+        "nota": "al gusto"
+      },
+      {
+        "nombre": "Aceite en espray",
+        "cantidad": null,
+        "unidad": null,
+        "escalable": false,
+        "nota": "para la rejilla y para las hamburguesas, 4 o 5 pulverizaciones"
+      },
+      {
+        "nombre": "Yogur griego natural",
+        "cantidad": 125,
+        "unidad": "g",
+        "escalable": true,
+        "nota": "para la salsa",
+        "origen": [
+          "lacteo"
+        ]
+      },
+      {
+        "nombre": "Mostaza de Dijon",
+        "cantidad": 10,
+        "unidad": "ml",
+        "escalable": true,
+        "nota": "para la salsa"
+      }
+    ],
+    "preparacion": [
+      "Escurre las alubias, enjuágalas y sécalas bien con papel de cocina. Cháfalas en un bol con un tenedor hasta tener un puré basto, con algún trozo.",
+      "Añade la avena, la cebolla, el pimiento, el tomate frito, el zumo de limón, las especias, el perejil y sal. Mezcla hasta que la masa se compacte al apretarla. Si tienes tiempo, déjala 20 minutos en la nevera: la avena absorbe humedad y se manejan mejor.",
+      "Mezcla el yogur con la mostaza y guarda la salsa en la nevera.",
+      "Con las manos húmedas, forma 4 hamburguesas de unos 8 cm de diámetro y 1,5 cm de grosor.",
+      "Coloca la rejilla en el recipiente, pulverízala con aceite, pon las hamburguesas sin que se toquen y pulverízalas también por encima."
+    ],
+    "coccion": {
+      "rejilla": true,
+      "carga": {
+        "pesoPorZonaG": 450,
+        "grosorCm": 1.5,
+        "colocacion": "Cuatro hamburguesas en una capa sobre la rejilla engrasada, sin tocarse."
+      },
+      "fases": [
+        {
+          "funcion": "air-fry",
+          "temperaturaC": 180,
+          "minutos": 12,
+          "revisarDesdeMin": 10,
+          "avisos": [
+            {
+              "minuto": 6,
+              "accion": "voltear",
+              "texto": "Da la vuelta a las hamburguesas con una espátula, con cuidado: aún están blandas."
+            }
+          ]
+        }
+      ]
+    },
+    "final": [
+      "Déjalas 2 minutos en el plato: terminan de asentarse al templarse.",
+      "Sírvelas dos por persona, con la salsa de yogur y una ensalada, o dentro de un pan de hamburguesa."
+    ],
+    "criterio": {
+      "tipo": "vegetales",
+      "senal": "Están doradas y secas por fuera, se despegan de la rejilla sin romperse y el centro está caliente y firme."
+    },
+    "referencias": [
+      {
+        "fuente": "rfap-hamburguesas-alubias",
+        "dato": "Cuatro hamburguesas hechas con un bote de 400 g de alubias blancas escurridas, 65 g de copos de avena, media cebolla y medio pimiento: 180 °C, 9–10 min con precalentado, en una capa, rociadas con aceite y con vuelta a mitad; las más gruesas piden algún minuto más.",
+        "adaptacion": "Misma temperatura, misma cantidad y misma vuelta. Como no precalentamos, programamos 12 min y revisamos desde el 10. Perejil en lugar de cilantro, tomate frito en lugar de salsa picante y una salsa de yogur propia que no pasa por la freidora."
+      },
+      {
+        "fuente": "aesan-2021-004",
+        "dato": "Vegetales cocinados: 70 °C durante 2 minutos en el centro.",
+        "adaptacion": "Sin cambios."
+      }
+    ],
+    "verificacion": "orientativa",
+    "foto": "hamburguesas-de-alubias-blancas"
+  },
+  {
+    "id": "VG15",
+    "slug": "triangulos-de-espinacas-y-feta",
+    "titulo": "Triángulos de espinacas y feta",
+    "descripcion": "Masa filo crujiente rellena de espinacas, cebolla y feta, al estilo de las empanadas griegas. Tres triángulos por persona, con una ensalada de tomate al lado.",
+    "categoria": "vegetarianas",
+    "etiquetas": [
+      "para-compartir"
+    ],
+    "raciones": {
+      "base": 2,
+      "min": 1,
+      "max": 4,
+      "maxPorZona": 1,
+      "reparto": "En cada recipiente caben 3 triángulos (1 ración). La receta base para 2 reparte 3 y 3 en los dos recipientes con Match Cook; para 3 o 4 raciones haz dos tandas consecutivas."
+    },
+    "preparacionMin": 25,
+    "ingredientes": [
+      {
+        "nombre": "Espinacas congeladas",
+        "cantidad": 500,
+        "unidad": "g",
+        "escalable": true,
+        "nota": "descongeladas, muy bien escurridas y picadas"
+      },
+      {
+        "nombre": "Cebolla",
+        "cantidad": 1,
+        "unidad": "ud",
+        "escalable": true,
+        "nota": "grande, picada fina",
+        "formas": [
+          "Cebolla",
+          "Cebollas"
+        ]
+      },
+      {
+        "nombre": "Ajo",
+        "cantidad": 2,
+        "unidad": "ud",
+        "escalable": true,
+        "nota": "picados finos",
+        "formas": [
+          "Diente de ajo",
+          "Dientes de ajo"
+        ]
+      },
+      {
+        "nombre": "Aceite de oliva virgen extra",
+        "cantidad": 15,
+        "unidad": "ml",
+        "escalable": true,
+        "nota": "para pochar la cebolla"
+      },
+      {
+        "nombre": "Queso feta",
+        "cantidad": 100,
+        "unidad": "g",
+        "escalable": true,
+        "nota": "desmenuzado",
+        "origen": [
+          "lacteo"
+        ]
+      },
+      {
+        "nombre": "Huevo",
+        "cantidad": 1,
+        "unidad": "ud",
+        "escalable": true,
+        "nota": "batido",
+        "origen": [
+          "huevo"
+        ],
+        "formas": [
+          "Huevo",
+          "Huevos"
+        ]
+      },
+      {
+        "nombre": "Hojas de masa filo",
+        "cantidad": 4,
+        "unidad": "ud",
+        "escalable": true,
+        "nota": "de unos 30 × 40 cm, a temperatura ambiente",
+        "formas": [
+          "Hoja de masa filo",
+          "Hojas de masa filo"
+        ]
+      },
+      {
+        "nombre": "Semillas de sésamo",
+        "cantidad": 5,
+        "unidad": "g",
+        "escalable": true,
+        "nota": "para espolvorear"
+      },
+      {
+        "nombre": "Perejil fresco",
+        "cantidad": null,
+        "unidad": null,
+        "escalable": false,
+        "nota": "un puñado picado; o eneldo"
+      },
+      {
+        "nombre": "Aceite en espray",
+        "cantidad": null,
+        "unidad": null,
+        "escalable": false,
+        "nota": "para la masa, 8 o 10 pulverizaciones; o aceite con un pincel"
+      },
+      {
+        "nombre": "Sal y pimienta negra",
+        "cantidad": null,
+        "unidad": null,
+        "escalable": false,
+        "nota": "al gusto; poca sal, que el feta ya sala"
+      }
+    ],
+    "preparacion": [
+      "Estruja las espinacas descongeladas con las manos, o dentro de un paño limpio, hasta que no suelten más agua, y pícalas. Si quedan mojadas, la masa se ablanda.",
+      "Pocha la cebolla en una sartén con el aceite, a fuego medio, unos 8 minutos. Añade el ajo, cocina un minuto más y deja que se temple.",
+      "Mezcla en un bol las espinacas, la cebolla, el feta, el huevo batido, el perejil, pimienta y muy poca sal.",
+      "Extiende una hoja de filo, pulverízala con aceite y cúbrela con otra. Córtalas a lo largo en 3 tiras de unos 10 cm de ancho. Pon una sexta parte del relleno en el extremo de cada tira y dóblala en diagonal, una y otra vez, hasta cerrar un triángulo. Repite con las otras dos hojas: salen 6.",
+      "Coloca la rejilla en los dos recipientes y pon 3 triángulos en cada uno, con el cierre hacia abajo y sin que se toquen. Pulverízalos con aceite y espolvorea el sésamo. La receta base usa los dos recipientes con Match Cook."
+    ],
+    "coccion": {
+      "rejilla": true,
+      "carga": {
+        "pesoPorZonaG": null,
+        "grosorCm": null,
+        "colocacion": "Tres triángulos por recipiente, en una capa sobre la rejilla, con el cierre hacia abajo y sin tocarse."
+      },
+      "fases": [
+        {
+          "funcion": "air-fry",
+          "temperaturaC": 180,
+          "minutos": 14,
+          "revisarDesdeMin": 12,
+          "rangoMin": [
+            12,
+            14
+          ],
+          "avisos": []
+        }
+      ]
+    },
+    "final": [
+      "Déjalos reposar 2 minutos en un plato: el relleno sale muy caliente.",
+      "Sírvelos templados, con una ensalada de tomate."
+    ],
+    "criterio": {
+      "tipo": "huevo",
+      "senal": "La masa está dorada y cruje al tocarla, también por debajo, y el relleno está caliente y cuajado, sin huevo líquido."
+    },
+    "referencias": [
+      {
+        "fuente": "bbcgf-filo-espinacas",
+        "dato": "Cuatro paquetes triangulares de masa filo en doble capa, con tiras de 15 cm, rellenos con 500 g de espinacas congeladas, una cebolla, 100 g de feta y 1 huevo, rociados con aceite: 180 °C con precalentado, 12–14 min, hasta que estén dorados y crujientes.",
+        "adaptacion": "Mismo relleno, misma temperatura y mismo tiempo. Cortamos las tiras a 10 cm para sacar 6 triángulos más pequeños, que caben 3 y 3 en los dos recipientes con Match Cook, y pochamos la cebolla en aceite en lugar de mantequilla. Aquí no se precalienta: programamos 14 min, el extremo alto del intervalo, y revisamos desde el 12."
+      },
+      {
+        "fuente": "aesan-2021-004",
+        "dato": "Platos con huevo: 70 °C en el centro.",
+        "adaptacion": "Sin cambios."
+      }
+    ],
+    "verificacion": "orientativa",
+    "foto": "triangulos-de-espinacas-y-feta"
   }
 ]

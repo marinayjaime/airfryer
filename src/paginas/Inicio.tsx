@@ -74,7 +74,7 @@ export function Inicio() {
       {rapidas.length > 0 && (
         <section className="resultados" aria-labelledby="rapidas-titulo">
           <div className="resultados-cabecera">
-            <h2 id="rapidas-titulo">Cenas en 30 minutos</h2>
+            <h2 id="rapidas-titulo">Listas en 30 minutos</h2>
             <a className="enlace-seccion" href="#/recetas?tiempo=30">
               Ver todas
             </a>

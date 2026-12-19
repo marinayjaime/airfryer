@@ -22,7 +22,7 @@
         "cantidad": 2,
         "unidad": "ud",
         "escalable": true,
-        "nota": "con piel de unos 140 g y 2,5–3 cm de grosor",
+        "nota": "con piel, de unos 140 g y 2,5–3 cm de grosor",
         "origen": [
           "pescado"
         ],
@@ -136,7 +136,7 @@
         "cantidad": 2,
         "unidad": "ud",
         "escalable": true,
-        "nota": "sin espinas de unos 140 g y 2,5 cm de grosor",
+        "nota": "sin espinas, de unos 140 g y 2,5 cm de grosor",
         "origen": [
           "pescado"
         ],
@@ -241,8 +241,8 @@
   {
     "id": "PE03",
     "slug": "bacalao-al-pimenton",
-    "titulo": "Bacalao fresco al pimentón",
-    "descripcion": "Bacalao fresco con un aliño rápido de pimentón de la Vera, ajo y aceite de oliva. Queda jugoso, con las lascas bien marcadas y un fondo ahumado.",
+    "titulo": "Bacalao al pimentón",
+    "descripcion": "Lomos de bacalao, fresco o desalado, con un aliño rápido de pimentón de la Vera, ajo y aceite de oliva. Queda jugoso, con las lascas bien marcadas y un fondo ahumado.",
     "categoria": "pescado-marisco",
     "etiquetas": [
       "especiado",
@@ -258,17 +258,17 @@
     "preparacionMin": 5,
     "ingredientes": [
       {
-        "nombre": "Lomos de bacalao fresco",
+        "nombre": "Lomos de bacalao",
         "cantidad": 2,
         "unidad": "ud",
         "escalable": true,
-        "nota": "de unos 130 g y 2,5 cm de grosor; también vale desalado",
+        "nota": "fresco o desalado, de unos 130 g y 2,5 cm de grosor",
         "origen": [
           "pescado"
         ],
         "formas": [
-          "Lomo de bacalao fresco",
-          "Lomos de bacalao fresco"
+          "Lomo de bacalao",
+          "Lomos de bacalao"
         ]
       },
       {
@@ -382,7 +382,7 @@
         "cantidad": 2,
         "unidad": "ud",
         "escalable": true,
-        "nota": "con piel de 150–170 g y unos 3 cm de grosor",
+        "nota": "con piel, de 150–170 g y unos 3 cm de grosor",
         "origen": [
           "pescado"
         ],
@@ -449,6 +449,10 @@
           "temperaturaC": 200,
           "minutos": 12,
           "revisarDesdeMin": 10,
+          "rangoMin": [
+            10,
+            15
+          ],
           "avisos": []
         }
       ]
@@ -464,8 +468,8 @@
     "referencias": [
       {
         "fuente": "ninja-qsg-af300",
-        "dato": "Combinación SYNC de salmón glaseado con miso: 3 lomos de 170 g, Air Fry 200 °C, 15 min. Tabla Air Fry: 2 lomos de salmón (260 g) por zona, 200 °C, 8–10 min.",
-        "adaptacion": "Dos lomos de 150–170 g: se programan 12 min y se revisa desde el minuto 10. Glaseado propio de miel y soja en lugar de miso."
+        "dato": "Tabla Air Fry: 2 lomos de salmón (260 g) por zona, 200 °C, 8–10 min. Receta de salmón glaseado con miso, en combinación SYNC: 3 lomos de 170 g, Air Fry 200 °C, 15 min.",
+        "adaptacion": "Dos lomos de 150–170 g, más pesados que los de la tabla y uno menos que en la receta glaseada: el intervalo queda entre los dos datos, de 10 a 15 min. Se programan 12 y se revisa desde el minuto 10. Glaseado propio de miel y soja en lugar de miso."
       },
       {
         "fuente": "aesan-2021-004",
@@ -499,7 +503,7 @@
         "cantidad": 2,
         "unidad": "ud",
         "escalable": true,
-        "nota": "con piel de unos 120 g y 1,5 cm de grosor",
+        "nota": "con piel, de unos 120 g y 1 cm de grosor",
         "origen": [
           "pescado"
         ],
@@ -552,7 +556,7 @@
       "rejilla": true,
       "carga": {
         "pesoPorZonaG": 240,
-        "grosorCm": 1.5,
+        "grosorCm": 1,
         "colocacion": "Dos filetes con la piel hacia abajo sobre la rejilla, en una capa y sin montarse."
       },
       "fases": [
@@ -562,8 +566,8 @@
           "minutos": 8,
           "revisarDesdeMin": 6,
           "rangoMin": [
-            8,
-            10
+            6,
+            8
           ],
           "avisos": []
         }
@@ -581,7 +585,7 @@
       {
         "fuente": "ninja-qsg-af300",
         "dato": "Tabla Air Fry: 2 lomos de bacalao (240 g) por zona, pincelados con aceite, 200 °C, 8–10 min.",
-        "adaptacion": "Filetes de lubina, más finos que un lomo de bacalao: se programa el extremo bajo del intervalo y se revisa desde el minuto 6."
+        "adaptacion": "La tabla no recoge filetes finos. Los de lubina, de 1 cm, se hacen antes que un lomo de bacalao: el intervalo se adelanta a 6–8 min, se programan 8 y se revisa desde el minuto 6."
       },
       {
         "fuente": "aesan-2021-004",
@@ -732,8 +736,8 @@
   {
     "id": "PE07",
     "slug": "croquetas-rapidas-de-merluza",
-    "titulo": "Croquetas rápidas de merluza",
-    "descripcion": "No llevan bechamel: son bocados de merluza fresca desmigada con pan rallado, huevo y perejil, empanados y dorados en diez minutos. Para picar con limón o como cena ligera.",
+    "titulo": "Croquetas de merluza sin bechamel",
+    "descripcion": "Croquetas de merluza fresca picada a cuchillo y ligada con pan rallado, huevo y perejil, sin bechamel. Se empanan y se doran en diez minutos. Para picar con limón o como cena ligera.",
     "categoria": "pescado-marisco",
     "etiquetas": [
       "rebozado",
@@ -753,7 +757,7 @@
         "cantidad": 250,
         "unidad": "g",
         "escalable": true,
-        "nota": "cruda, sin piel ni espinas, desmigada o picada a cuchillo",
+        "nota": "cruda, sin piel ni espinas, picada a cuchillo",
         "origen": [
           "pescado"
         ]
@@ -822,7 +826,7 @@
       }
     ],
     "preparacion": [
-      "Mezcla la merluza desmigada con la mitad del pan rallado, el huevo, el perejil, el ajo, sal y pimienta hasta tener una masa que se pueda moldear. Si queda blanda, añade un poco más de pan rallado.",
+      "Mezcla la merluza picada con la mitad del pan rallado, el huevo, el perejil, el ajo, sal y pimienta hasta tener una masa que se pueda moldear. Si queda blanda, añade un poco más de pan rallado.",
       "Con las manos húmedas forma croquetas de 5–7 cm (salen 8 con las cantidades para dos) y pásalas por el resto del pan rallado.",
       "Coloca la rejilla en el recipiente y pulverízala con aceite. Pon las croquetas en una capa, sin que se toquen, y pulverízalas también."
     ],
@@ -859,8 +863,8 @@
     "referencias": [
       {
         "fuente": "ninja-qsg-af300",
-        "dato": "Receta de la guía: croquetas de pescado crudo desmigado (500 g) con pan rallado y huevo, de 5–7 cm y empanadas, Air Fry 200 °C, 10 min, con la rejilla pulverizada con aceite.",
-        "adaptacion": "Media cantidad, con merluza, en un solo recipiente y con una vuelta a mitad de cocción."
+        "dato": "Receta de la guía: croquetas de pescado crudo (500 g) con pan rallado y huevo, de 5–7 cm y empanadas, Air Fry 200 °C, 10 min, con la rejilla pulverizada con aceite.",
+        "adaptacion": "Media cantidad, con merluza picada a cuchillo, en un solo recipiente y con una vuelta a mitad de cocción."
       },
       {
         "fuente": "aesan-2021-004",
@@ -902,7 +906,7 @@
       },
       {
         "nombre": "Aceite de oliva virgen extra",
-        "cantidad": 15,
+        "cantidad": 30,
         "unidad": "ml",
         "escalable": true
       },
@@ -911,7 +915,7 @@
         "cantidad": 2,
         "unidad": "ud",
         "escalable": true,
-        "nota": "picados muy finos",
+        "nota": "en láminas finas",
         "formas": [
           "Diente de ajo",
           "Dientes de ajo"
@@ -936,6 +940,13 @@
         "nota": "para servir"
       },
       {
+        "nombre": "Pan",
+        "cantidad": 100,
+        "unidad": "g",
+        "escalable": true,
+        "nota": "para mojar en el aceite"
+      },
+      {
         "nombre": "Sal",
         "cantidad": null,
         "unidad": null,
@@ -946,14 +957,14 @@
     "preparacion": [
       "Seca muy bien los langostinos con papel de cocina.",
       "Mézclalos en un cuenco con el aceite, el ajo, la guindilla y una pizca de sal, hasta que queden bien impregnados.",
-      "Coloca la rejilla en el recipiente y reparte los langostinos en una capa, sin amontonarlos."
+      "Retira la rejilla y pasa los langostinos al fondo del recipiente con todo su aceite. Repártelos en una capa, sin amontonarlos, y deja el ajo mojado en el aceite: si se queda seco por encima, se quema."
     ],
     "coccion": {
-      "rejilla": true,
+      "rejilla": false,
       "carga": {
         "pesoPorZonaG": 200,
         "grosorCm": null,
-        "colocacion": "Langostinos en una sola capa sobre la rejilla, sin amontonar."
+        "colocacion": "Langostinos en una sola capa en el fondo del recipiente, con su aceite y el ajo."
       },
       "fases": [
         {
@@ -969,25 +980,26 @@
             {
               "minuto": 2,
               "accion": "remover",
-              "texto": "Remueve los langostinos o sacude el recipiente."
+              "texto": "Remueve los langostinos para darles la vuelta y mojar el ajo en el aceite."
             }
           ]
         }
       ]
     },
     "final": [
-      "Comprueba el punto y pásalos enseguida a un plato: dentro del recipiente caliente siguen haciéndose.",
-      "Sírvelos con el perejil por encima y pan para mojar."
+      "Comprueba el punto. Si alguno sigue translúcido, añade 1 minuto con el botón +1 min.",
+      "Pásalos enseguida a una fuente con todo su aceite: dentro del recipiente caliente siguen haciéndose.",
+      "Sírvelos con el perejil por encima y el pan para mojar."
     ],
     "criterio": {
       "tipo": "crustaceos",
-      "senal": "Rosados por fuera, blancos y opacos por dentro, firmes al tacto y curvados en forma de C."
+      "senal": "Rosados por fuera, blancos y opacos por dentro, firmes al tacto y curvados en forma de C. El ajo, dorado sin llegar a oscurecerse."
     },
     "referencias": [
       {
         "fuente": "ninja-qsg-af300",
         "dato": "Tabla Air Fry: 16 langostinos jumbo enteros y pelados (165 g) por zona, con 1 cucharada de aceite, 200 °C, 3–4 min.",
-        "adaptacion": "200 g de langostinos pelados con ajo y guindilla. Se programa el extremo alto del intervalo, se remueve a mitad y se revisa desde el minuto 3."
+        "adaptacion": "200 g de langostinos pelados con ajo en láminas, guindilla y dos cucharadas de aceite. Se hacen sin rejilla, en el fondo del recipiente, para que el ajo y el aceite no se cuelen y quede salsa para mojar. Se programa el extremo alto del intervalo, se remueve a mitad y se revisa desde el minuto 3."
       },
       {
         "fuente": "aesan-2021-004",
@@ -1001,8 +1013,8 @@
   {
     "id": "PE09",
     "slug": "pasteles-de-salmon",
-    "titulo": "Pastelitos de salmón y patata",
-    "descripcion": "Salmón fresco picado a cuchillo con patata cocida y cebollino, en pastelitos dorados por fuera y tiernos por dentro. Buena salida para una patata cocida del día anterior.",
+    "titulo": "Pasteles de salmón y patata",
+    "descripcion": "Salmón fresco picado a cuchillo con patata cocida y cebollino, en pasteles dorados por fuera y tiernos por dentro. Buena salida para una patata cocida del día anterior.",
     "categoria": "pescado-marisco",
     "etiquetas": [
       "basico"
@@ -1012,9 +1024,9 @@
       "min": 1,
       "max": 4,
       "maxPorZona": 2,
-      "reparto": "En un recipiente caben dos pastelitos de 150 g, separados. Para 3 o 4 raciones repártelos entre los dos recipientes y usa Match Cook con los mismos ajustes."
+      "reparto": "En un recipiente caben dos pasteles de unos 160 g, separados. Para 3 o 4 raciones repártelos entre los dos recipientes y usa Match Cook con los mismos ajustes."
     },
-    "preparacionMin": 40,
+    "preparacionMin": 20,
     "ingredientes": [
       {
         "nombre": "Salmón fresco",
@@ -1031,7 +1043,21 @@
         "cantidad": 120,
         "unidad": "g",
         "escalable": true,
-        "nota": "una mediana, pelada y chafada; cuécela tú o usa una ya cocida"
+        "nota": "una mediana, pelada y chafada; si tienes que cocerla, cuenta 20 minutos más"
+      },
+      {
+        "nombre": "Yema de huevo",
+        "cantidad": 1,
+        "unidad": "ud",
+        "escalable": true,
+        "nota": "para ligar la masa",
+        "origen": [
+          "huevo"
+        ],
+        "formas": [
+          "Yema de huevo",
+          "Yemas de huevo"
+        ]
       },
       {
         "nombre": "Cebollino picado",
@@ -1062,16 +1088,16 @@
       }
     ],
     "preparacion": [
-      "Si no tienes patata cocida, cuécela entera y con piel unos 20 minutos, hasta que esté tierna. Pélala, cháfala con un tenedor y deja que se temple. Con una patata ya cocida la preparación se queda en unos 20 minutos.",
-      "Mezcla la patata con el salmón picado, el cebollino, la ralladura de limón, sal y pimienta. Forma pastelitos de unos 150 g y 2,5 cm de grosor, uno por ración, y déjalos 10 minutos en la nevera para que cojan cuerpo.",
+      "Si no tienes patata cocida, cuécela entera y con piel unos 20 minutos, hasta que esté tierna. Pélala, cháfala con un tenedor y deja que se temple. Ese rato va aparte: los 20 minutos de preparación cuentan con la patata ya cocida.",
+      "Mezcla la patata con el salmón picado, la yema, el cebollino, la ralladura de limón, sal y pimienta. Forma pasteles de unos 160 g y 2,5 cm de grosor, uno por ración, y déjalos 10 minutos en la nevera para que cojan cuerpo.",
       "Pincélalos con el aceite por las dos caras. Coloca la rejilla en el recipiente y ponlos en una capa, separados."
     ],
     "coccion": {
       "rejilla": true,
       "carga": {
-        "pesoPorZonaG": 300,
+        "pesoPorZonaG": 320,
         "grosorCm": 2.5,
-        "colocacion": "Dos pastelitos de 150 g pincelados con aceite, separados sobre la rejilla."
+        "colocacion": "Dos pasteles de unos 160 g pincelados con aceite, separados sobre la rejilla."
       },
       "fases": [
         {
@@ -1087,14 +1113,14 @@
             {
               "minuto": 7,
               "accion": "voltear",
-              "texto": "Da la vuelta a los pastelitos con una espátula, con cuidado."
+              "texto": "Da la vuelta a los pasteles de uno en uno, con una espátula ancha y con cuidado."
             }
           ]
         }
       ]
     },
     "final": [
-      "Comprueba el punto en el centro de un pastelito.",
+      "Comprueba el punto en el centro de un pastel.",
       "Sírvelos con una ensalada verde y unas gotas de limón."
     ],
     "criterio": {
@@ -1105,7 +1131,7 @@
       {
         "fuente": "ninja-qsg-af300",
         "dato": "Tabla Air Fry: 2 pasteles de pescado (fish cakes) de 150 g por zona, pincelados con aceite, 200 °C, 12–15 min.",
-        "adaptacion": "Pastelitos caseros de salmón fresco y patata cocida, del mismo peso. Se programan 14 min con una vuelta a mitad y se revisa desde el minuto 12."
+        "adaptacion": "Pasteles caseros de salmón fresco y patata cocida, ligados con una yema y de peso parecido (unos 160 g). Se programan 14 min con una vuelta a mitad y se revisa desde el minuto 12."
       },
       {
         "fuente": "aesan-2021-004",
@@ -1202,7 +1228,7 @@
           "funcion": "air-fry",
           "temperaturaC": 200,
           "minutos": 20,
-          "revisarDesdeMin": 18,
+          "revisarDesdeMin": 20,
           "rangoMin": [
             20,
             22
@@ -1471,8 +1497,8 @@
           "minutos": 8,
           "revisarDesdeMin": 6,
           "rangoMin": [
-            8,
-            10
+            6,
+            8
           ],
           "avisos": [
             {
@@ -1497,7 +1523,7 @@
       {
         "fuente": "ninja-qsg-af300",
         "dato": "Tabla Air Fry: 2 lomos de bacalao (240 g) por zona, pincelados con aceite, 200 °C, 8–10 min.",
-        "adaptacion": "Bacalao en dados de 3 cm con especias en lugar de lomos enteros: se programa el extremo bajo del intervalo, con una vuelta a mitad, y se revisa desde el minuto 6."
+        "adaptacion": "Bacalao en dados de 3 cm con especias en lugar de lomos enteros. Sueltos y con una vuelta a mitad se hacen antes: el intervalo se adelanta a 6–8 min, se programan 8 y se revisa desde el minuto 6."
       },
       {
         "fuente": "aesan-2021-004",
@@ -1507,5 +1533,545 @@
     ],
     "verificacion": "orientativa",
     "foto": "tacos-de-bacalao"
+  },
+  {
+    "id": "PE13",
+    "slug": "boquerones-fritos",
+    "titulo": "Boquerones fritos",
+    "descripcion": "Boquerones enteros con una capa fina de harina y unas pulverizaciones de aceite, dorados en diez minutos. La fritura de siempre, sin sartén de aceite ni olor en casa.",
+    "categoria": "pescado-marisco",
+    "etiquetas": [
+      "rebozado",
+      "para-compartir"
+    ],
+    "raciones": {
+      "base": 2,
+      "min": 1,
+      "max": 4,
+      "maxPorZona": 2,
+      "reparto": "En un recipiente caben 250 g de boquerones en una capa, sin montarse. Para 3 o 4 raciones repártelos entre los dos recipientes y usa Match Cook con los mismos ajustes."
+    },
+    "preparacionMin": 10,
+    "ingredientes": [
+      {
+        "nombre": "Boquerones",
+        "cantidad": 250,
+        "unidad": "g",
+        "escalable": true,
+        "nota": "limpios, sin cabeza ni tripas; unos 16 medianos",
+        "origen": [
+          "pescado"
+        ]
+      },
+      {
+        "nombre": "Harina de trigo",
+        "cantidad": 30,
+        "unidad": "g",
+        "escalable": true,
+        "nota": "o harina especial para freír"
+      },
+      {
+        "nombre": "Aceite de oliva en espray",
+        "cantidad": null,
+        "unidad": null,
+        "escalable": false,
+        "nota": "para la rejilla y 3 o 4 pulverizaciones por cada cara"
+      },
+      {
+        "nombre": "Sal",
+        "cantidad": null,
+        "unidad": null,
+        "escalable": false,
+        "nota": "al gusto"
+      },
+      {
+        "nombre": "Limón",
+        "cantidad": 1,
+        "unidad": "ud",
+        "escalable": true,
+        "nota": "en gajos, para servir",
+        "formas": [
+          "Limón",
+          "Limones"
+        ]
+      }
+    ],
+    "preparacion": [
+      "Pasa los boquerones por agua fría, escúrrelos y sécalos muy bien con papel de cocina. Sálalos.",
+      "Enharínalos de pocos en pocos y sacúdelos en un colador: solo debe quedar una capa fina.",
+      "Coloca la rejilla en el recipiente y pulverízala con aceite. Reparte los boquerones en una capa, sin montarlos, y pulverízalos hasta que no se vea harina seca."
+    ],
+    "coccion": {
+      "rejilla": true,
+      "carga": {
+        "pesoPorZonaG": 250,
+        "grosorCm": null,
+        "colocacion": "Boquerones enharinados en una sola capa sobre la rejilla pulverizada con aceite, sin montarse."
+      },
+      "fases": [
+        {
+          "funcion": "air-fry",
+          "temperaturaC": 200,
+          "minutos": 10,
+          "revisarDesdeMin": 8,
+          "avisos": [
+            {
+              "minuto": 5,
+              "accion": "voltear",
+              "texto": "Da la vuelta a los boquerones con unas pinzas y pulveriza con aceite donde aún se vea harina."
+            }
+          ]
+        }
+      ]
+    },
+    "final": [
+      "Comprueba el punto abriendo el boquerón más grueso por el lomo.",
+      "Sírvelos enseguida, con gajos de limón: al enfriarse pierden el crujiente."
+    ],
+    "criterio": {
+      "tipo": "pescado",
+      "senal": "Dorados y crujientes por fuera, sin harina cruda a la vista, y con la carne blanca y opaca, que se separa de la espina sin resistencia."
+    },
+    "referencias": [
+      {
+        "fuente": "dap-boquerones",
+        "dato": "24 boquerones abiertos y sin espina para cuatro personas, salados, con 20 g de harina y aceite en espray: 200 °C, 10 min.",
+        "adaptacion": "250 g de boquerones enteros, sin cabeza ni tripas, para dos raciones. Mismos ajustes, sin precalentar y con revisión desde el minuto 8."
+      },
+      {
+        "fuente": "gastronosfera-pescado",
+        "dato": "Boquerones fritos: 500 g enharinados, 200 °C, 10 min, con una vuelta a mitad de cocción.",
+        "adaptacion": "Se toma la vuelta a mitad, en el minuto 5. La harina se queda en una capa fina, sacudida en un colador."
+      },
+      {
+        "fuente": "aesan-2021-004",
+        "dato": "Pescado: 68 °C en el centro durante 15 segundos.",
+        "adaptacion": "Sin cambios."
+      }
+    ],
+    "verificacion": "orientativa",
+    "foto": "boquerones-fritos"
+  },
+  {
+    "id": "PE14",
+    "slug": "merluza-en-papillote",
+    "titulo": "Merluza en papillote con verduras",
+    "descripcion": "Merluza hecha en su propio vapor dentro de un paquete de papel de horno, sobre calabacín, zanahoria y cebolleta. Sale jugosa, con su jugo para mojar, y el recipiente queda limpio.",
+    "categoria": "pescado-marisco",
+    "etiquetas": [
+      "basico"
+    ],
+    "raciones": {
+      "base": 2,
+      "min": 1,
+      "max": 4,
+      "maxPorZona": 2,
+      "reparto": "En un recipiente cabe un paquete con dos lomos, uno junto al otro. Para 3 o 4 raciones prepara un segundo paquete para el otro recipiente y usa Match Cook con los mismos ajustes."
+    },
+    "preparacionMin": 12,
+    "ingredientes": [
+      {
+        "nombre": "Lomos de merluza",
+        "cantidad": 2,
+        "unidad": "ud",
+        "escalable": true,
+        "nota": "sin espinas, de unos 140 g y 2,5 cm de grosor; si eran congelados, ya descongelados",
+        "origen": [
+          "pescado"
+        ],
+        "formas": [
+          "Lomo de merluza",
+          "Lomos de merluza"
+        ]
+      },
+      {
+        "nombre": "Calabacín",
+        "cantidad": 150,
+        "unidad": "g",
+        "escalable": true,
+        "nota": "medio, en bastones de medio centímetro"
+      },
+      {
+        "nombre": "Zanahoria",
+        "cantidad": 80,
+        "unidad": "g",
+        "escalable": true,
+        "nota": "una mediana, en tiras muy finas o rallada gruesa"
+      },
+      {
+        "nombre": "Cebolleta",
+        "cantidad": 1,
+        "unidad": "ud",
+        "escalable": true,
+        "nota": "en juliana fina",
+        "formas": [
+          "Cebolleta",
+          "Cebolletas"
+        ]
+      },
+      {
+        "nombre": "Aceite de oliva virgen extra",
+        "cantidad": 15,
+        "unidad": "ml",
+        "escalable": true
+      },
+      {
+        "nombre": "Vino blanco",
+        "cantidad": 30,
+        "unidad": "ml",
+        "escalable": true,
+        "nota": "seco; también vale caldo de verduras"
+      },
+      {
+        "nombre": "Limón",
+        "cantidad": 1,
+        "unidad": "ud",
+        "escalable": true,
+        "nota": "dos rodajas finas para el paquete y el resto en gajos, para servir",
+        "formas": [
+          "Limón",
+          "Limones"
+        ]
+      },
+      {
+        "nombre": "Sal y pimienta negra",
+        "cantidad": null,
+        "unidad": null,
+        "escalable": false,
+        "nota": "al gusto"
+      }
+    ],
+    "preparacion": [
+      "Corta una hoja de papel de horno de unos 40 cm de largo. Reparte en el centro el calabacín, la zanahoria y la cebolleta, en una cama del tamaño de los dos lomos. Salpimienta y riega con la mitad del aceite.",
+      "Seca la merluza, salpimiéntala y ponla sobre las verduras, un lomo junto al otro. Añade el vino, el resto del aceite y las dos rodajas de limón.",
+      "Cierra el paquete: junta los dos bordes largos y dóblalos varias veces sobre sí mismos. Después pliega los extremos hacia abajo, para que el peso los sujete. Tiene que quedar hermético y con algo de aire dentro.",
+      "Coloca la rejilla en el recipiente y pon el paquete en el centro. El papel no debe sobresalir por encima del borde."
+    ],
+    "coccion": {
+      "rejilla": true,
+      "carga": {
+        "pesoPorZonaG": 520,
+        "grosorCm": 2.5,
+        "colocacion": "Un paquete de papel de horno bien cerrado, con los dos lomos sobre las verduras, en el centro de la rejilla."
+      },
+      "fases": [
+        {
+          "funcion": "air-fry",
+          "temperaturaC": 180,
+          "minutos": 20,
+          "revisarDesdeMin": 18,
+          "avisos": [],
+          "nota": "No abras el paquete antes de tiempo: se escapa el vapor que cuece el pescado."
+        }
+      ]
+    },
+    "final": [
+      "Saca el paquete con una espátula ancha y ábrelo por arriba con cuidado: el vapor quema.",
+      "Comprueba el punto en el centro del lomo más grueso. Si le falta, cierra el paquete y añade 2 o 3 minutos con el botón +1 min.",
+      "Sirve la merluza con las verduras, el jugo del paquete por encima y gajos de limón."
+    ],
+    "criterio": {
+      "tipo": "pescado",
+      "senal": "Al abrir el paquete, la merluza está blanca y opaca hasta el centro y se separa en lascas; las verduras, tiernas."
+    },
+    "referencias": [
+      {
+        "fuente": "jata-recetario-freidora",
+        "dato": "Salmón con verduras al papillote para dos: medio lomo por paquete sobre zanahoria, calabacín y cebolla en tiras finas, cerrado en papel de aluminio, 180 °C, 20 min.",
+        "adaptacion": "Merluza en lugar de salmón, con los dos lomos en un solo paquete de papel de horno y sin precalentar. Misma temperatura y mismo tiempo, con revisión desde el minuto 18."
+      },
+      {
+        "fuente": "jata-20-recetas",
+        "dato": "Dorada de unos 700 g en papillote: 190 °C, 25 min tras 3 de precalentado, cuidando que el papel no toque la resistencia.",
+        "adaptacion": "Solo se toma la precaución con el papel. Es una pieza entera y su tiempo no se aplica a los lomos."
+      },
+      {
+        "fuente": "aesan-2021-004",
+        "dato": "Pescado: 68 °C en el centro durante 15 segundos.",
+        "adaptacion": "Sin cambios."
+      }
+    ],
+    "verificacion": "orientativa",
+    "foto": "merluza-en-papillote"
+  },
+  {
+    "id": "PE15",
+    "slug": "caballa-con-alcaparras-y-limon",
+    "titulo": "Caballa con alcaparras y limón",
+    "descripcion": "Filetes de caballa asados con la piel hacia abajo y aliñados al salir con aceite, limón, alcaparras y perejil. Pescado azul de diario, barato y listo en nueve minutos.",
+    "categoria": "pescado-marisco",
+    "etiquetas": [
+      "basico",
+      "con-salsa"
+    ],
+    "raciones": {
+      "base": 2,
+      "min": 1,
+      "max": 4,
+      "maxPorZona": 2,
+      "reparto": "En un recipiente caben dos filetes en una capa, sin montarse. Para 3 o 4 raciones repártelos entre los dos recipientes y usa Match Cook con los mismos ajustes."
+    },
+    "preparacionMin": 8,
+    "ingredientes": [
+      {
+        "nombre": "Filetes de caballa",
+        "cantidad": 2,
+        "unidad": "ud",
+        "escalable": true,
+        "nota": "con piel y sin espinas, de unos 130 g y 1,5 cm de grosor",
+        "origen": [
+          "pescado"
+        ],
+        "formas": [
+          "Filete de caballa",
+          "Filetes de caballa"
+        ]
+      },
+      {
+        "nombre": "Aceite de oliva virgen extra",
+        "cantidad": 20,
+        "unidad": "ml",
+        "escalable": true,
+        "nota": "una cucharadita para pincelar y el resto para el aliño"
+      },
+      {
+        "nombre": "Zumo de limón",
+        "cantidad": 15,
+        "unidad": "ml",
+        "escalable": true
+      },
+      {
+        "nombre": "Alcaparras",
+        "cantidad": 15,
+        "unidad": "ml",
+        "escalable": true,
+        "nota": "escurridas y picadas"
+      },
+      {
+        "nombre": "Perejil fresco picado",
+        "cantidad": 15,
+        "unidad": "ml",
+        "escalable": true
+      },
+      {
+        "nombre": "Sal y pimienta negra",
+        "cantidad": null,
+        "unidad": null,
+        "escalable": false,
+        "nota": "al gusto"
+      }
+    ],
+    "preparacion": [
+      "Aparta una cucharadita de aceite para el pescado. Mezcla el resto con el zumo de limón, las alcaparras y el perejil, y reserva el aliño.",
+      "Seca los filetes con papel de cocina y repasa con los dedos que no queden espinas. Pincela el lado de la carne con el aceite apartado y salpimiéntalo.",
+      "Coloca la rejilla en el recipiente y pon los filetes con la piel hacia abajo, en una capa y sin montarlos."
+    ],
+    "coccion": {
+      "rejilla": true,
+      "carga": {
+        "pesoPorZonaG": 260,
+        "grosorCm": 1.5,
+        "colocacion": "Dos filetes con la piel hacia abajo sobre la rejilla, en una capa y sin montarse."
+      },
+      "fases": [
+        {
+          "funcion": "air-fry",
+          "temperaturaC": 200,
+          "minutos": 9,
+          "revisarDesdeMin": 8,
+          "rangoMin": [
+            8,
+            10
+          ],
+          "avisos": []
+        }
+      ]
+    },
+    "final": [
+      "Comprueba el punto en la parte más gruesa y saca los filetes con una espátula, deslizándola entre la piel y la rejilla.",
+      "Remueve el aliño y repártelo por encima justo antes de servir."
+    ],
+    "criterio": {
+      "tipo": "pescado",
+      "senal": "La carne pasa de rosada a blanca y opaca hasta el centro y se separa en lascas al tocarla con un tenedor."
+    },
+    "referencias": [
+      {
+        "fuente": "gastronosfera-pescado",
+        "dato": "Filetes de caballa de unos 150 g: 200 °C, 8–10 min según el grosor, con la freidora precalentada.",
+        "adaptacion": "Filetes de unos 130 g, sin precalentar: se programan 9 min y se revisa desde el minuto 7. El aliño de alcaparras es propio y se añade al final."
+      },
+      {
+        "fuente": "okdiario-caballa",
+        "dato": "Dos lomos de caballa pincelados con aceite, con la piel hacia abajo y sin amontonar: 7–9 min a 180 °C tras precalentar a 200 °C.",
+        "adaptacion": "Se toma la colocación, con la piel hacia abajo y sin dar la vuelta. La temperatura es la de la otra referencia, que coincide con la tabla de Ninja."
+      },
+      {
+        "fuente": "ninja-qsg-af300",
+        "dato": "Tabla Air Fry: 2 lomos de salmón (260 g) por zona, pincelados con aceite, 200 °C, 8–10 min.",
+        "adaptacion": "Misma carga y mismos ajustes con otro pescado azul en filetes, más finos que un lomo de salmón."
+      },
+      {
+        "fuente": "aesan-2021-004",
+        "dato": "Pescado: 68 °C en el centro durante 15 segundos.",
+        "adaptacion": "Sin cambios."
+      }
+    ],
+    "verificacion": "orientativa",
+    "foto": "caballa-con-alcaparras-y-limon"
+  },
+  {
+    "id": "PE16",
+    "slug": "langostinos-al-coco",
+    "titulo": "Langostinos crujientes al coco",
+    "descripcion": "Langostinos rebozados en panko y coco rallado, dorados en ocho minutos con unas pulverizaciones de aceite. Un entrante para dos con salsa de chile dulce y lima.",
+    "categoria": "pescado-marisco",
+    "etiquetas": [
+      "rebozado",
+      "con-salsa",
+      "para-compartir"
+    ],
+    "raciones": {
+      "base": 2,
+      "min": 1,
+      "max": 4,
+      "maxPorZona": 2,
+      "reparto": "En un recipiente caben 200 g de langostinos rebozados, unos 16, en una capa y sin tocarse. Para 3 o 4 raciones repártelos entre los dos recipientes y usa Match Cook con los mismos ajustes."
+    },
+    "preparacionMin": 15,
+    "ingredientes": [
+      {
+        "nombre": "Langostinos crudos pelados",
+        "cantidad": 200,
+        "unidad": "g",
+        "escalable": true,
+        "nota": "unos 16 grandes, mejor con la cola; si eran congelados, ya descongelados y bien secos",
+        "origen": [
+          "marisco"
+        ]
+      },
+      {
+        "nombre": "Harina de trigo",
+        "cantidad": 25,
+        "unidad": "g",
+        "escalable": true
+      },
+      {
+        "nombre": "Huevo",
+        "cantidad": 1,
+        "unidad": "ud",
+        "escalable": true,
+        "nota": "batido",
+        "origen": [
+          "huevo"
+        ],
+        "formas": [
+          "Huevo",
+          "Huevos"
+        ]
+      },
+      {
+        "nombre": "Panko",
+        "cantidad": 30,
+        "unidad": "g",
+        "escalable": true,
+        "nota": "o pan rallado grueso"
+      },
+      {
+        "nombre": "Coco rallado",
+        "cantidad": 40,
+        "unidad": "g",
+        "escalable": true,
+        "nota": "sin azúcar"
+      },
+      {
+        "nombre": "Sal y pimienta negra",
+        "cantidad": null,
+        "unidad": null,
+        "escalable": false,
+        "nota": "al gusto"
+      },
+      {
+        "nombre": "Aceite de oliva en espray",
+        "cantidad": null,
+        "unidad": null,
+        "escalable": false,
+        "nota": "para la rejilla y 2 o 3 pulverizaciones por cada cara"
+      },
+      {
+        "nombre": "Salsa de chile dulce",
+        "cantidad": 30,
+        "unidad": "ml",
+        "escalable": true,
+        "nota": "para mojar"
+      },
+      {
+        "nombre": "Lima",
+        "cantidad": 1,
+        "unidad": "ud",
+        "escalable": true,
+        "nota": "en gajos",
+        "formas": [
+          "Lima",
+          "Limas"
+        ]
+      }
+    ],
+    "preparacion": [
+      "Seca muy bien los langostinos con papel de cocina y salpimiéntalos.",
+      "Prepara tres platos: uno con la harina, otro con el huevo batido y otro con el panko mezclado con el coco.",
+      "Coge cada langostino por la cola y pásalo por la harina, por el huevo y por la mezcla de coco, apretando para que se pegue.",
+      "Coloca la rejilla en el recipiente y pulverízala con aceite. Pon los langostinos en una capa, sin que se toquen, y pulverízalos también."
+    ],
+    "coccion": {
+      "rejilla": true,
+      "carga": {
+        "pesoPorZonaG": 280,
+        "grosorCm": null,
+        "colocacion": "Unos 16 langostinos rebozados en una sola capa sobre la rejilla pulverizada con aceite, sin tocarse."
+      },
+      "fases": [
+        {
+          "funcion": "air-fry",
+          "temperaturaC": 180,
+          "minutos": 8,
+          "revisarDesdeMin": 6,
+          "avisos": [
+            {
+              "minuto": 4,
+              "accion": "voltear",
+              "texto": "Da la vuelta a los langostinos con unas pinzas y pulverízalos con aceite."
+            }
+          ]
+        }
+      ]
+    },
+    "final": [
+      "Comprueba el punto abriendo el langostino más grueso y pásalos enseguida a un plato.",
+      "Sírvelos con la salsa de chile dulce y gajos de lima."
+    ],
+    "criterio": {
+      "tipo": "crustaceos",
+      "senal": "Rebozado dorado, con el coco tostado sin llegar a oscurecerse, y langostino blanco, opaco y firme por dentro."
+    },
+    "referencias": [
+      {
+        "fuente": "cosori-recetario-original",
+        "dato": "Camarones con coco: 227 g de gambas grandes peladas, con cola, pasadas por harina, huevo y pan rallado con coco, rociadas con aceite: 175 °C, 8 min, con vuelta a mitad y la freidora precalentada.",
+        "adaptacion": "200 g de langostinos para dos, con un solo rebozado en lugar de doble. Se programa a 180 °C, el múltiplo de 10 más próximo, sin precalentar, con la vuelta en el minuto 4 y revisión desde el 6."
+      },
+      {
+        "fuente": "ninja-qsg-af300",
+        "dato": "Tabla Air Fry: 16 langostinos jumbo enteros y pelados (165 g) por zona, con 1 cucharada de aceite, 200 °C, 3–4 min.",
+        "adaptacion": "Sirve para fijar la carga: 16 langostinos en una capa por recipiente. Con rebozado se cocinan a menos temperatura y durante más tiempo, como indica la otra referencia."
+      },
+      {
+        "fuente": "aesan-2021-004",
+        "dato": "Pescado: 68 °C en el centro durante 15 segundos. El informe no fija un valor propio para crustáceos y este se aplica como referencia.",
+        "adaptacion": "Sin cambios."
+      }
+    ],
+    "verificacion": "orientativa",
+    "foto": "langostinos-al-coco"
   }
 ]

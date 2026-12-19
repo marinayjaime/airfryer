@@ -66,4 +66,4 @@ La duración total, la espera de la zona corta y la hora de cada aviso se calcul
 
 Campos obligatorios, ids, slugs y títulos duplicados, categoría y fichero, unidades, ingredientes repetidos, origen animal no declarado, función, temperatura y tiempo compatibles con el perfil, avisos dentro de la fase, intervalo y punto de revisión, criterio de cocción acorde a la categoría y a los ingredientes, congelados con remisión al fabricante, referencias existentes y leídas, menús con dos recetas reales de una sola fase, raciones del menú dentro de la carga por zona, Max Crisp en una sola zona y fuera de Match Cook, foto con crédito en cada receta y cada menú, y recuento por categoría frente al objetivo.
 
-`npm run validar -- --estricto` falla también si no se alcanza el objetivo de 80 recetas y 16 menús.
+`npm run validar -- --estricto` falla también si no se alcanza el objetivo de 107 recetas y 20 menús.

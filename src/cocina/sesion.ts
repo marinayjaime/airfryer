@@ -12,7 +12,7 @@ import { calcularReparto } from '../catalogo/escalar.ts';
 import type { Aviso, FuncionId, Menu, Receta } from '../catalogo/tipos.ts';
 import { planificarSmartFinish } from './plan.ts';
 import type { Reloj } from './reloj.ts';
-import { crearReloj, esReloj } from './reloj.ts';
+import { crearReloj, esReloj, sincronizar } from './reloj.ts';
 
 export type ModoPanel = 'una-zona' | 'match-cook' | 'smart-finish';
 
@@ -324,9 +324,17 @@ export function sanearSesion(valor: unknown): Sesion | null {
   return valor as Sesion;
 }
 
+const CADUCIDAD_MS = 4 * 60 * 60 * 1000;
+
 /** Una sesión guardada sigue siendo utilizable si su ficha existe y los relojes coinciden con los pasos. */
-export function sesionVigente(sesion: Sesion | null): { sesion: Sesion; plan: PlanCocina } | null {
+export function sesionVigente(
+  sesion: Sesion | null,
+  ahora: number = Date.now(),
+): { sesion: Sesion; plan: PlanCocina } | null {
   if (!sesion) return null;
+  // Una sesión sin reloj en marcha que nadie toca desde hace horas es de otra comida.
+  const enMarcha = Object.values(sesion.relojes).some((r) => sincronizar(r, ahora).estado === 'en-marcha');
+  if (!enMarcha && ahora - sesion.actualizadaEn > CADUCIDAD_MS) return null;
   const plan = planDeSesion(sesion);
   if (!plan) return null;
   const ids = Object.keys(plan.relojes);

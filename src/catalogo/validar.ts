@@ -254,6 +254,9 @@ function validarReceta(cat: Catalogo, r: Receta, errores: string[]) {
           errores.push(`${df}: el tiempo programado (${fase.minutos}) debe estar dentro del intervalo orientativo ${a}–${b}`);
         }
         if (fase.revisarDesdeMin === undefined) errores.push(`${df}: un intervalo orientativo necesita revisarDesdeMin`);
+        else if (fase.revisarDesdeMin < a) {
+          errores.push(`${df}: revisarDesdeMin (${fase.revisarDesdeMin}) queda antes del intervalo ${a}–${b} min`);
+        }
       }
     });
   }

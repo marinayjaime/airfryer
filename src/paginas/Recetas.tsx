@@ -4,7 +4,6 @@ import {
   INGREDIENTES_CLAVE,
   ORDENES,
   filtrar,
-  hayFiltros,
   ingredienteClave,
   ordenEfectivo,
 } from '../catalogo/buscar.ts';
@@ -173,11 +172,11 @@ function HojaFiltros({
         </div>
 
         <footer className="hoja-pie">
-          <button type="button" className="boton boton-secundario" disabled={!hayFiltros(filtros)} onClick={quitar}>
+          <button type="button" className="boton boton-secundario" disabled={filtrosDeHoja(filtros) === 0} onClick={quitar}>
             Quitar filtros
           </button>
           <button type="button" className="boton boton-primario" onClick={cerrar}>
-            Ver {plural(total, 'resultado', 'resultados')}
+            {total === 0 ? 'Sin resultados' : `Ver ${plural(total, 'resultado', 'resultados')}`}
           </button>
         </footer>
       </div>
@@ -199,14 +198,17 @@ export function Recetas({ consulta }: { consulta: URLSearchParams }) {
   const orden = ordenEfectivo(filtros.q, ordenElegido);
   const resultados = useMemo(() => filtrar(FICHAS, filtros, orden), [filtros, orden]);
   const cambiar = (parcial: Partial<Filtros>) => setFiltros((f) => ({ ...f, ...parcial }));
-  const quitar = () => {
+  // «Quitar filtros» solo borra los de la hoja; la búsqueda, el ingrediente y el orden están a la vista.
+  const quitarDeHoja = () => cambiar({ categoria: null, tiempoMax: null, zonas: null, dieta: null });
+  const verTodas = () => {
     setFiltros(FILTROS_VACIOS);
     setOrdenElegido(null);
   };
   const enHoja = filtrosDeHoja(filtros);
   const botonFiltros = useRef<HTMLButtonElement>(null);
   const clave = ingredienteClave(filtros.ingrediente);
-  const titulo = clave ? clave.titulo : filtros.q.trim() ? 'Resultados' : 'Todas';
+  const titulo = clave ? clave.titulo : filtros.q.trim() ? 'Resultados' : enHoja > 0 ? 'Filtradas' : 'Todas';
+  const ordenes = filtros.q.trim() ? ORDENES : ORDENES.filter((o) => o.id !== 'relevancia');
 
   return (
     <div className="pagina pagina-lista">
@@ -231,7 +233,7 @@ export function Recetas({ consulta }: { consulta: URLSearchParams }) {
 
       <div className="buscador" role="search">
         <label className="visualmente-oculto" htmlFor="buscar">
-          Buscar por nombre o ingrediente
+          Buscar receta o ingrediente
         </label>
         <span className="buscador-icono" aria-hidden="true">
           <Icono nombre="buscar" tamano={26} grosor={1.8} />
@@ -286,7 +288,7 @@ export function Recetas({ consulta }: { consulta: URLSearchParams }) {
       <section className="resultados" aria-labelledby="t-resultados">
         <div className="resultados-cabecera">
           <h2 id="t-resultados">{titulo}</h2>
-          <Desplegable etiqueta="Ordenar por" opciones={ORDENES} valor={orden} alCambiar={setOrdenElegido} />
+          <Desplegable etiqueta="Ordenar por" opciones={ordenes} valor={orden} alCambiar={setOrdenElegido} />
         </div>
         <p className="visualmente-oculto" role="status" aria-live="polite">
           {plural(resultados.length, 'resultado', 'resultados')}
@@ -294,7 +296,7 @@ export function Recetas({ consulta }: { consulta: URLSearchParams }) {
         {enHoja > 0 && (
           <p className="filtros-activos">
             <span>{plural(enHoja, 'filtro activo', 'filtros activos')}</span>
-            <button type="button" className="boton boton-texto" onClick={quitar}>
+            <button type="button" className="boton boton-texto" onClick={quitarDeHoja}>
               Quitar filtros
             </button>
           </p>
@@ -312,7 +314,7 @@ export function Recetas({ consulta }: { consulta: URLSearchParams }) {
           <div className="vacio">
             <h3>Nada con esos filtros</h3>
             <p>Prueba con otra palabra o quita algún filtro.</p>
-            <button type="button" className="boton boton-primario" onClick={quitar}>
+            <button type="button" className="boton boton-primario" onClick={verTodas}>
               Ver todas las recetas
             </button>
           </div>
@@ -328,7 +330,7 @@ export function Recetas({ consulta }: { consulta: URLSearchParams }) {
         }}
         filtros={filtros}
         cambiar={cambiar}
-        quitar={quitar}
+        quitar={quitarDeHoja}
         total={resultados.length}
       />
     </div>

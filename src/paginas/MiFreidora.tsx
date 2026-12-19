@@ -1,20 +1,18 @@
-import { buscarFuente, criterios, fotos, fuentes, perfil } from '../catalogo/datos.ts';
-import type { BloqueGuia, Fuente } from '../catalogo/tipos.ts';
+import { buscarFuente, buscarReceta, criterios, fotos, fuentes, perfil } from '../catalogo/datos.ts';
+import type { BloqueGuia } from '../catalogo/tipos.ts';
 import { Cabecera, Titular } from '../componentes/Cabecera.tsx';
 import { Icono } from '../componentes/Icono.tsx';
 import { SIN_CONEXION, useAlmacen } from '../util/almacen.ts';
 import { useTitulo } from '../util/hooks.ts';
 
-const ACCESO: Record<Fuente['acceso'], string> = {
-  leida: 'Consultada',
-  citada: 'Dato del encargo',
-  'no-accesible': 'No se pudo abrir',
-};
+// Solo las fuentes que respaldan los ajustes: ni las de desarrollo ni las que no se pudieron abrir.
+const FUENTES_VISIBLES = fuentes.filter((f) => f.ambito !== 'proyecto' && f.acceso !== 'no-accesible');
 
 function Guia({ bloque }: { bloque: BloqueGuia }) {
+  const id = `t-${bloque.nombre.toLowerCase().replace(/\s+/g, '-')}`;
   return (
-    <section className="bloque" aria-labelledby={`t-${bloque.nombre}`}>
-      <h2 id={`t-${bloque.nombre}`}>{bloque.nombre}</h2>
+    <section className="bloque" aria-labelledby={id}>
+      <h2 id={id}>{bloque.nombre}</h2>
       <p>{bloque.resumen}</p>
       <ol className="pasos">
         {bloque.pasos.map((p) => (
@@ -136,14 +134,14 @@ export function MiFreidora() {
         </Plegable>
         <Plegable titulo="Fuentes">
           <ul className="fuentes">
-            {fuentes.map((f) => (
+            {FUENTES_VISIBLES.map((f) => (
               <li key={f.id}>
                 <a href={f.url} target="_blank" rel="noreferrer">
                   {f.titulo}
                 </a>
                 <span className="texto-secundario">
                   {' '}
-                  · {f.editor} · {ACCESO[f.acceso]}
+                  · {f.editor}
                 </span>
               </li>
             ))}
@@ -159,7 +157,7 @@ export function MiFreidora() {
               {conLicencia.map(([clave, f]) => (
                 <li key={clave}>
                   <a href={f.origen} target="_blank" rel="noreferrer">
-                    {f.alt}
+                    {buscarReceta(clave)?.titulo ?? f.alt}
                   </a>
                   <span className="texto-secundario">
                     {' '}

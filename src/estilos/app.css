@@ -87,6 +87,24 @@
 html {
   background: var(--fondo);
   scroll-padding-top: 80px;
+  /* Lo enfocado con el teclado no queda debajo de la barra inferior. */
+  scroll-padding-bottom: calc(var(--alto-nav) + var(--seguro-abajo) + 16px);
+}
+
+/* Con la hoja de filtros abierta, la lista de detrás no se desplaza. */
+html:has(dialog.hoja[open]) {
+  overflow: hidden;
+}
+
+/* Sobre el fondo suave, el rojo de texto necesita un tono más oscuro para llegar a 4,5:1. */
+.portada-tono-0,
+.portada-tono-3,
+.confirmacion,
+.reparto,
+.sesion-activa-enlace,
+.aviso-cocina,
+.boton-secundario[aria-pressed='true'] {
+  --acento-texto: var(--acento-fuerte);
 }
 
 body {
@@ -133,7 +151,8 @@ h2 {
   font-weight: 800;
 }
 
-h3 {
+h3,
+.zona-plato {
   font-size: 1.1875rem;
   line-height: 1.2;
   letter-spacing: -0.02em;
@@ -182,6 +201,10 @@ button {
 
 .texto-secundario {
   color: var(--tinta-2);
+}
+
+.sin-corte {
+  white-space: nowrap;
 }
 
 .sobretitulo {
@@ -296,6 +319,7 @@ button {
   align-items: center;
   gap: 9px;
   min-height: 44px;
+  min-width: 44px;
   margin-left: 1px;
   color: var(--tinta);
   font-size: 1.9375rem;
@@ -409,6 +433,10 @@ button {
 }
 
 @media (min-width: 900px) {
+  html {
+    scroll-padding-bottom: 0;
+  }
+
   .nav {
     position: sticky;
     inset: 0 0 auto 0;
@@ -423,6 +451,9 @@ button {
   .nav-marca {
     display: flex;
     align-items: center;
+    justify-content: center;
+    min-width: 44px;
+    min-height: 44px;
     gap: 8px;
     color: var(--tinta);
     font-size: 1.5rem;
@@ -852,7 +883,7 @@ button {
 }
 
 .buscador input::placeholder {
-  color: var(--tinta-3);
+  color: var(--tinta-2);
   opacity: 1;
 }
 
@@ -1048,6 +1079,11 @@ button {
   transform: rotate(180deg);
 }
 
+.desplegable-arriba.desplegable-lista {
+  top: auto;
+  bottom: calc(100% + 4px);
+}
+
 .desplegable-lista {
   position: absolute;
   z-index: 30;
@@ -1141,6 +1177,7 @@ button {
   color: var(--tinta);
   box-shadow: var(--sombra);
   overflow: hidden;
+  overscroll-behavior: contain;
 }
 
 .hoja::backdrop {
@@ -2172,7 +2209,7 @@ details[open] > summary::after {
 }
 
 .estado-cocinando {
-  background: var(--acento);
+  background: var(--boton);
   color: var(--sobre-acento);
 }
 

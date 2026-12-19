@@ -271,14 +271,14 @@ export interface Catalogo {
 }
 
 export const CATEGORIAS: { id: CategoriaId; nombre: string; corto: string; objetivo: number }[] = [
-  { id: 'pollo-pavo', nombre: 'Pollo y pavo', corto: 'Pollo y pavo', objetivo: 12 },
-  { id: 'carnes', nombre: 'Otras carnes', corto: 'Carnes', objetivo: 10 },
-  { id: 'pescado-marisco', nombre: 'Pescado y marisco', corto: 'Pescado', objetivo: 12 },
-  { id: 'verduras-guarniciones', nombre: 'Verduras y guarniciones', corto: 'Verduras', objetivo: 16 },
-  { id: 'vegetarianas', nombre: 'Vegetarianas de plato principal', corto: 'Vegetarianas', objetivo: 12 },
-  { id: 'picoteo-congelados', nombre: 'Picoteo y congelados', corto: 'Picoteo', objetivo: 8 },
-  { id: 'postres-desayunos', nombre: 'Postres y desayunos', corto: 'Postres', objetivo: 10 },
+  { id: 'pollo-pavo', nombre: 'Pollo y pavo', corto: 'Pollo y pavo', objetivo: 16 },
+  { id: 'carnes', nombre: 'Otras carnes', corto: 'Carnes', objetivo: 14 },
+  { id: 'pescado-marisco', nombre: 'Pescado y marisco', corto: 'Pescado', objetivo: 16 },
+  { id: 'verduras-guarniciones', nombre: 'Verduras y guarniciones', corto: 'Verduras', objetivo: 20 },
+  { id: 'vegetarianas', nombre: 'Vegetarianas de plato principal', corto: 'Vegetarianas', objetivo: 15 },
+  { id: 'picoteo-congelados', nombre: 'Picoteo y congelados', corto: 'Picoteo', objetivo: 12 },
+  { id: 'postres-desayunos', nombre: 'Postres y desayunos', corto: 'Postres', objetivo: 14 },
 ];
 
-export const OBJETIVO_RECETAS = 80;
-export const OBJETIVO_MENUS = 16;
+export const OBJETIVO_RECETAS = 107;
+export const OBJETIVO_MENUS = 20;

@@ -1,3 +1,4 @@
+import { reiniciarPantalla } from '../util/ruta.ts';
 import { Icono } from './Icono.tsx';
 
 const ENLACES = [
@@ -6,6 +7,15 @@ const ENLACES = [
   { href: '#/dos-zonas', id: 'dos-zonas', texto: 'Dos zonas', icono: 'zonas' },
   { href: '#/guardadas', id: 'guardadas', texto: 'Guardadas', icono: 'guardadas' },
 ];
+
+/** Tocar la pestaña en la que ya se está devuelve su lista al principio, sin filtros. */
+function alTocar(evento: React.MouseEvent<HTMLAnchorElement>, href: string) {
+  if (evento.metaKey || evento.ctrlKey || evento.shiftKey || evento.altKey || evento.button !== 0) return;
+  const camino = (hash: string) => hash.replace(/^#/, '').split('?')[0] || '/';
+  if (camino(window.location.hash) !== camino(href)) return;
+  evento.preventDefault();
+  reiniciarPantalla(href);
+}
 
 export function Navegacion({ activa }: { activa: string }) {
   return (
@@ -16,7 +26,12 @@ export function Navegacion({ activa }: { activa: string }) {
       <ul className="nav-lista">
         {ENLACES.map((e) => (
           <li key={e.id}>
-            <a href={e.href} className="nav-enlace" aria-current={activa === e.id ? 'page' : undefined}>
+            <a
+              href={e.href}
+              className="nav-enlace"
+              aria-current={activa === e.id ? 'page' : undefined}
+              onClick={(evento) => alTocar(evento, e.href)}
+            >
               <Icono nombre={e.icono} tamano={30} grosor={activa === e.id ? 2.3 : 1.9} />
               <span>{e.texto}</span>
             </a>

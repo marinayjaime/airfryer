@@ -14,14 +14,14 @@ import { recolocar } from './util/desplazamiento.ts';
 import { useRuta } from './util/ruta.ts';
 import type { Ruta } from './util/ruta.ts';
 
-function resolver(ruta: Ruta): { seccion: string; contenido: React.ReactNode } {
+function resolver(ruta: Ruta & { reinicios: number }): { seccion: string; contenido: React.ReactNode } {
   const [primera, segunda, ...resto] = ruta.partes;
   if (resto.length === 0) {
     if (primera === undefined) return { seccion: 'inicio', contenido: <Inicio /> };
     if (primera === 'recetas') {
       return segunda
         ? { seccion: 'recetas', contenido: <Ficha slug={segunda} /> }
-        : { seccion: 'recetas', contenido: <Recetas key={ruta.consulta.toString()} consulta={ruta.consulta} /> };
+        : { seccion: 'recetas', contenido: <Recetas key={`${ruta.reinicios}:${ruta.consulta.toString()}`} consulta={ruta.consulta} /> };
     }
     if (primera === 'dos-zonas') {
       return segunda

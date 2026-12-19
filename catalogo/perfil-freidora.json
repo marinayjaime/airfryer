@@ -11,7 +11,7 @@
   "precalentamiento": false,
   "pasoTemperaturaCatalogoC": 10,
   "notaPasoTemperatura": "El paso real del selector no consta en la documentación leída. El catálogo usa solo múltiplos de 10 °C, que son válidos con cualquier paso habitual del dial. Pendiente de confirmar en el panel.",
-  "notaLimitesTiempo": "La guía del usuario no publica el tiempo máximo por función. El catálogo se limita a duraciones prudentes (campo maxMinCatalogo) hasta confirmarlas en el panel.",
+  "notaLimitesTiempo": "La guía del usuario no publica el tiempo máximo por función. El catálogo se limita a duraciones prudentes hasta confirmarlas en el panel.",
   "funciones": [
     {
       "id": "air-fry",

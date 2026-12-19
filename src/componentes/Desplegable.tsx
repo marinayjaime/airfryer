@@ -1,4 +1,4 @@
-import { useEffect, useId, useRef, useState } from 'react';
+import { useEffect, useId, useLayoutEffect, useRef, useState } from 'react';
 import { Icono } from './Icono.tsx';
 
 interface Opcion<T extends string> {
@@ -29,6 +29,21 @@ export function Desplegable<T extends string>({ etiqueta, opciones, valor, alCam
     opciones.findIndex((o) => o.id === valor),
   );
   const [activo, setActivo] = useState(elegido);
+  const [arriba, setArriba] = useState(false);
+
+  // Si la lista no cabe por debajo (pantallas bajas, barra inferior), se abre hacia arriba.
+  useLayoutEffect(() => {
+    if (!abierto) {
+      setArriba(false);
+      return;
+    }
+    const caja = lista.current?.getBoundingClientRect();
+    const origen = boton.current?.getBoundingClientRect();
+    if (!caja || !origen) return;
+    const barra = document.querySelector('.nav')?.getBoundingClientRect();
+    const suelo = barra && barra.top > window.innerHeight / 2 ? barra.top : window.innerHeight;
+    if (caja.bottom > suelo - 8 && origen.top - caja.height - 4 > 0) setArriba(true);
+  }, [abierto]);
 
   const abrir = (indice = elegido) => {
     setActivo(indice);
@@ -94,7 +109,7 @@ export function Desplegable<T extends string>({ etiqueta, opciones, valor, alCam
       {abierto && (
         <ul
           ref={lista}
-          className="desplegable-lista"
+          className={arriba ? 'desplegable-lista desplegable-arriba' : 'desplegable-lista'}
           role="listbox"
           tabIndex={-1}
           aria-label={etiqueta}

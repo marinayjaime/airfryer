@@ -165,6 +165,9 @@ describe('búsqueda', () => {
     expect(ordenEfectivo('  ', null)).toBe('tiempo');
     expect(ordenEfectivo('salmon', null)).toBe('relevancia');
     expect(ordenEfectivo('salmon', 'nombre')).toBe('nombre');
+    // Sin texto no hay relevancia que ordenar.
+    expect(ordenEfectivo('', 'relevancia')).toBe('tiempo');
+    expect(ordenEfectivo('salmon', 'relevancia')).toBe('relevancia');
   });
 });
 
@@ -193,6 +196,31 @@ describe('raciones y dieta', () => {
     expect(ajo && cantidadVisible(ajo, 2)).toMatchObject({ cantidad: '2', nombre: 'dientes de ajo' });
     const sal = r.ingredientes.find((i) => i.cantidad === null);
     expect(sal && cantidadVisible(sal, 2).cantidad).toBe('');
+  });
+
+  it('da equivalencias en cucharas legibles y pasa a kilos a partir de 1000 g', () => {
+    const ml = (cantidad: number) =>
+      cantidadVisible({ nombre: 'Aceite', cantidad, unidad: 'ml', escalable: true }, 1).equivalencia;
+    expect(ml(5)).toBe('1 cucharadita');
+    expect(ml(20)).toBe('1 cucharada y 1 cucharadita');
+    expect(ml(25)).toBe('1 cucharada y 2 cucharaditas');
+    expect(ml(40)).toBe('2 cucharadas y 2 cucharaditas');
+    expect(ml(45)).toBe('3 cucharadas');
+    expect(ml(80)).toBeNull();
+    const g = (cantidad: number) =>
+      cantidadVisible({ nombre: 'Patatas', cantidad, unidad: 'g', escalable: true }, 1).cantidad;
+    expect(g(500)).toBe('500 g');
+    expect(g(1000)).toBe('1 kg');
+    expect(g(1400)).toBe('1,4 kg');
+  });
+
+  it('el reparto con Match Cook no repite la misma instrucción', () => {
+    for (const r of recetas) {
+      const reparto = calcularReparto(perfil, r, r.raciones.maxPorZona + 1);
+      if (reparto.tipo !== 'match-cook') continue;
+      expect(reparto.mensaje.match(/Match Cook/g)?.length ?? 0, r.slug).toBeGreaterThanOrEqual(1);
+      expect(reparto.mensaje.match(/usa Match Cook con los mismos ajustes/g)?.length ?? 0, r.slug).toBeLessThanOrEqual(1);
+    }
   });
 
   it('no multiplica tiempos ni temperaturas con las raciones', () => {

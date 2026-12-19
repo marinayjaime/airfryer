@@ -1,14 +1,14 @@
 // Piezas compartidas por la ficha de receta y la de menú.
 
-import { useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { buscarFuente } from '../catalogo/datos.ts';
 import { cantidadVisible } from '../catalogo/escalar.ts';
 import type { Ingrediente, ReferenciaTecnica, Verificacion } from '../catalogo/tipos.ts';
-import { crearSesion } from '../cocina/sesion.ts';
+import { cocinando, crearSesion } from '../cocina/sesion.ts';
 import type { AjusteZona, CriterioVisible, PlanCocina } from '../cocina/sesion.ts';
 import { prepararSonido } from '../util/sonido.ts';
 import { MARCADOS, PREFERENCIAS, leer, useAlmacen } from '../util/almacen.ts';
-import { useFavoritos, useSesion } from '../util/hooks.ts';
+import { useFavoritos, useSesion, useTitulo } from '../util/hooks.ts';
 import { vieneDeLista } from '../util/desplazamiento.ts';
 import { Cabecera } from './Cabecera.tsx';
 import { ir } from '../util/ruta.ts';
@@ -68,6 +68,29 @@ export function SelloVerificacion({ verificacion }: { verificacion: Verificacion
   ) : null;
 }
 
+/**
+ * Pregunta breve en línea. Recibe el foco al aparecer y, al cerrarse, lo
+ * devuelve al primer control de su contenedor para que no se pierda.
+ */
+export function Confirmacion({ etiqueta, children }: { etiqueta: string; children: React.ReactNode }) {
+  const ref = useRef<HTMLDivElement>(null);
+  useEffect(() => {
+    const contenedor = ref.current?.parentElement ?? null;
+    ref.current?.querySelector<HTMLElement>('button')?.focus();
+    return () => {
+      window.setTimeout(() => {
+        if (document.activeElement && document.activeElement !== document.body) return;
+        contenedor?.querySelector<HTMLElement>('button:not([disabled]), a[href]')?.focus();
+      }, 0);
+    };
+  }, []);
+  return (
+    <div className="confirmacion" role="alertdialog" aria-label={etiqueta} ref={ref}>
+      {children}
+    </div>
+  );
+}
+
 /** Inicia una sesión de cocina, avisando si ya hay otra abierta. */
 export function BotonCocinar({ crearPlan }: { crearPlan: () => PlanCocina }) {
   const { vigente, fijar } = useSesion();
@@ -93,9 +116,27 @@ export function BotonCocinar({ crearPlan }: { crearPlan: () => PlanCocina }) {
           <Icono nombre="reloj" tamano={20} />
           <span>Seguir cocinando</span>
         </a>
-        <button type="button" className="boton boton-texto" onClick={empezar}>
-          Empezar de nuevo
-        </button>
+        {confirmar ? (
+          <Confirmacion etiqueta="Empezar de nuevo">
+            <p>El recordatorio está en marcha. ¿Empezar la receta desde el principio?</p>
+            <div className="confirmacion-acciones">
+              <button type="button" className="boton boton-primario" onClick={empezar}>
+                Sí, empezar de nuevo
+              </button>
+              <button type="button" className="boton boton-texto" onClick={() => setConfirmar(false)}>
+                No
+              </button>
+            </div>
+          </Confirmacion>
+        ) : (
+          <button
+            type="button"
+            className="boton boton-texto"
+            onClick={() => (cocinando(vigente.sesion) ? setConfirmar(true) : empezar())}
+          >
+            Empezar de nuevo
+          </button>
+        )}
       </div>
     );
   }
@@ -111,7 +152,7 @@ export function BotonCocinar({ crearPlan }: { crearPlan: () => PlanCocina }) {
         <span>Empezar a cocinar</span>
       </button>
       {confirmar && vigente && (
-        <div className="confirmacion" role="alertdialog" aria-label="Sesión de cocina abierta">
+        <Confirmacion etiqueta="Sesión de cocina abierta">
           <p>
             Tienes abierta la sesión de «{vigente.sesion.titulo}». Si empiezas esta, la anterior se cierra.
           </p>
@@ -123,7 +164,7 @@ export function BotonCocinar({ crearPlan }: { crearPlan: () => PlanCocina }) {
               Cancelar
             </button>
           </div>
-        </div>
+        </Confirmacion>
       )}
     </div>
   );
@@ -206,6 +247,7 @@ export function TarjetaZona({
   titulo,
   detalle,
   conAvisos = true,
+  nivel = 3,
   children,
 }: {
   ajuste: AjusteZona;
@@ -213,13 +255,16 @@ export function TarjetaZona({
   detalle?: string;
   /** En el paso del panel solo interesan los ajustes. */
   conAvisos?: boolean;
+  /** Nivel del encabezado, según dónde se incruste la tarjeta. */
+  nivel?: 2 | 3;
   children?: React.ReactNode;
 }) {
+  const Encabezado = nivel === 2 ? 'h2' : 'h3';
   return (
     <article className="zona-ajustes">
       <header>
         <p className="sobretitulo">{titulo}</p>
-        <h3>{ajuste.plato}</h3>
+        <Encabezado className="zona-plato">{ajuste.plato}</Encabezado>
         {detalle && <p className="texto-secundario">{detalle}</p>}
       </header>
       <dl className="ajustes">
@@ -327,6 +372,7 @@ export function Referencias({ referencias }: { referencias: ReferenciaTecnica[] 
 }
 
 export function NoEncontrada({ que }: { que: string }) {
+  useTitulo('Página no encontrada');
   return (
     <div className="pagina pagina-lista">
       <div className="encabezado">

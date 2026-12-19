@@ -347,7 +347,7 @@
           "funcion": "air-fry",
           "temperaturaC": 200,
           "minutos": 18,
-          "revisarDesdeMin": 16,
+          "revisarDesdeMin": 18,
           "rangoMin": [
             18,
             19
@@ -358,7 +358,8 @@
               "accion": "voltear",
               "texto": "Da la vuelta a las chuletas con unas pinzas."
             }
-          ]
+          ],
+          "nota": "Si la chuleta más gruesa pide más, añade 1 minuto con el botón +1 min."
         }
       ]
     },
@@ -374,7 +375,7 @@
       {
         "fuente": "ninja-qsg-af300",
         "dato": "Tabla Air Fry: 2 chuletas de cerdo gruesas con hueso de 250 g por zona, pinceladas con aceite, 200 °C, 18–19 min.",
-        "adaptacion": "Mismos ajustes con aliño propio de ajo y romero. Se programan 18 min con vuelta a mitad y se revisa desde el minuto 16."
+        "adaptacion": "Misma carga y mismos ajustes, con aliño propio de ajo y romero. Se programan 18 min, el extremo bajo, con vuelta a mitad, y se revisa al terminar; si hace falta, el minuto 19 se añade con «+1 min»."
       },
       {
         "fuente": "aesan-2021-004",
@@ -472,7 +473,7 @@
         {
           "funcion": "air-fry",
           "temperaturaC": 200,
-          "minutos": 12,
+          "minutos": 14,
           "revisarDesdeMin": 12,
           "rangoMin": [
             12,
@@ -480,7 +481,7 @@
           ],
           "avisos": [
             {
-              "minuto": 6,
+              "minuto": 7,
               "accion": "voltear",
               "texto": "Da la vuelta a los filetes con unas pinzas."
             }
@@ -500,7 +501,7 @@
       {
         "fuente": "ninja-qsg-af300",
         "dato": "Tabla Air Fry: 4 chuletas de cerdo sin hueso de 100 g por zona, pinceladas con aceite, 200 °C, 12–15 min.",
-        "adaptacion": "Mismo peso por pieza en filetes de cinta de lomo de 1,5 cm, adobados en casa con pimentón, ajo, orégano y aceite. Se programa el extremo bajo, 12 min, con vuelta a mitad, y se revisa al terminar por si los filetes más gruesos piden algún minuto más."
+        "adaptacion": "Mismo peso por pieza en filetes de cinta de lomo de 1,5 cm, adobados en casa con pimentón, ajo, orégano y aceite. Se programan 14 min, dentro del intervalo, con vuelta a mitad, y se revisa desde el minuto 12 porque los filetes más finos pueden estar ya en su punto."
       },
       {
         "fuente": "aesan-2021-004",
@@ -524,8 +525,8 @@
       "base": 2,
       "min": 1,
       "max": 4,
-      "maxPorZona": 4,
-      "reparto": "Un solomillo da para dos raciones y en un recipiente caben dos, así que hasta 4 raciones se cocinan en una sola zona. Si los solomillos se tocan, repártelos entre los dos recipientes y usa Match Cook con los mismos ajustes."
+      "maxPorZona": 2,
+      "reparto": "Un solomillo, que da para dos raciones, ocupa un recipiente; si no cabe a lo largo, va en dos mitades. Para 3 o 4 raciones pon otro en el segundo recipiente y usa Match Cook con los mismos ajustes."
     },
     "preparacionMin": 20,
     "reposoMin": 5,
@@ -643,7 +644,7 @@
       {
         "fuente": "ninja-qsg-af300",
         "dato": "Tabla Air Fry: 2 solomillos de cerdo de 350–500 g por zona, pincelados con aceite, 190 °C, 20–27 min.",
-        "adaptacion": "Mismos ajustes con un solo solomillo de unos 400 g para dos, untado con mostaza. Se programan 22 min con vuelta a mitad, se revisa desde el minuto 20 y reposa 5 min."
+        "adaptacion": "Mismos ajustes con un solo solomillo de unos 400 g por recipiente, para dos, untado con mostaza: entero puede no caber a lo largo, así que no se cuentan dos por zona. Se programan 22 min con vuelta a mitad, se revisa desde el minuto 20 y reposa 5 min."
       },
       {
         "fuente": "aesan-2021-004",
@@ -727,11 +728,11 @@
         {
           "funcion": "air-fry",
           "temperaturaC": 200,
-          "minutos": 9,
-          "revisarDesdeMin": 7,
+          "minutos": 10,
+          "revisarDesdeMin": 8,
           "rangoMin": [
-            7,
-            9
+            8,
+            12
           ],
           "avisos": [
             {
@@ -755,7 +756,7 @@
       {
         "fuente": "ninja-qsg-af300",
         "dato": "Tabla Air Fry: 4 salchichas enteras por zona, 200 °C, 7–9 min.",
-        "adaptacion": "Seis salchichas frescas finas, unos 300 g, en lugar de cuatro. Se programa el extremo alto, 9 min, con vuelta en el minuto 5, y se revisa desde el minuto 7."
+        "adaptacion": "Seis salchichas frescas finas, unos 300 g, en lugar de cuatro. Con el recipiente más cargado y 70 °C en el centro como criterio, el tiempo de la tabla queda justo: se amplía a un intervalo propio de 8–12 min. Se programan 10 min con vuelta a mitad, en el minuto 5, y se revisa desde el minuto 8."
       },
       {
         "fuente": "aesan-stec-2025",
@@ -968,6 +969,17 @@
         "unidad": null,
         "escalable": false,
         "nota": "al gusto"
+      },
+      {
+        "nombre": "Pinchos de madera",
+        "cantidad": 4,
+        "unidad": "ud",
+        "escalable": true,
+        "nota": "de 15 cm como máximo, remojados en agua; también valen metálicos",
+        "formas": [
+          "Pincho de madera",
+          "Pinchos de madera"
+        ]
       }
     ],
     "preparacion": [
@@ -1026,7 +1038,7 @@
     "id": "CA09",
     "slug": "chuletas-de-cordero",
     "titulo": "Chuletas de cordero al tomillo",
-    "descripcion": "Chuletas de cordero con tomillo, ajo y aceite de oliva, doradas y con la grasa del borde tostada. Mejor recién salidas, cuando aún crujen.",
+    "descripcion": "Chuletas finas de cordero con tomillo, ajo y aceite de oliva, doradas y con la grasa del borde tostada. Se hacen en diez minutos; mejor recién salidas, cuando aún crujen.",
     "categoria": "carnes",
     "etiquetas": [
       "basico"
@@ -1036,16 +1048,16 @@
       "min": 1,
       "max": 4,
       "maxPorZona": 2,
-      "reparto": "Seis chuletas llenan un recipiente en una capa. Para 3 o 4 raciones repártelas entre los dos recipientes y usa Match Cook con los mismos ajustes."
+      "reparto": "Ocho chuletas finas llenan un recipiente en una capa. Si la carne se monta, o para 3 o 4 raciones, repártelas entre los dos recipientes y usa Match Cook con los mismos ajustes."
     },
     "preparacionMin": 15,
     "ingredientes": [
       {
         "nombre": "Chuletas de cordero",
-        "cantidad": 6,
+        "cantidad": 8,
         "unidad": "ud",
         "escalable": true,
-        "nota": "de palo o de riñonada, unos 340 g en total",
+        "nota": "de palo o de riñonada, finas, de 1,5 cm como mucho; unos 450 g en total",
         "origen": [
           "carne"
         ],
@@ -1088,27 +1100,33 @@
     "preparacion": [
       "Seca las chuletas con papel de cocina.",
       "Mezcla el aceite con el tomillo, el ajo, sal y pimienta y unta las chuletas por las dos caras. Déjalas 10 minutos mientras preparas la guarnición.",
-      "Coloca la rejilla en el recipiente y pon las chuletas en una capa, con los palos hacia fuera y sin montarlas."
+      "Coloca la rejilla en el recipiente y pon las chuletas en una capa, con los palos hacia fuera. Los palos pueden cruzarse; la carne no debe montarse."
     ],
     "coccion": {
       "rejilla": true,
       "carga": {
-        "pesoPorZonaG": 340,
-        "grosorCm": null,
-        "colocacion": "Seis chuletas en una capa sobre la rejilla, sin montarse."
+        "pesoPorZonaG": 450,
+        "grosorCm": 1.5,
+        "colocacion": "Ocho chuletas finas en una capa sobre la rejilla, sin que la carne se monte."
       },
       "fases": [
         {
           "funcion": "air-fry",
           "temperaturaC": 180,
-          "minutos": 12,
+          "minutos": 10,
+          "revisarDesdeMin": 8,
+          "rangoMin": [
+            8,
+            10
+          ],
           "avisos": [
             {
-              "minuto": 6,
+              "minuto": 5,
               "accion": "voltear",
               "texto": "Da la vuelta a las chuletas con unas pinzas."
             }
-          ]
+          ],
+          "nota": "Si tus chuletas son gruesas, de 2 cm o más, programa 12 min y dales la vuelta en el minuto 6."
         }
       ]
     },
@@ -1124,7 +1142,7 @@
       {
         "fuente": "ninja-qsg-af300",
         "dato": "Tabla Air Fry: 4 chuletas de cordero (340 g) por zona, pinceladas con aceite, 180 °C, 12 min.",
-        "adaptacion": "Mismo peso y mismos ajustes con 6 chuletas más pequeñas y aliño propio de tomillo y ajo. Vuelta a mitad."
+        "adaptacion": "Las chuletas de la tabla pesan unos 85 g; aquí son finas, de unos 55 g y 1,5 cm, y van 8, unos 450 g, para dos. Misma temperatura y menos tiempo por el menor grosor: intervalo propio de 8–10 min, se programan 10 min con vuelta a mitad y se revisa desde el minuto 8. Las chuletas gruesas, de 2 cm o más, siguen los 12 min de la tabla. Aliño propio de tomillo y ajo."
       },
       {
         "fuente": "aesan-2021-004",
@@ -1266,5 +1284,553 @@
     ],
     "verificacion": "orientativa",
     "foto": "lomo-empanado"
+  },
+  {
+    "id": "CA11",
+    "slug": "costillas-a-la-barbacoa",
+    "titulo": "Costillas de cerdo a la barbacoa",
+    "descripcion": "Costillar en tramos de tres o cuatro huesos, adobado con salsa barbacoa y pimentón y asado hasta que la carne se separa del hueso. Se pincelan al final para que queden brillantes y pegajosas.",
+    "categoria": "carnes",
+    "etiquetas": [
+      "marinado",
+      "con-salsa",
+      "para-compartir"
+    ],
+    "raciones": {
+      "base": 2,
+      "min": 1,
+      "max": 4,
+      "maxPorZona": 2,
+      "reparto": "Unos 700 g de costillas, en dos o tres tramos, llenan un recipiente en una capa. Para 3 o 4 raciones repártelas entre los dos recipientes y usa Match Cook con los mismos ajustes."
+    },
+    "preparacionMin": 70,
+    "reposoMin": 5,
+    "ingredientes": [
+      {
+        "nombre": "Costillas de cerdo",
+        "cantidad": 700,
+        "unidad": "g",
+        "escalable": true,
+        "nota": "costillar fino, en tramos de 3 o 4 huesos",
+        "origen": [
+          "carne"
+        ]
+      },
+      {
+        "nombre": "Salsa barbacoa",
+        "cantidad": 90,
+        "unidad": "ml",
+        "escalable": true,
+        "nota": "dos tercios para adobar y un tercio, aparte, para pincelar"
+      },
+      {
+        "nombre": "Pimentón dulce de la Vera",
+        "cantidad": 5,
+        "unidad": "ml",
+        "escalable": true
+      },
+      {
+        "nombre": "Ajo en polvo",
+        "cantidad": 5,
+        "unidad": "ml",
+        "escalable": true
+      },
+      {
+        "nombre": "Sal y pimienta negra",
+        "cantidad": null,
+        "unidad": null,
+        "escalable": false,
+        "nota": "al gusto"
+      }
+    ],
+    "preparacion": [
+      "Seca las costillas con papel de cocina y córtalas en tramos de tres o cuatro huesos, de un tamaño que quepa tumbado en el recipiente. Si llevan una telilla blanca por el lado del hueso, despégala tirando de ella con un papel.",
+      "Aparta un tercio de la salsa barbacoa en un cuenco limpio para el final. Mezcla el resto con el pimentón y el ajo en polvo, salpimienta las costillas y úntalas por todas partes.",
+      "Tápalas y déjalas adobar 1 hora en la nevera. De un día para otro cogen más sabor.",
+      "Coloca la rejilla en el recipiente y pon los tramos en una capa, con el lado de la carne hacia abajo."
+    ],
+    "coccion": {
+      "rejilla": true,
+      "carga": {
+        "pesoPorZonaG": 700,
+        "grosorCm": null,
+        "colocacion": "Dos o tres tramos de costillar en una capa sobre la rejilla, primero con la carne hacia abajo."
+      },
+      "fases": [
+        {
+          "funcion": "air-fry",
+          "temperaturaC": 180,
+          "minutos": 30,
+          "revisarDesdeMin": 25,
+          "rangoMin": [
+            20,
+            30
+          ],
+          "avisos": [
+            {
+              "minuto": 15,
+              "accion": "voltear",
+              "texto": "Da la vuelta a los tramos para que la carne quede hacia arriba."
+            },
+            {
+              "minuto": 25,
+              "accion": "anadir",
+              "texto": "Pincela las costillas con la salsa barbacoa que apartaste."
+            }
+          ]
+        }
+      ]
+    },
+    "final": [
+      "Comprueba el punto en el tramo más grueso, entre dos huesos, y déjalas reposar 5 minutos fuera del recipiente.",
+      "Córtalas hueso a hueso y sírvelas con patatas o con una ensalada de col."
+    ],
+    "criterio": {
+      "tipo": "carne",
+      "senal": "La salsa está caramelizada y oscura por los bordes, sin llegar a quemarse, la carne se ha retraído y deja ver la punta de los huesos, y al cortar entre dos costillas no queda nada rosado."
+    },
+    "referencias": [
+      {
+        "fuente": "dap-costillas",
+        "dato": "Costillar de cerdo de alrededor de 1 kg para dos, en dos o tres trozos y adobado en salsa barbacoa durante horas: 180 °C, 20 min, con la carne hacia abajo y vuelta a mitad.",
+        "adaptacion": "Unos 700 g, para que quepan en una capa en un recipiente de 3,8 L. Misma temperatura y misma vuelta. Se programan 30 min, el extremo alto de la segunda referencia, porque no se precalienta ni se atempera la carne una hora; se revisa desde el minuto 25 y se pincelan al final con salsa reservada."
+      },
+      {
+        "fuente": "arla-costillas",
+        "dato": "800 g de costillas de cerdo escaldadas 10 min: 180 °C, 25–30 min, vuelta a mitad, hasta unos 70 °C en el centro.",
+        "adaptacion": "Sin escaldar. Mismo intervalo, misma vuelta y mismo punto."
+      },
+      {
+        "fuente": "aesan-2021-004",
+        "dato": "Criterio general para carne: 70 °C en el centro del producto.",
+        "adaptacion": "Sin cambios."
+      }
+    ],
+    "verificacion": "orientativa",
+    "foto": "costillas-a-la-barbacoa"
+  },
+  {
+    "id": "CA12",
+    "slug": "torreznos",
+    "titulo": "Torreznos crujientes",
+    "descripcion": "Tiras de panceta adobada con la corteza hacia arriba, que se infla y cruje mientras la grasa cae al fondo del recipiente. Sin aceite y sin salpicaduras.",
+    "categoria": "carnes",
+    "etiquetas": [
+      "para-compartir"
+    ],
+    "raciones": {
+      "base": 2,
+      "min": 1,
+      "max": 4,
+      "maxPorZona": 2,
+      "reparto": "Tres tiras caben en un recipiente de canto y sin tocarse. Para 3 o 4 raciones repártelas entre los dos recipientes y usa Match Cook con los mismos ajustes."
+    },
+    "preparacionMin": 5,
+    "ingredientes": [
+      {
+        "nombre": "Panceta adobada para torreznos",
+        "cantidad": 300,
+        "unidad": "g",
+        "escalable": true,
+        "nota": "curada, con su corteza, en 3 tiras de unos 2 cm de grosor",
+        "origen": [
+          "carne"
+        ]
+      },
+      {
+        "nombre": "Sal gruesa",
+        "cantidad": null,
+        "unidad": null,
+        "escalable": false,
+        "nota": "una pizca para servir; pruébalos antes, que la panceta ya va salada"
+      }
+    ],
+    "preparacion": [
+      "Si te acuerdas, saca la panceta del envase unas horas antes y déjala destapada en la nevera: con la corteza seca se infla mucho mejor. Si no, sécala a conciencia con papel de cocina.",
+      "Deja las tiras enteras. Coloca la rejilla en el recipiente y ponlas de canto, con la corteza hacia arriba y separadas; si alguna no se tiene en pie, apóyala en la pared del recipiente."
+    ],
+    "coccion": {
+      "rejilla": true,
+      "carga": {
+        "pesoPorZonaG": 300,
+        "grosorCm": 2,
+        "colocacion": "Tres tiras de canto sobre la rejilla, con la corteza hacia arriba y sin tocarse."
+      },
+      "fases": [
+        {
+          "funcion": "air-fry",
+          "temperaturaC": 190,
+          "minutos": 16,
+          "revisarDesdeMin": 14,
+          "avisos": [
+            {
+              "minuto": 8,
+              "accion": "comprobar",
+              "texto": "Mira las tiras: si alguna se ha tumbado, vuelve a ponerla de canto con unas pinzas."
+            }
+          ],
+          "nota": "Si al terminar la corteza no se ha inflado entera, añade 2 o 3 minutos con el botón +1 min."
+        }
+      ]
+    },
+    "final": [
+      "Sácalas con unas pinzas y déjalas 2 minutos sobre papel de cocina: la corteza termina de endurecerse al templarse.",
+      "Córtalas en trozos de un bocado con un cuchillo de sierra y sírvelas enseguida.",
+      "Espera a que la grasa del fondo se temple antes de retirarla y no pongas el recipiente caliente bajo el grifo."
+    ],
+    "criterio": {
+      "tipo": "carne",
+      "senal": "La corteza está inflada, llena de burbujas y suena hueca al golpearla con un cuchillo; la carne se ve dorada y la grasa, translúcida."
+    },
+    "referencias": [
+      {
+        "fuente": "dap-torreznos",
+        "dato": "Tres tiras de panceta adobada y curada para dos, oreadas y ensartadas con la corteza hacia arriba sobre un soporte de brochetas: 190 °C, 14 min.",
+        "adaptacion": "Sin soporte: las tiras van de canto sobre la rejilla, con la corteza hacia arriba. Misma temperatura; se programan 16 min porque no se precalienta y se revisa desde el minuto 14."
+      },
+      {
+        "fuente": "aesan-2021-004",
+        "dato": "Criterio general para carne: 70 °C en el centro del producto.",
+        "adaptacion": "Sin cambios."
+      }
+    ],
+    "verificacion": "orientativa",
+    "foto": "torreznos"
+  },
+  {
+    "id": "CA13",
+    "slug": "pastel-de-carne",
+    "titulo": "Pastel de carne glaseado",
+    "descripcion": "Carne picada con cebolla, ajo y tomillo, moldeada en una pieza y horneada con una capa de kétchup que se carameliza. Se corta en lonchas gruesas y, frío, hace un bocadillo estupendo.",
+    "categoria": "carnes",
+    "etiquetas": [
+      "basico"
+    ],
+    "raciones": {
+      "base": 2,
+      "min": 2,
+      "max": 4,
+      "maxPorZona": 2,
+      "reparto": "Una pieza de este tamaño por recipiente, para dos. Para 4 raciones forma otra igual en el segundo recipiente y usa Match Cook; no hagas una sola pieza más grande, porque cambiaría el tiempo.",
+      "paso": 2
+    },
+    "preparacionMin": 15,
+    "reposoMin": 10,
+    "ingredientes": [
+      {
+        "nombre": "Carne picada mixta de ternera y cerdo",
+        "cantidad": 350,
+        "unidad": "g",
+        "escalable": true,
+        "origen": [
+          "carne"
+        ]
+      },
+      {
+        "nombre": "Cebolla",
+        "cantidad": 40,
+        "unidad": "g",
+        "escalable": true,
+        "nota": "un cuarto de cebolla, picada muy fina o rallada"
+      },
+      {
+        "nombre": "Ajo",
+        "cantidad": 1,
+        "unidad": "ud",
+        "escalable": true,
+        "nota": "rallado",
+        "formas": [
+          "Diente de ajo",
+          "Dientes de ajo"
+        ]
+      },
+      {
+        "nombre": "Pan rallado",
+        "cantidad": 50,
+        "unidad": "g",
+        "escalable": true
+      },
+      {
+        "nombre": "Huevo",
+        "cantidad": 1,
+        "unidad": "ud",
+        "escalable": true,
+        "origen": [
+          "huevo"
+        ],
+        "formas": [
+          "Huevo",
+          "Huevos"
+        ]
+      },
+      {
+        "nombre": "Leche",
+        "cantidad": 30,
+        "unidad": "ml",
+        "escalable": true,
+        "origen": [
+          "lacteo"
+        ]
+      },
+      {
+        "nombre": "Tomate concentrado",
+        "cantidad": 15,
+        "unidad": "ml",
+        "escalable": true
+      },
+      {
+        "nombre": "Mostaza de Dijon",
+        "cantidad": 5,
+        "unidad": "ml",
+        "escalable": true
+      },
+      {
+        "nombre": "Tomillo seco",
+        "cantidad": 5,
+        "unidad": "ml",
+        "escalable": true
+      },
+      {
+        "nombre": "Kétchup",
+        "cantidad": 30,
+        "unidad": "ml",
+        "escalable": true,
+        "nota": "para glasear"
+      },
+      {
+        "nombre": "Sal y pimienta negra",
+        "cantidad": null,
+        "unidad": null,
+        "escalable": false,
+        "nota": "al gusto"
+      }
+    ],
+    "preparacion": [
+      "Pica la cebolla muy fina, casi rallada, y ralla el ajo: van crudos y así se hacen dentro de la carne.",
+      "Mezcla en un cuenco el pan rallado con la leche y el huevo batido. Añade la carne, la cebolla, el ajo, el tomate concentrado, la mostaza, el tomillo, sal y pimienta, y amasa con la mano lo justo para que se una.",
+      "Recorta un rectángulo de papel de horno un poco mayor que la pieza. Encima, da a la mezcla forma de barra de unos 16 cm de largo, 8 de ancho y 5 de alto, bien prieta y sin grietas, y úntala con el kétchup por arriba y por los lados.",
+      "Coloca la rejilla en el recipiente y pasa la pieza, con su papel, al centro. El papel no debe subir por las paredes ni tapar toda la rejilla."
+    ],
+    "coccion": {
+      "rejilla": true,
+      "carga": {
+        "pesoPorZonaG": 550,
+        "grosorCm": 5,
+        "colocacion": "Una pieza de 16 × 8 × 5 cm sobre papel de horno, en el centro de la rejilla."
+      },
+      "fases": [
+        {
+          "funcion": "bake",
+          "temperaturaC": 170,
+          "minutos": 35,
+          "revisarDesdeMin": 30,
+          "avisos": []
+        }
+      ]
+    },
+    "final": [
+      "Comprueba el punto en el centro de la pieza y déjala reposar 10 minutos sobre el papel: recién hecha se desmorona al cortarla.",
+      "Córtala en lonchas de 2 cm con un cuchillo de sierra y sírvela con puré de patata o con ensalada."
+    ],
+    "criterio": {
+      "tipo": "carne-picada",
+      "senal": "El glaseado está oscuro y pegajoso, la pieza se nota firme al presionar el centro y, al cortar una loncha del medio, no queda ninguna zona rosada y los jugos salen claros."
+    },
+    "referencias": [
+      {
+        "fuente": "cosori-pastel-de-carne",
+        "dato": "Pastel de 680 g de ternera picada para 4, en una pieza ovalada sobre papel de horno y cubierta de kétchup antes de hornear: Bake 335 °F (165 °C), 45 min, y 10 min de reposo.",
+        "adaptacion": "La mitad de carne, 350 g para dos, en una pieza de 5 cm de alto. Bake a 170 °C, el múltiplo de 10 más cercano, y 35 min en lugar de 45 por el menor tamaño; se revisa desde el minuto 30. La cebolla va cruda y muy picada, y la mezcla lleva leche y mostaza en lugar de caldo y salsa inglesa."
+      },
+      {
+        "fuente": "aesan-stec-2025",
+        "dato": "Carne picada: cocinarla completamente, a 70 °C o más en el centro durante al menos 2 minutos.",
+        "adaptacion": "Sin cambios."
+      }
+    ],
+    "verificacion": "orientativa",
+    "foto": "pastel-de-carne"
+  },
+  {
+    "id": "CA14",
+    "slug": "kebab-casero-de-ternera",
+    "titulo": "Kebab casero de ternera",
+    "descripcion": "Carne picada muy especiada, prensada en dos rulos que se asan enteros y se cortan en lonchas finas, como las del asador. En pan de pita, con salsa de yogur y pepino.",
+    "categoria": "carnes",
+    "etiquetas": [
+      "especiado",
+      "con-salsa"
+    ],
+    "raciones": {
+      "base": 2,
+      "min": 1,
+      "max": 4,
+      "maxPorZona": 4,
+      "reparto": "En un recipiente caben hasta cuatro rulos en una capa, así que hasta 4 raciones se hacen en una sola zona. Si quedan muy juntos, repártelos entre los dos recipientes y usa Match Cook con los mismos ajustes."
+    },
+    "preparacionMin": 45,
+    "reposoMin": 5,
+    "ingredientes": [
+      {
+        "nombre": "Carne picada de ternera",
+        "cantidad": 300,
+        "unidad": "g",
+        "escalable": true,
+        "nota": "con algo de grasa; también vale de cordero",
+        "origen": [
+          "carne"
+        ]
+      },
+      {
+        "nombre": "Comino molido",
+        "cantidad": 5,
+        "unidad": "ml",
+        "escalable": true
+      },
+      {
+        "nombre": "Orégano seco",
+        "cantidad": 5,
+        "unidad": "ml",
+        "escalable": true
+      },
+      {
+        "nombre": "Pimentón dulce",
+        "cantidad": 5,
+        "unidad": "ml",
+        "escalable": true
+      },
+      {
+        "nombre": "Ajo en polvo",
+        "cantidad": 5,
+        "unidad": "ml",
+        "escalable": true
+      },
+      {
+        "nombre": "Sal y pimienta negra",
+        "cantidad": null,
+        "unidad": null,
+        "escalable": false,
+        "nota": "al gusto; esta carne pide ir bien sazonada"
+      },
+      {
+        "nombre": "Yogur griego natural",
+        "cantidad": 125,
+        "unidad": "g",
+        "escalable": true,
+        "nota": "para la salsa",
+        "origen": [
+          "lacteo"
+        ]
+      },
+      {
+        "nombre": "Pepino",
+        "cantidad": 0.5,
+        "unidad": "ud",
+        "escalable": true,
+        "nota": "rallado y escurrido, para la salsa",
+        "formas": [
+          "Pepino",
+          "Pepinos"
+        ]
+      },
+      {
+        "nombre": "Ajo",
+        "cantidad": 1,
+        "unidad": "ud",
+        "escalable": true,
+        "nota": "rallado, para la salsa",
+        "formas": [
+          "Diente de ajo",
+          "Dientes de ajo"
+        ]
+      },
+      {
+        "nombre": "Zumo de limón",
+        "cantidad": 15,
+        "unidad": "ml",
+        "escalable": true,
+        "nota": "para la salsa"
+      },
+      {
+        "nombre": "Pan de pita",
+        "cantidad": 2,
+        "unidad": "ud",
+        "escalable": true,
+        "formas": [
+          "Pan de pita",
+          "Panes de pita"
+        ]
+      },
+      {
+        "nombre": "Tomate",
+        "cantidad": 1,
+        "unidad": "ud",
+        "escalable": true,
+        "nota": "en rodajas",
+        "formas": [
+          "Tomate",
+          "Tomates"
+        ]
+      },
+      {
+        "nombre": "Cebolla morada y lechuga",
+        "cantidad": null,
+        "unidad": null,
+        "escalable": false,
+        "nota": "en tiras finas, al gusto"
+      }
+    ],
+    "preparacion": [
+      "Amasa la carne con el comino, el orégano, el pimentón, el ajo en polvo, sal y pimienta durante un par de minutos, apretando, hasta que quede pegajosa y compacta: así se corta en lonchas sin desmigarse.",
+      "Forma un rulo prieto por ración, de 150 g, unos 14 cm de largo y 4 cm de grosor. Envuélvelos en film y déjalos 30 minutos en la nevera para que cojan cuerpo.",
+      "Para la salsa, ralla el pepino, apriétalo con la mano para que suelte el agua y mézclalo con el yogur, el ajo rallado, el zumo de limón y una pizca de sal. Guárdala en la nevera.",
+      "Coloca la rejilla en el recipiente y pon los rulos, sin el film, separados."
+    ],
+    "coccion": {
+      "rejilla": true,
+      "carga": {
+        "pesoPorZonaG": 300,
+        "grosorCm": 4,
+        "colocacion": "Dos rulos de 14 × 4 cm sobre la rejilla, separados; caben hasta cuatro."
+      },
+      "fases": [
+        {
+          "funcion": "air-fry",
+          "temperaturaC": 190,
+          "minutos": 22,
+          "revisarDesdeMin": 18,
+          "avisos": [
+            {
+              "minuto": 11,
+              "accion": "voltear",
+              "texto": "Gira los rulos media vuelta con unas pinzas."
+            }
+          ]
+        }
+      ]
+    },
+    "final": [
+      "Comprueba el punto en el centro de un rulo y déjalos reposar 5 minutos: recién salidos se rompen al cortarlos.",
+      "Córtalos al bies en lonchas muy finas, con un cuchillo afilado.",
+      "Templa los panes de pita en una sartén o en la tostadora, ábrelos y rellénalos con la carne, tomate, cebolla, lechuga y la salsa de yogur."
+    ],
+    "criterio": {
+      "tipo": "carne-picada",
+      "senal": "Los rulos están tostados por fuera y firmes al presionar y, al cortar uno por el centro, la carne se ve hecha por igual, sin zonas rosadas y con jugos claros."
+    },
+    "referencias": [
+      {
+        "fuente": "cosori-gyro",
+        "dato": "Unos 450 g de cordero picado muy especiado, reposado 30 min en la nevera y formado en 4 rollos: Air Fry 375 °F (190 °C), 22 min con la freidora precalentada, y 5 min de reposo. Se sirve en pan de pita con salsa de yogur y pepino.",
+        "adaptacion": "Ternera picada, más fácil de encontrar, 300 g para dos en dos rulos compactos de 4 cm en lugar de rollos de carne laminada. Misma temperatura y mismo tiempo, sin precalentar y con media vuelta en el minuto 11. Se revisa desde el minuto 18 y se corta en lonchas en lugar de desmenuzarla."
+      },
+      {
+        "fuente": "aesan-stec-2025",
+        "dato": "Carne picada: cocinarla completamente, a 70 °C o más en el centro durante al menos 2 minutos.",
+        "adaptacion": "Sin cambios."
+      }
+    ],
+    "verificacion": "orientativa",
+    "foto": "kebab-casero-de-ternera"
   }
 ]

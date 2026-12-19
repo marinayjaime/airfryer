@@ -327,7 +327,7 @@
       }
     ],
     "preparacion": [
-      "Lamina los ajos y déjalos en un cuenco pequeño con la mitad del aceite y el tomillo, a temperatura ambiente: se añaden a media cocción para que no se quemen.",
+      "Lamina los ajos y mézclalos en un cuenco pequeño con la mitad del aceite y el tomillo, a temperatura ambiente: van encima del pollo a media cocción, para que no se quemen.",
       "Seca los contramuslos, ábrelos para que queden planos y úntalos con el resto del aceite, sal y pimienta.",
       "Coloca la rejilla en el recipiente y pon los contramuslos extendidos en una capa."
     ],
@@ -352,7 +352,7 @@
             {
               "minuto": 10,
               "accion": "voltear",
-              "texto": "Da la vuelta al pollo y reparte por encima el ajo laminado con su aceite."
+              "texto": "Da la vuelta al pollo y reparte el ajo laminado encima de cada pieza, con una cuchara, sin que caiga a la rejilla. Riégalo con su aceite."
             }
           ]
         }
@@ -364,13 +364,13 @@
     ],
     "criterio": {
       "tipo": "aves",
-      "senal": "El pollo está dorado y firme, sin zonas rosadas al cortar la parte más gruesa, y el ajo queda de color dorado claro."
+      "senal": "El pollo está dorado y firme, sin zonas rosadas al cortar la parte más gruesa, y el ajo que lleva encima queda de color dorado claro."
     },
     "referencias": [
       {
         "fuente": "ninja-qsg-af300",
         "dato": "Tabla Air Fry: 4 contramuslos de pollo deshuesados (600 g) por zona, pincelados con aceite, 200 °C, 18–22 min.",
-        "adaptacion": "Mismos ajustes con unos 550 g. Se programan 20 min y el ajo laminado, con su aceite a temperatura ambiente, se añade al dar la vuelta en el minuto 10 para que no se queme. Se revisa desde el minuto 18."
+        "adaptacion": "Mismos ajustes con unos 550 g. Se programan 20 min y el ajo laminado, con su aceite a temperatura ambiente, se reparte encima de cada pieza al dar la vuelta en el minuto 10, para que no se queme ni caiga bajo la rejilla. Se revisa desde el minuto 18."
       },
       {
         "fuente": "aesan-2021-004",
@@ -463,24 +463,25 @@
         {
           "funcion": "air-fry",
           "temperaturaC": 200,
-          "minutos": 30,
-          "revisarDesdeMin": 26,
+          "minutos": 26,
+          "revisarDesdeMin": 24,
           "rangoMin": [
-            30,
-            33
+            24,
+            28
           ],
           "avisos": [
             {
-              "minuto": 10,
+              "minuto": 9,
               "accion": "remover",
               "texto": "Remueve las alitas con unas pinzas y sepáralas."
             },
             {
-              "minuto": 20,
+              "minuto": 18,
               "accion": "remover",
               "texto": "Remueve otra vez y deja arriba las menos doradas."
             }
-          ]
+          ],
+          "nota": "Con 3 raciones en un solo recipiente, unos 900 g, programa 30 min."
         }
       ]
     },
@@ -496,7 +497,7 @@
       {
         "fuente": "ninja-qsg-af300",
         "dato": "Tabla Air Fry: 1 kg de alitas de pollo (muslitos y medias alas) por zona con 1 cucharada de aceite, 200 °C, 30–33 min.",
-        "adaptacion": "Se cocinan 600 g para dos en lugar de 1 kg, con aliño seco propio. Se mantienen los 30 min de la tabla, pero al ir el recipiente menos cargado se revisa desde el minuto 26."
+        "adaptacion": "Se cocinan 600 g para dos en lugar de 1 kg, con aliño seco propio. Al ir el recipiente menos cargado se acorta el tiempo a un intervalo propio de 24–28 min: se programan 26 min, removiendo en los minutos 9 y 18, y se revisa desde el minuto 24. Con unos 900 g en un recipiente se vuelve a los 30 min de la tabla."
       },
       {
         "fuente": "aesan-2021-004",
@@ -595,7 +596,7 @@
     "coccion": {
       "rejilla": true,
       "carga": {
-        "pesoPorZonaG": 300,
+        "pesoPorZonaG": 400,
         "grosorCm": 1,
         "colocacion": "Cuatro filetes empanados en una capa sobre la rejilla, sin montarse."
       },
@@ -626,8 +627,8 @@
     "referencias": [
       {
         "fuente": "ninja-qsg-af300",
-        "dato": "Tabla Air Fry: 2 pechugas de pollo de 150 g por zona, 200 °C, 15–18 min. Receta de la guía: lomo de cerdo empanado de 1 cm de grosor, Roast 200 °C, 15 min, con vuelta en el minuto 8.",
-        "adaptacion": "Filete fino de pollo de 1 cm, empanado, en Air Fry a 200 °C: 14 min con vuelta a mitad, por ser más fino que una pechuga entera. Se revisa desde el minuto 12."
+        "dato": "Tabla Air Fry: 2 pechugas de pollo enteras de 150 g por zona, 200 °C, 15–18 min. La guía no trae pollo empanado; su única receta de filete empanado de 1 cm es de lomo de cerdo y usa otra función: Roast 200 °C, 15 min, con vuelta en el minuto 8.",
+        "adaptacion": "Se sigue la tabla Air Fry de la pechuga, no la función Roast de la receta de lomo: de esa receta solo se toman el grosor de 1 cm y la vuelta a mitad. El tiempo es una adaptación propia: 14 min a 200 °C con vuelta en el minuto 7, algo menos que una pechuga entera por ser un filete fino, aunque empanado. Se revisa desde el minuto 12."
       },
       {
         "fuente": "aesan-2021-004",
@@ -741,7 +742,7 @@
     "coccion": {
       "rejilla": true,
       "carga": {
-        "pesoPorZonaG": 300,
+        "pesoPorZonaG": 400,
         "grosorCm": 2,
         "colocacion": "Tiras rebozadas en una capa sobre la rejilla, sin tocarse."
       },
@@ -902,6 +903,7 @@
           "funcion": "air-fry",
           "temperaturaC": 200,
           "minutos": 20,
+          "revisarDesdeMin": 18,
           "avisos": [
             {
               "minuto": 10,
@@ -930,7 +932,7 @@
       {
         "fuente": "ninja-qsg-af300",
         "dato": "Receta de la guía: fajitas de pollo con tiras de 3 pechugas, cebolla y 2 pimientos, 4 cucharadas de aceite, Air Fry 200 °C, 20 min, removiendo a los 10 y a los 15 min.",
-        "adaptacion": "Mismos ajustes con cantidad para dos (300 g de pechuga, 1 pimiento y media cebolla, unos 550 g) y mezcla de especias propia. Las tortillas se templan fuera de la freidora."
+        "adaptacion": "Mismos ajustes con cantidad para dos (300 g de pechuga, 1 pimiento y media cebolla, unos 550 g) y mezcla de especias propia. El aceite se reduce a 1 cucharada (15 ml), la mitad de las 2 que tocarían en proporción: basta para dorar y respeta el mínimo que pide la guía para la verdura fresca. Se revisa desde el minuto 18. Las tortillas se templan fuera de la freidora."
       },
       {
         "fuente": "aesan-2021-004",
@@ -1021,6 +1023,17 @@
         "unidad": null,
         "escalable": false,
         "nota": "al gusto"
+      },
+      {
+        "nombre": "Brochetas de madera",
+        "cantidad": 4,
+        "unidad": "ud",
+        "escalable": true,
+        "nota": "de 15 cm como máximo, remojadas en agua; también valen metálicas",
+        "formas": [
+          "Brocheta de madera",
+          "Brochetas de madera"
+        ]
       }
     ],
     "preparacion": [
@@ -1179,6 +1192,10 @@
           "temperaturaC": 190,
           "minutos": 22,
           "revisarDesdeMin": 18,
+          "rangoMin": [
+            18,
+            22
+          ],
           "avisos": [
             {
               "minuto": 11,
@@ -1316,10 +1333,15 @@
         {
           "funcion": "air-fry",
           "temperaturaC": 190,
-          "minutos": 12,
+          "minutos": 14,
+          "revisarDesdeMin": 12,
+          "rangoMin": [
+            12,
+            15
+          ],
           "avisos": [
             {
-              "minuto": 6,
+              "minuto": 7,
               "accion": "voltear",
               "texto": "Da la vuelta a las hamburguesas sin aplastarlas."
             }
@@ -1339,7 +1361,7 @@
       {
         "fuente": "ninja-qsg-af300",
         "dato": "Tabla Air Fry: 4 hamburguesas de 125 g y 2,5 cm de grosor por zona, 190 °C, 12 min.",
-        "adaptacion": "Mismo peso, grosor y ajustes, con carne de pavo picada y aliñada en casa; al ser ave, se aplica el criterio de las aves. Cantidad base para dos: 2 hamburguesas."
+        "adaptacion": "Mismo peso, grosor y temperatura, con carne de pavo picada y aliñada en casa. Al ser ave se aplica su criterio, 74 °C en el centro, más exigente que el de la tabla: se programan 14 min en lugar de 12, con vuelta a mitad, y se revisa desde el minuto 12, dentro de un intervalo propio de 12–15 min. Cantidad base para dos: 2 hamburguesas."
       },
       {
         "fuente": "aesan-2021-004",
@@ -1620,5 +1642,615 @@
     ],
     "verificacion": "orientativa",
     "foto": "pavo-a-las-finas-hierbas"
+  },
+  {
+    "id": "PP13",
+    "slug": "jamoncitos-de-pollo-tandoori",
+    "titulo": "Jamoncitos de pollo tandoori",
+    "descripcion": "Jamoncitos marinados en yogur, limón y especias, con el marinado tostado por fuera y la carne jugosa junto al hueso. Pide una hora de nevera; de un día para otro salen mejor.",
+    "categoria": "pollo-pavo",
+    "etiquetas": [
+      "marinado",
+      "especiado"
+    ],
+    "raciones": {
+      "base": 2,
+      "min": 1,
+      "max": 4,
+      "maxPorZona": 2,
+      "reparto": "Seis jamoncitos caben en un recipiente en una capa. Para 3 o 4 raciones repártelos entre los dos recipientes y usa Match Cook con los mismos ajustes."
+    },
+    "preparacionMin": 70,
+    "reposoMin": 3,
+    "ingredientes": [
+      {
+        "nombre": "Jamoncitos de pollo",
+        "cantidad": 6,
+        "unidad": "ud",
+        "escalable": true,
+        "nota": "con piel, unos 700 g en total",
+        "origen": [
+          "carne"
+        ],
+        "formas": [
+          "Jamoncito de pollo",
+          "Jamoncitos de pollo"
+        ]
+      },
+      {
+        "nombre": "Yogur natural",
+        "cantidad": 125,
+        "unidad": "g",
+        "escalable": true,
+        "nota": "sin azúcar",
+        "origen": [
+          "lacteo"
+        ]
+      },
+      {
+        "nombre": "Zumo de limón",
+        "cantidad": 15,
+        "unidad": "ml",
+        "escalable": true
+      },
+      {
+        "nombre": "Ajo",
+        "cantidad": 2,
+        "unidad": "ud",
+        "escalable": true,
+        "nota": "rallados",
+        "formas": [
+          "Diente de ajo",
+          "Dientes de ajo"
+        ]
+      },
+      {
+        "nombre": "Jengibre fresco rallado",
+        "cantidad": 5,
+        "unidad": "ml",
+        "escalable": true,
+        "nota": "o la mitad de jengibre molido"
+      },
+      {
+        "nombre": "Pimentón dulce",
+        "cantidad": 10,
+        "unidad": "ml",
+        "escalable": true
+      },
+      {
+        "nombre": "Comino molido",
+        "cantidad": 5,
+        "unidad": "ml",
+        "escalable": true
+      },
+      {
+        "nombre": "Cúrcuma molida",
+        "cantidad": 5,
+        "unidad": "ml",
+        "escalable": true
+      },
+      {
+        "nombre": "Aceite de oliva virgen extra",
+        "cantidad": 15,
+        "unidad": "ml",
+        "escalable": true
+      },
+      {
+        "nombre": "Cayena molida",
+        "cantidad": null,
+        "unidad": null,
+        "escalable": false,
+        "nota": "una pizca, opcional"
+      },
+      {
+        "nombre": "Sal y pimienta negra",
+        "cantidad": null,
+        "unidad": null,
+        "escalable": false,
+        "nota": "al gusto"
+      },
+      {
+        "nombre": "Cilantro o perejil fresco",
+        "cantidad": null,
+        "unidad": null,
+        "escalable": false,
+        "nota": "picado, al gusto, para servir"
+      }
+    ],
+    "preparacion": [
+      "Haz dos cortes profundos en la parte más carnosa de cada jamoncito, hasta rozar el hueso: el marinado entra mejor y se hacen por igual.",
+      "Mezcla el yogur con el zumo de limón, el ajo, el jengibre, el pimentón, el comino, la cúrcuma, el aceite, sal, pimienta y, si te gusta el picante, la cayena. Unta bien los jamoncitos, tápalos y déjalos marinar 1 hora en la nevera.",
+      "Coloca la rejilla en el recipiente. Escurre los jamoncitos, quítales con la mano el marinado que sobre y ponlos en una capa, alternando el lado grueso y el fino para que no se toquen."
+    ],
+    "coccion": {
+      "rejilla": true,
+      "carga": {
+        "pesoPorZonaG": 700,
+        "grosorCm": null,
+        "colocacion": "Seis jamoncitos en una capa sobre la rejilla, alternando el lado grueso y el fino."
+      },
+      "fases": [
+        {
+          "funcion": "air-fry",
+          "temperaturaC": 190,
+          "minutos": 26,
+          "revisarDesdeMin": 22,
+          "rangoMin": [
+            22,
+            28
+          ],
+          "avisos": [
+            {
+              "minuto": 13,
+              "accion": "voltear",
+              "texto": "Da la vuelta a los jamoncitos con unas pinzas."
+            }
+          ]
+        }
+      ]
+    },
+    "final": [
+      "Comprueba el punto en el jamoncito más grueso, junto al hueso, y déjalos reposar 3 minutos fuera del recipiente.",
+      "Sírvelos con cilantro o perejil picado, con arroz blanco o una ensalada de pepino."
+    ],
+    "criterio": {
+      "tipo": "aves",
+      "senal": "El marinado está tostado, con algún borde oscuro, y al pinchar junto al hueso la carne se separa con facilidad y los jugos salen transparentes, sin rastro rosado."
+    },
+    "referencias": [
+      {
+        "fuente": "ninja-qsg-af160eu",
+        "dato": "Tabla Air Fry: 4 muslos de pollo con hueso de 125–150 g, pincelados con aceite, 200 °C, 22–28 min, con la unidad precalentada.",
+        "adaptacion": "Seis jamoncitos de unos 115 g con marinado de yogur. Se bajan 10 °C, a 190 °C, para que el yogur no se queme antes de que se haga el centro. Se programan 26 min con vuelta a mitad, sin precalentar, y se revisa desde el minuto 22."
+      },
+      {
+        "fuente": "bbcgf-muslitos",
+        "dato": "4 jamoncitos de pollo con aceite y especias: 180 °C, 20–30 min, hasta que estén dorados y hechos.",
+        "adaptacion": "El tiempo programado queda dentro de su intervalo. Se aplica el criterio de AESAN para aves, más exigente que los 70 °C de la receta."
+      },
+      {
+        "fuente": "aesan-2021-004",
+        "dato": "Carne de aves: 74 °C en el centro del producto.",
+        "adaptacion": "Sin cambios."
+      }
+    ],
+    "verificacion": "orientativa",
+    "foto": "jamoncitos-de-pollo-tandoori"
+  },
+  {
+    "id": "PP14",
+    "slug": "pechugas-rellenas-de-jamon-y-queso",
+    "titulo": "Pechugas rellenas de jamón y queso",
+    "descripcion": "Pechugas abiertas en libro, rellenas de jamón serrano, mozzarella y tomate seco, enrolladas y doradas. Al cortarlas en rodajas, el queso sale fundido.",
+    "categoria": "pollo-pavo",
+    "etiquetas": [
+      "relleno"
+    ],
+    "raciones": {
+      "base": 2,
+      "min": 1,
+      "max": 4,
+      "maxPorZona": 2,
+      "reparto": "Dos pechugas enrolladas ocupan un recipiente sin tocarse. Para 3 o 4 raciones repártelas entre los dos recipientes y usa Match Cook con los mismos ajustes."
+    },
+    "preparacionMin": 15,
+    "reposoMin": 5,
+    "ingredientes": [
+      {
+        "nombre": "Pechugas de pollo",
+        "cantidad": 2,
+        "unidad": "ud",
+        "escalable": true,
+        "nota": "de unos 200 g, abiertas en libro",
+        "origen": [
+          "carne"
+        ],
+        "formas": [
+          "Pechuga de pollo",
+          "Pechugas de pollo"
+        ]
+      },
+      {
+        "nombre": "Lonchas de jamón serrano",
+        "cantidad": 4,
+        "unidad": "ud",
+        "escalable": true,
+        "origen": [
+          "carne"
+        ],
+        "formas": [
+          "Loncha de jamón serrano",
+          "Lonchas de jamón serrano"
+        ]
+      },
+      {
+        "nombre": "Mozzarella rallada",
+        "cantidad": 100,
+        "unidad": "g",
+        "escalable": true,
+        "nota": "la mitad para el relleno y la mitad para gratinar",
+        "origen": [
+          "lacteo"
+        ]
+      },
+      {
+        "nombre": "Tomates secos en aceite",
+        "cantidad": 20,
+        "unidad": "g",
+        "escalable": true,
+        "nota": "escurridos y picados"
+      },
+      {
+        "nombre": "Orégano seco",
+        "cantidad": 5,
+        "unidad": "ml",
+        "escalable": true
+      },
+      {
+        "nombre": "Aceite de oliva en espray",
+        "cantidad": null,
+        "unidad": null,
+        "escalable": false,
+        "nota": "2 o 3 pulverizaciones"
+      },
+      {
+        "nombre": "Sal y pimienta negra",
+        "cantidad": null,
+        "unidad": null,
+        "escalable": false,
+        "nota": "al gusto; poca sal, que el jamón ya sala"
+      }
+    ],
+    "preparacion": [
+      "Abre cada pechuga en libro: córtala por la mitad a lo largo sin llegar al final y extiéndela. Si queda gruesa por algún lado, aplánala un poco entre dos hojas de papel de horno.",
+      "Ponles pimienta y muy poca sal. Cubre cada pechuga con dos lonchas de jamón y reparte encima el tomate seco, el orégano y la mitad de la mozzarella, sin llegar a los bordes.",
+      "Enróllalas desde el lado más estrecho, sin apretar, y ciérralas con dos o tres palillos.",
+      "Coloca la rejilla en el recipiente, pon los rollos separados, con el cierre hacia abajo, y pulverízalos con aceite."
+    ],
+    "coccion": {
+      "rejilla": true,
+      "carga": {
+        "pesoPorZonaG": 550,
+        "grosorCm": 6,
+        "colocacion": "Dos pechugas enrolladas sobre la rejilla, separadas y con el cierre hacia abajo."
+      },
+      "fases": [
+        {
+          "funcion": "air-fry",
+          "temperaturaC": 200,
+          "minutos": 26,
+          "revisarDesdeMin": 22,
+          "avisos": [
+            {
+              "minuto": 12,
+              "accion": "voltear",
+              "texto": "Da la vuelta a los rollos con unas pinzas."
+            },
+            {
+              "minuto": 24,
+              "accion": "anadir",
+              "texto": "Reparte el resto de la mozzarella por encima de los rollos para que se gratine."
+            }
+          ]
+        }
+      ]
+    },
+    "final": [
+      "Deja reposar los rollos 5 minutos fuera del recipiente: el queso se asienta y no se escapa al cortar.",
+      "Quita los palillos, córtalos en rodajas gruesas y sírvelos con una ensalada."
+    ],
+    "criterio": {
+      "tipo": "aves",
+      "senal": "El rollo está dorado y firme al presionar y, al cortarlo por el centro, la carne se ve blanca hasta el relleno, sin zonas rosadas. Con termómetro, pincha la carne y no el queso."
+    },
+    "referencias": [
+      {
+        "fuente": "ninja-qsg-af160eu",
+        "dato": "Receta de la guía: 3 pechugas de 170–225 g abiertas en mariposa, rellenas de jamón, espárragos, tomate seco y mozzarella y enrolladas. Air Fry 200 °C, 26 min con la unidad precalentada, vuelta en el minuto 12, queso por encima a falta de 2 min y 5 min de reposo.",
+        "adaptacion": "Mismos ajustes con dos pechugas de unos 200 g para dos, jamón serrano y sin espárragos. No se precalienta: se mantiene el tiempo completo y se revisa desde el minuto 22."
+      },
+      {
+        "fuente": "aesan-2021-004",
+        "dato": "Carne de aves: 74 °C en el centro del producto.",
+        "adaptacion": "Sin cambios."
+      }
+    ],
+    "verificacion": "orientativa",
+    "foto": "pechugas-rellenas-de-jamon-y-queso"
+  },
+  {
+    "id": "PP15",
+    "slug": "picanton-asado",
+    "titulo": "Picantón asado con limón y tomillo",
+    "descripcion": "Un pollo pequeño entero, untado con limón, tomillo y pimentón, que cabe en un recipiente y da para dos. Piel dorada y carne jugosa, como el pollo asado del domingo en poco más de media hora.",
+    "categoria": "pollo-pavo",
+    "etiquetas": [
+      "asado"
+    ],
+    "raciones": {
+      "base": 2,
+      "min": 2,
+      "max": 4,
+      "maxPorZona": 2,
+      "reparto": "Un picantón por recipiente, que da para dos. Para 4 raciones pon otro en el segundo recipiente y usa Match Cook con los mismos ajustes.",
+      "paso": 2
+    },
+    "preparacionMin": 25,
+    "reposoMin": 5,
+    "ingredientes": [
+      {
+        "nombre": "Pollo picantón",
+        "cantidad": 1,
+        "unidad": "ud",
+        "escalable": true,
+        "nota": "entero y limpio, de 500 a 600 g",
+        "origen": [
+          "carne"
+        ],
+        "formas": [
+          "Pollo picantón",
+          "Pollos picantones"
+        ]
+      },
+      {
+        "nombre": "Limón",
+        "cantidad": 1,
+        "unidad": "ud",
+        "escalable": true,
+        "nota": "medio en zumo y medio para meter dentro",
+        "formas": [
+          "Limón",
+          "Limones"
+        ]
+      },
+      {
+        "nombre": "Ajo",
+        "cantidad": 2,
+        "unidad": "ud",
+        "escalable": true,
+        "nota": "aplastados, con su piel",
+        "formas": [
+          "Diente de ajo",
+          "Dientes de ajo"
+        ]
+      },
+      {
+        "nombre": "Aceite de oliva virgen extra",
+        "cantidad": 15,
+        "unidad": "ml",
+        "escalable": true
+      },
+      {
+        "nombre": "Tomillo seco",
+        "cantidad": 5,
+        "unidad": "ml",
+        "escalable": true
+      },
+      {
+        "nombre": "Pimentón dulce",
+        "cantidad": 5,
+        "unidad": "ml",
+        "escalable": true
+      },
+      {
+        "nombre": "Sal y pimienta negra",
+        "cantidad": null,
+        "unidad": null,
+        "escalable": false,
+        "nota": "al gusto"
+      }
+    ],
+    "preparacion": [
+      "Saca el picantón de la nevera 15 minutos antes y sécalo muy bien con papel de cocina, por fuera y por dentro.",
+      "Mezcla el aceite con el zumo de medio limón, el tomillo, el pimentón, sal y pimienta, y unta todo el picantón, también por debajo. Mete dentro el otro medio limón y los ajos aplastados.",
+      "Ata las patas con hilo de cocina, si tienes, y dobla las puntas de las alas hacia atrás para que no se quemen.",
+      "Coloca la rejilla en el recipiente y pon el picantón en el centro, con la pechuga hacia abajo. Si al cerrar roza la parte de arriba, ábrelo por el espinazo con unas tijeras de cocina y ásalo aplastado, primero con la piel hacia abajo."
+    ],
+    "coccion": {
+      "rejilla": true,
+      "carga": {
+        "pesoPorZonaG": 550,
+        "grosorCm": null,
+        "colocacion": "Un picantón entero en el centro de la rejilla, primero con la pechuga hacia abajo."
+      },
+      "fases": [
+        {
+          "funcion": "roast",
+          "temperaturaC": 180,
+          "minutos": 35,
+          "revisarDesdeMin": 30,
+          "rangoMin": [
+            30,
+            35
+          ],
+          "avisos": [
+            {
+              "minuto": 15,
+              "accion": "voltear",
+              "texto": "Dale la vuelta con unas pinzas para que la pechuga quede hacia arriba."
+            }
+          ]
+        }
+      ]
+    },
+    "final": [
+      "Comprueba el punto en la parte más gruesa del muslo, sin tocar el hueso, y déjalo reposar 5 minutos fuera del recipiente.",
+      "Córtalo por la mitad a lo largo con unas tijeras de cocina: medio picantón por persona, con los jugos del reposo por encima."
+    ],
+    "criterio": {
+      "tipo": "aves",
+      "senal": "La piel está dorada por todas partes, el muslo se mueve con facilidad al tirar de él y, al pinchar entre el muslo y la pechuga, los jugos salen transparentes, sin rastro rosado."
+    },
+    "referencias": [
+      {
+        "fuente": "ninja-qsg-af160eu",
+        "dato": "Receta de la guía: pollo entero de 1,2 kg atado y pincelado con aceite, Roast 170 °C, 30–35 min con la unidad precalentada, hasta 75 °C en el termómetro.",
+        "adaptacion": "Un picantón de 500–600 g en lugar de un pollo de 1,2 kg, porque el recipiente es de 3,8 L y no de 5,2 L. Mismo programa e intervalo; se suben 10 °C, a 180 °C, al no precalentar. Empieza con la pechuga hacia abajo y se le da la vuelta en el minuto 15. Aliño propio, sin salsa barbacoa. Se revisa desde el minuto 30."
+      },
+      {
+        "fuente": "aesan-2021-004",
+        "dato": "Carne de aves: 74 °C en el centro del producto.",
+        "adaptacion": "Sin cambios."
+      }
+    ],
+    "verificacion": "orientativa",
+    "foto": "picanton-asado"
+  },
+  {
+    "id": "PP16",
+    "slug": "pollo-teriyaki",
+    "titulo": "Pollo teriyaki",
+    "descripcion": "Dados de contramuslo dorados en la freidora y envueltos al final en una salsa casera de soja, miel y jengibre que se espesa en un cazo en tres minutos. Con arroz blanco, cena resuelta.",
+    "categoria": "pollo-pavo",
+    "etiquetas": [
+      "marinado",
+      "con-salsa"
+    ],
+    "raciones": {
+      "base": 2,
+      "min": 1,
+      "max": 4,
+      "maxPorZona": 2,
+      "reparto": "Los dados de dos raciones llenan el recipiente en una capa. Para 3 o 4 raciones repártelos entre los dos recipientes y usa Match Cook con los mismos ajustes."
+    },
+    "preparacionMin": 45,
+    "ingredientes": [
+      {
+        "nombre": "Contramuslos de pollo deshuesados",
+        "cantidad": 350,
+        "unidad": "g",
+        "escalable": true,
+        "nota": "sin piel, en dados de 2,5 cm",
+        "origen": [
+          "carne"
+        ]
+      },
+      {
+        "nombre": "Salsa de soja",
+        "cantidad": 60,
+        "unidad": "ml",
+        "escalable": true,
+        "nota": "mejor baja en sal"
+      },
+      {
+        "nombre": "Miel",
+        "cantidad": 30,
+        "unidad": "ml",
+        "escalable": true,
+        "origen": [
+          "miel"
+        ]
+      },
+      {
+        "nombre": "Vinagre de arroz",
+        "cantidad": 15,
+        "unidad": "ml",
+        "escalable": true,
+        "nota": "o de manzana"
+      },
+      {
+        "nombre": "Ajo",
+        "cantidad": 1,
+        "unidad": "ud",
+        "escalable": true,
+        "nota": "rallado",
+        "formas": [
+          "Diente de ajo",
+          "Dientes de ajo"
+        ]
+      },
+      {
+        "nombre": "Jengibre fresco rallado",
+        "cantidad": 5,
+        "unidad": "ml",
+        "escalable": true,
+        "nota": "o la mitad de jengibre molido"
+      },
+      {
+        "nombre": "Maicena",
+        "cantidad": 5,
+        "unidad": "ml",
+        "escalable": true,
+        "nota": "disuelta en un poco de agua fría"
+      },
+      {
+        "nombre": "Aceite de sésamo tostado",
+        "cantidad": 5,
+        "unidad": "ml",
+        "escalable": true,
+        "nota": "opcional, para el final"
+      },
+      {
+        "nombre": "Semillas de sésamo",
+        "cantidad": null,
+        "unidad": null,
+        "escalable": false,
+        "nota": "al gusto, para servir"
+      },
+      {
+        "nombre": "Cebolleta",
+        "cantidad": null,
+        "unidad": null,
+        "escalable": false,
+        "nota": "la parte verde en aros finos, al gusto, para servir"
+      }
+    ],
+    "preparacion": [
+      "Mezcla la salsa de soja con la miel, el vinagre, el ajo y el jengibre. Pasa una cuarta parte a un cuenco para marinar y guarda el resto, sin tocar, para la salsa.",
+      "Corta los contramuslos en dados de unos 2,5 cm, mézclalos con esa cuarta parte y déjalos marinar 30 minutos en la nevera.",
+      "Prepara la salsa aparte, en un cazo: lleva a ebullición el resto de la mezcla, añade la maicena disuelta en un poco de agua fría y cuece 2 o 3 minutos, removiendo, hasta que espese y brille. Puedes hacerla mientras se cocina el pollo.",
+      "Coloca la rejilla en el recipiente y reparte los dados escurridos en una capa, sin amontonar. Desecha el marinado que quede en el cuenco."
+    ],
+    "coccion": {
+      "rejilla": true,
+      "carga": {
+        "pesoPorZonaG": 350,
+        "grosorCm": 2.5,
+        "colocacion": "Dados de pollo en una capa sobre la rejilla, con algo de hueco entre ellos."
+      },
+      "fases": [
+        {
+          "funcion": "air-fry",
+          "temperaturaC": 200,
+          "minutos": 14,
+          "revisarDesdeMin": 12,
+          "avisos": [
+            {
+              "minuto": 7,
+              "accion": "remover",
+              "texto": "Remueve los dados con unas pinzas para que se doren por todas las caras."
+            }
+          ]
+        }
+      ]
+    },
+    "final": [
+      "Abre el dado más grueso para comprobar el punto y pasa el pollo a un cuenco.",
+      "Añade la salsa caliente y el aceite de sésamo y remueve hasta que todos los dados queden cubiertos.",
+      "Sírvelo con sésamo y cebolleta por encima, con arroz blanco."
+    ],
+    "criterio": {
+      "tipo": "aves",
+      "senal": "Los dados están dorados por los bordes y, al abrir el más grueso, la carne se ve hecha y jugosa, sin zonas rosadas."
+    },
+    "referencias": [
+      {
+        "fuente": "los-teriyaki",
+        "dato": "Pollo en trozos de bocado, marinado 30–60 min con parte de la salsa: 400 °F (unos 200 °C) con la freidora precalentada y vuelta a mitad, 10–12 min según el texto y 15–18 min según la ficha. La salsa se espesa aparte con maicena y se mezcla al final.",
+        "adaptacion": "Dados de contramuslo de 2,5 cm, 350 g para dos, a 200 °C. Se programan 14 min, entre los dos tiempos que da la fuente, removiendo a mitad y sin precalentar; se revisa desde el minuto 12. Salsa propia, con miel en lugar de azúcar moreno."
+      },
+      {
+        "fuente": "ninja-qsg-af300",
+        "dato": "Receta de la guía: dados de carne de 2,5 cm, Air Fry 200 °C, 12 min, con una sacudida durante la cocción.",
+        "adaptacion": "Mismo tamaño de dado y misma temperatura; 2 min más por ser ave, que debe quedar hecha hasta el centro."
+      },
+      {
+        "fuente": "aesan-2021-004",
+        "dato": "Carne de aves: 74 °C en el centro del producto.",
+        "adaptacion": "Sin cambios."
+      }
+    ],
+    "verificacion": "orientativa",
+    "foto": "pollo-teriyaki"
   }
 ]

@@ -95,7 +95,7 @@
     "tempInternaC": null,
     "mantenimiento": null,
     "reposoMin": null,
-    "texto": "Sin criterio de temperatura interna específico: guíate por la señal de punto de la receta.",
+    "texto": "",
     "fuente": null,
     "termometro": false
   }

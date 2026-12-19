@@ -44,6 +44,8 @@ export interface Reloj {
   zonas: ZonaReloj[];
   /** Avisos que ya se han atendido. */
   atendidos: string[];
+  /** Smart Finish: la zona más corta espera en HOLD para que las dos acaben a la vez. */
+  acabanJuntas?: boolean;
 }
 
 export interface ZonaNueva {
@@ -60,6 +62,7 @@ export function crearReloj(zonas: ZonaNueva[]): Reloj {
     acumuladoMs: 0,
     reanudadoEn: null,
     atendidos: [],
+    acabanJuntas: zonas.some((z) => z.esperaMin > 0),
     zonas: zonas.map((z) => ({
       zona: z.zona,
       nombre: z.nombre,
@@ -69,6 +72,14 @@ export function crearReloj(zonas: ZonaNueva[]): Reloj {
       avisos: z.avisos.map((a) => ({ ...a, zona: z.zona, id: `z${z.zona}-m${a.minuto}` })),
     })),
   };
+}
+
+/** Con Smart Finish, cada zona espera lo que le falta para acabar con la más larga. */
+function repartirEsperas(reloj: Reloj, zonas: ZonaReloj[]): ZonaReloj[] {
+  const juntas = reloj.acabanJuntas ?? reloj.zonas.some((z) => z.esperaMs > 0);
+  if (!juntas) return zonas;
+  const larga = Math.max(...zonas.map((z) => z.duracionMs));
+  return zonas.map((z) => ({ ...z, esperaMs: larga - z.duracionMs }));
 }
 
 /** Momento del plan en el que termina la última zona. */
@@ -115,7 +126,10 @@ export function reiniciar(reloj: Reloj): Reloj {
     acumuladoMs: 0,
     reanudadoEn: null,
     atendidos: [],
-    zonas: reloj.zonas.map((z) => ({ ...z, duracionMs: z.duracionBaseMs })),
+    zonas: repartirEsperas(
+      reloj,
+      reloj.zonas.map((z) => ({ ...z, duracionMs: z.duracionBaseMs })),
+    ),
   };
 }
 
@@ -133,7 +147,8 @@ export function ajustarZona(reloj: Reloj, zona: 1 | 2, deltaMs: number, ahora: n
     const minimo = actual.estado === 'sin-iniciar' ? MINUTO : yaCocinado;
     return { ...z, duracionMs: Math.max(minimo, z.duracionMs + deltaMs) };
   });
-  let siguiente: Reloj = { ...actual, zonas };
+  // Antes de empezar, la freidora recalcula el HOLD con los minutos nuevos; en marcha ya no.
+  let siguiente: Reloj = { ...actual, zonas: actual.estado === 'sin-iniciar' ? repartirEsperas(actual, zonas) : zonas };
   if (actual.estado === 'terminado' && finPlanMs(siguiente) > t) {
     siguiente = { ...siguiente, estado: 'en-marcha', acumuladoMs: t, reanudadoEn: ahora };
   }

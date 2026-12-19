@@ -41,8 +41,8 @@ export default defineConfig(({ command, isPreview }) => {
           ],
         },
         workbox: {
-          // Código, estilos, catálogo (va dentro del JS) e iconos se precargan.
-          globPatterns: ['**/*.{js,css,html,ico,webmanifest}', 'icons/*.png'],
+          // Código, estilos, catálogo (va dentro del JS), iconos e ingredientes del selector se precargan.
+          globPatterns: ['**/*.{js,css,html,ico,webmanifest}', 'icons/*.png', 'ingredientes/*.webp'],
           globIgnores: ['fotos/**'],
           navigateFallback: 'index.html',
           cleanupOutdatedCaches: true,
@@ -53,7 +53,7 @@ export default defineConfig(({ command, isPreview }) => {
               handler: 'CacheFirst',
               options: {
                 cacheName: 'al-punto-fotos',
-                expiration: { maxEntries: 60, maxAgeSeconds: 60 * 60 * 24 * 90, purgeOnQuotaError: true },
+                expiration: { maxEntries: 300, maxAgeSeconds: 60 * 60 * 24 * 90, purgeOnQuotaError: true },
                 cacheableResponse: { statuses: [200] },
               },
             },

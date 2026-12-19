@@ -136,7 +136,10 @@ export function llevaIngrediente(ficha: Ficha, clave: IngredienteClave): boolean
 
 /** Sin orden explícito: por relevancia cuando hay texto y por tiempo cuando no. */
 export function ordenEfectivo(q: string, orden: Orden | null): Orden {
-  return orden ?? (normalizar(q) ? 'relevancia' : 'tiempo');
+  const hayTexto = normalizar(q) !== '';
+  // Sin texto no hay relevancia que ordenar: se ordena por tiempo.
+  if (orden === 'relevancia' && !hayTexto) return 'tiempo';
+  return orden ?? (hayTexto ? 'relevancia' : 'tiempo');
 }
 
 /**

@@ -75,20 +75,16 @@
       "fases": [
         {
           "funcion": "air-fry",
-          "temperaturaC": 200,
-          "minutos": 15,
-          "revisarDesdeMin": 12,
-          "rangoMin": [
-            10,
-            15
-          ],
+          "temperaturaC": 160,
+          "minutos": 25,
+          "revisarDesdeMin": 22,
           "avisos": []
         }
       ]
     },
     "final": [
       "Déjalas templar 5 minutos: el relleno sale muy caliente.",
-      "Sírvelas con su jugo, solas o con yogur o helado de vainilla."
+      "Sírvelas solas o con yogur o helado de vainilla."
     ],
     "criterio": {
       "tipo": "punto",
@@ -97,8 +93,8 @@
     "referencias": [
       {
         "fuente": "dap-manzanas-asadas",
-        "dato": "2 manzanas medianas enteras y descorazonadas: 200 °C, 10–15 min con la freidora precalentada, hasta que estén tiernas al pincharlas.",
-        "adaptacion": "Relleno propio de mantequilla, azúcar moreno y canela. Aquí no se precalienta: se programa el extremo alto del intervalo, 15 min, y se revisa desde el minuto 12; si siguen firmes, se añade tiempo con «+1 min»."
+        "dato": "2 manzanas medianas enteras, descorazonadas y rellenas de mantequilla, azúcar y canela: 200 °C, 10–15 min con la freidora precalentada, hasta que estén tiernas al pincharlas. La nota de la fuente recoge otra referencia consultada (The Happy Foodie): 160 °C, 25 min.",
+        "adaptacion": "Se programa la referencia más suave y larga, 160 °C y 25 min, para que una manzana entera de 180 g quede tierna hasta el centro sin precalentar. El relleno lleva menos mantequilla y canela que el de la fuente, azúcar moreno y nueces opcionales. Se revisa desde el minuto 22; si siguen firmes, se añade tiempo con «+1 min»."
       }
     ],
     "verificacion": "orientativa",
@@ -223,7 +219,7 @@
       {
         "fuente": "ninja-qsg-af300",
         "dato": "Receta de la guía: brownie con 120 g de chocolate, 175 g de azúcar, 2 huevos, 60 g de harina y 30 g de cacao, en el cajón sin rejilla forrado con papel, Bake 160 °C, 35–40 min.",
-        "adaptacion": "Sin crema de cacahuete: la grasa es mantequilla. Se programan 38 min y se revisa desde el minuto 35."
+        "adaptacion": "Sin crema de cacahuete: la guía lleva 80 g, la mitad por encima, y 40 g de mantequilla; aquí la grasa baja de 120 g a 80 g, toda mantequilla. Los 30 g de chocolate que la guía reserva para cubrir van a la masa, y la harina es normal, no con levadura incorporada. Se programan 38 min y se revisa desde el minuto 35."
       },
       {
         "fuente": "aesan-2021-004",
@@ -369,7 +365,7 @@
       {
         "fuente": "ninja-qsg-af300",
         "dato": "Receta de la guía: 12 muffins de plátano en cápsulas dobles, 6 por cajón sin rejilla, Bake 160 °C, 15–20 min con Match Cook, comprobando con un palillo.",
-        "adaptacion": "Media masa para 6 magdalenas en un recipiente, sin caramelo. Se programan 17 min y se revisa desde el minuto 15."
+        "adaptacion": "Para 6 magdalenas en un recipiente: la mitad de plátano, huevo y harina que la guía, pero el azúcar es un cuarto (50 g en lugar de 200 g), el aceite baja a 40 ml y se añaden 30 ml de leche. Harina normal con 4 g de levadura en lugar de harina con levadura incorporada, canela en lugar de la mezcla de especias, y sin vainilla, pepitas de chocolate ni caramelo. Se programan 17 min y se revisa desde el minuto 15."
       },
       {
         "fuente": "aesan-2021-004",
@@ -530,10 +526,11 @@
     ],
     "raciones": {
       "base": 2,
-      "min": 1,
+      "min": 2,
       "max": 4,
       "maxPorZona": 2,
-      "reparto": "En un recipiente caben dos rebanadas en una capa. Para 3 o 4 reparte las torrijas entre los dos recipientes y usa Match Cook con los mismos ajustes."
+      "reparto": "En un recipiente caben dos rebanadas en una capa. Para 4, reparte las torrijas entre los dos recipientes y usa Match Cook con los mismos ajustes.",
+      "paso": 2
     },
     "preparacionMin": 8,
     "ingredientes": [
@@ -892,7 +889,7 @@
     "id": "PO08",
     "slug": "granola-casera",
     "titulo": "Granola casera con frutos secos",
-    "descripcion": "Copos de avena tostados con miel, frutos secos y pipas de calabaza. Se hace en diez minutos y se guarda en un bote para los desayunos de la semana.",
+    "descripcion": "Copos de avena tostados con miel, frutos secos y pipas de calabaza. Diez minutos de freidora y un cuarto de hora para que se enfríe y cruja; después se guarda en un bote para los desayunos de la semana.",
     "categoria": "postres-desayunos",
     "etiquetas": [
       "desayuno",
@@ -901,10 +898,10 @@
     "raciones": {
       "base": 8,
       "min": 8,
-      "max": 8,
+      "max": 16,
       "maxPorZona": 8,
-      "reparto": "Esta cantidad cubre el fondo de un recipiente en una capa fina y da unas 8 raciones de desayuno; no la dobles en el mismo recipiente. Para hacer más, prepara otra tanda igual en el segundo recipiente, también sin rejilla y forrado, y usa Match Cook.",
-      "unidad": "raciones"
+      "reparto": "Esta cantidad cubre el fondo de un recipiente en una capa gruesa y da unas 8 raciones de desayuno; no la dobles en el mismo recipiente. Para 16, prepara otra tanda igual en el segundo recipiente, también sin rejilla y forrado, y usa Match Cook con los mismos ajustes.",
+      "paso": 8
     },
     "preparacionMin": 5,
     "reposoMin": 15,
@@ -962,14 +959,14 @@
     "preparacion": [
       "Mezcla en un bol la miel con el aceite, la canela y la sal. Añade los copos de avena, los frutos secos y las pipas, y remueve hasta que todo quede impregnado.",
       "Retira la rejilla y forra el recipiente, en frío, con papel de horno que suba un par de centímetros por las paredes, sin pasar del borde.",
-      "Extiende la mezcla sobre el papel en una capa fina y uniforme."
+      "Extiende la mezcla sobre el papel en una capa uniforme, sin apretarla. Queda gruesa: por eso se remueve a mitad de cocción."
     ],
     "coccion": {
       "rejilla": false,
       "carga": {
         "pesoPorZonaG": 430,
         "grosorCm": null,
-        "colocacion": "Mezcla extendida en una capa fina sobre papel de horno, directamente en el recipiente sin rejilla."
+        "colocacion": "Mezcla extendida en una capa uniforme, sin apretar, sobre papel de horno, directamente en el recipiente sin rejilla."
       },
       "fases": [
         {
@@ -1018,10 +1015,11 @@
     "raciones": {
       "base": 8,
       "min": 8,
-      "max": 8,
+      "max": 16,
       "maxPorZona": 8,
-      "reparto": "Un molde de 1 litro por recipiente da 8 porciones; no dobles la masa en el mismo molde. Para dos bizcochos, prepara otro molde igual en el segundo recipiente y usa Match Cook con los mismos ajustes.",
-      "unidad": "porciones"
+      "reparto": "Un molde de 1 litro por recipiente da 8 porciones; no dobles la masa en el mismo molde. Para 16, prepara otro molde igual en el segundo recipiente y usa Match Cook con los mismos ajustes.",
+      "unidad": "porciones",
+      "paso": 8
     },
     "preparacionMin": 15,
     "reposoMin": 15,
@@ -1137,7 +1135,7 @@
       {
         "fuente": "bbcgf-banana-bread",
         "dato": "Molde de 1 litro que quepa en la cesta: bake a 160 °C, 45–60 min; se revisa a los 20 min y se tapa con aluminio si se dora de más; pincho limpio.",
-        "adaptacion": "Masa propia con aceite en lugar de mantequilla. Se programan 50 min y se revisa desde el minuto 45. Aquí no se precalienta: si la brocheta sale manchada, se añade tiempo con «+1 min», hasta los 60 min del intervalo."
+        "adaptacion": "Mismas cantidades de plátano, huevo, azúcar y aceite que la fuente. Harina normal con 8 g de levadura química en lugar de harina con levadura incorporada y una cucharadita de impulsor; se añade canela y no lleva las nueces ni las pepitas de chocolate opcionales. Se programan 50 min y se revisa desde el minuto 45. Aquí no se precalienta: si la brocheta sale manchada, se añade tiempo con «+1 min», hasta los 60 min del intervalo."
       },
       {
         "fuente": "aesan-2021-004",
@@ -1265,5 +1263,524 @@
     ],
     "verificacion": "orientativa",
     "foto": "boniato-asado-con-canela"
+  },
+  {
+    "id": "PO11",
+    "slug": "tarta-de-queso-y-yogur",
+    "titulo": "Tarta de queso y yogur",
+    "descripcion": "Tarta de queso cremosa, sin base de galleta, con yogur natural y cinco ingredientes. Se hornea en un molde de 15 cm y está mejor de un día para otro, bien fría.",
+    "categoria": "postres-desayunos",
+    "etiquetas": [
+      "postre",
+      "para-compartir"
+    ],
+    "raciones": {
+      "base": 6,
+      "min": 6,
+      "max": 12,
+      "maxPorZona": 6,
+      "reparto": "Un molde de 15 cm por recipiente da 6 porciones; no dobles la crema en el mismo molde. Para dos tartas, prepara otro molde igual en el segundo recipiente y usa Match Cook con los mismos ajustes.",
+      "unidad": "porciones",
+      "paso": 6
+    },
+    "preparacionMin": 10,
+    "reposoMin": 300,
+    "ingredientes": [
+      {
+        "nombre": "Queso crema",
+        "cantidad": 375,
+        "unidad": "g",
+        "escalable": true,
+        "nota": "de untar, a temperatura ambiente",
+        "origen": [
+          "lacteo"
+        ]
+      },
+      {
+        "nombre": "Yogur natural",
+        "cantidad": 190,
+        "unidad": "g",
+        "escalable": true,
+        "nota": "sin azúcar; un yogur y medio",
+        "origen": [
+          "lacteo"
+        ]
+      },
+      {
+        "nombre": "Huevos",
+        "cantidad": 3,
+        "unidad": "ud",
+        "escalable": true,
+        "nota": "medianos, a temperatura ambiente",
+        "origen": [
+          "huevo"
+        ],
+        "formas": [
+          "Huevo",
+          "Huevos"
+        ]
+      },
+      {
+        "nombre": "Azúcar",
+        "cantidad": 60,
+        "unidad": "g",
+        "escalable": true
+      },
+      {
+        "nombre": "Maicena",
+        "cantidad": 25,
+        "unidad": "g",
+        "escalable": true,
+        "nota": "fécula de maíz; unas 3 cucharadas rasas"
+      },
+      {
+        "nombre": "Sal",
+        "cantidad": null,
+        "unidad": null,
+        "escalable": false,
+        "nota": "una pizca"
+      },
+      {
+        "nombre": "Frutos rojos",
+        "cantidad": null,
+        "unidad": null,
+        "escalable": false,
+        "nota": "para servir, opcionales; o una cucharada de mermelada"
+      }
+    ],
+    "preparacion": [
+      "Comprueba en frío que un molde desmontable de 15 cm cabe holgado en el recipiente, apoyado en la rejilla y con espacio libre por encima. Fórralo con una hoja de papel de horno que cubra el fondo y las paredes y recorta lo que sobresalga más de un dedo del borde.",
+      "Bate en un bol el queso crema con el azúcar y la sal hasta que no queden grumos. Añade el yogur, los huevos y la maicena, y mezcla con unas varillas lo justo para tener una crema lisa, sin meterle aire.",
+      "Vierte la crema en el molde y dale un par de golpes suaves contra la encimera para que suban las burbujas.",
+      "Coloca la rejilla en el recipiente y pon el molde encima, centrado."
+    ],
+    "coccion": {
+      "rejilla": true,
+      "carga": {
+        "pesoPorZonaG": null,
+        "grosorCm": null,
+        "colocacion": "Molde desmontable de 15 cm centrado sobre la rejilla, sin tocar las paredes del recipiente."
+      },
+      "fases": [
+        {
+          "funcion": "bake",
+          "temperaturaC": 160,
+          "minutos": 40,
+          "revisarDesdeMin": 35,
+          "avisos": [
+            {
+              "minuto": 25,
+              "accion": "comprobar",
+              "texto": "Mira el color: si la superficie ya está muy dorada, cúbrela con papel de aluminio bien ajustado al borde del molde."
+            }
+          ]
+        }
+      ]
+    },
+    "final": [
+      "Comprueba el punto moviendo un poco el molde: los bordes deben estar firmes y el centro, temblar como un flan. Si el centro se ve líquido, añade 5 minutos con Time y vuelve a comprobar.",
+      "Saca el molde con cuidado y déjalo templar 1 hora a temperatura ambiente: la tarta baja y termina de asentarse.",
+      "Guárdala en la nevera al menos 4 horas antes de desmoldarla. Sírvela sola o con frutos rojos."
+    ],
+    "criterio": {
+      "tipo": "huevo",
+      "senal": "Ha subido y está dorada, los bordes están firmes y el centro tiembla como un flan al mover el molde, sin verse líquido."
+    },
+    "referencias": [
+      {
+        "fuente": "dap-tarta-yogur",
+        "dato": "Tarta para 6 en un molde de 14 cm forrado con papel: 4 huevos, 500 g de queso crema, 250 g de yogur, 100 g de eritritol y 4 cucharadas de maicena, 160 °C, 45 min o hasta que cuaje; si se dora de más, se cubre con aluminio. Para una tarta más baja, quitar una cuarta parte de cada ingrediente.",
+        "adaptacion": "Tres cuartas partes de la receta, como propone la fuente para que quede más baja, en un molde de 15 cm y con azúcar en lugar de eritritol. Al tener menos altura se programan 40 min y se revisa desde el minuto 35; si el centro sigue líquido, se añade tiempo hasta los 45 min de la fuente. El enfriado en la nevera es propio."
+      },
+      {
+        "fuente": "aesan-2021-004",
+        "dato": "Platos con huevo: 70 °C en el centro.",
+        "adaptacion": "Sin cambios."
+      }
+    ],
+    "verificacion": "orientativa",
+    "foto": "tarta-de-queso-y-yogur"
+  },
+  {
+    "id": "PO12",
+    "slug": "avena-horneada-con-manzana",
+    "titulo": "Avena horneada con manzana y canela",
+    "descripcion": "Copos de avena cuajados con leche, huevo y dados de manzana en dos ramequines, a medio camino entre unas gachas y un bizcocho. Desayuno caliente de cuchara en menos de media hora.",
+    "categoria": "postres-desayunos",
+    "etiquetas": [
+      "desayuno"
+    ],
+    "raciones": {
+      "base": 2,
+      "min": 2,
+      "max": 4,
+      "maxPorZona": 2,
+      "reparto": "En un recipiente caben dos ramequines sin tocarse. Para 4, dobla la mezcla, pon dos ramequines en cada recipiente y usa Match Cook con los mismos ajustes.",
+      "paso": 2
+    },
+    "preparacionMin": 10,
+    "reposoMin": 5,
+    "ingredientes": [
+      {
+        "nombre": "Copos de avena",
+        "cantidad": 80,
+        "unidad": "g",
+        "escalable": true,
+        "nota": "suaves o finos"
+      },
+      {
+        "nombre": "Leche",
+        "cantidad": 150,
+        "unidad": "ml",
+        "escalable": true,
+        "nota": "o bebida de avena",
+        "origen": [
+          "lacteo"
+        ]
+      },
+      {
+        "nombre": "Huevo",
+        "cantidad": 1,
+        "unidad": "ud",
+        "escalable": true,
+        "nota": "mediano",
+        "origen": [
+          "huevo"
+        ],
+        "formas": [
+          "Huevo",
+          "Huevos"
+        ]
+      },
+      {
+        "nombre": "Manzana",
+        "cantidad": 70,
+        "unidad": "g",
+        "escalable": true,
+        "nota": "media manzana pequeña, pelada y en dados de 1 cm"
+      },
+      {
+        "nombre": "Miel",
+        "cantidad": 15,
+        "unidad": "ml",
+        "escalable": true,
+        "nota": "o azúcar moreno",
+        "origen": [
+          "miel"
+        ]
+      },
+      {
+        "nombre": "Levadura química",
+        "cantidad": 2,
+        "unidad": "g",
+        "escalable": true,
+        "nota": "media cucharadita de impulsor en polvo"
+      },
+      {
+        "nombre": "Canela molida",
+        "cantidad": 2.5,
+        "unidad": "ml",
+        "escalable": true
+      },
+      {
+        "nombre": "Sal",
+        "cantidad": null,
+        "unidad": null,
+        "escalable": false,
+        "nota": "una pizca"
+      },
+      {
+        "nombre": "Nueces",
+        "cantidad": 20,
+        "unidad": "g",
+        "escalable": true,
+        "nota": "troceadas; opcionales"
+      }
+    ],
+    "preparacion": [
+      "Mezcla en un bol los copos de avena con la levadura, la canela y la sal.",
+      "Bate en otro bol el huevo con la leche y la miel, viértelo sobre la avena, añade la manzana y remueve. Deja reposar la mezcla 5 minutos para que los copos empiecen a absorber el líquido.",
+      "Repártela en 2 ramequines o cuencos aptos para horno de unos 250 ml, sin llenarlos más de tres cuartos, y pon las nueces por encima.",
+      "Coloca la rejilla en el recipiente y pon los ramequines encima, sin que se toquen."
+    ],
+    "coccion": {
+      "rejilla": true,
+      "carga": {
+        "pesoPorZonaG": null,
+        "grosorCm": null,
+        "colocacion": "Dos ramequines de unos 250 ml, llenos hasta tres cuartos, sobre la rejilla y sin tocarse."
+      },
+      "fases": [
+        {
+          "funcion": "bake",
+          "temperaturaC": 180,
+          "minutos": 14,
+          "revisarDesdeMin": 12,
+          "avisos": []
+        }
+      ]
+    },
+    "final": [
+      "Comprueba el punto abriendo el centro de un ramequín con una cuchara: debe estar cuajado, sin líquido. Si no, añade tiempo con el botón +1 min.",
+      "Saca los ramequines con un paño seco, porque queman, apóyalos sobre un salvamanteles y déjalos templar 5 minutos.",
+      "Se come con cuchara en el mismo ramequín, sola o con yogur y un poco más de miel."
+    ],
+    "criterio": {
+      "tipo": "huevo",
+      "senal": "La superficie está dorada y firme al tocarla y, al abrir el centro con una cuchara, la avena está cuajada y húmeda, sin leche ni huevo líquidos."
+    },
+    "referencias": [
+      {
+        "fuente": "cosori-recetario-lite",
+        "dato": "Avena con manzana y canela para 4 en ramequines de 170 ml llenos hasta tres cuartos (180 g de copos, 354 ml de bebida de avena, 1 huevo, 130 g de manzana): 180 °C, 12 min, con precalentado; 5 min de reposo.",
+        "adaptacion": "Media receta en 2 ramequines de 250 ml, con leche y miel, un huevo entero y sin clavo ni nuez moscada. Aquí no se precalienta y los ramequines van más llenos: se programan 14 min en Bake y se revisa desde el minuto 12; si el centro sigue líquido, se añade tiempo con «+1 min»."
+      },
+      {
+        "fuente": "aesan-2021-004",
+        "dato": "Platos con huevo: 70 °C en el centro.",
+        "adaptacion": "Sin cambios."
+      }
+    ],
+    "verificacion": "orientativa",
+    "foto": "avena-horneada-con-manzana"
+  },
+  {
+    "id": "PO13",
+    "slug": "napolitanas-de-chocolate",
+    "titulo": "Napolitanas de chocolate",
+    "descripcion": "Hojaldre refrigerado enrollado sobre dos onzas de chocolate negro y pintado con huevo. Salen seis napolitanas, tres en cada recipiente, para la merienda o el desayuno del domingo.",
+    "categoria": "postres-desayunos",
+    "etiquetas": [
+      "desayuno",
+      "postre",
+      "para-compartir"
+    ],
+    "raciones": {
+      "base": 6,
+      "min": 3,
+      "max": 6,
+      "maxPorZona": 3,
+      "reparto": "En cada recipiente caben 3 napolitanas bien separadas, porque el hojaldre crece. La receta base hornea 3 y 3 en los dos recipientes con Match Cook; para hacer solo 3, usa media lámina y un recipiente.",
+      "unidad": "napolitanas",
+      "paso": 3
+    },
+    "preparacionMin": 15,
+    "reposoMin": 10,
+    "ingredientes": [
+      {
+        "nombre": "Hojaldre refrigerado",
+        "cantidad": 275,
+        "unidad": "g",
+        "escalable": true,
+        "nota": "una lámina rectangular, recién sacada de la nevera"
+      },
+      {
+        "nombre": "Chocolate negro",
+        "cantidad": 90,
+        "unidad": "g",
+        "escalable": true,
+        "nota": "para postres, en 12 onzas"
+      },
+      {
+        "nombre": "Huevo",
+        "cantidad": 1,
+        "unidad": "ud",
+        "escalable": false,
+        "nota": "batido, para pintar; con uno hay de sobra",
+        "origen": [
+          "huevo"
+        ],
+        "formas": [
+          "Huevo",
+          "Huevos"
+        ]
+      },
+      {
+        "nombre": "Azúcar glas",
+        "cantidad": null,
+        "unidad": null,
+        "escalable": false,
+        "nota": "para espolvorear, opcional"
+      }
+    ],
+    "preparacion": [
+      "Desenrolla el hojaldre frío sobre su papel y córtalo en 6 rectángulos iguales: un corte a lo largo y dos a lo ancho.",
+      "Pon dos onzas de chocolate, una a continuación de la otra, en un extremo corto de cada rectángulo. Enrolla sin apretar y deja la unión hacia abajo. Si el hojaldre se ha ablandado, mete las napolitanas 10 minutos en la nevera.",
+      "Coloca la rejilla en los dos recipientes y cúbrela con papel de horno recortado a su medida. Reparte 3 napolitanas en cada uno, con la unión hacia abajo y bien separadas, y píntalas por arriba con el huevo batido. La receta base usa los dos recipientes con Match Cook."
+    ],
+    "coccion": {
+      "rejilla": true,
+      "carga": {
+        "pesoPorZonaG": null,
+        "grosorCm": null,
+        "colocacion": "Tres napolitanas por recipiente, con la unión hacia abajo y separadas, sobre papel de horno colocado encima de la rejilla."
+      },
+      "fases": [
+        {
+          "funcion": "air-fry",
+          "temperaturaC": 180,
+          "minutos": 13,
+          "revisarDesdeMin": 10,
+          "rangoMin": [
+            10,
+            15
+          ],
+          "avisos": [
+            {
+              "minuto": 10,
+              "accion": "comprobar",
+              "texto": "Mira la base de una napolitana: si sigue blanda y pálida, dales la vuelta con una espátula para los últimos minutos; si ya está dorada, sácalas."
+            }
+          ]
+        }
+      ]
+    },
+    "final": [
+      "Pásalas a una rejilla y déjalas templar 10 minutos: el chocolate sale muy caliente.",
+      "Espolvoréalas con azúcar glas si quieres. Están mejor el mismo día."
+    ],
+    "criterio": {
+      "tipo": "punto",
+      "senal": "El hojaldre ha crecido y está bien dorado por arriba y por la base, con las capas secas y crujientes."
+    },
+    "referencias": [
+      {
+        "fuente": "bbcgf-pastry-pockets",
+        "dato": "Lámina de hojaldre de 320 g en 12 rectángulos para 6 piezas rellenas y pintadas con huevo: 180 °C, 10 min por tandas; si la base sigue blanda, se les da la vuelta y se dejan 5 min más. Reposan 10 min.",
+        "adaptacion": "Mismo tipo de pieza con otra forma y otro relleno: 6 napolitanas enrolladas con chocolate en lugar de empanadillas de mermelada y crema, 3 por recipiente con Match Cook. Se programan 13 min, se mira la base en el minuto 10 y se les da la vuelta solo si hace falta. Aquí no se precalienta: si les falta color, se añade tiempo con «+1 min»."
+      }
+    ],
+    "verificacion": "orientativa",
+    "foto": "napolitanas-de-chocolate"
+  },
+  {
+    "id": "PO14",
+    "slug": "frittata-de-jamon-y-queso",
+    "titulo": "Frittata de jamón y queso",
+    "descripcion": "Cuatro huevos cuajados en un molde con jamón cocido, queso y cebollino, como una tortilla al horno alta y esponjosa. Desayuno salado de fin de semana o cena rápida con una ensalada.",
+    "categoria": "postres-desayunos",
+    "etiquetas": [
+      "desayuno",
+      "basico"
+    ],
+    "raciones": {
+      "base": 2,
+      "min": 2,
+      "max": 4,
+      "maxPorZona": 2,
+      "reparto": "Un molde de 15 cm por recipiente da 2 raciones; no dobles la mezcla en el mismo molde, porque el centro tardaría mucho más en cuajar. Para 4, prepara otro molde igual en el segundo recipiente y usa Match Cook con los mismos ajustes.",
+      "paso": 2
+    },
+    "preparacionMin": 8,
+    "reposoMin": 2,
+    "ingredientes": [
+      {
+        "nombre": "Huevos",
+        "cantidad": 4,
+        "unidad": "ud",
+        "escalable": true,
+        "nota": "medianos",
+        "origen": [
+          "huevo"
+        ],
+        "formas": [
+          "Huevo",
+          "Huevos"
+        ]
+      },
+      {
+        "nombre": "Jamón cocido",
+        "cantidad": 60,
+        "unidad": "g",
+        "escalable": true,
+        "nota": "en dados o tiras",
+        "origen": [
+          "carne"
+        ]
+      },
+      {
+        "nombre": "Queso rallado",
+        "cantidad": 40,
+        "unidad": "g",
+        "escalable": true,
+        "nota": "curado, cheddar o emmental",
+        "origen": [
+          "lacteo"
+        ]
+      },
+      {
+        "nombre": "Miga de pan",
+        "cantidad": 30,
+        "unidad": "g",
+        "escalable": true,
+        "nota": "del día anterior, desmenuzada"
+      },
+      {
+        "nombre": "Cebollino fresco picado",
+        "cantidad": 15,
+        "unidad": "ml",
+        "escalable": true,
+        "nota": "o perejil"
+      },
+      {
+        "nombre": "Aceite de oliva virgen extra",
+        "cantidad": 5,
+        "unidad": "ml",
+        "escalable": true,
+        "nota": "para engrasar el molde"
+      },
+      {
+        "nombre": "Sal y pimienta negra",
+        "cantidad": null,
+        "unidad": null,
+        "escalable": false,
+        "nota": "al gusto; poca sal, que el jamón y el queso ya la llevan"
+      }
+    ],
+    "preparacion": [
+      "Comprueba en frío que un molde redondo de unos 15 cm, apto para horno, cabe holgado en el recipiente apoyado en la rejilla. Engrásalo con el aceite por el fondo y las paredes.",
+      "Bate los huevos en un bol con sal y pimienta. Añade la miga de pan, el jamón, el queso y el cebollino, y mezcla.",
+      "Vierte la mezcla en el molde. Coloca la rejilla en el recipiente y pon el molde encima, centrado."
+    ],
+    "coccion": {
+      "rejilla": true,
+      "carga": {
+        "pesoPorZonaG": null,
+        "grosorCm": null,
+        "colocacion": "Molde redondo de unos 15 cm centrado sobre la rejilla, sin tocar las paredes del recipiente."
+      },
+      "fases": [
+        {
+          "funcion": "bake",
+          "temperaturaC": 170,
+          "minutos": 14,
+          "revisarDesdeMin": 11,
+          "avisos": []
+        }
+      ]
+    },
+    "final": [
+      "Comprueba el punto clavando un cuchillo en el centro: debe salir limpio, sin huevo líquido. Si no, añade tiempo con el botón +1 min.",
+      "Saca el molde con cuidado, deja reposar la frittata 2 minutos y pasa un cuchillo por el borde para desmoldarla.",
+      "Córtala en cuñas y sírvela con pan tostado o con una ensalada."
+    ],
+    "criterio": {
+      "tipo": "huevo",
+      "senal": "Ha subido, está dorada por arriba y, al clavar un cuchillo en el centro, sale limpio y sin huevo líquido."
+    },
+    "referencias": [
+      {
+        "fuente": "bbcgf-frittata",
+        "dato": "Frittata de 4 huevos con miga de pan, hierbas y 40 g de queso para 2 raciones, en un molde pequeño: 170 °C, 8–12 min, hasta que esté dorada y cuajada del todo, y 1–2 min más para fundir el queso de encima. El beicon se hace antes, 5–7 min a 200 °C.",
+        "adaptacion": "Jamón cocido en lugar de beicon, que no necesita cocción previa, y todo el queso dentro de la mezcla: queda una sola fase. Aquí no se precalienta y el molde entra frío: se programan 14 min en Bake a 170 °C y se revisa desde el minuto 11; si el centro sigue líquido, se añade tiempo con «+1 min»."
+      },
+      {
+        "fuente": "aesan-2021-004",
+        "dato": "Platos con huevo: 70 °C en el centro.",
+        "adaptacion": "Sin cambios."
+      }
+    ],
+    "verificacion": "orientativa",
+    "foto": "frittata-de-jamon-y-queso"
   }
 ]

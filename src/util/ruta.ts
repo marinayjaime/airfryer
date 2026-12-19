@@ -24,18 +24,41 @@ export function interpretar(hash: string): Ruta {
   return { partes, consulta: new URLSearchParams(consulta) };
 }
 
+const oyentes = new Set<() => void>();
+let reinicios = 0;
+
 function suscribir(oyente: () => void) {
   window.addEventListener('hashchange', oyente);
-  return () => window.removeEventListener('hashchange', oyente);
+  oyentes.add(oyente);
+  return () => {
+    window.removeEventListener('hashchange', oyente);
+    oyentes.delete(oyente);
+  };
 }
 
-export function useRuta(): Ruta {
-  const hash = useSyncExternalStore(
+export function useRuta(): Ruta & { reinicios: number } {
+  // La instantánea incluye los reinicios: `replaceState` no dispara `hashchange`.
+  const instantanea = useSyncExternalStore(
     suscribir,
-    () => window.location.hash,
-    () => '',
+    () => `${reinicios}\n${window.location.hash}`,
+    () => '0\n',
   );
-  return useMemo(() => interpretar(hash), [hash]);
+  return useMemo(() => {
+    const corte = instantanea.indexOf('\n');
+    return { ...interpretar(instantanea.slice(corte + 1)), reinicios: Number(instantanea.slice(0, corte)) };
+  }, [instantanea]);
+}
+
+/**
+ * Deja la pantalla actual como recién abierta (sin filtros, arriba del todo)
+ * sin añadir una entrada al historial: es lo que hace volver a tocar la
+ * pestaña en la que ya se está.
+ */
+export function reiniciarPantalla(destino: string): void {
+  reemplazarHash(destino.replace(/^#/, ''));
+  reinicios += 1;
+  oyentes.forEach((oyente) => oyente());
+  window.scrollTo(0, 0);
 }
 
 export function ir(destino: string): void {

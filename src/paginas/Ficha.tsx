@@ -101,7 +101,7 @@ export function Ficha({ slug }: { slug: string }) {
           </div>
         ) : null}
         <div>
-          <dt>Programa</dt>
+          <dt>Función</dt>
           <dd>{[...new Set(fases.map((f) => funcionDe(f.funcion).panel))].join(' + ')}</dd>
         </div>
         <div>
@@ -165,7 +165,10 @@ export function Ficha({ slug }: { slug: string }) {
         <h2 id="t-freidora">En la freidora</h2>
         <p>
           {receta.coccion.carga.colocacion} {receta.coccion.rejilla ? 'Con la rejilla puesta.' : 'Sin rejilla.'}
-          {receta.coccion.carga.pesoPorZonaG ? ` Unos ${receta.coccion.carga.pesoPorZonaG} g por recipiente.` : ''}
+          {receta.coccion.carga.pesoPorZonaG &&
+          !receta.coccion.carga.colocacion.includes(`${receta.coccion.carga.pesoPorZonaG} g`)
+            ? ` Unos ${receta.coccion.carga.pesoPorZonaG} g por recipiente.`
+            : ''}
         </p>
         {pasosPanel.map((p, i) =>
           p.tipo === 'panel' ? (

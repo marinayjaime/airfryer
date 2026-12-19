@@ -15,7 +15,7 @@
       "min": 1,
       "max": 4,
       "maxPorZona": 2,
-      "reparto": "Max Crisp solo funciona en una zona a la vez y no admite Match Cook. En un recipiente van hasta 500 g (2 raciones); para 3 o 4 raciones haz dos tandas consecutivas con los mismos ajustes. Para la segunda usa el otro recipiente o deja templar el primero: los congelados no deben caer sobre el vidrio caliente."
+      "reparto": "Cada tanda admite hasta 500 g (2 raciones); haz la segunda en el otro recipiente, porque los congelados no deben caer sobre el vidrio caliente."
     },
     "preparacionMin": 2,
     "ingredientes": [
@@ -42,9 +42,9 @@
       },
       {
         "nombre": "Kétchup",
-        "cantidad": 30,
-        "unidad": "ml",
-        "escalable": true,
+        "cantidad": null,
+        "unidad": null,
+        "escalable": false,
         "nota": "para mojar, opcional"
       }
     ],
@@ -115,7 +115,7 @@
       "min": 1,
       "max": 4,
       "maxPorZona": 2,
-      "reparto": "Max Crisp solo funciona en una zona a la vez y no admite Match Cook. En un recipiente van hasta 350 g (2 raciones); para 3 o 4 raciones haz dos tandas consecutivas con los mismos ajustes. Para la segunda usa el otro recipiente o deja templar el primero: los congelados no deben caer sobre el vidrio caliente."
+      "reparto": "Cada tanda admite hasta 350 g (2 raciones); haz la segunda en el otro recipiente, porque los congelados no deben caer sobre el vidrio caliente."
     },
     "preparacionMin": 3,
     "ingredientes": [
@@ -146,9 +146,9 @@
       },
       {
         "nombre": "Kétchup",
-        "cantidad": 30,
-        "unidad": "ml",
-        "escalable": true,
+        "cantidad": null,
+        "unidad": null,
+        "escalable": false,
         "nota": "para mojar, opcional"
       }
     ],
@@ -224,7 +224,7 @@
       "min": 1,
       "max": 4,
       "maxPorZona": 2,
-      "reparto": "Max Crisp solo funciona en una zona a la vez y no admite Match Cook. En un recipiente van hasta 300 g (2 raciones); para 3 o 4 raciones haz dos tandas consecutivas con los mismos ajustes. Para la segunda usa el otro recipiente o deja templar el primero: los congelados no deben caer sobre el vidrio caliente."
+      "reparto": "Cada tanda admite hasta 300 g (2 raciones); haz la segunda en el otro recipiente, porque los congelados no deben caer sobre el vidrio caliente."
     },
     "preparacionMin": 2,
     "ingredientes": [
@@ -300,7 +300,7 @@
       {
         "fuente": "ninja-qsg-af300",
         "dato": "Tabla Max Crisp: 300 g de aros de cebolla congelados por zona, 9 min.",
-        "adaptacion": "Mismos ajustes. Se remueven en el minuto 5 y se revisan desde el minuto 7; prevalecen las indicaciones del envase."
+        "adaptacion": "Mismos ajustes: la tabla da un tiempo fijo, sin intervalo. Se remueven en el minuto 5 y, como a 240 °C el rebozado se oscurece deprisa, se revisan por precaución desde el minuto 7; prevalecen las indicaciones del envase."
       }
     ],
     "verificacion": "orientativa",
@@ -320,7 +320,7 @@
       "min": 1,
       "max": 4,
       "maxPorZona": 1,
-      "reparto": "En cada recipiente caben 4 empanadillas en una capa, que es una ración. La receta base, de 8, ya se reparte 4 y 4 en los dos recipientes con Match Cook; para 3 o 4 raciones haz después una segunda tanda con los mismos ajustes."
+      "reparto": "En cada recipiente caben 4 empanadillas de oblea normal en una capa, sin tocarse: una ración. Las 8 de la receta base van 4 y 4 en los dos recipientes; para 3 o 4 raciones hace falta una segunda tanda."
     },
     "preparacionMin": 20,
     "reposoMin": 2,
@@ -330,7 +330,7 @@
         "cantidad": 8,
         "unidad": "ud",
         "escalable": true,
-        "nota": "redondas, de las refrigeradas",
+        "nota": "redondas, refrigeradas y de tamaño normal, de unos 11 cm de diámetro (las del paquete de 16)",
         "formas": [
           "Oblea para empanadillas",
           "Obleas para empanadillas"
@@ -422,7 +422,7 @@
       {
         "fuente": "dap-empanadillas",
         "dato": "Empanadillas con obleas grandes pinceladas con huevo, 4 por tanda: 180 °C, 8 min, vuelta a mitad.",
-        "adaptacion": "Relleno clásico de atún, tomate frito y huevo duro. Las 8 empanadillas se reparten 4 y 4 en los dos recipientes con Match Cook y se revisan desde el minuto 7."
+        "adaptacion": "Relleno clásico de atún, tomate frito y huevo duro, con obleas normales de unos 11 cm en lugar de grandes: dobladas caben 4 por recipiente. Las 8 empanadillas se reparten 4 y 4 en los dos recipientes con Match Cook y se revisan desde el minuto 7."
       },
       {
         "fuente": "aesan-2021-004",
@@ -529,8 +529,8 @@
     "referencias": [
       {
         "fuente": "dap-croquetas-congeladas",
-        "dato": "16 croquetas congeladas sin descongelar, en una capa y pinceladas con aceite: 180 °C, 6 min, vuelta y otros 6 min, tras precalentar.",
-        "adaptacion": "Sin precalentar y con 12 croquetas para dos raciones. Mismo tiempo total, con la vuelta en el minuto 6; prevalecen las indicaciones del envase."
+        "dato": "Croquetas congeladas sin descongelar, en una capa y pinceladas con aceite: 180 °C, 6 min, vuelta y otros 6 min.",
+        "adaptacion": "12 croquetas para dos raciones, en un recipiente y sin precalentar. Mismo tiempo total, con la vuelta en el minuto 6; prevalecen las indicaciones del envase."
       },
       {
         "fuente": "aesan-2021-004",
@@ -695,9 +695,9 @@
       },
       {
         "nombre": "Pan",
-        "cantidad": 100,
-        "unidad": "g",
-        "escalable": true,
+        "cantidad": null,
+        "unidad": null,
+        "escalable": false,
         "nota": "para acompañar, opcional"
       }
     ],
@@ -718,6 +718,11 @@
           "funcion": "air-fry",
           "temperaturaC": 150,
           "minutos": 8,
+          "revisarDesdeMin": 8,
+          "rangoMin": [
+            8,
+            10
+          ],
           "avisos": [
             {
               "minuto": 4,
@@ -729,18 +734,19 @@
       ]
     },
     "final": [
+      "Comprueba el punto: si los pimientos siguen tersos, añade 1 o 2 minutos con el botón +1 min.",
       "Pásalos a un plato y espolvoréalos con sal gruesa mientras están calientes.",
       "Sírvelos enseguida, con pan si quieres."
     ],
     "criterio": {
       "tipo": "punto",
-      "senal": "Piel arrugada, con alguna ampolla tostada, y pimientos blandos al pincharlos."
+      "senal": "Piel arrugada, de un verde más apagado, y pimientos blandos al pincharlos. A 150 °C se arrugan sin llegar a tostarse."
     },
     "referencias": [
       {
         "fuente": "dap-pimientos-padron",
         "dato": "250 g de pimientos secos con una cucharadita de aceite: 150 °C, 8 min; sal gruesa al final.",
-        "adaptacion": "Mismos ajustes y cantidad. Se remueven a mitad, en el minuto 4, porque quedan superpuestos."
+        "adaptacion": "Mismos ajustes y cantidad. La fuente da 8 min fijos; como aquí no se precalienta, se deja un margen de hasta 10 min y el punto se revisa al terminar. Se remueven a mitad, en el minuto 4, porque quedan superpuestos."
       },
       {
         "fuente": "ninja-guia-dd10x",
@@ -829,7 +835,7 @@
       }
     ],
     "preparacion": [
-      "Saca el queso de la caja y quítale todo el envoltorio. Forra la base de la caja, sin la tapa, con papel de horno recortado para que no sobresalga, y vuelve a poner el queso dentro. Si la caja no es de madera o lleva piezas de plástico, usa una cazuelita apta para horno.",
+      "Saca el queso de la caja y quítale todo el envoltorio. Retira también de la caja las etiquetas, las pegatinas y cualquier grapa suelta. Forra la base, sin la tapa, con papel de horno recortado para que no sobresalga, y vuelve a poner el queso dentro. Si la caja no es de madera, va encolada o lleva piezas de plástico, usa una cazuelita apta para horno.",
       "Haz unos cortes en la corteza de arriba, sin llegar al fondo, y clava en ellos las láminas de ajo y el romero. Riega con el aceite y un poco de pimienta.",
       "Coloca la rejilla en el recipiente y pon la caja en el centro, bien asentada."
     ],
@@ -844,7 +850,12 @@
         {
           "funcion": "air-fry",
           "temperaturaC": 160,
-          "minutos": 12,
+          "minutos": 14,
+          "revisarDesdeMin": 12,
+          "rangoMin": [
+            12,
+            15
+          ],
           "avisos": []
         }
       ]
@@ -861,10 +872,491 @@
       {
         "fuente": "happyfoodie-camembert",
         "dato": "Camembert de 250 g en su caja forrada o en una fuente de cerámica: 160 °C, 12 min.",
-        "adaptacion": "Mismos ajustes, con cortes en la corteza, ajo, romero y aceite, y la caja apoyada en la rejilla del recipiente."
+        "adaptacion": "Misma temperatura, con cortes en la corteza, ajo, romero y aceite, y la caja apoyada en la rejilla del recipiente. Como aquí no se precalienta, se deja un margen de 12 a 15 min: se programan 14 y se revisa desde el minuto 12."
       }
     ],
     "verificacion": "orientativa",
     "foto": "camembert-fundido"
+  },
+  {
+    "id": "PI09",
+    "slug": "datiles-con-beicon",
+    "titulo": "Dátiles con beicon",
+    "descripcion": "Dátiles rellenos de almendra y envueltos en media loncha de beicon. Dulces, salados y crujientes en diez minutos, sin sartén ni salpicaduras.",
+    "categoria": "picoteo-congelados",
+    "etiquetas": [
+      "para-compartir"
+    ],
+    "raciones": {
+      "base": 2,
+      "min": 1,
+      "max": 4,
+      "maxPorZona": 4,
+      "reparto": "En un recipiente caben hasta 24 dátiles en una capa, así que hasta 4 raciones se hacen en una sola zona. Si quedan muy juntos, repártelos entre los dos recipientes y usa Match Cook con los mismos ajustes."
+    },
+    "preparacionMin": 10,
+    "reposoMin": 2,
+    "ingredientes": [
+      {
+        "nombre": "Dátiles",
+        "cantidad": 12,
+        "unidad": "ud",
+        "escalable": true,
+        "nota": "sin hueso, o con él para quitárselo en casa",
+        "formas": [
+          "Dátil",
+          "Dátiles"
+        ]
+      },
+      {
+        "nombre": "Lonchas de beicon",
+        "cantidad": 6,
+        "unidad": "ud",
+        "escalable": true,
+        "nota": "finas, de las de paquete; media loncha por dátil",
+        "origen": [
+          "carne"
+        ],
+        "formas": [
+          "Loncha de beicon",
+          "Lonchas de beicon"
+        ]
+      },
+      {
+        "nombre": "Almendras tostadas",
+        "cantidad": 12,
+        "unidad": "ud",
+        "escalable": true,
+        "nota": "una por dátil; opcionales",
+        "formas": [
+          "Almendra tostada",
+          "Almendras tostadas"
+        ]
+      }
+    ],
+    "preparacion": [
+      "Abre cada dátil por un lado, quítale el hueso si lo tiene y mete dentro una almendra.",
+      "Corta las lonchas de beicon por la mitad. Envuelve cada dátil en media loncha, bien apretada, y sujeta el cierre con un palillo de madera.",
+      "Coloca la rejilla en el recipiente y reparte los dátiles en una capa, con el cierre hacia abajo y sin que se toquen."
+    ],
+    "coccion": {
+      "rejilla": true,
+      "carga": {
+        "pesoPorZonaG": 220,
+        "grosorCm": null,
+        "colocacion": "Doce dátiles envueltos, en una sola capa sobre la rejilla, con el cierre del beicon hacia abajo y sin tocarse."
+      },
+      "fases": [
+        {
+          "funcion": "air-fry",
+          "temperaturaC": 200,
+          "minutos": 10,
+          "revisarDesdeMin": 8,
+          "avisos": [
+            {
+              "minuto": 5,
+              "accion": "voltear",
+              "texto": "Da la vuelta a los dátiles con unas pinzas."
+            }
+          ]
+        }
+      ]
+    },
+    "final": [
+      "Sácalos cuando el beicon esté dorado por todos los lados.",
+      "Déjalos reposar 2 minutos sobre papel de cocina: el dátil quema por dentro.",
+      "Sírvelos con el palillo puesto."
+    ],
+    "criterio": {
+      "tipo": "carne",
+      "senal": "Beicon dorado y crujiente por todos los lados, sin zonas blandas ni rosadas, y dátil tierno y muy caliente."
+    },
+    "referencias": [
+      {
+        "fuente": "ninja-qsg-af160eu",
+        "dato": "Ciruelas pasas con beicon: 45 ciruelas envueltas en media loncha de beicon de 3 mm y sujetas con un palillo, Air Fry 200 °C, 13 min programados que incluyen 3 de precalentado; se remueven a los 2 min.",
+        "adaptacion": "Dátiles en lugar de ciruelas, 12 para dos raciones, con beicon fino de paquete. Mismos 200 °C y los 10 min de cocción, sin precalentar, con la vuelta a mitad y revisión desde el minuto 8."
+      },
+      {
+        "fuente": "aesan-2021-004",
+        "dato": "Criterio general para carne: 70 °C en el centro del producto.",
+        "adaptacion": "Sin cambios."
+      }
+    ],
+    "verificacion": "orientativa",
+    "foto": "datiles-con-beicon"
+  },
+  {
+    "id": "PI10",
+    "slug": "gyozas-congeladas",
+    "titulo": "Gyozas (congeladas)",
+    "descripcion": "Gyozas de bolsa directas del congelador, doradas y crujientes por los bordes con unas pulverizaciones de aceite. Diez minutos y una salsa de soja con vinagre para mojar.",
+    "categoria": "picoteo-congelados",
+    "etiquetas": [
+      "congelado",
+      "con-salsa",
+      "para-compartir"
+    ],
+    "raciones": {
+      "base": 2,
+      "min": 1,
+      "max": 4,
+      "maxPorZona": 2,
+      "reparto": "En un recipiente caben 12 gyozas en una capa, sin tocarse. Para 3 o 4 raciones repártelas entre los dos recipientes y usa Match Cook con los mismos ajustes."
+    },
+    "preparacionMin": 3,
+    "ingredientes": [
+      {
+        "nombre": "Gyozas congeladas",
+        "cantidad": 12,
+        "unidad": "ud",
+        "escalable": true,
+        "nota": "unos 250 g, del relleno que prefieras, sin descongelar",
+        "origen": [
+          "elaborado"
+        ],
+        "formas": [
+          "Gyoza congelada",
+          "Gyozas congeladas"
+        ]
+      },
+      {
+        "nombre": "Aceite de oliva en espray",
+        "cantidad": null,
+        "unidad": null,
+        "escalable": false,
+        "nota": "para la rejilla y 3 o 4 pulverizaciones por cada cara"
+      },
+      {
+        "nombre": "Salsa de soja",
+        "cantidad": 30,
+        "unidad": "ml",
+        "escalable": true,
+        "nota": "para mojar"
+      },
+      {
+        "nombre": "Vinagre de arroz",
+        "cantidad": 5,
+        "unidad": "ml",
+        "escalable": true,
+        "nota": "o de manzana"
+      },
+      {
+        "nombre": "Sésamo tostado",
+        "cantidad": null,
+        "unidad": null,
+        "escalable": false,
+        "nota": "al gusto, para servir"
+      }
+    ],
+    "preparacion": [
+      "Lee el envase: si el fabricante da ajustes para freidora de aire, mandan los suyos. Mira también si las gyozas vienen precocinadas o crudas.",
+      "Mezcla la salsa de soja con el vinagre en un cuenco pequeño.",
+      "Coloca la rejilla en el recipiente y pulverízala con aceite. Reparte las gyozas congeladas en una capa, sin que se toquen, y pulverízalas hasta que brillen: sin aceite, la masa se queda seca y dura."
+    ],
+    "coccion": {
+      "rejilla": true,
+      "carga": {
+        "pesoPorZonaG": 250,
+        "grosorCm": null,
+        "colocacion": "Doce gyozas congeladas en una sola capa sobre la rejilla pulverizada con aceite, sin tocarse."
+      },
+      "fases": [
+        {
+          "funcion": "air-fry",
+          "temperaturaC": 200,
+          "minutos": 10,
+          "revisarDesdeMin": 8,
+          "avisos": [
+            {
+              "minuto": 5,
+              "accion": "voltear",
+              "texto": "Da la vuelta a las gyozas con unas pinzas y pulverízalas con aceite."
+            }
+          ]
+        }
+      ]
+    },
+    "final": [
+      "Abre una gyoza: el relleno debe estar muy caliente hasta el centro. Si sigue tibio, añade 1 o 2 minutos con el botón +1 min.",
+      "Sírvelas con sésamo y la salsa para mojar."
+    ],
+    "criterio": {
+      "tipo": "sobras",
+      "senal": "Masa dorada y crujiente en los bordes, sin zonas blancas y harinosas, y relleno muy caliente hasta el centro.",
+      "fabricante": true
+    },
+    "referencias": [
+      {
+        "fuente": "ninja-qsg-af171",
+        "dato": "Tabla Air Fry de congelados: empanadillas orientales (pot stickers), 2 libras (unos 900 g), sin aceite, 390 °F (200 °C), 14–17 min, con 3 min de precalentado y removiendo a menudo.",
+        "adaptacion": "Una sola capa de 250 g, poco más de la cuarta parte: se mantiene la temperatura y se programan 10 min, con unas pulverizaciones de aceite, vuelta a mitad y revisión desde el minuto 8. Prevalecen las indicaciones del envase."
+      },
+      {
+        "fuente": "aesan-2021-004",
+        "dato": "Recalentamiento de comidas preparadas: 74 °C en el centro durante 15 segundos.",
+        "adaptacion": "Sin cambios."
+      }
+    ],
+    "verificacion": "orientativa",
+    "foto": "gyozas-congeladas"
+  },
+  {
+    "id": "PI11",
+    "slug": "saladitos-de-salchicha",
+    "titulo": "Saladitos de salchicha y hojaldre",
+    "descripcion": "Salchichas enrolladas en hojaldre con un punto de mostaza, cortadas en bocados y doradas con sésamo. El aperitivo de los cumpleaños, hecho en casa en doce minutos.",
+    "categoria": "picoteo-congelados",
+    "etiquetas": [
+      "para-compartir"
+    ],
+    "raciones": {
+      "base": 2,
+      "min": 1,
+      "max": 4,
+      "maxPorZona": 2,
+      "reparto": "En un recipiente caben 12 saladitos separados un dedo, porque el hojaldre crece. Para 3 o 4 raciones repártelos entre los dos recipientes y usa Match Cook con los mismos ajustes."
+    },
+    "preparacionMin": 12,
+    "reposoMin": 2,
+    "ingredientes": [
+      {
+        "nombre": "Masa de hojaldre refrigerada",
+        "cantidad": 140,
+        "unidad": "g",
+        "escalable": true,
+        "nota": "media lámina rectangular, recién sacada de la nevera"
+      },
+      {
+        "nombre": "Salchichas tipo Frankfurt",
+        "cantidad": 4,
+        "unidad": "ud",
+        "escalable": true,
+        "nota": "cocidas, de las de paquete",
+        "origen": [
+          "carne"
+        ],
+        "formas": [
+          "Salchicha tipo Frankfurt",
+          "Salchichas tipo Frankfurt"
+        ]
+      },
+      {
+        "nombre": "Mostaza de Dijon",
+        "cantidad": 10,
+        "unidad": "ml",
+        "escalable": true
+      },
+      {
+        "nombre": "Huevo batido",
+        "cantidad": 1,
+        "unidad": "ud",
+        "escalable": false,
+        "nota": "para pincelar; con uno basta",
+        "origen": [
+          "huevo"
+        ],
+        "formas": [
+          "Huevo batido",
+          "Huevos batidos"
+        ]
+      },
+      {
+        "nombre": "Semillas de sésamo",
+        "cantidad": null,
+        "unidad": null,
+        "escalable": false,
+        "nota": "al gusto, para espolvorear"
+      }
+    ],
+    "preparacion": [
+      "Corta el hojaldre, todavía frío, en 4 rectángulos iguales y úntalos con una capa fina de mostaza.",
+      "Seca las salchichas con papel de cocina. Pon una en el borde de cada rectángulo, enróllala y presiona el cierre para sellarlo.",
+      "Deja los rollos con el cierre hacia abajo, pincélalos con huevo batido por arriba y por los lados y espolvorea sésamo. Corta cada uno en 3 trozos con un cuchillo afilado.",
+      "Coloca la rejilla en el recipiente y reparte los 12 saladitos con el cierre hacia abajo, separados un dedo."
+    ],
+    "coccion": {
+      "rejilla": true,
+      "carga": {
+        "pesoPorZonaG": 300,
+        "grosorCm": null,
+        "colocacion": "Doce saladitos con el cierre hacia abajo sobre la rejilla, separados un dedo entre sí."
+      },
+      "fases": [
+        {
+          "funcion": "air-fry",
+          "temperaturaC": 200,
+          "minutos": 12,
+          "revisarDesdeMin": 10,
+          "avisos": []
+        }
+      ]
+    },
+    "final": [
+      "Sácalos cuando el hojaldre esté inflado y bien dorado, también por los lados.",
+      "Déjalos reposar 2 minutos: la salchicha quema por dentro.",
+      "Sírvelos templados."
+    ],
+    "criterio": {
+      "tipo": "carne",
+      "senal": "Hojaldre inflado, seco y dorado por arriba y por los lados, sin masa cruda en el cierre, y salchicha muy caliente hasta el centro."
+    },
+    "referencias": [
+      {
+        "fuente": "cosori-recetario-original",
+        "dato": "Cerdos en una manta: 16 salchichas de cóctel enrolladas en tiras de hojaldre de 64 × 38 mm y pinceladas con leche, 205 °C, 10 min o hasta que estén doradas, con la freidora precalentada.",
+        "adaptacion": "Salchichas tipo Frankfurt enrolladas enteras, pinceladas con huevo y cortadas en 3 bocados. Se programa a 200 °C, el máximo de Air Fry en el DD102EU, y 12 min porque no se precalienta, con revisión desde el minuto 10."
+      },
+      {
+        "fuente": "ninja-qsg-af160eu",
+        "dato": "Rollitos de salchichas: medias salchichas vienesas envueltas en tiras de hojaldre pinceladas con mostaza, Air Fry 190 °C, 20 min de cocción tras 3 de precalentado, con vuelta cada 4 min.",
+        "adaptacion": "Se toma la mostaza bajo el hojaldre. Estos bocados son más pequeños y llevan una sola vuelta de masa: se hacen en menos tiempo y sin darles la vuelta."
+      },
+      {
+        "fuente": "aesan-2021-004",
+        "dato": "Criterio general para carne: 70 °C en el centro del producto.",
+        "adaptacion": "Sin cambios."
+      }
+    ],
+    "verificacion": "orientativa",
+    "foto": "saladitos-de-salchicha"
+  },
+  {
+    "id": "PI12",
+    "slug": "totopos-con-guacamole",
+    "titulo": "Totopos caseros con guacamole",
+    "descripcion": "Triángulos de tortilla de maíz con una cucharada de aceite, crujientes en nueve minutos. Se sirven con un guacamole rápido de aguacate, lima y cilantro.",
+    "categoria": "picoteo-congelados",
+    "etiquetas": [
+      "con-salsa",
+      "para-compartir"
+    ],
+    "raciones": {
+      "base": 2,
+      "min": 1,
+      "max": 4,
+      "maxPorZona": 2,
+      "reparto": "En un recipiente caben los triángulos de 4 tortillas, algo superpuestos; por eso se remueven dos veces. Para 3 o 4 raciones repártelos entre los dos recipientes y usa Match Cook con los mismos ajustes."
+    },
+    "preparacionMin": 10,
+    "ingredientes": [
+      {
+        "nombre": "Tortillas de maíz",
+        "cantidad": 4,
+        "unidad": "ud",
+        "escalable": true,
+        "nota": "pequeñas, de unos 15 cm",
+        "formas": [
+          "Tortilla de maíz",
+          "Tortillas de maíz"
+        ]
+      },
+      {
+        "nombre": "Aceite de oliva virgen extra",
+        "cantidad": 15,
+        "unidad": "ml",
+        "escalable": true
+      },
+      {
+        "nombre": "Aguacate",
+        "cantidad": 1,
+        "unidad": "ud",
+        "escalable": true,
+        "nota": "grande y maduro",
+        "formas": [
+          "Aguacate",
+          "Aguacates"
+        ]
+      },
+      {
+        "nombre": "Tomate",
+        "cantidad": 80,
+        "unidad": "g",
+        "escalable": true,
+        "nota": "uno pequeño, sin semillas y en dados"
+      },
+      {
+        "nombre": "Cebolleta",
+        "cantidad": 20,
+        "unidad": "g",
+        "escalable": true,
+        "nota": "muy picada"
+      },
+      {
+        "nombre": "Zumo de lima",
+        "cantidad": 15,
+        "unidad": "ml",
+        "escalable": true
+      },
+      {
+        "nombre": "Cilantro fresco picado",
+        "cantidad": 15,
+        "unidad": "ml",
+        "escalable": true,
+        "nota": "o perejil"
+      },
+      {
+        "nombre": "Sal",
+        "cantidad": null,
+        "unidad": null,
+        "escalable": false,
+        "nota": "al gusto, para los totopos y para el guacamole"
+      }
+    ],
+    "preparacion": [
+      "Aplasta el aguacate con un tenedor y mézclalo con el tomate, la cebolleta, el zumo de lima, el cilantro y sal. Tápalo con film pegado a la superficie para que no se oscurezca.",
+      "Apila las tortillas y córtalas en 8 triángulos, como una pizza. Mézclalos en un cuenco con el aceite y una pizca de sal, separándolos con las manos para que se impregnen todos.",
+      "Coloca la rejilla en el recipiente y reparte los triángulos lo más extendidos que puedas."
+    ],
+    "coccion": {
+      "rejilla": true,
+      "carga": {
+        "pesoPorZonaG": 100,
+        "grosorCm": null,
+        "colocacion": "Los 32 triángulos de tortilla repartidos sobre la rejilla, algo superpuestos."
+      },
+      "fases": [
+        {
+          "funcion": "air-fry",
+          "temperaturaC": 150,
+          "minutos": 9,
+          "revisarDesdeMin": 7,
+          "avisos": [
+            {
+              "minuto": 3,
+              "accion": "remover",
+              "texto": "Sacude el recipiente o remueve los totopos para separarlos."
+            },
+            {
+              "minuto": 6,
+              "accion": "remover",
+              "texto": "Vuelve a remover los totopos para que se doren por igual."
+            }
+          ]
+        }
+      ]
+    },
+    "final": [
+      "Sácalos cuando estén dorados por los bordes y extiéndelos en un plato: terminan de ponerse crujientes al enfriarse un par de minutos.",
+      "Sírvelos con el guacamole."
+    ],
+    "criterio": {
+      "tipo": "punto",
+      "senal": "Dorados por los bordes y rígidos al cogerlos; si todavía se doblan, les faltan 1 o 2 minutos."
+    },
+    "referencias": [
+      {
+        "fuente": "cosori-recetario-original",
+        "dato": "Tortillas caseras: 3 tortillas de maíz de 15 cm cortadas en 8 piezas, con 20 ml de aceite de oliva y sal, 150 °C, 8 min, agitando a mitad de cocción y con la freidora precalentada.",
+        "adaptacion": "4 tortillas para dos, con menos aceite. Misma temperatura; se programan 9 min porque no se precalienta, se remueven dos veces y se revisan desde el minuto 7. El guacamole es propio."
+      },
+      {
+        "fuente": "ninja-guia-dd10x",
+        "dato": "Si los alimentos se superponen, la guía aconseja sacudir el recipiente a mitad de cocción.",
+        "adaptacion": "Se aplica con dos avisos para remover, en los minutos 3 y 6."
+      }
+    ],
+    "verificacion": "orientativa",
+    "foto": "totopos-con-guacamole"
   }
 ]

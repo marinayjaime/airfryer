@@ -190,6 +190,36 @@ describe('reloj de cocina', () => {
     expect(r.estado).toBe('sin-iniciar');
   });
 
+  it('antes de iniciar, Smart Finish recalcula la espera para que las dos zonas sigan acabando juntas', () => {
+    let r = relojDePrueba();
+    r = ajustarZona(r, 2, 2 * MINUTO, T0);
+    expect(r.zonas[1].duracionMs).toBe(16 * MINUTO);
+    expect(r.zonas[1].esperaMs).toBe(6 * MINUTO);
+    // Si la corta pasa a ser la larga, la espera cambia de zona.
+    r = ajustarZona(r, 2, 10 * MINUTO, T0);
+    expect(r.zonas[0].esperaMs).toBe(4 * MINUTO);
+    expect(r.zonas[1].esperaMs).toBe(0);
+    expect(finPlanMs(r)).toBe(26 * MINUTO);
+    // Reiniciar devuelve duraciones y esperas a las del plan.
+    r = reiniciar(iniciar(r, T0));
+    expect(r.zonas.map((z) => z.esperaMs)).toEqual([0, 8 * MINUTO]);
+  });
+
+  it('en marcha, ajustar una zona no mueve la espera de la otra', () => {
+    let r = iniciar(relojDePrueba(), T0);
+    r = ajustarZona(r, 1, 2 * MINUTO, T0 + MINUTO);
+    expect(r.zonas[1].esperaMs).toBe(8 * MINUTO);
+  });
+
+  it('con Match Cook (sin esperas) ajustar una zona no inventa un HOLD', () => {
+    let r = crearReloj([
+      { zona: 1, nombre: 'Zona 1', esperaMin: 0, minutos: 20, avisos: [] },
+      { zona: 2, nombre: 'Zona 2', esperaMin: 0, minutos: 20, avisos: [] },
+    ]);
+    r = ajustarZona(r, 1, 2 * MINUTO, T0);
+    expect(r.zonas.map((z) => z.esperaMs)).toEqual([0, 0]);
+  });
+
   it('reiniciar recupera las duraciones originales y los avisos', () => {
     let r = iniciar(relojDePrueba(), T0);
     r = ajustarZona(r, 1, 3 * MINUTO, T0 + MINUTO);

@@ -41,6 +41,13 @@ function cucharas(ml: number): string | null {
   if (ml < 15) {
     const n = ml / 5;
     if (Math.abs(n * 4 - Math.round(n * 4)) < 0.01) return `${conFraccion(n)} ${n > 1 ? 'cucharaditas' : 'cucharadita'}`;
+    return null;
+  }
+  // 20, 25, 35 ml…: cucharadas enteras y el resto en cucharaditas.
+  const enteras = Math.floor(ml / 15);
+  const resto = (ml - enteras * 15) / 5;
+  if (Number.isInteger(resto) && resto > 0) {
+    return `${enteras} ${enteras > 1 ? 'cucharadas' : 'cucharada'} y ${resto} ${resto > 1 ? 'cucharaditas' : 'cucharadita'}`;
   }
   return null;
 }
@@ -68,7 +75,9 @@ export function cantidadVisible(ing: Ingrediente, factor: number): CantidadVisib
   if (ing.unidad === 'ml') {
     return { cantidad: `${conFraccion(valor)} ml`, nombre: trasCantidad(ing.nombre), equivalencia: cucharas(valor) };
   }
-  return { cantidad: `${conFraccion(valor)} g`, nombre: trasCantidad(ing.nombre), equivalencia: null };
+  // A partir de un kilo se lee mejor en kilos: «1,4 kg».
+  const peso = valor >= 1000 ? `${(valor / 1000).toLocaleString('es-ES', { maximumFractionDigits: 2 })} kg` : `${conFraccion(valor)} g`;
+  return { cantidad: peso, nombre: trasCantidad(ing.nombre), equivalencia: null };
 }
 
 export type TipoReparto = 'una-zona' | 'match-cook' | 'tandas';
@@ -99,7 +108,10 @@ export function calcularReparto(perfil: PerfilFreidora, receta: Receta, raciones
       tipo: 'match-cook',
       tandas: 1,
       zonasPorTanda: 2,
-      mensaje: `Reparte entre los dos recipientes y usa Match Cook con los mismos ajustes. ${receta.raciones.reparto}`,
+      // La nota de la ficha suele explicarlo ya; solo se antepone la instrucción si no la trae.
+      mensaje: /Match Cook/.test(receta.raciones.reparto)
+        ? receta.raciones.reparto
+        : `Reparte entre los dos recipientes y usa Match Cook con los mismos ajustes. ${receta.raciones.reparto}`,
     };
   }
   const capacidadTanda = dosZonas ? porZona * 2 : porZona;
@@ -109,7 +121,7 @@ export function calcularReparto(perfil: PerfilFreidora, receta: Receta, raciones
     !dosZonas && funcion && funcion.zonasALaVez < 2
       ? `${funcion.panel} solo funciona en una zona a la vez y no admite Match Cook. `
       : !dosZonas
-        ? 'Esta receta cambia de programa en marcha, así que se cocina en un recipiente. '
+        ? 'Esta receta cambia de ajustes a media cocción, así que se cocina en un recipiente. '
         : '';
   return {
     tipo: 'tandas',

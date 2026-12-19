@@ -1,3 +1,4 @@
+import { useEffect, useRef } from 'react';
 import { fichaPorClave } from '../catalogo/fichas.ts';
 import { Cabecera, Titular } from '../componentes/Cabecera.tsx';
 import { SesionActiva } from '../componentes/SesionActiva.tsx';
@@ -11,6 +12,16 @@ export function Guardadas() {
   const { vigente } = useSesion();
   // Las más recientes primero; se ignoran fichas que ya no existan en el catálogo.
   const fichas = [...favoritos].reverse().flatMap((clave) => fichaPorClave(clave) ?? []);
+
+  // Al quitar una ficha o cerrar la sesión desaparece el botón pulsado: el foco vuelve al título.
+  const pintadas = useRef(fichas.length + (vigente ? 1 : 0));
+  useEffect(() => {
+    const ahora = fichas.length + (vigente ? 1 : 0);
+    if (ahora < pintadas.current && (!document.activeElement || document.activeElement === document.body)) {
+      document.querySelector<HTMLElement>('#contenido h1')?.focus({ preventScroll: true });
+    }
+    pintadas.current = ahora;
+  });
 
   return (
     <div className="pagina pagina-lista">

@@ -34,8 +34,14 @@ export function ZonaBreve({ ajuste }: { ajuste: AjusteZona }) {
         <span className="visualmente-oculto">Zona {ajuste.zona}: </span>
         <strong>{ajuste.plato}</strong>
         <span className="texto-secundario cifras">
-          {ajuste.panel} · {ajuste.temperaturaC} °C · {ajuste.minutos} min
-          {ajuste.esperaMin > 0 ? ` · espera ${ajuste.esperaMin} min` : ''}
+          {ajuste.panel} · <span className="sin-corte">{ajuste.temperaturaC} °C</span> ·{' '}
+          <span className="sin-corte">{ajuste.minutos} min</span>
+          {ajuste.esperaMin > 0 && (
+            <>
+              {' · '}
+              <span className="sin-corte">espera {ajuste.esperaMin} min</span>
+            </>
+          )}
         </span>
       </span>
     </li>
