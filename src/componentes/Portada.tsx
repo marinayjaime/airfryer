@@ -15,7 +15,7 @@ interface Props {
   tono?: number;
   grande?: boolean;
   prioridad?: boolean;
-  /** Muestra autor y licencia bajo la foto. */
+  /** Muestra autor y licencia bajo la foto, si los tiene. */
   conCredito?: boolean;
   /** En una tarjeta el nombre ya va escrito al lado: la foto no se anuncia. */
   decorativa?: boolean;
@@ -50,18 +50,15 @@ export function Portada({ titulo, foto, rotulo, minutos, tono = 0, grande = fals
     return (
       <figure className="portada-figura">
         {imagen}
-        <figcaption className="texto-secundario">
-          {credito.generada ? (
-            'Imagen generada con IA'
-          ) : (
-            <>
-              Foto: {credito.autor},{' '}
-              <a href={credito.origen} target="_blank" rel="noreferrer">
-                {credito.licencia}
-              </a>
-            </>
-          )}
-        </figcaption>
+        {/* Las licencias Creative Commons obligan a citar al autor; las imágenes propias van sin pie. */}
+        {!credito.generada && (
+          <figcaption className="texto-secundario">
+            Foto: {credito.autor},{' '}
+            <a href={credito.origen} target="_blank" rel="noreferrer">
+              {credito.licencia}
+            </a>
+          </figcaption>
+        )}
       </figure>
     );
   }

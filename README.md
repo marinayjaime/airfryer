@@ -121,6 +121,6 @@ Tecnología: React, TypeScript, Vite y `vite-plugin-pwa`. Rutas con hash (`/#/re
 
 ## Fotos e icono
 
-**Todas las recetas y todos los menús llevan foto**: el validador y las pruebas fallan si falta alguna. Son imágenes de referencia, no platos hechos en esta freidora. La mayoría, y los cuatro recortes del selector de ingredientes, están generadas con IA: llevan `generada: true` en `catalogo/fotos.json` y la ficha lo dice bajo la foto. El resto tienen licencia libre (Wikimedia Commons), recortadas y optimizadas; su autor, su licencia y el enlace de origen están en `catalogo/fotos.json` y se muestran en la ficha y en «Mi freidora».
+**Todas las recetas y todos los menús llevan foto**: el validador y las pruebas fallan si falta alguna. Son imágenes de referencia, no platos hechos en esta freidora. La mayoría, y los cuatro recortes del selector de ingredientes, están generadas con IA: llevan `generada: true` en `catalogo/fotos.json` y van sin pie. El resto tienen licencia libre (Wikimedia Commons), recortadas y optimizadas; su autor, su licencia y el enlace de origen están en `catalogo/fotos.json` y se muestran en la ficha y en «Mi freidora».
 
 El original del icono está en `assets/icono-al-punto.png`; los tamaños de `public/icons/` y `public/favicon.ico` se generan a partir de él.
