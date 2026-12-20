@@ -41,8 +41,9 @@ export default defineConfig(({ command, isPreview }) => {
           ],
         },
         workbox: {
-          // Código, estilos, catálogo (va dentro del JS), iconos e ingredientes del selector se precargan.
-          globPatterns: ['**/*.{js,css,html,ico,webmanifest}', 'icons/*.png', 'ingredientes/*.webp'],
+          // Se precargan código (también el visor 3D), estilos, catálogo (va dentro del JS), iconos,
+          // ingredientes del selector e imágenes de «Mi freidora».
+          globPatterns: ['**/*.{js,css,html,ico,webmanifest}', 'icons/*.png', 'ingredientes/*.webp', 'assets/*.webp'],
           globIgnores: ['fotos/**'],
           navigateFallback: 'index.html',
           cleanupOutdatedCaches: true,

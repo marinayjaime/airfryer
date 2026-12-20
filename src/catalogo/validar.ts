@@ -403,6 +403,7 @@ function validarPerfil(cat: Catalogo, errores: string[]) {
   const otras = [
     ...p.smartFinish.fuentes,
     ...p.matchCook.fuentes,
+    ...p.limpieza.flatMap((c) => c.fuentes),
     ...p.comportamiento.flatMap((c) => c.fuentes),
     ...p.discrepancias.flatMap((c) => c.fuentes),
   ];

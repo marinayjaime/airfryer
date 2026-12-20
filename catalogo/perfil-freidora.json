@@ -155,6 +155,33 @@
     ],
     "fuentes": ["ninja-guia-dd10x", "ninja-faq-maxcrisp"]
   },
+  "limpieza": [
+    {
+      "titulo": "Antes de limpiar",
+      "texto": "Desenchufa la freidora y deja que se enfríe del todo. El cristal tiene que llegar poco a poco a temperatura ambiente antes de ir al fregadero o al lavavajillas.",
+      "fuentes": ["ninja-guia-dd10x"]
+    },
+    {
+      "titulo": "Recipientes de vidrio",
+      "texto": "Aptos para el lavavajillas. A mano, con agua jabonosa caliente y sin utensilios abrasivos.",
+      "fuentes": ["ninja-guia-dd10x"]
+    },
+    {
+      "titulo": "Rejillas base",
+      "texto": "Aptas para el lavavajillas. Si las lavas a mano, sécalas bien.",
+      "fuentes": ["ninja-guia-dd10x"]
+    },
+    {
+      "titulo": "Tapas y mangos",
+      "texto": "Lavavajillas solo en la bandeja superior, o a mano.",
+      "fuentes": ["ninja-guia-dd10x"]
+    },
+    {
+      "titulo": "Unidad principal",
+      "texto": "Pasa un paño húmedo, también por el panel. Nunca la sumerjas ni la metas en el lavavajillas.",
+      "fuentes": ["ninja-guia-dd10x"]
+    }
+  ],
   "comportamiento": [
     {
       "titulo": "Sin precalentar",

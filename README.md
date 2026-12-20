@@ -119,6 +119,10 @@ Tecnología: React, TypeScript, Vite y `vite-plugin-pwa`. Rutas con hash (`/#/re
 - Los criterios de temperatura interna siguen a AESAN. En congelados y precocinados mandan las instrucciones del fabricante.
 - Las fichas **no son una declaración de alérgenos**: mira siempre el envase.
 
+## El visor 3D de «Mi freidora»
+
+`src/freidora/visor.ts` construye la freidora por código con [Three.js](https://threejs.org) (licencia MIT, en `public/licencias/three.txt`). Es ilustrativo: la escala es la real (42,4 × 29,8 × 29,4 cm), pero la parte trasera y el interior son aproximados. El motor va en un fichero aparte que solo se carga en esa pantalla y queda guardado para usarlo sin conexión. Si el dispositivo no tiene WebGL2 se ve la fotografía frontal y el resto de la pantalla funciona igual.
+
 ## Fotos e icono
 
 **Todas las recetas y todos los menús llevan foto**: el validador y las pruebas fallan si falta alguna. Son imágenes de referencia, no platos hechos en esta freidora. La mayoría, y los recortes del selector de ingredientes, están generadas con IA: llevan `generada: true` en `catalogo/fotos.json` y van sin pie. El resto tienen licencia libre (Wikimedia Commons), recortadas y optimizadas; su autor, su licencia y el enlace de origen están en `catalogo/fotos.json` y se muestran en la ficha y en «Mi freidora».

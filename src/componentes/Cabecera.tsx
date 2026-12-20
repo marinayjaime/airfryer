@@ -18,10 +18,10 @@ export function Cabecera({ accion }: { accion?: React.ReactNode }) {
   );
 }
 
-/** Titular de pantalla en dos líneas: la primera en negro y la segunda en rojo. */
-export function Titular({ negro, rojo }: { negro: string; rojo: string }) {
+/** Titular de pantalla en negro y rojo: en dos líneas o, si es corto, en una. */
+export function Titular({ negro, rojo, enLinea = false }: { negro: string; rojo: string; enLinea?: boolean }) {
   return (
-    <h1 className="titular" tabIndex={-1}>
+    <h1 className={enLinea ? 'titular titular-en-linea' : 'titular'} tabIndex={-1}>
       <span>{negro}</span> <span className="titular-rojo">{rojo}</span>
     </h1>
   );

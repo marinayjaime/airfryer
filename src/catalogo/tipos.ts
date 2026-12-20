@@ -90,6 +90,7 @@ export interface PerfilFreidora {
   funciones: FuncionPerfil[];
   smartFinish: BloqueGuia;
   matchCook: BloqueGuia;
+  limpieza: { titulo: string; texto: string; fuentes: string[] }[];
   comportamiento: { titulo: string; texto: string; fuentes: string[] }[];
   discrepancias: { dato: string; detalle: string; fuentes: string[] }[];
 }

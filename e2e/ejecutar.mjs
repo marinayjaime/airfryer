@@ -98,7 +98,7 @@ async function abrir(navegador, opciones = {}) {
   });
   const pagina = await contexto.newPage();
   const fallos = [];
-  pagina.on('pageerror', (e) => fallos.push(`error: ${e.message}`));
+  pagina.on('pageerror', (e) => fallos.push(`error: ${e.message} ${(e.stack ?? '').split('\n').slice(0, 4).join(' < ')}`));
   pagina.on('response', (r) => {
     if (r.status() >= 400) fallos.push(`${r.status()} ${r.url()}`);
   });
@@ -119,6 +119,14 @@ async function hastaElReloj(pagina) {
   }
   throw new Error('No se llegó al paso de cocción');
 }
+
+/** «Mi freidora» con el primer fotograma 3D ya dibujado. */
+const visorListo = (pagina) => pagina.locator(".visor[data-estado='listo'] canvas").waitFor({ timeout: 30_000 });
+const fotosRotas = (pagina) =>
+  pagina.locator('.funcion-foto img').evaluateAll(async (imagenes) => {
+    await Promise.allSettled(imagenes.map((i) => i.decode()));
+    return 8 - imagenes.filter((i) => i.naturalWidth > 0).length;
+  });
 
 /** Espera a que la app quede guardada en el dispositivo; no se anuncia en pantalla. */
 async function listaSinConexion(pagina) {
@@ -161,6 +169,7 @@ async function recorrer(nombreMotor) {
         '#/cocina',
       ]) {
         await ir(pagina, hash);
+        if (hash === '#/mi-freidora') await visorListo(pagina);
         const sobra = await desborde(pagina);
         afirmar(sobra <= 0, `desborde horizontal de ${sobra} px en ${hash}`);
         if (nombreMotor === 'chromium' || ancho !== 320) {
@@ -183,11 +192,13 @@ async function recorrer(nombreMotor) {
         await pagina.locator('h1', { hasText: titulo }).waitFor();
       }
       // Objetivos táctiles de al menos 44 × 44 px.
-      for (const hash of ['#/', '#/recetas', '#/recetas/pollo-al-limon', '#/dos-zonas']) {
+      for (const hash of ['#/', '#/recetas', '#/recetas/pollo-al-limon', '#/dos-zonas', '#/mi-freidora']) {
         await ir(pagina, hash);
+        if (hash === '#/mi-freidora') await visorListo(pagina);
         const pequenos = await pagina.evaluate(() =>
           [...document.querySelectorAll('button, select, .boton, .boton-icono, .boton-flotante, .chip, .nav-enlace, .tarjeta-enlace, .fila-menu, summary, label.ingrediente, .volver, .enlace-seccion, input[type=search]')]
             .map((el) => ({ el, r: el.getBoundingClientRect() }))
+            .filter(({ el }) => !el.closest('.visor-zonas')) // visibles solo con el teclado
             .filter(({ r }) => r.width > 0 && r.height > 0 && (r.height < 43.5 || r.width < 43.5))
             .map(({ el, r }) => `${el.className || el.tagName} ${Math.round(r.width)}×${Math.round(r.height)}`),
         );
@@ -780,6 +791,170 @@ async function recorrer(nombreMotor) {
     await contexto.close();
   });
 
+  await P('mi freidora: apartados, ocho fichas y enlace a recetas', async () => {
+    const { contexto, pagina, fallos } = await abrir(navegador, { viewport: { width: 390, height: 800 } });
+    await ir(pagina, '#/mi-freidora');
+    await visorListo(pagina);
+    // La primera fila de comida se ve sin desplazarse, por encima de la barra.
+    const foto = await pagina.locator('.funcion-foto').first().boundingBox();
+    const barra = await pagina.locator('.nav').boundingBox();
+    afirmar(barra.y - foto.y > foto.height * 0.7, `la primera fila queda tapada (${foto.y} de ${barra.y})`);
+    afirmar((await fotosRotas(pagina)) === 0, 'faltan fotos de funciones');
+    const manual = pagina.getByRole('link', { name: 'Manual' });
+    afirmar(/#page=21$/.test(await manual.getAttribute('href')), 'el enlace del manual no es el del catálogo');
+    const perfil = JSON.parse(readFileSync(join(raiz, 'catalogo', 'perfil-freidora.json'), 'utf8'));
+    const orden = ['Air Fry', 'Roast', 'Bake', 'Dehydrate', 'Max Crisp', 'Recrisp', 'Keep Warm', 'Prove'];
+    afirmar(
+      (await pagina.locator('.funcion-nombre').allInnerTexts()).join('|') === orden.join('|'),
+      'el orden de las funciones no es el del diseño',
+    );
+    const hoja = pagina.getByRole('dialog');
+    for (const [i, panel] of orden.entries()) {
+      const f = perfil.funciones.find((x) => x.panel === panel);
+      await pagina.locator('.funcion').nth(i).click();
+      await hoja.getByRole('heading', { name: panel, exact: true }).waitFor();
+      const texto = await hoja.innerText();
+      const grados = f.tempFijaC === null ? `${f.tempMinC}–${f.tempMaxC} °C` : `${f.tempFijaC} °C fijos`;
+      for (const dato of [f.castellano, f.uso, grados]) afirmar(texto.includes(dato), `${panel}: falta «${dato}»`);
+      await pagina.keyboard.press('Escape');
+      await hoja.waitFor({ state: 'hidden' });
+      afirmar(
+        await pagina.locator('.funcion').nth(i).evaluate((el) => el === document.activeElement),
+        `${panel}: el foco no vuelve al botón`,
+      );
+    }
+    // Apartados con teclado, con toda la información.
+    await pagina.getByRole('tab', { name: 'Funciones' }).focus();
+    await pagina.keyboard.press('ArrowRight');
+    afirmar((await pagina.getByRole('tab', { selected: true }).innerText()) === 'Dos zonas', 'las flechas no cambian de apartado');
+    const panel = pagina.getByRole('tabpanel');
+    const zonas = await panel.evaluate((el) => el.textContent);
+    for (const t of [...perfil.smartFinish.pasos, ...perfil.matchCook.pasos, ...perfil.matchCook.restricciones]) {
+      afirmar(zonas.includes(t), `Dos zonas: falta «${t}»`);
+    }
+    await pagina.keyboard.press('End');
+    const cuidados = await panel.evaluate((el) => el.textContent);
+    for (const t of [
+      ...perfil.limpieza.map((x) => x.texto),
+      ...perfil.comportamiento.map((x) => x.texto),
+      ...perfil.discrepancias.map((x) => x.detalle),
+      perfil.notaPasoTemperatura,
+      perfil.notaLimitesTiempo,
+    ]) {
+      afirmar(cuidados.includes(t), `Cuidados: falta «${t}»`);
+    }
+    // De la ficha de una función se llega a una receta.
+    await pagina.getByRole('tab', { name: 'Funciones' }).click();
+    await pagina.locator('.funcion').nth(1).click();
+    await hoja.locator('.funcion-recetas a').first().click();
+    await pagina.locator('.ficha-cabecera h1').waitFor();
+    afirmar(fallos.length === 0, fallos.join('; '));
+    await contexto.close();
+  });
+
+  await P('visor 3D: girar, cajones con botón, toque y teclado, y salir y volver sin fugas', async () => {
+    const { contexto, pagina, fallos } = await abrir(navegador, { reducedMotion: 'reduce', hasTouch: true });
+    const avisos = [];
+    pagina.on('console', (m) => {
+      if (/context/i.test(m.text())) avisos.push(m.text());
+    });
+    const pedidos = [];
+    pagina.on('request', (r) => pedidos.push(r.url()));
+    await ir(pagina, '#/');
+    afirmar(!pedidos.some((u) => /visor-.*\.js/.test(u)), 'el motor 3D se carga fuera de «Mi freidora»');
+    await ir(pagina, '#/mi-freidora');
+    await visorListo(pagina);
+    const lienzo = pagina.locator('.visor canvas');
+    const boton = (nombre) => pagina.getByRole('button', { name: nombre, exact: true });
+    const zona = (n) => pagina.locator('.visor-zonas button').nth(n - 1);
+    /** Espera a que los recipientes queden así: [zona 1, zona 2]. */
+    const quedan = async (z1, z2, mensaje) => {
+      const pide = (n, fuera) => pagina.locator(`.visor-zonas button:nth-child(${n})[aria-pressed="${fuera}"]`).waitFor({ state: 'attached', timeout: 3000 });
+      await Promise.all([pide(1, z1), pide(2, z2)]).catch(() => afirmar(false, mensaje));
+    };
+    const foto = async () => {
+      await pagina.waitForTimeout(150);
+      return (await lienzo.screenshot()).toString('base64');
+    };
+    const inicial = await foto();
+    await boton('Girar').click();
+    afirmar((await foto()) !== inicial, 'Girar no mueve la freidora');
+    await boton('Restablecer vista').click();
+    await boton('Abrir cajones').click();
+    await quedan(true, true, 'Abrir cajones no saca los dos');
+    await boton('Cerrar cajones').click();
+    await quedan(false, false, 'Cerrar cajones no los recoge');
+    // Toque en cada recipiente; el contrario no se mueve.
+    const caja = await lienzo.boundingBox();
+    for (const [n, x] of [
+      [1, 0.28],
+      [2, 0.64],
+    ]) {
+      await pagina.touchscreen.tap(caja.x + caja.width * x, caja.y + caja.height * 0.66);
+      await quedan(n === 1, n === 2, `tocar el recipiente ${n} no saca solo ese`);
+      await boton('Restablecer vista').click();
+      await quedan(false, false, 'Restablecer no recoge los recipientes');
+      await foto(); // un fotograma ya con todo en su sitio, que es lo que se toca
+    }
+    // Teclado: flechas, Inicio y un control por zona.
+    await lienzo.focus();
+    const quieta = await foto();
+    await pagina.keyboard.press('ArrowRight');
+    afirmar((await foto()) !== quieta, 'las flechas no giran');
+    await zona(2).focus();
+    await pagina.keyboard.press('Enter');
+    await quedan(false, true, 'el control de la zona 2 no funciona');
+    await lienzo.focus();
+    await pagina.keyboard.press('Home');
+    await quedan(false, false, 'Inicio no restablece');
+    // Cada apartado coloca los recipientes.
+    await pagina.getByRole('tab', { name: 'Dos zonas' }).click();
+    await quedan(true, false, 'Dos zonas no adelanta un recipiente');
+    await pagina.getByRole('tab', { name: 'Cuidados' }).click();
+    await quedan(true, true, 'Cuidados no saca los dos');
+    await pagina.getByRole('tab', { name: 'Funciones' }).click();
+    await quedan(false, false, 'Funciones no vuelve al inicio');
+    // Más entradas que contextos gráficos admite un navegador (16).
+    for (let i = 0; i < 20; i += 1) {
+      await pagina.evaluate(() => (location.hash = '#/guardadas'));
+      await lienzo.waitFor({ state: 'detached' });
+      await pagina.evaluate(() => (location.hash = '#/mi-freidora'));
+      await visorListo(pagina);
+    }
+    afirmar((await pagina.locator('canvas').count()) === 1, 'quedan lienzos de visitas anteriores');
+    afirmar(avisos.length === 0, `contextos gráficos sin liberar: ${avisos[0]}`);
+    afirmar(fallos.length === 0, fallos.join('; '));
+    await contexto.close();
+  });
+
+  await P('visor 3D: sin WebGL2 o si se pierde el contexto queda la foto y sigue todo lo demás', async () => {
+    for (const caso of ['sin-webgl', 'perdido']) {
+      const { contexto, pagina, fallos } = await abrir(navegador);
+      if (caso === 'sin-webgl') {
+        await pagina.addInitScript(() => {
+          const original = HTMLCanvasElement.prototype.getContext;
+          HTMLCanvasElement.prototype.getContext = function (tipo, ...resto) {
+            return /webgl/.test(tipo) ? null : original.call(this, tipo, ...resto);
+          };
+        });
+      }
+      await ir(pagina, '#/mi-freidora');
+      if (caso === 'perdido') {
+        await visorListo(pagina);
+        await pagina.locator('.visor canvas').evaluate((c) => c.getContext('webgl2').getExtension('WEBGL_lose_context').loseContext());
+      }
+      await pagina.locator(".visor[data-estado='sin-3d']").waitFor();
+      const imagen = pagina.getByRole('img', { name: /Ninja CRISPi DualZone/ });
+      await imagen.waitFor();
+      afirmar(await imagen.evaluate((i) => i.decode().then(() => i.naturalWidth > 0)), `${caso}: no se ve la foto`);
+      afirmar((await pagina.locator('.visor-controles, .visor canvas').count()) === 0, `${caso}: quedan controles sin visor`);
+      await pagina.getByRole('tab', { name: 'Cuidados' }).click();
+      await pagina.getByRole('heading', { name: 'Cuidados' }).waitFor();
+      afirmar(fallos.length === 0, `${caso}: ${fallos.join('; ')}`);
+      await contexto.close();
+    }
+  });
+
   await P('sin conexión: sin aviso al abrir, recarga, ficha no visitada, favoritos y reloj', async () => {
     const { contexto, pagina } = await abrir(navegador, { serviceWorkers: 'allow' });
     await ir(pagina, '#/');
@@ -804,6 +979,10 @@ async function recorrer(nombreMotor) {
     await pagina.locator('.estado', { hasText: 'Cocinando' }).waitFor();
     await pagina.goto(`${BASE}#/mi-freidora`);
     await pagina.getByText('funciona sin conexión').waitFor();
+    // El visor 3D, su textura y las fotos de las funciones también están guardados.
+    await pagina.reload();
+    await visorListo(pagina);
+    afirmar((await fotosRotas(pagina)) === 0, 'faltan fotos de funciones sin conexión');
     await contexto.setOffline(false);
     await contexto.close();
   });

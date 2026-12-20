@@ -17,21 +17,27 @@ export function prepararSonido(): boolean {
   }
 }
 
+/** Un aviso sonoro que falla nunca debe interrumpir el reloj: se ignora. */
 export function pitido(veces = 2): void {
-  if (!contexto || contexto.state !== 'running') return;
-  const inicio = contexto.currentTime + 0.02;
-  for (let i = 0; i < veces; i += 1) {
-    const oscilador = contexto.createOscillator();
-    const volumen = contexto.createGain();
-    const t = inicio + i * 0.32;
-    oscilador.type = 'sine';
-    oscilador.frequency.setValueAtTime(880, t);
-    volumen.gain.setValueAtTime(0.0001, t);
-    volumen.gain.exponentialRampToValueAtTime(0.35, t + 0.02);
-    volumen.gain.exponentialRampToValueAtTime(0.0001, t + 0.24);
-    oscilador.connect(volumen).connect(contexto.destination);
-    oscilador.start(t);
-    oscilador.stop(t + 0.26);
+  try {
+    // WebKit puede dar una hora no válida justo después de reanudar el audio.
+    if (!contexto || contexto.state !== 'running' || !Number.isFinite(contexto.currentTime)) return;
+    const inicio = contexto.currentTime + 0.02;
+    for (let i = 0; i < veces; i += 1) {
+      const oscilador = contexto.createOscillator();
+      const volumen = contexto.createGain();
+      const t = inicio + i * 0.32;
+      oscilador.type = 'sine';
+      oscilador.frequency.setValueAtTime(880, t);
+      volumen.gain.setValueAtTime(0.0001, t);
+      volumen.gain.exponentialRampToValueAtTime(0.35, t + 0.02);
+      volumen.gain.exponentialRampToValueAtTime(0.0001, t + 0.24);
+      oscilador.connect(volumen).connect(contexto.destination);
+      oscilador.start(t);
+      oscilador.stop(t + 0.26);
+    }
+  } catch {
+    // Sin sonido esta vez: quedan el aviso en pantalla y la vibración.
   }
 }
 

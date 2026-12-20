@@ -177,7 +177,7 @@ export function Recetas({ consulta }: { consulta: URLSearchParams }) {
   const orden = ordenEfectivo(filtros.q, ordenElegido);
   const resultados = useMemo(() => filtrar(FICHAS, filtros, orden), [filtros, orden]);
   const cambiar = (parcial: Partial<Filtros>) => setFiltros((f) => ({ ...f, ...parcial }));
-  // «Quitar filtros» solo borra los de la hoja; la búsqueda, el ingrediente y el orden están a la vista.
+
   // Al llegar con un ingrediente elegido (enlace o «volver»), su foto queda a la vista.
   const selector = useRef<HTMLUListElement>(null);
   useLayoutEffect(() => {
@@ -189,6 +189,7 @@ export function Recetas({ consulta }: { consulta: URLSearchParams }) {
     if (a.left < l.left || a.right > l.right) lista.scrollLeft += a.left - l.left - (l.width - a.width) / 2;
   }, []);
 
+  // «Quitar filtros» solo borra los de la hoja; la búsqueda, el ingrediente y el orden están a la vista.
   const quitarDeHoja = () => cambiar({ categoria: null, tiempoMax: null, zonas: null });
   const verTodas = () => {
     setFiltros(FILTROS_VACIOS);

@@ -10,6 +10,7 @@
   --superficie: #ffffff;
   --superficie-2: #f2f2f3;
   --campo: #ebebec;
+  --segmento: #ffffff;
   --tinta: #000000;
   --tinta-2: #5d5d61;
   --tinta-3: #6e6e73;
@@ -57,6 +58,7 @@
     --superficie: #1b1b1e;
     --superficie-2: #232326;
     --campo: #26262a;
+    --segmento: #47474d;
     --tinta: #f5f5f6;
     --tinta-2: #b1b1b7;
     --tinta-3: #9a9aa1;
@@ -277,17 +279,6 @@ button {
 
 .ficha {
   max-width: calc(var(--ancho-lectura) + 2 * var(--margen));
-}
-
-.cabecera-pagina {
-  display: flex;
-  flex-direction: column;
-  align-items: flex-start;
-  gap: 8px;
-}
-
-.cabecera-pagina .boton {
-  margin-top: 8px;
 }
 
 .enlace-seccion {
@@ -2312,37 +2303,298 @@ details[open] > summary::after {
 
 /* --- Mi freidora ---------------------------------------------------------- */
 
+/* Espacios ajustados para que la primera fila de comida asome en 390 × 800. */
+.freidora {
+  gap: 0;
+  max-width: calc(var(--ancho-lectura) + 2 * var(--margen));
+}
+
+.freidora .encabezado {
+  gap: 8px;
+}
+
+.titular-en-linea span {
+  display: inline;
+}
+
+.freidora-modelo {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: 2px;
+  letter-spacing: -0.02em;
+}
+
+.freidora-modelo p {
+  font-weight: 700;
+}
+
+.freidora-modelo a {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 44px;
+  color: var(--tinta);
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+/* La freidora va a sangre. Reserva su sitio desde el principio para que nada salte al cargar. */
+.visor {
+  position: relative;
+  aspect-ratio: 1.6;
+  max-height: 440px;
+  margin-inline: calc(-1 * (var(--margen) + var(--seguro-izq))) calc(-1 * (var(--margen) + var(--seguro-der)));
+  background: var(--fondo);
+}
+
+.visor > img,
+.visor-lienzo {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.visor > img {
+  object-fit: contain;
+  object-position: 50% 0;
+}
+
+.visor-lienzo {
+  opacity: 0;
+  cursor: grab;
+  touch-action: pan-y pinch-zoom;
+  -webkit-user-select: none;
+  user-select: none;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.visor-lienzo:active {
+  cursor: grabbing;
+}
+
+.visor-lienzo:focus-visible {
+  outline-offset: -4px;
+  border-radius: var(--radio);
+}
+
+.visor[data-estado='listo'] > img {
+  visibility: hidden;
+}
+
+.visor[data-estado='listo'] .visor-lienzo {
+  opacity: 1;
+}
+
+.visor-controles {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  margin: 2px 0 14px;
+}
+
+.visor-controles button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  min-width: 44px;
+  min-height: 44px;
+  padding: 0 14px;
+  border: 0;
+  border-radius: 22px;
+  background: var(--superficie-2);
+  color: var(--tinta);
+  font-size: 0.875rem;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.visor-controles button[aria-label] {
+  padding: 0;
+}
+
+.visor-controles .visor-control-activo {
+  background: var(--acento-suave);
+  color: var(--acento-fuerte);
+}
+
+/* Control por zona: visible al llegar con el teclado. */
+.visor-zonas:not(:focus-within) {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
+
+.visor-zonas:focus-within {
+  position: absolute;
+  bottom: calc(100% + 6px);
+  z-index: 2;
+  display: flex;
+  gap: 8px;
+  padding: 4px;
+  border-radius: 26px;
+  background: var(--fondo);
+  box-shadow: var(--sombra);
+}
+
+.segmentos {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  padding: 3px;
+  border-radius: 15px;
+  background: var(--campo);
+}
+
+.segmentos button {
+  min-height: 44px;
+  padding: 0 4px;
+  border: 0;
+  border-radius: 12px;
+  background: none;
+  color: var(--tinta);
+  font-size: 0.9375rem;
+  letter-spacing: -0.02em;
+}
+
+.segmentos button[aria-selected='true'] {
+  background: var(--segmento);
+  box-shadow: 0 2px 6px rgb(0 0 0 / 14%);
+  font-weight: 700;
+}
+
+.freidora-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 16px;
+}
+
+.freidora-titulo {
+  font-size: clamp(1.5rem, 6.8vw, 2rem);
+  font-weight: 800;
+  letter-spacing: -0.05em;
+}
+
+.freidora .pie-app {
+  margin-top: 28px;
+}
+
 .funciones {
   display: grid;
-  gap: 10px;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px 8px;
+  margin: -8px -5px 0;
+}
+
+.funcion {
+  display: block;
+  width: 100%;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--tinta);
+  text-align: left;
+}
+
+/* La comida sobresale por arriba del pastel y, si hace falta, se corta por abajo. */
+.funcion-foto {
+  position: relative;
+  display: block;
+  aspect-ratio: 394 / 371;
+  border-radius: 0 0 20px 20px;
+  overflow: hidden;
+}
+
+.funcion-foto::before {
+  content: '';
+  position: absolute;
+  inset: 13% 0 0;
+  border-radius: 20px;
+  background: var(--pastel);
+}
+
+.funcion-foto img {
+  position: relative;
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.funcion-nombre,
+.funcion-castellano {
+  display: block;
+  margin-left: 6px;
+  letter-spacing: -0.04em;
+}
+
+.funcion-nombre {
+  margin-top: 4px;
+  font-size: 1.375rem;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.funcion-castellano {
+  color: var(--tinta-2);
+  font-size: 0.9375rem;
+}
+
+.funcion-castellano .icono {
+  margin-left: 4px;
+  vertical-align: -2px;
+}
+
+.funcion-ficha {
+  padding-bottom: calc(24px + var(--seguro-abajo));
+}
+
+.funcion-recetas a {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  min-height: 48px;
+  padding-block: 8px;
+  color: var(--tinta);
+  font-weight: 600;
+  line-height: 1.25;
+  text-decoration: none;
+}
+
+.funcion-recetas li + li {
+  border-top: 1px solid var(--linea);
+}
+
+.funcion-recetas .cifras {
+  font-weight: 400;
+  white-space: nowrap;
 }
 
 @media (min-width: 620px) {
   .funciones {
-    grid-template-columns: 1fr 1fr;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 20px 12px;
+  }
+
+  .funcion-nombre {
+    font-size: 1.1875rem;
   }
 }
 
-.funciones li {
-  display: flex;
-  flex-direction: column;
-  gap: 2px;
-  padding: 14px 16px;
-  border-radius: var(--radio);
-  background: var(--superficie-2);
-}
+@media (max-width: 355px) {
+  .visor-controles button {
+    padding: 0 10px;
+  }
 
-.funcion-nombre {
-  display: flex;
-  align-items: baseline;
-  justify-content: space-between;
-  gap: 12px;
-  font-size: 1.125rem;
-}
-
-.funcion-rango {
-  font-weight: 700;
-  white-space: nowrap;
+  .funcion-nombre {
+    font-size: 1.1875rem;
+  }
 }
 
 .temperaturas {
@@ -2512,7 +2764,3 @@ details[open] > summary::after {
   line-height: 1.35;
 }
 
-.modelo {
-  font-size: clamp(1.125rem, 5.2vw, 1.5rem);
-  letter-spacing: -0.03em;
-}
