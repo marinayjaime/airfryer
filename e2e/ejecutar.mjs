@@ -287,8 +287,24 @@ async function recorrer(nombreMotor) {
     );
     afirmar(!titulosPollo.some((t) => /pavo/i.test(t)), 'el pavo se cuela entre el pollo');
     afirmar(titulosPollo.some((t) => t.includes(' con ')), 'no aparecen menús de dos zonas con pollo');
-    // Sin desborde: las cuatro opciones caben y la segunda fila asoma.
+    // Sin desborde: la fila de ingredientes se desliza dentro de su marco.
     afirmar((await desborde(pagina)) <= 0, 'desborde horizontal en Recetas');
+    const fila = await pagina.locator('.selector').evaluate((el) => ({
+      opciones: el.querySelectorAll('button').length,
+      desliza: el.scrollWidth > el.clientWidth + 40,
+      asoma: el.children[4].getBoundingClientRect().left < el.getBoundingClientRect().right - 15,
+      rotas: [...el.querySelectorAll('img')].slice(0, 5).filter((i) => i.complete && !i.naturalWidth).length,
+    }));
+    afirmar(fila.opciones >= 16 && fila.desliza && fila.asoma && fila.rotas === 0, `selector: ${JSON.stringify(fila)}`);
+    // Un ingrediente del final se elige y, al abrir su enlace, queda a la vista.
+    await boton('Plátano').click();
+    await pagina.getByRole('heading', { name: 'Con plátano', exact: true }).waitFor();
+    await pagina.reload();
+    await pagina.getByRole('heading', { name: 'Con plátano', exact: true }).waitFor();
+    const caja = await boton('Plátano').boundingBox();
+    afirmar(caja && caja.x >= -1 && caja.x + caja.width <= 427, 'el ingrediente elegido no queda a la vista');
+    await boton('Pollo').click();
+    await pagina.getByRole('heading', { name: 'Con pollo', exact: true }).waitFor();
     // Deseleccionar devuelve el catálogo completo.
     await boton('Pollo').click();
     afirmar((await boton('Pollo').getAttribute('aria-pressed')) === 'false', 'Pollo sigue seleccionado');

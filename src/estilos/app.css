@@ -918,13 +918,15 @@ button {
   color: var(--tinta-2);
 }
 
-/* Selector de ingredientes: cuatro fotos; la activa lleva círculo y subrayado. */
+/* Selector de ingredientes: se desliza con el dedo y la quinta foto asoma; la
+   activa lleva círculo y subrayado. Con sitio, pasa a varias filas. */
 .selector {
   display: grid;
   grid-auto-flow: column;
-  grid-auto-columns: minmax(74px, 1fr);
-  margin-inline: calc(10px - var(--margen));
-  padding-inline: 0;
+  grid-auto-columns: max(76px, 23%);
+  margin-inline: calc(-1 * var(--margen));
+  padding-inline: 10px;
+  scroll-padding-inline: 10px;
   overflow-x: auto;
   overflow-y: hidden;
   scrollbar-width: none;
@@ -948,7 +950,7 @@ button {
   padding: 0 0 12px;
   border: 0;
   background: none;
-  font-size: 1.140625rem;
+  font-size: clamp(0.9375rem, 4.28vw, 1.140625rem);
   font-weight: 500;
   letter-spacing: -0.015em;
   line-height: 1.2;
@@ -962,9 +964,9 @@ button {
 .selector-foto {
   display: grid;
   place-items: center;
-  width: min(116px, 114.3%);
+  width: min(116px, 124%);
   aspect-ratio: 1;
-  margin: -1px -8px -1.5px;
+  margin: -1px -12px -1.5px;
   border-radius: 50%;
   transition: background-color 0.15s;
 }
@@ -1006,9 +1008,12 @@ button {
   }
 
   .selector {
-    grid-auto-columns: 132px;
-    justify-content: start;
-    margin-inline: -8px 0;
+    grid-auto-flow: row;
+    grid-template-columns: repeat(auto-fill, minmax(118px, 1fr));
+    row-gap: 14px;
+    margin-inline: -8px;
+    padding-inline: 0;
+    overflow: visible;
   }
 }
 

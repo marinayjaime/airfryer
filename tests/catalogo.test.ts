@@ -131,6 +131,17 @@ describe('búsqueda', () => {
     expect(conPollo.every((f) => f.ingredientes.some((n) => /\bpollo\b/.test(n)))).toBe(true);
   });
 
+  it('«cerdo» no confunde el lomo con los lomos de pescado y «gambas» incluye langostinos', () => {
+    const con = (ingrediente: string) => filtrar(FICHAS, { ...FILTROS_VACIOS, ingrediente }).map((f) => f.slug);
+    expect(con('cerdo')).toContain('cinta-de-lomo-adobada');
+    expect(con('cerdo')).toContain('lomo-empanado');
+    expect(con('cerdo')).not.toContain('merluza-con-costra');
+    expect(con('cerdo')).not.toContain('salmon-con-mostaza');
+    expect(con('gambas')).toContain('langostinos-al-ajillo');
+    expect(con('ternera')).toContain('entrecot-de-ternera');
+    expect(con('pavo')).toContain('hamburguesas-de-pavo');
+  });
+
   it('«patata» encuentra «patatas» y no el boniato', () => {
     const conPatata = filtrar(FICHAS, { ...FILTROS_VACIOS, ingrediente: 'patata' }).map((f) => f.slug);
     expect(conPatata).toContain('patatas-bravas');

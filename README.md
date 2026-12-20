@@ -3,7 +3,7 @@
 Recetario en español para cocinar con la **Ninja CRISPi DualZone DD102EU** (dos recipientes de vidrio de 3,8 L). Es una aplicación web instalable (PWA) que funciona sin conexión, sin cuentas y sin servidor: todo lo que guardas se queda en tu dispositivo.
 
 - **100 recetas** para dos, repartidas en siete categorías, y **20 menús de dos zonas** que combinan dos recetas del catálogo con cantidades y pasos propios.
-- **«¿Qué tienes en casa?»**: eliges un ingrediente (pollo, patata, salmón o brócoli) y ves las recetas y menús que lo llevan de verdad, ordenados por tiempo. La búsqueda por nombre o ingrediente ignora mayúsculas y tildes, y los filtros de categoría, tiempo y zonas se abren desde el botón de la cabecera. Todo queda en la dirección, así que el estado se puede compartir: `#/recetas?ingrediente=pollo&orden=tiempo`.
+- **«¿Qué tienes en casa?»**: eliges un ingrediente entre dieciséis (pollo, ternera, merluza, huevo, patata…) y ves las recetas y menús que lo llevan de verdad, ordenados por tiempo. La búsqueda por nombre o ingrediente ignora mayúsculas y tildes, y los filtros de categoría, tiempo y zonas se abren desde el botón de la cabecera. Todo queda en la dirección, así que el estado se puede compartir: `#/recetas?ingrediente=pollo&orden=tiempo`.
 - **Raciones ajustables** con explicación del reparto: un recipiente, los dos con Match Cook o varias tandas. El tiempo y la temperatura nunca se multiplican.
 - **Modo cocina** con pasos grandes y un recordatorio de tiempos por zona, pensado para Smart Finish.
 - **Mi freidora**: funciones, rangos, Smart Finish, Match Cook, criterios de cocción segura y el índice de fuentes.
@@ -121,6 +121,6 @@ Tecnología: React, TypeScript, Vite y `vite-plugin-pwa`. Rutas con hash (`/#/re
 
 ## Fotos e icono
 
-**Todas las recetas y todos los menús llevan foto**: el validador y las pruebas fallan si falta alguna. Son imágenes de referencia, no platos hechos en esta freidora. La mayoría, y los cuatro recortes del selector de ingredientes, están generadas con IA: llevan `generada: true` en `catalogo/fotos.json` y van sin pie. El resto tienen licencia libre (Wikimedia Commons), recortadas y optimizadas; su autor, su licencia y el enlace de origen están en `catalogo/fotos.json` y se muestran en la ficha y en «Mi freidora».
+**Todas las recetas y todos los menús llevan foto**: el validador y las pruebas fallan si falta alguna. Son imágenes de referencia, no platos hechos en esta freidora. La mayoría, y los recortes del selector de ingredientes, están generadas con IA: llevan `generada: true` en `catalogo/fotos.json` y van sin pie. El resto tienen licencia libre (Wikimedia Commons), recortadas y optimizadas; su autor, su licencia y el enlace de origen están en `catalogo/fotos.json` y se muestran en la ficha y en «Mi freidora».
 
 El original del icono está en `assets/icono-al-punto.png`; los tamaños de `public/icons/` y `public/favicon.ico` se generan a partir de él.

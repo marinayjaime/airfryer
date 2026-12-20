@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useRef, useState } from 'react';
+import { useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
 import {
   FILTROS_VACIOS,
   INGREDIENTES_CLAVE,
@@ -178,6 +178,17 @@ export function Recetas({ consulta }: { consulta: URLSearchParams }) {
   const resultados = useMemo(() => filtrar(FICHAS, filtros, orden), [filtros, orden]);
   const cambiar = (parcial: Partial<Filtros>) => setFiltros((f) => ({ ...f, ...parcial }));
   // «Quitar filtros» solo borra los de la hoja; la búsqueda, el ingrediente y el orden están a la vista.
+  // Al llegar con un ingrediente elegido (enlace o «volver»), su foto queda a la vista.
+  const selector = useRef<HTMLUListElement>(null);
+  useLayoutEffect(() => {
+    const lista = selector.current;
+    const activa = lista?.querySelector<HTMLElement>('[aria-pressed="true"]');
+    if (!lista || !activa) return;
+    const a = activa.getBoundingClientRect();
+    const l = lista.getBoundingClientRect();
+    if (a.left < l.left || a.right > l.right) lista.scrollLeft += a.left - l.left - (l.width - a.width) / 2;
+  }, []);
+
   const quitarDeHoja = () => cambiar({ categoria: null, tiempoMax: null, zonas: null });
   const verTodas = () => {
     setFiltros(FILTROS_VACIOS);
@@ -236,7 +247,7 @@ export function Recetas({ consulta }: { consulta: URLSearchParams }) {
         )}
       </div>
 
-      <ul className="selector" aria-label="Ingredientes">
+      <ul className="selector" aria-label="Ingredientes" ref={selector}>
         {INGREDIENTES_CLAVE.map((i) => {
           const activo = filtros.ingrediente === i.id;
           return (
@@ -253,6 +264,7 @@ export function Recetas({ consulta }: { consulta: URLSearchParams }) {
                     alt=""
                     width={112}
                     height={112}
+                    loading="lazy"
                     decoding="async"
                     style={i.escala ? { transform: `scale(${i.escala})` } : undefined}
                   />

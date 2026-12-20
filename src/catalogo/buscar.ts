@@ -40,6 +40,25 @@ export const INGREDIENTES_CLAVE: IngredienteClave[] = [
   },
   { id: 'salmon', nombre: 'Salmón', titulo: 'Con salmón', imagen: 'salmon.webp', escala: 1.16, coincide: /\bsalmon\b/ },
   { id: 'brocoli', nombre: 'Brócoli', titulo: 'Con brócoli', imagen: 'brocoli.webp', coincide: /\bbrocolis?\b/ },
+  { id: 'ternera', nombre: 'Ternera', titulo: 'Con ternera', imagen: 'ternera.webp', coincide: /\b(ternera|vacuno|entrecots?)\b/ },
+  {
+    id: 'cerdo',
+    nombre: 'Cerdo',
+    titulo: 'Con cerdo',
+    imagen: 'cerdo.webp',
+    // «Lomo» a secas no vale: también hay lomos de merluza y de salmón.
+    coincide: /\b(cerdo|panceta|beicon|jamon)\b|\bcinta de lomo\b/,
+  },
+  { id: 'pavo', nombre: 'Pavo', titulo: 'Con pavo', imagen: 'pavo.webp', coincide: /\bpavo\b/ },
+  { id: 'merluza', nombre: 'Merluza', titulo: 'Con merluza', imagen: 'merluza.webp', coincide: /\bmerluza\b/ },
+  { id: 'gambas', nombre: 'Gambas', titulo: 'Con gambas', imagen: 'gambas.webp', coincide: /\b(gambas?|gambon(es)?|langostinos?)\b/ },
+  { id: 'huevo', nombre: 'Huevo', titulo: 'Con huevo', imagen: 'huevo.webp', coincide: /\b(huevos?|yemas?)\b/ },
+  { id: 'queso', nombre: 'Queso', titulo: 'Con queso', imagen: 'queso.webp', coincide: /\b(quesos?|mozzarella|parmesano)\b/ },
+  { id: 'pimiento', nombre: 'Pimiento', titulo: 'Con pimiento', imagen: 'pimiento.webp', coincide: /\bpimientos?\b/ },
+  { id: 'calabacin', nombre: 'Calabacín', titulo: 'Con calabacín', imagen: 'calabacin.webp', coincide: /\bcalabacin(es)?\b/ },
+  { id: 'zanahoria', nombre: 'Zanahoria', titulo: 'Con zanahoria', imagen: 'zanahoria.webp', coincide: /\bzanahorias?\b/ },
+  { id: 'manzana', nombre: 'Manzana', titulo: 'Con manzana', imagen: 'manzana.webp', coincide: /\bmanzanas?\b/, excluye: /\bvinagre\b/ },
+  { id: 'platano', nombre: 'Plátano', titulo: 'Con plátano', imagen: 'platano.webp', coincide: /\bplatanos?\b/ },
 ];
 
 export const ingredienteClave = (id: string | null): IngredienteClave | undefined =>
