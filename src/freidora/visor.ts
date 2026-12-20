@@ -13,13 +13,14 @@ export type Cajones = readonly [boolean, boolean];
 export interface Visor {
   lienzo: HTMLCanvasElement;
   mostrar(zona1: boolean, zona2: boolean): void;
-  girar(radianes: number): void;
   dispose(): void;
 }
 
 export interface Avisos {
   /** Cambian los recipientes abiertos. */
   alMover(abiertos: Cajones): void;
+  /** La vista deja de ser la de partida por un giro, o vuelve a ella. */
+  alGirar(girada: boolean): void;
   /** Primer fotograma completo, ya con el panel fotográfico. */
   alListo(): void;
   /** El navegador ha retirado el contexto gráfico. */
@@ -380,10 +381,12 @@ export function montar(marco: HTMLElement, avisos: Avisos): Visor {
     open = [+a, +b];
     target = Math.round(angle / (Math.PI * 2)) * Math.PI * 2 + (a && !b ? 0.46 : -0.32);
     avisos.alMover([a, b]);
+    avisos.alGirar(false);
     draw();
   }
   function spin(step: number) {
     target += step;
+    avisos.alGirar(true);
     draw();
   }
   const events = new AbortController();
@@ -408,6 +411,7 @@ export function montar(marco: HTMLElement, avisos: Avisos): Visor {
   listen('pointermove', (e) => {
     if (!drag || !e.isPrimary) return;
     target = angle = drag.start + ((e.clientX - drag.x) * 5) / canvas.clientWidth;
+    if (Math.abs(e.clientX - drag.x) >= 6) avisos.alGirar(true);
     draw();
   });
   listen('pointercancel', () => {
@@ -447,7 +451,6 @@ export function montar(marco: HTMLElement, avisos: Avisos): Visor {
   return {
     lienzo: canvas,
     mostrar: show,
-    girar: spin,
     dispose() {
       events.abort();
       resize.disconnect();

@@ -25,8 +25,6 @@ const TRAZOS: Record<string, string> = {
   reiniciar: 'M5 12a7 7 0 1 0 2.2-5.1M5 5v4.5h4.5',
   pantalla: 'M7 3.5h10v17H7zM10.5 17.5h3',
   sonido: 'M5 10v4h3l4 3.5v-11L8 10zM16 9a4 4 0 0 1 0 6',
-  girar: 'M8 16C-3 13 1 7 12 7S27 13 16 16M5 12l4 4-5 2',
-  cajones: 'M2 12l3-8h14l3 8v8H2zM2 12h20M9 16h6',
   manual: 'M12 6Q8 3 2 5v15q5-2 10 1 5-3 10-1V5q-6-2-10 1v15',
   wifi: 'M4 9.5a12 12 0 0 1 16 0M7 13a8 8 0 0 1 10 0M12 17.5h.01',
 };

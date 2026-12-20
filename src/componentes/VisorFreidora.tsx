@@ -18,6 +18,7 @@ export function VisorFreidora({ modelo, cajones }: { modelo: string; cajones: Ca
   const visor = useRef<Visor | null>(null);
   const [estado, setEstado] = useState<Estado>('cargando');
   const [abiertos, setAbiertos] = useState<Cajones>(CERRADOS);
+  const [girada, setGirada] = useState(false);
 
   useEffect(() => {
     const contenedor = marco.current;
@@ -35,6 +36,7 @@ export function VisorFreidora({ modelo, cajones }: { modelo: string; cajones: Ca
         if (!vivo) return;
         const montado = montar(contenedor, {
           alMover: setAbiertos,
+          alGirar: setGirada,
           alListo: () => {
             // Hasta aquí el lienzo no recibe foco ni se anuncia.
             const { lienzo } = montado;
@@ -61,32 +63,17 @@ export function VisorFreidora({ modelo, cajones }: { modelo: string; cajones: Ca
   }, [cajones, estado]);
 
   const listo = estado === 'listo';
-  const alguno = abiertos[0] || abiertos[1];
+  const movida = girada || abiertos[0] !== cajones[0] || abiertos[1] !== cajones[1];
   const alternar = (zona: 0 | 1) =>
     visor.current?.mostrar(zona === 0 ? !abiertos[0] : abiertos[0], zona === 1 ? !abiertos[1] : abiertos[1]);
 
   return (
-    <>
-      <div className="visor" data-estado={estado} ref={marco}>
+    <div className="visor" data-estado={estado}>
+      <div className="visor-escena" ref={marco}>
         <img src={frente} alt={listo ? '' : modelo} width={1600} height={1600} />
       </div>
-      {estado !== 'sin-3d' && (
-        <div className="visor-controles" style={listo ? undefined : { visibility: 'hidden' }}>
-          <button type="button" onClick={() => visor.current?.girar(Math.PI / 2)}>
-            <Icono nombre="girar" tamano={22} grosor={1.7} />
-            Girar
-          </button>
-          <button
-            type="button"
-            className={alguno ? 'visor-control-activo' : undefined}
-            onClick={() => visor.current?.mostrar(!alguno, !alguno)}
-          >
-            <Icono nombre="cajones" tamano={19} grosor={1.8} />
-            {alguno ? 'Cerrar cajones' : 'Abrir cajones'}
-          </button>
-          <button type="button" aria-label="Restablecer vista" onClick={() => visor.current?.mostrar(false, false)}>
-            <Icono nombre="reiniciar" tamano={20} grosor={1.9} />
-          </button>
+      {listo && (
+        <>
           {/* Con el dedo se toca cada recipiente; con teclado o lector, estos botones hacen lo mismo. */}
           <div className="visor-zonas">
             {([0, 1] as const).map((z) => (
@@ -95,8 +82,18 @@ export function VisorFreidora({ modelo, cajones }: { modelo: string; cajones: Ca
               </button>
             ))}
           </div>
-        </div>
+          {movida && (
+            <button
+              type="button"
+              className="visor-restablecer"
+              aria-label="Restablecer vista"
+              onClick={() => visor.current?.mostrar(...cajones)}
+            >
+              <Icono nombre="reiniciar" tamano={20} grosor={1.9} />
+            </button>
+          )}
+        </>
       )}
-    </>
+    </div>
   );
 }

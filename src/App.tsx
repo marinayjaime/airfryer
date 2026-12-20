@@ -8,6 +8,7 @@ import { Ficha } from './paginas/Ficha.tsx';
 import { FichaMenu } from './paginas/FichaMenu.tsx';
 import { Guardadas } from './paginas/Guardadas.tsx';
 import { Inicio } from './paginas/Inicio.tsx';
+import { Manual } from './paginas/Manual.tsx';
 import { MiFreidora } from './paginas/MiFreidora.tsx';
 import { Recetas } from './paginas/Recetas.tsx';
 import { recolocar } from './util/desplazamiento.ts';
@@ -32,6 +33,7 @@ function resolver(ruta: Ruta & { reinicios: number }): { seccion: string; conten
       if (primera === 'guardadas') return { seccion: 'guardadas', contenido: <Guardadas /> };
       if (primera === 'cocina') return { seccion: 'cocina', contenido: <Cocina /> };
       if (primera === 'mi-freidora') return { seccion: 'mi-freidora', contenido: <MiFreidora /> };
+      if (primera === 'manual') return { seccion: 'mi-freidora', contenido: <Manual /> };
     }
   }
   return { seccion: '', contenido: <NoEncontrada que="esa página" /> };

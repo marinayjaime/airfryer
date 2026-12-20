@@ -56,7 +56,7 @@ Las capturas quedan en `e2e/capturas/` (no se versionan). Para un solo navegador
 ## Instalarla en el iPhone
 
 1. Abre la dirección de la app en **Safari** con conexión a internet. La primera visita necesita red para descargar la app y el catálogo.
-2. Espera unos segundos a que termine de cargar. En **Mi freidora**, al final, pone «funciona sin conexión» cuando ya está guardada.
+2. Espera unos segundos a que termine de cargar y de guardarse.
 3. **Safari → Compartir → Añadir a pantalla de inicio.**
 
 A partir de ahí se abre a pantalla completa y funciona sin conexión. Las fotos se guardan según se van viendo; el catálogo, los pasos, los favoritos y el reloj no necesitan red. Cuando hay una versión nueva, la app lo avisa y deja aplicarla al terminar de cocinar, nunca a mitad de una cocción.
@@ -122,6 +122,8 @@ Tecnología: React, TypeScript, Vite y `vite-plugin-pwa`. Rutas con hash (`/#/re
 ## El visor 3D de «Mi freidora»
 
 `src/freidora/visor.ts` construye la freidora por código con [Three.js](https://threejs.org) (licencia MIT, en `public/licencias/three.txt`). Es ilustrativo: la escala es la real (42,4 × 29,8 × 29,4 cm), pero la parte trasera y el interior son aproximados. El motor va en un fichero aparte que solo se carga en esa pantalla y queda guardado para usarlo sin conexión. Si el dispositivo no tiene WebGL2 se ve la fotografía frontal y el resto de la pantalla funciona igual.
+
+El **manual** (`#/manual`) son las páginas 40 a 52 de la guía del fabricante, las que están en español, como imágenes en `src/recursos/manual/`. El documento es de SharkNinja; el original completo, en todos los idiomas, está enlazado en `catalogo/fuentes.json`.
 
 ## Fotos e icono
 

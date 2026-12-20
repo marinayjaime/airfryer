@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from 'react';
-import { buscarFuente, buscarReceta, criterios, fotos, fuentes, minutosTotales, perfil, recetas } from '../catalogo/datos.ts';
+import { buscarReceta, criterios, fotos, fuentes, minutosTotales, perfil, recetas } from '../catalogo/datos.ts';
 import type { BloqueGuia, FuncionId, FuncionPerfil } from '../catalogo/tipos.ts';
 import { Cabecera, Titular } from '../componentes/Cabecera.tsx';
 import { Icono } from '../componentes/Icono.tsx';
@@ -13,7 +13,6 @@ import maxCrisp from '../recursos/freidora/max-crisp.webp';
 import prove from '../recursos/freidora/prove.webp';
 import recrisp from '../recursos/freidora/recrisp.webp';
 import roast from '../recursos/freidora/roast.webp';
-import { SIN_CONEXION, useAlmacen } from '../util/almacen.ts';
 import { useTitulo } from '../util/hooks.ts';
 import { minutosTexto } from '../util/texto.ts';
 
@@ -307,10 +306,8 @@ function Cuidados() {
 
 export function MiFreidora() {
   useTitulo('Mi freidora');
-  const [sinConexion] = useAlmacen(SIN_CONEXION);
   const [indice, setIndice] = useState(0);
   const pestanas = useRef<(HTMLButtonElement | null)[]>([]);
-  const manual = buscarFuente('ninja-guia-dd10x');
   const apartado = APARTADOS[indice];
 
   const alPulsarTecla = (e: React.KeyboardEvent) => {
@@ -345,12 +342,10 @@ export function MiFreidora() {
       </div>
       <div className="freidora-modelo">
         <p>{perfil.modelo.replace(/ DD\w+$/, '')}</p>
-        {manual && (
-          <a href={manual.url} target="_blank" rel="noreferrer">
-            <Icono nombre="manual" tamano={20} grosor={1.8} />
-            Manual
-          </a>
-        )}
+        <a href="#/manual">
+          <Icono nombre="manual" tamano={20} grosor={1.8} />
+          Manual
+        </a>
       </div>
 
       <VisorFreidora modelo={perfil.modelo} cajones={apartado.cajones} />
@@ -379,14 +374,6 @@ export function MiFreidora() {
         {apartado.id === 'funciones' ? <Funciones /> : apartado.id === 'zonas' ? <DosZonas /> : <Cuidados />}
       </section>
 
-      <p className="texto-secundario pie-app">
-        {sinConexion
-          ? 'Guardada en este dispositivo: funciona sin conexión.'
-          : 'Se guarda para usarla sin conexión la primera vez que se abre con internet.'}{' '}
-        <span className="cifras" data-sello>
-          Versión {__SELLO__}
-        </span>
-      </p>
     </div>
   );
 }

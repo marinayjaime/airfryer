@@ -501,7 +501,7 @@ button {
 
   /* La marca y «Mi freidora» ya están en la barra superior. */
   .cabecera .marca,
-  .cabecera-accion > a[href='#/mi-freidora'] {
+  .cabecera-accion > a[aria-label='Mi freidora'] {
     display: none;
   }
 
@@ -2349,7 +2349,7 @@ details[open] > summary::after {
   background: var(--fondo);
 }
 
-.visor > img,
+.visor-escena > img,
 .visor-lienzo {
   position: absolute;
   inset: 0;
@@ -2357,7 +2357,7 @@ details[open] > summary::after {
   height: 100%;
 }
 
-.visor > img {
+.visor-escena > img {
   object-fit: contain;
   object-position: 50% 0;
 }
@@ -2380,7 +2380,7 @@ details[open] > summary::after {
   border-radius: var(--radio);
 }
 
-.visor[data-estado='listo'] > img {
+.visor[data-estado='listo'] .visor-escena > img {
   visibility: hidden;
 }
 
@@ -2388,22 +2388,13 @@ details[open] > summary::after {
   opacity: 1;
 }
 
-.visor-controles {
-  position: relative;
-  display: flex;
-  justify-content: center;
-  gap: 8px;
-  margin: 2px 0 14px;
-}
-
-.visor-controles button {
+.visor-zonas button,
+.visor-restablecer {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  gap: 7px;
   min-width: 44px;
   min-height: 44px;
-  padding: 0 14px;
   border: 0;
   border-radius: 22px;
   background: var(--superficie-2);
@@ -2413,13 +2404,11 @@ details[open] > summary::after {
   white-space: nowrap;
 }
 
-.visor-controles button[aria-label] {
-  padding: 0;
-}
-
-.visor-controles .visor-control-activo {
-  background: var(--acento-suave);
-  color: var(--acento-fuerte);
+/* Solo aparece cuando hay algo que recolocar. */
+.visor-restablecer {
+  position: absolute;
+  right: calc(var(--margen) + var(--seguro-der));
+  bottom: 4px;
 }
 
 /* Control por zona: visible al llegar con el teclado. */
@@ -2433,7 +2422,8 @@ details[open] > summary::after {
 
 .visor-zonas:focus-within {
   position: absolute;
-  bottom: calc(100% + 6px);
+  bottom: 4px;
+  left: 50%;
   z-index: 2;
   display: flex;
   gap: 8px;
@@ -2441,6 +2431,15 @@ details[open] > summary::after {
   border-radius: 26px;
   background: var(--fondo);
   box-shadow: var(--sombra);
+  translate: -50%;
+}
+
+.visor-zonas button {
+  padding: 0 14px;
+}
+
+.freidora .segmentos {
+  margin-top: 12px;
 }
 
 .segmentos {
@@ -2481,8 +2480,20 @@ details[open] > summary::after {
   letter-spacing: -0.05em;
 }
 
-.freidora .pie-app {
-  margin-top: 28px;
+/* Manual: una página impresa por imagen, blanca también en oscuro. */
+.manual-paginas {
+  display: grid;
+  gap: 12px;
+  margin: 16px calc(8px - var(--margen)) 0;
+}
+
+.manual-paginas img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid var(--linea);
+  border-radius: 8px;
+  background: #ffffff;
 }
 
 .funciones {
@@ -2588,10 +2599,6 @@ details[open] > summary::after {
 }
 
 @media (max-width: 355px) {
-  .visor-controles button {
-    padding: 0 10px;
-  }
-
   .funcion-nombre {
     font-size: 1.1875rem;
   }
@@ -2662,11 +2669,6 @@ details[open] > summary::after {
   flex-direction: column;
   gap: 12px;
   font-size: 0.9375rem;
-}
-
-.pie-app {
-  margin-top: 8px;
-  font-size: 0.875rem;
 }
 
 /* --- Avisos de la app ----------------------------------------------------- */

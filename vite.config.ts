@@ -11,7 +11,7 @@ export default defineConfig(({ command, isPreview }) => {
   return {
     base,
     define: {
-      // Sello de compilación que se muestra en «Mi freidora».
+      // Sello de compilación para comprobar qué versión está publicada (`data-version` en <html>).
       __SELLO__: JSON.stringify(process.env.SELLO ?? new Date().toISOString().slice(0, 16).replace('T', ' ') + ' UTC'),
     },
     plugins: [
@@ -42,7 +42,7 @@ export default defineConfig(({ command, isPreview }) => {
         },
         workbox: {
           // Se precargan código (también el visor 3D), estilos, catálogo (va dentro del JS), iconos,
-          // ingredientes del selector e imágenes de «Mi freidora».
+          // ingredientes del selector, imágenes de «Mi freidora» y manual.
           globPatterns: ['**/*.{js,css,html,ico,webmanifest}', 'icons/*.png', 'ingredientes/*.webp', 'assets/*.webp'],
           globIgnores: ['fotos/**'],
           navigateFallback: 'index.html',

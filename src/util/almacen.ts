@@ -154,10 +154,3 @@ export const PREFERENCIAS: Definicion<Preferencias> = {
   porDefecto: { sonido: false, pantallaEncendida: false },
   sanear: sanearPreferencias,
 };
-
-/** Si la app ya está guardada y funciona sin conexión. */
-export const SIN_CONEXION: Definicion<boolean> = {
-  clave: 'lista-sin-conexion',
-  porDefecto: false,
-  sanear: (v) => v === true,
-};

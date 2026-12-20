@@ -1,17 +1,14 @@
-// Registro del service worker y aviso de versión nueva. Que la app ya funciona
-// sin conexión se anota sin avisar: se consulta en «Mi freidora».
+// Registro del service worker y aviso de versión nueva.
 // Una actualización nunca se aplica con una cocción en marcha.
 
-import { useEffect } from 'react';
 import { useRegisterSW } from 'virtual:pwa-register/react';
 import { cocinando } from '../cocina/sesion.ts';
-import { SESION, SIN_CONEXION, escribir, useAlmacen } from '../util/almacen.ts';
+import { SESION, useAlmacen } from '../util/almacen.ts';
 
 export function EstadoPWA() {
   const [sesion] = useAlmacen(SESION);
   const {
     needRefresh: [hayActualizacion, setHayActualizacion],
-    offlineReady: [lista],
     updateServiceWorker,
   } = useRegisterSW({
     onRegisteredSW(_url, registro) {
@@ -22,10 +19,6 @@ export function EstadoPWA() {
       });
     },
   });
-
-  useEffect(() => {
-    if (lista) escribir(SIN_CONEXION, true);
-  }, [lista]);
 
   const enCocina = cocinando(sesion);
 

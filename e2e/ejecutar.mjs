@@ -122,6 +122,13 @@ async function hastaElReloj(pagina) {
 
 /** «Mi freidora» con el primer fotograma 3D ya dibujado. */
 const visorListo = (pagina) => pagina.locator(".visor[data-estado='listo'] canvas").waitFor({ timeout: 30_000 });
+/** Páginas del manual que se ven de verdad. */
+const paginasManual = (pagina) =>
+  pagina.locator('.manual-paginas img').evaluateAll(async (imagenes) => {
+    for (const i of imagenes) i.loading = 'eager';
+    await Promise.allSettled(imagenes.map((i) => i.decode()));
+    return imagenes.filter((i) => i.naturalWidth > 0).length;
+  });
 const fotosRotas = (pagina) =>
   pagina.locator('.funcion-foto img').evaluateAll(async (imagenes) => {
     await Promise.allSettled(imagenes.map((i) => i.decode()));
@@ -130,9 +137,13 @@ const fotosRotas = (pagina) =>
 
 /** Espera a que la app quede guardada en el dispositivo; no se anuncia en pantalla. */
 async function listaSinConexion(pagina) {
-  await pagina.waitForFunction(() => localStorage.getItem('alpunto.v1.lista-sin-conexion') === 'true', null, {
-    timeout: 20_000,
-  });
+  // El service worker solo queda activo cuando ya ha guardado todo.
+  await pagina.evaluate(() => navigator.serviceWorker.ready);
+  await pagina.waitForFunction(
+    async () => (await navigator.serviceWorker.getRegistration())?.active?.state === 'activated',
+    null,
+    { timeout: 20_000 },
+  );
   afirmar((await pagina.locator('.aviso-app').count()) === 0, 'sale un aviso al abrir la app');
 }
 
@@ -800,8 +811,17 @@ async function recorrer(nombreMotor) {
     const barra = await pagina.locator('.nav').boundingBox();
     afirmar(barra.y - foto.y > foto.height * 0.7, `la primera fila queda tapada (${foto.y} de ${barra.y})`);
     afirmar((await fotosRotas(pagina)) === 0, 'faltan fotos de funciones');
-    const manual = pagina.getByRole('link', { name: 'Manual' });
-    afirmar(/#page=21$/.test(await manual.getAttribute('href')), 'el enlace del manual no es el del catálogo');
+    afirmar(!/sin conexión|Versión/.test(await pagina.locator('#contenido').innerText()), 'vuelve el pie con la versión');
+    // Manual: solo las 13 páginas en español, y la equis vuelve aquí.
+    await pagina.getByRole('link', { name: 'Manual' }).click();
+    await pagina.getByRole('heading', { name: 'El manual' }).waitFor();
+    afirmar((await paginasManual(pagina)) === 13, 'faltan páginas del manual');
+    afirmar((await desborde(pagina)) <= 0, 'el manual desborda');
+    await pagina.setViewportSize({ width: 1280, height: 800 });
+    afirmar(await pagina.getByRole('link', { name: 'Cerrar y volver a Mi freidora' }).isVisible(), 'en escritorio no se puede cerrar el manual');
+    await pagina.setViewportSize({ width: 390, height: 800 });
+    await pagina.getByRole('link', { name: 'Cerrar y volver a Mi freidora' }).click();
+    await visorListo(pagina);
     const perfil = JSON.parse(readFileSync(join(raiz, 'catalogo', 'perfil-freidora.json'), 'utf8'));
     const orden = ['Air Fry', 'Roast', 'Bake', 'Dehydrate', 'Max Crisp', 'Recrisp', 'Keep Warm', 'Prove'];
     afirmar(
@@ -876,14 +896,9 @@ async function recorrer(nombreMotor) {
       await pagina.waitForTimeout(150);
       return (await lienzo.screenshot()).toString('base64');
     };
-    const inicial = await foto();
-    await boton('Girar').click();
-    afirmar((await foto()) !== inicial, 'Girar no mueve la freidora');
-    await boton('Restablecer vista').click();
-    await boton('Abrir cajones').click();
-    await quedan(true, true, 'Abrir cajones no saca los dos');
-    await boton('Cerrar cajones').click();
-    await quedan(false, false, 'Cerrar cajones no los recoge');
+    const restablecer = boton('Restablecer vista');
+    afirmar((await pagina.locator('.visor button:visible').count()) <= 2, 'sobran botones en el visor');
+    afirmar((await restablecer.count()) === 0, 'ofrece restablecer sin haber movido nada');
     // Toque en cada recipiente; el contrario no se mueve.
     const caja = await lienzo.boundingBox();
     for (const [n, x] of [
@@ -896,6 +911,15 @@ async function recorrer(nombreMotor) {
       await quedan(false, false, 'Restablecer no recoge los recipientes');
       await foto(); // un fotograma ya con todo en su sitio, que es lo que se toca
     }
+    // Arrastrar gira y ofrece volver a la vista de partida.
+    const inicial = await foto();
+    await pagina.mouse.move(caja.x + 250, caja.y + 80);
+    await pagina.mouse.down();
+    await pagina.mouse.move(caja.x + 130, caja.y + 80, { steps: 4 });
+    await pagina.mouse.up();
+    afirmar((await foto()) !== inicial, 'arrastrar no gira la freidora');
+    await restablecer.click();
+    await restablecer.waitFor({ state: 'detached' });
     // Teclado: flechas, Inicio y un control por zona.
     await lienzo.focus();
     const quieta = await foto();
@@ -947,7 +971,7 @@ async function recorrer(nombreMotor) {
       const imagen = pagina.getByRole('img', { name: /Ninja CRISPi DualZone/ });
       await imagen.waitFor();
       afirmar(await imagen.evaluate((i) => i.decode().then(() => i.naturalWidth > 0)), `${caso}: no se ve la foto`);
-      afirmar((await pagina.locator('.visor-controles, .visor canvas').count()) === 0, `${caso}: quedan controles sin visor`);
+      afirmar((await pagina.locator('.visor button, .visor canvas').count()) === 0, `${caso}: quedan controles sin visor`);
       await pagina.getByRole('tab', { name: 'Cuidados' }).click();
       await pagina.getByRole('heading', { name: 'Cuidados' }).waitFor();
       afirmar(fallos.length === 0, `${caso}: ${fallos.join('; ')}`);
@@ -978,11 +1002,12 @@ async function recorrer(nombreMotor) {
     await pagina.reload();
     await pagina.locator('.estado', { hasText: 'Cocinando' }).waitFor();
     await pagina.goto(`${BASE}#/mi-freidora`);
-    await pagina.getByText('funciona sin conexión').waitFor();
     // El visor 3D, su textura y las fotos de las funciones también están guardados.
     await pagina.reload();
     await visorListo(pagina);
     afirmar((await fotosRotas(pagina)) === 0, 'faltan fotos de funciones sin conexión');
+    await ir(pagina, '#/manual');
+    afirmar((await paginasManual(pagina)) === 13, 'el manual no está guardado');
     await contexto.setOffline(false);
     await contexto.close();
   });
@@ -991,7 +1016,7 @@ async function recorrer(nombreMotor) {
     compilar('prueba-A');
     const { contexto, pagina } = await abrir(navegador, { serviceWorkers: 'allow' });
     await ir(pagina, '#/mi-freidora');
-    await pagina.locator('[data-sello]', { hasText: 'prueba-A' }).waitFor();
+    await pagina.locator('html[data-version="prueba-A"]').waitFor();
     await pagina.evaluate(() => navigator.serviceWorker.ready);
     await listaSinConexion(pagina);
     // Segunda visita: la página ya está controlada por el service worker.
@@ -1017,7 +1042,7 @@ async function recorrer(nombreMotor) {
     ]);
     await pagina.locator('#contenido h1').first().waitFor();
     await pagina.goto(`${BASE}#/mi-freidora`);
-    await pagina.locator('[data-sello]', { hasText: 'prueba-B' }).waitFor({ timeout: 20_000 });
+    await pagina.locator('html[data-version="prueba-B"]').waitFor({ timeout: 20_000 });
     await contexto.close();
   });
 
