@@ -2,7 +2,7 @@
 
 Recetario en español para cocinar con la **Ninja CRISPi DualZone DD102EU** (dos recipientes de vidrio de 3,8 L). Es una aplicación web instalable (PWA) que funciona sin conexión, sin cuentas y sin servidor: todo lo que guardas se queda en tu dispositivo.
 
-- **107 recetas** para dos, repartidas en siete categorías, y **20 menús de dos zonas** que combinan dos recetas del catálogo con cantidades y pasos propios.
+- **108 recetas** para dos, repartidas en siete categorías, y **20 menús de dos zonas** que combinan dos recetas del catálogo con cantidades y pasos propios.
 - **«¿Qué tienes en casa?»**: eliges un ingrediente (pollo, patata, salmón o brócoli) y ves las recetas y menús que lo llevan de verdad, ordenados por tiempo. La búsqueda por nombre o ingrediente ignora mayúsculas y tildes, y los filtros de categoría, tiempo, zonas y dieta se abren desde el botón de la cabecera. Todo queda en la dirección, así que el estado se puede compartir: `#/recetas?ingrediente=pollo&orden=tiempo`.
 - **Raciones ajustables** con explicación del reparto: un recipiente, los dos con Match Cook o varias tandas. El tiempo y la temperatura nunca se multiplican.
 - **Modo cocina** con pasos grandes y un recordatorio de tiempos por zona, pensado para Smart Finish.

@@ -275,10 +275,10 @@ export const CATEGORIAS: { id: CategoriaId; nombre: string; corto: string; objet
   { id: 'carnes', nombre: 'Otras carnes', corto: 'Carnes', objetivo: 14 },
   { id: 'pescado-marisco', nombre: 'Pescado y marisco', corto: 'Pescado', objetivo: 16 },
   { id: 'verduras-guarniciones', nombre: 'Verduras y guarniciones', corto: 'Verduras', objetivo: 20 },
-  { id: 'vegetarianas', nombre: 'Vegetarianas de plato principal', corto: 'Vegetarianas', objetivo: 15 },
+  { id: 'vegetarianas', nombre: 'Vegetarianas de plato principal', corto: 'Vegetarianas', objetivo: 16 },
   { id: 'picoteo-congelados', nombre: 'Picoteo y congelados', corto: 'Picoteo', objetivo: 12 },
   { id: 'postres-desayunos', nombre: 'Postres y desayunos', corto: 'Postres', objetivo: 14 },
 ];
 
-export const OBJETIVO_RECETAS = 107;
+export const OBJETIVO_RECETAS = 108;
 export const OBJETIVO_MENUS = 20;

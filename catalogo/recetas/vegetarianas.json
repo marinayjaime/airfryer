@@ -2090,5 +2090,204 @@
     ],
     "verificacion": "orientativa",
     "foto": "triangulos-de-espinacas-y-feta"
+  },
+  {
+    "id": "VG16",
+    "slug": "fajitas-de-portobello",
+    "titulo": "Fajitas de portobello y pimientos",
+    "descripcion": "Tiras de portobello, pimiento y cebolla morada asadas con lima, orégano y pimentón, servidas en tortillas de trigo con aguacate. Todo se hace en un solo recipiente.",
+    "categoria": "vegetarianas",
+    "etiquetas": [
+      "especiado",
+      "para-compartir"
+    ],
+    "raciones": {
+      "base": 2,
+      "min": 1,
+      "max": 4,
+      "maxPorZona": 2,
+      "reparto": "En un recipiente caben las verduras de dos raciones, unos 550 g. Para 3 o 4, repártelas entre los dos recipientes y usa Match Cook con los mismos ajustes."
+    },
+    "preparacionMin": 15,
+    "ingredientes": [
+      {
+        "nombre": "Champiñones portobello",
+        "cantidad": 2,
+        "unidad": "ud",
+        "escalable": true,
+        "nota": "grandes, sin tallo, en tiras de algo más de medio centímetro",
+        "formas": [
+          "Champiñón portobello",
+          "Champiñones portobello"
+        ]
+      },
+      {
+        "nombre": "Pimiento rojo",
+        "cantidad": 1,
+        "unidad": "ud",
+        "escalable": true,
+        "nota": "en tiras finas",
+        "formas": [
+          "Pimiento rojo",
+          "Pimientos rojos"
+        ]
+      },
+      {
+        "nombre": "Pimiento amarillo",
+        "cantidad": 1,
+        "unidad": "ud",
+        "escalable": true,
+        "nota": "o verde, en tiras finas",
+        "formas": [
+          "Pimiento amarillo",
+          "Pimientos amarillos"
+        ]
+      },
+      {
+        "nombre": "Cebolla morada",
+        "cantidad": 0.5,
+        "unidad": "ud",
+        "escalable": true,
+        "nota": "en tiras",
+        "formas": [
+          "Cebolla morada",
+          "Cebollas moradas"
+        ]
+      },
+      {
+        "nombre": "Ajo",
+        "cantidad": 2,
+        "unidad": "ud",
+        "escalable": true,
+        "nota": "picados",
+        "formas": [
+          "Diente de ajo",
+          "Dientes de ajo"
+        ]
+      },
+      {
+        "nombre": "Aceite de oliva virgen extra",
+        "cantidad": 30,
+        "unidad": "ml",
+        "escalable": true
+      },
+      {
+        "nombre": "Zumo de lima",
+        "cantidad": 30,
+        "unidad": "ml",
+        "escalable": true,
+        "nota": "una lima; o limón"
+      },
+      {
+        "nombre": "Orégano seco",
+        "cantidad": 5,
+        "unidad": "ml",
+        "escalable": true
+      },
+      {
+        "nombre": "Pimentón dulce",
+        "cantidad": 5,
+        "unidad": "ml",
+        "escalable": true,
+        "nota": "o ahumado"
+      },
+      {
+        "nombre": "Comino molido",
+        "cantidad": 2.5,
+        "unidad": "ml",
+        "escalable": true
+      },
+      {
+        "nombre": "Sal",
+        "cantidad": null,
+        "unidad": null,
+        "escalable": false,
+        "nota": "al gusto"
+      },
+      {
+        "nombre": "Tortillas de trigo",
+        "cantidad": 4,
+        "unidad": "ud",
+        "escalable": true,
+        "nota": "de unos 20 cm",
+        "formas": [
+          "Tortilla de trigo",
+          "Tortillas de trigo"
+        ]
+      },
+      {
+        "nombre": "Aguacate",
+        "cantidad": 1,
+        "unidad": "ud",
+        "escalable": true,
+        "nota": "maduro, chafado con un tenedor y una pizca de sal",
+        "formas": [
+          "Aguacate",
+          "Aguacates"
+        ]
+      },
+      {
+        "nombre": "Cilantro fresco",
+        "cantidad": null,
+        "unidad": null,
+        "escalable": false,
+        "nota": "unas hojas para servir, opcional"
+      }
+    ],
+    "preparacion": [
+      "Limpia los portobellos con papel húmedo, sin mojarlos, quítales el tallo y córtalos en tiras de algo más de medio centímetro. Corta los pimientos y la cebolla en tiras finas.",
+      "Mézclalo todo en un bol grande con el aceite, el zumo de lima, el ajo, el orégano, el pimentón, el comino y sal.",
+      "Coloca la rejilla en el recipiente y reparte las verduras lo más extendidas que puedas."
+    ],
+    "coccion": {
+      "rejilla": true,
+      "carga": {
+        "pesoPorZonaG": 550,
+        "grosorCm": null,
+        "colocacion": "Tiras de verdura repartidas sobre la rejilla; se montan algo, por eso se remueven a mitad."
+      },
+      "fases": [
+        {
+          "funcion": "air-fry",
+          "temperaturaC": 200,
+          "minutos": 14,
+          "revisarDesdeMin": 12,
+          "avisos": [
+            {
+              "minuto": 7,
+              "accion": "remover",
+              "texto": "Remueve las verduras con unas pinzas, subiendo las de abajo."
+            }
+          ]
+        }
+      ]
+    },
+    "final": [
+      "Calienta las tortillas 20 segundos en el microondas o un momento en una sartén sin aceite.",
+      "Unta cada tortilla con el aguacate chafado, reparte las verduras encima y termina con el cilantro."
+    ],
+    "criterio": {
+      "tipo": "vegetales",
+      "senal": "El pimiento está tierno y con los bordes tostados, la cebolla transparente y el portobello dorado y jugoso."
+    },
+    "referencias": [
+      {
+        "fuente": "cosori-recetario-lite",
+        "dato": "Fajitas de champiñones para 2 raciones en una cesta de 3,8 L: 2 portobellos en tiras de 6 mm, 2 pimientos y media cebolla morada en rodajas finas, con 30 ml de aceite, lima y especias: función Veggies a 210 °C, 10 min con precalentado, removiendo a mitad.",
+        "adaptacion": "Misma cantidad y mismo corte. Air Fry llega a 200 °C en nuestra freidora y no se precalienta: bajamos 10 °C, programamos 14 min y revisamos desde el 12. Sin jalapeño y con comino en lugar de cilantro molido."
+      },
+      {
+        "fuente": "ninja-qsg-af300",
+        "dato": "Receta de la guía: una cebolla y dos pimientos en tiras finas con 1 cda de aceite, Air Fry 200 °C, 16 min, agitando dos veces.",
+        "adaptacion": "Sirve de contraste para el tiempo sin precalentar: nos quedamos entre los 10 min de una referencia y los 16 de la otra."
+      },
+      {
+        "fuente": "aesan-2021-004",
+        "dato": "Vegetales cocinados: 70 °C durante 2 minutos en el centro.",
+        "adaptacion": "Sin cambios."
+      }
+    ],
+    "verificacion": "orientativa",
+    "foto": "fajitas-de-portobello"
   }
 ]
