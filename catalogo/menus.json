@@ -1024,181 +1024,6 @@
     "foto": "bacalao-al-pimenton"
   },
   {
-    "id": "M14",
-    "slug": "tofu-crujiente-con-brocoli",
-    "titulo": "Tofu crujiente con brócoli al ajo",
-    "descripcion": "Dados de tofu crujientes bañados en soja, miel y sésamo, con brócoli de puntas tostadas y ajo dorado. Con arroz blanco cocido aparte, cena resuelta.",
-    "raciones": 2,
-    "estrategia": "smart-finish",
-    "preparacionMin": 20,
-    "zonas": [
-      {
-        "zona": 1,
-        "receta": "tofu-crujiente",
-        "plato": "Tofu crujiente",
-        "cantidad": "400 g de tofu firme, prensado y seco, en dados de 2,5 cm rebozados en maicena",
-        "pesoG": 400,
-        "funcion": "air-fry",
-        "temperaturaC": 200,
-        "minutos": 20,
-        "avisos": [
-          {
-            "minuto": 5,
-            "accion": "remover",
-            "texto": "Sacude el recipiente del tofu para despegar y mover los dados."
-          },
-          {
-            "minuto": 13,
-            "accion": "remover",
-            "texto": "Vuelve a sacudir el recipiente del tofu para que se dore por todas las caras."
-          }
-        ],
-        "modificaciones": "Sin cambios respecto a la receta individual."
-      },
-      {
-        "zona": 2,
-        "receta": "brocoli-al-ajo",
-        "plato": "Brócoli al ajo",
-        "cantidad": "350 g de brócoli en ramilletes de 2,5 cm; 2 dientes de ajo laminados aparte, para añadir a media cocción",
-        "pesoG": 350,
-        "funcion": "air-fry",
-        "temperaturaC": 200,
-        "minutos": 9,
-        "avisos": [
-          {
-            "minuto": 5,
-            "accion": "remover",
-            "texto": "Remueve el brócoli y reparte el ajo laminado por encima."
-          }
-        ],
-        "modificaciones": "Sin cambios respecto a la receta individual."
-      }
-    ],
-    "preparacion": [
-      "Empieza por el tofu: envuelve el bloque de 400 g en papel de cocina y ponle peso encima 10 minutos para que suelte agua.",
-      "Mientras, corta 350 g de brócoli en ramilletes de unos 2,5 cm, lávalos y sécalos bien. Lamina 2 dientes de ajo, úntalos con unas gotas de aceite y resérvalos a temperatura ambiente: se añaden a media cocción para que no se quemen. Mezcla el brócoli con 15 ml de aceite de oliva, sal y pimienta.",
-      "Prepara la salsa aparte, en un cazo pequeño: hierve 30 ml de salsa de soja con 15 ml de miel y 1 diente pequeño de ajo rallado 1 o 2 minutos a fuego medio, removiendo, hasta que espese un poco y brille. Así el ajo pierde fuerza y la salsa se agarra al tofu. Pásala a un bol grande y déjala a temperatura ambiente: es la salsa del final.",
-      "Seca bien el tofu, córtalo en dados de 2,5 cm y rebózalos en 16 g de maicena hasta que queden cubiertos por todas las caras. Sacude el exceso.",
-      "Coloca la rejilla en el recipiente de la zona 1, reparte el tofu en una capa, sin amontonar, y pulverízalo con aceite, 3 o 4 pulverizaciones.",
-      "Coloca la rejilla en el recipiente de la zona 2 y reparte los ramilletes en una capa, con algo de hueco entre ellos."
-    ],
-    "final": [
-      "El tofu está cuando los dados se ven dorados, con la superficie seca y crujiente. El brócoli, cuando las puntas están tostadas, el tallo sigue verde y se pincha con facilidad, y el ajo está dorado, no oscuro.",
-      "Si a uno de los dos le falta, añade 2 o 3 minutos solo en esa zona con Time o «+1 min» y saca ya el otro recipiente.",
-      "Pasa el tofu caliente al bol de la salsa y mézclalo, fuera del recipiente, hasta que quede brillante. Termina con 10 g de sésamo tostado y 1 cebolleta en aros finos.",
-      "Sirve el brócoli al lado, con el ajo y 15 ml de zumo de limón por encima."
-    ],
-    "referencias": [
-      {
-        "fuente": "ninja-qsg-af300",
-        "dato": "Receta de la guía: 400 g de tofu firme en dados de 2,5 cm con maicena, Air Fry 200 °C, 20 min, agitando a los 5 y a los 13 min. Tabla Air Fry: 400 g de brócoli en ramilletes de 2,5 cm por zona, 200 °C, 9 min.",
-        "adaptacion": "Ajustes de las recetas individuales, con 350 g de brócoli y el ajo añadido al remover. La guía acompaña el tofu con verduras congeladas; aquí va con brócoli fresco, y la salsa de soja, miel y ajo se reduce antes en un cazo y se mezcla fuera del recipiente."
-      },
-      {
-        "fuente": "ninja-guia-dd10x",
-        "dato": "Pasos de Smart Finish de la guía del DD102EU: cada zona se programa con su función, temperatura y tiempo, y la más corta espera en HOLD hasta que a las dos les queda el mismo tiempo.",
-        "adaptacion": "Sin cambios en los pasos. El tofu arranca primero y el brócoli espera 11 minutos en HOLD."
-      },
-      {
-        "fuente": "aesan-2021-004",
-        "dato": "Vegetales cocinados: 70 °C durante 2 minutos en el centro.",
-        "adaptacion": "Sin cambios."
-      }
-    ],
-    "verificacion": "orientativa",
-    "foto": "tofu-crujiente"
-  },
-  {
-    "id": "M15",
-    "slug": "garbanzos-con-coliflor-crujiente",
-    "titulo": "Garbanzos especiados con coliflor crujiente",
-    "descripcion": "Garbanzos de bote tostados hasta que crujen y coliflor con pimentón, los dos con los mismos ajustes. Se juntan en un bol sobre yogur, con pepino y tomate.",
-    "raciones": 2,
-    "estrategia": "match-cook",
-    "preparacionMin": 15,
-    "zonas": [
-      {
-        "zona": 1,
-        "receta": "garbanzos-especiados",
-        "plato": "Garbanzos especiados",
-        "cantidad": "Un bote de 400 g de garbanzos cocidos (unos 240 g escurridos), enjuagados y muy bien secos",
-        "pesoG": 240,
-        "funcion": "air-fry",
-        "temperaturaC": 200,
-        "minutos": 18,
-        "avisos": [
-          {
-            "minuto": 9,
-            "accion": "remover",
-            "texto": "Sacude el recipiente de los garbanzos o remuévelos con una cuchara de madera."
-          }
-        ],
-        "modificaciones": "Sin cambios respecto a la receta individual."
-      },
-      {
-        "zona": 2,
-        "receta": "coliflor-crujiente",
-        "plato": "Coliflor crujiente",
-        "cantidad": "400 g de coliflor en ramilletes de 2,5 cm",
-        "pesoG": 400,
-        "funcion": "air-fry",
-        "temperaturaC": 200,
-        "minutos": 18,
-        "avisos": [
-          {
-            "minuto": 9,
-            "accion": "remover",
-            "texto": "Remueve los ramilletes de coliflor con una espátula o sacude su recipiente."
-          },
-          {
-            "minuto": 13,
-            "accion": "remover",
-            "texto": "Reparte el pimentón con su aceite sobre los ramilletes de coliflor y remueve otra vez."
-          }
-        ],
-        "modificaciones": "Sin cambios respecto a la receta individual."
-      }
-    ],
-    "preparacion": [
-      "Escurre un bote de 400 g de garbanzos cocidos (unos 240 g escurridos), enjuágalos y sécalos muy bien con un paño limpio o papel de cocina: cuanto más secos, más crujientes. Retira las pieles que se suelten.",
-      "Mézclalos en un bol con 10 ml de aceite de oliva, 5 ml de pimentón ahumado, 5 ml de comino molido, 2,5 ml de ajo en polvo y una pizca de sal.",
-      "Separa 400 g de coliflor en ramilletes de unos 2,5 cm y parte por la mitad los más grandes. Lávalos y sécalos muy bien: mojados no se tuestan. Mézclalos en otro bol con casi todo el aceite (20 ml en total), 5 ml de ajo en polvo, sal y pimienta. Mezcla 5 ml de pimentón dulce con el resto del aceite en un cuenco pequeño y resérvalo: entra casi al final para que no amargue.",
-      "Coloca la rejilla en el recipiente de la zona 1 y extiende los garbanzos en una capa lo más suelta posible.",
-      "Coloca la rejilla en el recipiente de la zona 2 y reparte la coliflor en una capa nivelada, con algo de hueco entre los ramilletes.",
-      "Corta en dados 1 pepino pequeño y 2 tomates medianos para los boles."
-    ],
-    "final": [
-      "Los garbanzos están cuando se ven dorados y secos, alguno se ha abierto y crujen al morderlos. La coliflor, cuando los bordes están bien tostados y el tallo se atraviesa con un cuchillo sin esfuerzo.",
-      "Si a los garbanzos les falta crujiente o a la coliflor tostado, añade 1 o 2 minutos solo en esa zona con Time o «+1 min» y saca ya el otro recipiente.",
-      "Pasa los garbanzos a un plato y déjalos 2 minutos: terminan de endurecerse al templarse. Aliña la coliflor con 15 ml de zumo de limón.",
-      "Reparte 250 g de yogur natural en dos boles, añade el pepino y el tomate y corona con la coliflor y los garbanzos recién hechos."
-    ],
-    "referencias": [
-      {
-        "fuente": "ninja-qsg-af300",
-        "dato": "Tabla Air Fry: 600 g de coliflor en ramilletes de 2,5 cm por zona, 2 cda de aceite, 200 °C, 15–20 min.",
-        "adaptacion": "Cargamos 400 g de coliflor con 20 ml de aceite y programamos 18 min, como en la receta individual; el pimentón entra en el minuto 13 para que no amargue. Coincide con los ajustes de los garbanzos."
-      },
-      {
-        "fuente": "bbcgf-garbanzos",
-        "dato": "Una lata de 400 g de garbanzos escurrida, con media cucharada de aceite y especias: 200 °C, 15–20 min, con la freidora ya caliente.",
-        "adaptacion": "El mismo bote de 400 g que la fuente, unos 240 g escurridos. Sin precalentar: 18 min, en la parte alta del intervalo, removiendo a mitad, con 10 ml de aceite y aliño propio."
-      },
-      {
-        "fuente": "ninja-guia-dd10x",
-        "dato": "Pasos de Match Cook de la guía del DD102EU: se programa la zona 1 y Match Cook copia función, temperatura y tiempo en la zona 2.",
-        "adaptacion": "Sin cambios en los pasos. La guía lo plantea para repartir una tanda grande; aquí cada recipiente lleva un plato distinto que pide los mismos ajustes."
-      },
-      {
-        "fuente": "aesan-2021-004",
-        "dato": "Vegetales cocinados: 70 °C durante 2 minutos en el centro.",
-        "adaptacion": "Sin cambios."
-      }
-    ],
-    "verificacion": "orientativa",
-    "foto": "garbanzos-especiados"
-  },
-  {
     "id": "M16",
     "slug": "pollo-a-la-mostaza-con-calabaza-asada",
     "titulo": "Pollo con mostaza y miel y calabaza asada",
@@ -1522,87 +1347,246 @@
     "foto": "lubina-al-limon"
   },
   {
-    "id": "M20",
-    "slug": "falafel-con-coliflor-asada",
-    "titulo": "Falafel con coliflor asada y tahini",
-    "descripcion": "Falafel de garbanzos y coliflor tostada con comino y pimentón, para rellenar pan de pita con salsa de tahini y yogur. Cena vegetariana completa; la coliflor empieza cinco minutos antes.",
+    "id": "M22",
+    "slug": "varitas-de-merluza-con-patatas-baby",
+    "titulo": "Varitas de merluza con patatas baby",
+    "descripcion": "Varitas de merluza empanadas en casa y patatas baby asadas con limón, tomillo y ajo. Un limón da para las dos zonas: zumo y ralladura para las patatas, gajos para el pescado.",
     "raciones": 2,
     "estrategia": "smart-finish",
     "preparacionMin": 20,
     "zonas": [
       {
         "zona": 1,
-        "receta": "falafel",
-        "plato": "Falafel",
-        "cantidad": "8 falafel de unos 2 cm de grosor, hechos con 240 g de garbanzos cocidos escurridos",
+        "receta": "varitas-de-merluza-caseras",
+        "plato": "Varitas de merluza",
+        "cantidad": "300 g de merluza sin piel ni espinas, en tiras de 2,5 × 10 cm, empanadas con harina, huevo y pan rallado al pimentón",
         "pesoG": 300,
-        "funcion": "bake",
+        "funcion": "air-fry",
         "temperaturaC": 200,
-        "minutos": 13,
+        "minutos": 15,
         "avisos": [
           {
-            "minuto": 7,
+            "minuto": 8,
             "accion": "voltear",
-            "texto": "Da la vuelta a los falafel con cuidado, con una espátula."
+            "texto": "Da la vuelta a las varitas de merluza con unas pinzas y pulverízalas con aceite."
           }
         ],
         "modificaciones": "Sin cambios respecto a la receta individual."
       },
       {
         "zona": 2,
-        "receta": "coliflor-asada-con-tahini",
-        "plato": "Coliflor asada",
-        "cantidad": "500 g de coliflor en ramilletes de 2 cm, con comino y pimentón",
+        "receta": "patatas-baby-al-limon-y-tomillo",
+        "plato": "Patatas baby",
+        "cantidad": "500 g de patatas baby, o patatas nuevas pequeñas, con piel; en mitades las que pasen de 3 cm",
         "pesoG": 500,
-        "funcion": "air-fry",
-        "temperaturaC": 200,
-        "minutos": 18,
+        "funcion": "roast",
+        "temperaturaC": 180,
+        "minutos": 20,
         "avisos": [
           {
-            "minuto": 9,
+            "minuto": 10,
             "accion": "remover",
-            "texto": "Sacude el recipiente de la coliflor o remuévela para que se dore por igual."
+            "texto": "Remueve las patatas baby con una espátula o sacude su recipiente."
           }
         ],
-        "modificaciones": "Sin cambios en los ajustes. En el menú la coliflor no se sirve sobre garbanzos, que ya van en el falafel: acompaña al pan de pita con la salsa de tahini."
+        "modificaciones": "Sin cambios respecto a la receta individual."
       }
     ],
     "preparacion": [
-      "Empieza por la coliflor, que tarda más: corta 500 g en ramilletes de unos 2 cm y sécalos bien. Mézclalos con 20 ml de aceite de oliva, 5 ml de comino molido, 5 ml de pimentón dulce y sal.",
-      "Coloca la rejilla en el recipiente de la zona 2 y extiende la coliflor en una capa lo más suelta posible.",
-      "Escurre un bote de 400 g de garbanzos cocidos (unos 240 g escurridos), enjuágalos y sécalos muy bien con papel de cocina.",
-      "Tritúralos en una picadora, o en un vaso alto con la batidora de brazo, a golpes cortos, junto con 1 diente de ajo, 5 ml de comino molido, 15 g de perejil fresco, 30 g de harina de garbanzo y sal, hasta tener una masa gruesa que se compacte al apretarla; no hace falta que quede fina.",
-      "Forma 8 bolas con las manos húmedas y aplástalas hasta unos 2 cm de grosor. Coloca la rejilla en el recipiente de la zona 1, pulverízala con aceite, reparte los falafel sin que se toquen y pulverízalos también por encima.",
-      "Prepara las dos salsas: bate 30 ml de tahini con 15 ml de zumo de limón y 30 ml de agua hasta que quede fluida, y mezcla 125 g de yogur natural con una pizca de sal."
+      "Empieza por las patatas, que arrancan primero: lava y seca 500 g de patatas baby, con piel, y parte por la mitad las que pasen de unos 3 cm. Mézclalas en un bol con 30 ml de aceite de oliva, 15 ml de zumo de limón, la ralladura de medio limón, 5 ml de tomillo seco, 2 dientes de ajo con piel aplastados, sal y pimienta.",
+      "Coloca la rejilla en el recipiente de la zona 2 y reparte las patatas y los ajos en una capa. Deja en el bol el aliño que sobre.",
+      "Seca con papel de cocina 300 g de merluza, sin piel ni espinas, córtala en tiras de unos 2,5 × 10 cm y salpimiéntalas. Mezcla 60 g de pan rallado con 5 ml de pimentón dulce.",
+      "Pasa cada tira por 30 g de harina y sacude el exceso; después por 1 huevo batido y por el pan rallado, apretando para que se adhiera. Guarda las varitas en la nevera hasta que todo lo demás esté listo.",
+      "Lo último, justo antes de programar: saca las varitas de la nevera, coloca la rejilla en el recipiente de la zona 1, ponlas en una capa sin que se toquen y pulverízalas con aceite, 2 o 3 pulverizaciones."
     ],
     "final": [
-      "Los falafel están cuando se ven dorados y firmes y se despegan solos de la rejilla. La coliflor, cuando tiene los bordes tostados y el tallo se atraviesa con un cuchillo sin resistencia.",
-      "Si a uno de los dos le falta, añade 2 o 3 minutos solo en esa zona con Time o «+1 min» y saca ya el otro recipiente.",
-      "Calienta 2 panes de pita unos segundos, ábrelos y rellénalos con los falafel, la coliflor, 1 tomate en rodajas y unas hojas de lechuga. Riega con la salsa de tahini y sirve la de yogur aparte."
+      "Abre la varita más gruesa por el centro para comprobar el pescado: 68 °C, empanado dorado y crujiente y merluza blanca y opaca. Las patatas están cuando tienen la piel dorada y algo arrugada y un cuchillo entra sin resistencia hasta el centro de la más grande.",
+      "Si a las varitas les falta, añade 1 o 2 minutos solo en la zona 1 con Time o «+1 min». Si el cuchillo encuentra resistencia en las patatas, añade tiempo solo en la zona 2: las más gruesas pueden pedir hasta 25 minutos en total. Saca ya el recipiente que esté listo.",
+      "Sirve las varitas recién hechas con el otro medio limón en gajos, junto a las patatas y los ajos asados."
     ],
     "referencias": [
       {
-        "fuente": "bbcgf-falafel",
-        "dato": "8 falafel hechos con una lata de 400 g de garbanzos, rociados con aceite: 200 °C, 10–15 min, con la freidora ya caliente.",
-        "adaptacion": "Como en la receta individual: Bake a 200 °C sin precalentar, 13 min con vuelta a mitad."
-      },
-      {
         "fuente": "ninja-qsg-af300",
-        "dato": "Combinación SYNC de la guía: una coliflor en ramilletes de 1,5 cm con 120 ml de tahini y 2 cucharadas de aceite, Air Fry 200 °C, 17–20 min.",
-        "adaptacion": "Como en la receta individual: 500 g de coliflor en ramilletes de 2 cm, 18 min, con el tahini como salsa al servir y no dentro de la freidora."
+        "dato": "Receta de dos zonas de la guía: varitas de pescado caseras con 400 g de bacalao en tiras de 2,5 × 10 cm, harina, huevo y pan rallado, Air Fry 210 °C, 15 min, junto con 500 g de patatas nuevas con piel, limón y tomillo en Roast a 180 °C, 20 min; a los 10 min se da la vuelta a las varitas y se agitan las patatas.",
+        "adaptacion": "La pareja es la de la guía, con los ajustes de las dos recetas individuales: 300 g de merluza en Air Fry a 200 °C, el máximo de la función en el DD102EU, con vuelta en el minuto 8, y las patatas en Roast. Las patatas se comprueban al terminar y tienen margen hasta 25 min con «+1 min»."
       },
       {
         "fuente": "ninja-guia-dd10x",
         "dato": "Pasos de Smart Finish de la guía del DD102EU: cada zona se programa con su función, temperatura y tiempo, y la más corta espera en HOLD hasta que a las dos les queda el mismo tiempo.",
-        "adaptacion": "Sin cambios en los pasos. La coliflor arranca primero y los falafel esperan 5 minutos en HOLD."
+        "adaptacion": "Sin cambios en los pasos. Las patatas arrancan primero y las varitas esperan 5 minutos en HOLD; por eso se colocan en el último momento, recién sacadas de la nevera."
       },
       {
         "fuente": "aesan-2021-004",
-        "dato": "Vegetales cocinados: 70 °C durante 2 minutos en el centro.",
+        "dato": "Pescado: 68 °C en el centro durante 15 segundos.",
         "adaptacion": "Sin cambios."
       }
     ],
     "verificacion": "orientativa",
-    "foto": "falafel"
+    "foto": "varitas-de-merluza-caseras"
+  },
+  {
+    "id": "M23",
+    "slug": "alitas-crujientes-con-patatas-gajo",
+    "titulo": "Alitas crujientes con patatas gajo",
+    "descripcion": "Alitas partidas con pimentón y ajo, y gajos de patata con piel que comparten las mismas especias. Las dos zonas van a 200 °C y todo se come con las manos.",
+    "raciones": 2,
+    "estrategia": "smart-finish",
+    "preparacionMin": 15,
+    "zonas": [
+      {
+        "zona": 1,
+        "receta": "alitas-crujientes",
+        "plato": "Alitas de pollo",
+        "cantidad": "600 g de alitas de pollo partidas (muslitos y medias alas, sin las puntas), muy secas y aliñadas con aceite, pimentón y ajo en polvo",
+        "pesoG": 600,
+        "funcion": "air-fry",
+        "temperaturaC": 200,
+        "minutos": 26,
+        "avisos": [
+          {
+            "minuto": 9,
+            "accion": "remover",
+            "texto": "Remueve las alitas con unas pinzas y sepáralas."
+          },
+          {
+            "minuto": 18,
+            "accion": "remover",
+            "texto": "Remueve otra vez las alitas y deja arriba las menos doradas."
+          }
+        ],
+        "modificaciones": "Sin cambios respecto a la receta individual."
+      },
+      {
+        "zona": 2,
+        "receta": "patatas-gajo",
+        "plato": "Patatas gajo",
+        "cantidad": "500 g de patatas medianas con piel, en gajos de 2,5 cm",
+        "pesoG": 500,
+        "funcion": "air-fry",
+        "temperaturaC": 200,
+        "minutos": 20,
+        "avisos": [
+          {
+            "minuto": 7,
+            "accion": "remover",
+            "texto": "Remueve las patatas gajo con una espátula o sacude su recipiente."
+          },
+          {
+            "minuto": 14,
+            "accion": "remover",
+            "texto": "Reparte el pimentón con su aceite sobre las patatas gajo y remueve para que se tuesten por los dos cortes."
+          }
+        ],
+        "modificaciones": "Sin cambios respecto a la receta individual."
+      }
+    ],
+    "preparacion": [
+      "Empieza por las patatas: lava bien 500 g de patatas medianas, sécalas y córtalas a lo largo, con piel, en gajos de unos 2,5 cm por la parte más gruesa.",
+      "Mézclalas en un bol con casi todo el aceite de oliva (15 ml en total), 5 ml de ajo en polvo, sal y pimienta. Mezcla 5 ml de pimentón dulce con el resto del aceite en un cuenco pequeño y resérvalo: entra casi al final para que no amargue. Coloca la rejilla en el recipiente de la zona 2 y reparte los gajos en una capa nivelada, con la piel hacia abajo los que puedas.",
+      "Saca las alitas de la nevera. Si vienen enteras, córtalas por la articulación y desecha las puntas. Seca muy bien los 600 g con papel de cocina.",
+      "Mézclalas en otro cuenco con 10 ml de aceite de oliva, 5 ml de pimentón dulce, 5 ml de ajo en polvo, sal y pimienta hasta que queden cubiertas por igual.",
+      "Coloca la rejilla en el recipiente de la zona 1 y reparte las alitas en una capa, lo más separadas que puedas."
+    ],
+    "final": [
+      "Comprueba las alitas en la pieza más gruesa, junto al hueso: 74 °C, piel dorada y crujiente y carne que se despega del hueso sin jugos rosados. Las patatas están cuando un cuchillo entra sin resistencia en el gajo más grueso.",
+      "Si a uno de los dos le falta, añade 2 o 3 minutos solo en esa zona con Time o «+1 min» y saca ya el otro recipiente.",
+      "Sírvelo todo enseguida, con un limón en gajos para las alitas y un poco más de sal en las patatas si hace falta."
+    ],
+    "referencias": [
+      {
+        "fuente": "ninja-qsg-af300",
+        "dato": "Tabla Air Fry: 1 kg de alitas de pollo (muslitos y medias alas) por zona con 1 cucharada de aceite, 200 °C, 30–33 min; 750 g de patata en gajos de 2,5 cm por zona, 1 cda de aceite, 200 °C, 18–20 min.",
+        "adaptacion": "Ajustes de las recetas individuales: 26 min para 600 g de alitas, que al ir el recipiente menos cargado acortan el tiempo de la tabla, y 20 min para 500 g de gajos. Las dos zonas van en Air Fry a 200 °C."
+      },
+      {
+        "fuente": "ninja-guia-dd10x",
+        "dato": "Pasos de Smart Finish de la guía del DD102EU: cada zona se programa con su función, temperatura y tiempo, y la más corta espera en HOLD hasta que a las dos les queda el mismo tiempo.",
+        "adaptacion": "Sin cambios en los pasos. Las alitas arrancan primero y las patatas esperan 6 minutos en HOLD."
+      },
+      {
+        "fuente": "aesan-2021-004",
+        "dato": "Carne de aves: 74 °C en el centro del producto.",
+        "adaptacion": "Sin cambios."
+      }
+    ],
+    "verificacion": "orientativa",
+    "foto": "alitas-crujientes"
+  },
+  {
+    "id": "M24",
+    "slug": "caballa-con-brocoli-al-ajo",
+    "titulo": "Caballa con alcaparras y brócoli al ajo",
+    "descripcion": "Filetes de caballa con un aliño de limón, alcaparras y perejil, y brócoli de puntas tostadas con ajo dorado. Piden los mismos ajustes: nueve minutos y a la mesa.",
+    "raciones": 2,
+    "estrategia": "match-cook",
+    "preparacionMin": 12,
+    "zonas": [
+      {
+        "zona": 1,
+        "receta": "caballa-con-alcaparras-y-limon",
+        "plato": "Caballa con alcaparras y limón",
+        "cantidad": "2 filetes de caballa con piel y sin espinas, de unos 130 g y 1,5 cm de grosor, pincelados con aceite por el lado de la carne",
+        "pesoG": 260,
+        "funcion": "air-fry",
+        "temperaturaC": 200,
+        "minutos": 9,
+        "avisos": [],
+        "modificaciones": "Sin cambios respecto a la receta individual."
+      },
+      {
+        "zona": 2,
+        "receta": "brocoli-al-ajo",
+        "plato": "Brócoli al ajo",
+        "cantidad": "350 g de brócoli en ramilletes de 2,5 cm; 2 dientes de ajo laminados aparte, para añadir a media cocción",
+        "pesoG": 350,
+        "funcion": "air-fry",
+        "temperaturaC": 200,
+        "minutos": 9,
+        "avisos": [
+          {
+            "minuto": 5,
+            "accion": "remover",
+            "texto": "Remueve el brócoli y reparte el ajo laminado por encima."
+          }
+        ],
+        "modificaciones": "Sin cambios respecto a la receta individual."
+      }
+    ],
+    "preparacion": [
+      "Corta 350 g de brócoli en ramilletes de unos 2,5 cm, lávalos y sécalos bien. Lamina 2 dientes de ajo, úntalos con unas gotas de aceite y resérvalos a temperatura ambiente: se añaden a media cocción para que no se quemen. Mezcla el brócoli con 15 ml de aceite de oliva, sal y pimienta.",
+      "Coloca la rejilla en el recipiente de la zona 2 y reparte los ramilletes en una capa, con algo de hueco entre ellos.",
+      "Para el aliño del pescado, mezcla 15 ml de aceite de oliva con 15 ml de zumo de limón, 15 ml de alcaparras escurridas y picadas y 15 ml de perejil fresco picado. Resérvalo.",
+      "Deja la caballa en la nevera hasta el momento de programar; es lo último que se coloca. Seca entonces los 2 filetes con papel de cocina, repasa con los dedos que no queden espinas, pincela el lado de la carne con 5 ml de aceite y salpimiéntalo.",
+      "Coloca la rejilla en el recipiente de la zona 1 y pon los filetes con la piel hacia abajo, en una capa y sin montarlos."
+    ],
+    "final": [
+      "Comprueba la caballa en la parte más gruesa del filete: 68 °C, carne blanca y opaca que se separa en lascas. El brócoli está cuando las puntas se ven tostadas, el tallo sigue verde y se pincha con facilidad, y el ajo está dorado, no oscuro.",
+      "Los filetes finos pueden estar antes de tiempo: míralos desde el minuto 8 y, si ya están, termina solo la zona 1 manteniendo pulsado su botón 2 segundos. Si a uno de los dos le falta al terminar, añade 1 o 2 minutos solo en esa zona con Time o «+1 min».",
+      "Saca la caballa con una espátula, deslizándola entre la piel y la rejilla, y reparte el aliño por encima justo antes de servir. Sirve el brócoli al lado, con el ajo y 15 ml de zumo de limón."
+    ],
+    "referencias": [
+      {
+        "fuente": "gastronosfera-pescado",
+        "dato": "Filetes de caballa de unos 150 g: 200 °C, 8–10 min según el grosor, con la freidora precalentada.",
+        "adaptacion": "Ajustes de la receta individual: 9 min a 200 °C para dos filetes de unos 130 g, sin precalentar."
+      },
+      {
+        "fuente": "ninja-qsg-af300",
+        "dato": "Tabla Air Fry: 400 g de brócoli en ramilletes de 2,5 cm por zona, 1 cda de aceite, 200 °C, 9 min; 2 lomos de salmón (260 g) por zona, pincelados con aceite, 200 °C, 8–10 min.",
+        "adaptacion": "El brócoli pide justo los 9 min a 200 °C de la caballa, así que las dos zonas comparten ajustes. Cargamos 350 g de brócoli y añadimos el ajo al remover, a media cocción."
+      },
+      {
+        "fuente": "ninja-guia-dd10x",
+        "dato": "Pasos de Match Cook de la guía del DD102EU: se programa la zona 1 y Match Cook copia función, temperatura y tiempo en la zona 2.",
+        "adaptacion": "Sin cambios en los pasos. La guía lo plantea para repartir una tanda grande; aquí cada recipiente lleva un plato distinto que pide los mismos ajustes."
+      },
+      {
+        "fuente": "aesan-2021-004",
+        "dato": "Pescado: 68 °C en el centro durante 15 segundos.",
+        "adaptacion": "Sin cambios."
+      }
+    ],
+    "verificacion": "orientativa",
+    "foto": "caballa-con-alcaparras-y-limon"
   }
 ]

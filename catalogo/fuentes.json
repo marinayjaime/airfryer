@@ -93,31 +93,7 @@
     "acceso": "leida",
     "ajustes": true,
     "consultada": "2026-12-19",
-    "notas": "Freidora Ninja de dos zonas con cajones de 3,8 L. Tablas oficiales de Air Fry (cantidad por zona, preparación, aceite, temperatura y tiempo), Max Crisp para congelados, combinaciones con SYNC y recetas de dos zonas. Se usa como preparación equivalente: mismo volumen por zona y mismas funciones Air Fry, Roast, Bake y Max Crisp, con cajones metálicos en lugar de recipientes de vidrio."
-  },
-  {
-    "id": "bbcgf-garbanzos",
-    "titulo": "Air fryer chickpeas",
-    "editor": "BBC Good Food Middle East",
-    "url": "https://www.bbcgoodfoodme.com/recipes/air-fryer-chickpeas/",
-    "tipo": "receta",
-    "ambito": "equivalente",
-    "acceso": "leida",
-    "ajustes": true,
-    "consultada": "2026-12-19",
-    "notas": "Lata de 400 g de garbanzos escurridos con media cucharada de aceite y especias: 200 °C, 15–20 min, con la freidora caliente."
-  },
-  {
-    "id": "bbcgf-berenjena-miso",
-    "titulo": "Air fryer miso aubergine",
-    "editor": "BBC Good Food Middle East",
-    "url": "https://www.bbcgoodfoodme.com/recipes/air-fryer-miso-aubergine/",
-    "tipo": "receta",
-    "ambito": "equivalente",
-    "acceso": "leida",
-    "ajustes": true,
-    "consultada": "2026-12-19",
-    "notas": "Dos berenjenas en mitades con la pulpa cortada en rejilla y glaseadas: 180 °C, 25–35 min, hasta que estén blandas y ligeramente tostadas."
+    "notas": "Freidora Ninja de dos zonas con cajones de 3,8 L. Tablas oficiales de Air Fry (cantidad por zona, preparación, aceite, temperatura y tiempo), Max Crisp para congelados, combinaciones con SYNC y recetas de dos zonas. Se usa como preparación equivalente: mismo volumen por zona y mismas funciones Air Fry, Roast, Bake y Max Crisp, con cajones metálicos en lugar de recipientes de vidrio. Tabla Air Fry: kale para chips, 100 g en trozos y sin tallos, sin aceite, 150 °C, 8 min; 16 langostinos grandes pelados con cola (165 g), 1 cucharada de aceite, 200 °C, 3–4 min. Dos zonas: varitas de pescado caseras con patatas al limón y tomillo (Air Fry 210 °C, 15 min, y Roast 180 °C, 20 min) y bastones de halloumi con mazorcas (Air Fry 200 °C, 18 min, y Roast 180 °C, 15 min)."
   },
   {
     "id": "bbcgf-french-toast",
@@ -144,18 +120,6 @@
     "notas": "Bolas de masa del tamaño de una nuez sobre papel de horno: 160 °C, 9–15 min por tandas, revisando cada 2 min; reposar 2 min."
   },
   {
-    "id": "bbcgf-falafel",
-    "titulo": "Air fryer falafel",
-    "editor": "BBC Good Food Middle East",
-    "url": "https://www.bbcgoodfoodme.com/recipes/air-fryer-falafel/",
-    "tipo": "receta",
-    "ambito": "equivalente",
-    "acceso": "leida",
-    "ajustes": true,
-    "consultada": "2026-12-19",
-    "notas": "Ocho falafel de una lata de 400 g de garbanzos, rociados con aceite: modo bake a 200 °C, 10–15 min."
-  },
-  {
     "id": "bbcgf-banana-bread",
     "titulo": "Air-fryer banana bread",
     "editor": "BBC Good Food Middle East",
@@ -166,18 +130,6 @@
     "ajustes": true,
     "consultada": "2026-12-19",
     "notas": "Molde de 1 litro que quepa en la cesta: bake a 160 °C, 45–60 min; revisar a los 20 min y tapar con aluminio si se dora de más; pincho limpio."
-  },
-  {
-    "id": "bbcgf-quesadillas",
-    "titulo": "Air fryer cheese & chorizo quesadillas",
-    "editor": "BBC Good Food Middle East",
-    "url": "https://bbcgoodfoodme.com/recipes/air-fryer-cheese-chorizo-quesadillas",
-    "tipo": "receta",
-    "ambito": "equivalente",
-    "acceso": "leida",
-    "ajustes": true,
-    "consultada": "2026-12-19",
-    "notas": "Tortillas de trigo rellenas y dobladas en una capa: 180 °C, unos 10 min, vuelta a los 5."
   },
   {
     "id": "dap-empanadillas",
@@ -250,18 +202,6 @@
     "ajustes": true,
     "consultada": "2026-12-19",
     "notas": "Recetario del fabricante para una cesta de 3,8 L. Granola integral con frutos secos: 170 °C, 10 min, removiendo a mitad, con precalentado. Avena con manzana y canela: 4 ramequines de 170 ml, 180 °C, 12 min, con precalentado."
-  },
-  {
-    "id": "happyfoodie-portobello",
-    "titulo": "Air Fryer Portobello Mushrooms with a Herby Stuffing (Clare Andrews)",
-    "editor": "The Happy Foodie (Penguin)",
-    "url": "https://thehappyfoodie.co.uk/recipes/air-fryer-portobello-mushrooms-with-a-herby-stuffing/",
-    "tipo": "receta",
-    "ambito": "equivalente",
-    "acceso": "leida",
-    "ajustes": true,
-    "consultada": "2026-12-19",
-    "notas": "Cuatro portobello grandes boca arriba: 200 °C, 7 min; se rellenan y otros 8 min."
   },
   {
     "id": "happyfoodie-camembert",
@@ -537,7 +477,7 @@
     "acceso": "leida",
     "ajustes": true,
     "consultada": "2026-12-19",
-    "notas": "Recetario de un fabricante español. Salmón con verduras al papillote para dos: medio lomo por paquete de papel de aluminio, sobre zanahoria, calabacín y cebolla en tiras finas, 180 °C, 20 min; uno o dos paquetes según el tamaño de la freidora."
+    "notas": "Recetario de un fabricante español. Salmón con verduras al papillote para dos: medio lomo por paquete de papel de aluminio, sobre zanahoria, calabacín y cebolla en tiras finas, 180 °C, 20 min; uno o dos paquetes según el tamaño de la freidora. Huevos rellenos de bonito: 6 huevos XL limpios y secos en la cesta, 140 °C, 12 min."
   },
   {
     "id": "jata-20-recetas",
@@ -561,7 +501,7 @@
     "acceso": "leida",
     "ajustes": true,
     "consultada": "2026-12-19",
-    "notas": "Recetario del fabricante, con tabla de programas en °C y precalentado en todas las recetas. No indica la capacidad de la cesta. Camarones con coco: 227 g, 175 °C, 8 min, vuelta a mitad. Cerdos en una manta: 16 salchichas de cóctel en hojaldre, 205 °C, 10 min. Tortillas caseras: 3 tortillas de maíz en 8 piezas con 20 ml de aceite, 150 °C, 8 min, agitando a mitad."
+    "notas": "Recetario del fabricante, con tabla de programas en °C y precalentado en todas las recetas. No indica la capacidad de la cesta. Camarones con coco: 227 g, 175 °C, 8 min, vuelta a mitad. Cerdos en una manta: 16 salchichas de cóctel en hojaldre, 205 °C, 10 min. Tortillas caseras: 3 tortillas de maíz en 8 piezas con 20 ml de aceite, 150 °C, 8 min, agitando a mitad. Queso asado: 2 sándwiches con mantequilla, 160 °C, 8 min. Pan de ajo: baguete de 30 cm, 4 ajos, 43 g de mantequilla, 15 ml de aceite, 10 g de parmesano, 160 °C, 8 min. Mini pizzas: base precocida de 178 mm, 160 °C, 10 min, con salsa y queso cuando quedan 5 min. Todas con precalentado."
   },
   {
     "id": "ninja-qsg-af171",
@@ -624,39 +564,147 @@
     "notas": "Cuatro patatas de asar de unos 250 g, untadas con media cucharada de aceite y sal, en una capa: 200 °C, 40–50 min, hasta que un cuchillo las atraviese sin esfuerzo; se miran a los 20 min y se giran si un lado se dora antes."
   },
   {
-    "id": "bbcgf-mac-cheese",
-    "titulo": "Air fryer mac & cheese",
-    "editor": "BBC Good Food Middle East",
-    "url": "https://www.bbcgoodfoodme.com/recipes/air-fryer-mac-cheese/",
+    "id": "sdf-crumble",
+    "titulo": "Air fryer apple crumble",
+    "editor": "Simply Delicious (web de recetas)",
+    "url": "https://simply-delicious-food.com/air-fryer-apple-crumble/",
     "tipo": "receta",
     "ambito": "equivalente",
     "acceso": "leida",
     "ajustes": true,
     "consultada": "2026-12-19",
-    "notas": "250 g de macarrones cocidos, para 3 raciones, con una salsa de leche, mantequilla, harina y 65 g de cheddar, en una fuente apta para horno y cubiertos con 30 g de panko y queso: 180 °C, 15–20 min, hasta que la costra esté dorada y la salsa burbujee."
+    "notas": "Crumble de manzana para 6 en ramequines: 1 kg de manzana en láminas con agua, azúcar moreno, maicena y canela, 15 min a 180 °C; se cubre con migas de mantequilla fundida, harina y azúcar moreno y sigue otros 10 min, hasta que esté dorado y crujiente. No indica el tamaño de los ramequines ni precalentado. Web independiente, no de un fabricante."
   },
   {
-    "id": "rfap-hamburguesas-alubias",
-    "titulo": "Air Fryer Veggie Burgers",
-    "editor": "Recipes From A Pantry",
-    "url": "https://recipesfromapantry.com/veggie-burger-air-fryer-bean/",
+    "id": "cosori-crujiente-manzana",
+    "titulo": "Cranberry Apple Crisp",
+    "editor": "Cosori",
+    "url": "https://cosori.com/blogs/recipes/air-fryer-cranberry-apple-crisp-recipe",
     "tipo": "receta",
     "ambito": "equivalente",
     "acceso": "leida",
     "ajustes": true,
     "consultada": "2026-12-19",
-    "notas": "Cuatro hamburguesas con un bote de 400 g de alubias blancas escurridas, 65 g de copos de avena, media cebolla, medio pimiento y especias: 180 °C con precalentado, 9–10 min en una capa, rociadas con aceite y con vuelta a mitad. Web independiente, no de un fabricante."
+    "notas": "Receta del fabricante para 6–8: cuatro manzanas en dados y arándanos rojos con una cobertura de avena, harina y aceite de coco, directamente en la cesta engrasada y sin la bandeja. Función Bake a 325 °F (unos 165 °C), 30 min."
   },
   {
-    "id": "bbcgf-filo-espinacas",
-    "titulo": "Air-fryer spinach & feta filo parcels",
+    "id": "bbcgf-toastie",
+    "titulo": "Air-fryer cheese & ham toastie",
     "editor": "BBC Good Food Middle East",
-    "url": "https://www.bbcgoodfoodme.com/recipes/air-fryer-spinach-feta-filo-parcels/",
+    "url": "https://www.bbcgoodfoodme.com/recipes/air-fryer-cheese-ham-toastie/",
     "tipo": "receta",
     "ambito": "equivalente",
     "acceso": "leida",
     "ajustes": true,
     "consultada": "2026-12-19",
-    "notas": "Cuatro paquetes triangulares de masa filo en doble capa (tiras de 15 cm) con 500 g de espinacas congeladas, una cebolla, 100 g de feta y 1 huevo, rociados con aceite: 180 °C con precalentado, 12–14 min, hasta que estén dorados y crujientes."
+    "notas": "Un sándwich de dos rebanadas de pan de masa madre, untadas con mantequilla por fuera, con 50 g de cheddar o gruyer, mostaza y una loncha gruesa de jamón: 190 °C con la freidora caliente, 10 min, con una vuelta, hasta que esté dorado y el queso fundido."
+  },
+  {
+    "id": "cosori-sandwich-queso",
+    "titulo": "Classic Grilled Cheese",
+    "editor": "Cosori",
+    "url": "https://cosori.com/blogs/recipes/classic-grilled-cheese",
+    "tipo": "receta",
+    "ambito": "equivalente",
+    "acceso": "leida",
+    "ajustes": true,
+    "consultada": "2026-12-19",
+    "notas": "Receta del fabricante para 2: dos sándwiches de pan blanco con dos lonchas de queso cada uno, rociados con aceite por fuera, sobre la bandeja de la cesta. Air Fry a 385 °F (unos 195 °C), 6 min, con vuelta a mitad. No indica precalentado."
+  },
+  {
+    "id": "bbcgf-huevos-cocidos",
+    "titulo": "Air fryer boiled eggs",
+    "editor": "BBC Good Food Middle East",
+    "url": "https://www.bbcgoodfoodme.com/recipes/air-fryer-boiled-eggs/",
+    "tipo": "receta",
+    "ambito": "equivalente",
+    "acceso": "leida",
+    "ajustes": true,
+    "consultada": "2026-12-19",
+    "notas": "Seis huevos a temperatura ambiente, en una capa, con la freidora caliente a 180 °C: 6–6½ min para yema líquida, 7 min para yema melosa y 9 min para yema cuajada. Después, un momento en agua helada para cortar la cocción."
+  },
+  {
+    "id": "cosori-huevos-duros",
+    "titulo": "Air Fryer Hard Boiled Deviled Eggs",
+    "editor": "Cosori",
+    "url": "https://cosori.com/blogs/recipes/air-fryer-hard-boiled-deviled-eggs",
+    "tipo": "receta",
+    "ambito": "equivalente",
+    "acceso": "leida",
+    "ajustes": true,
+    "consultada": "2026-12-19",
+    "notas": "Receta del fabricante: seis huevos con cáscara en la freidora, 270 °F (unos 130 °C), 15 min, y baño de agua con hielo hasta que se enfrían. El resto de la receta es el relleno, que se hace en frío."
+  },
+  {
+    "id": "cosori-tiempos-coccion",
+    "titulo": "The Cosori Iconic Air Fryer Cooking Times Guide (tabla de tiempos y temperaturas)",
+    "editor": "Cosori",
+    "url": "https://cosori.com/blogs/blog/air-fryer-cooking-times",
+    "tipo": "fabricante",
+    "ambito": "equivalente",
+    "acceso": "leida",
+    "ajustes": true,
+    "consultada": "2026-12-19",
+    "notas": "Guía del fabricante para su freidora Iconic, fechada el 13 de abril de 2026, en °F y con 3 min de precalentado. Tabla de congelados: rollitos de primavera (egg rolls o spring rolls), 400 °F, 6–10 min, con vuelta; palitos de mozzarella, 395 °F, 6–9 min, con vuelta; gambas empanadas, 390 °F, 7–12 min. Marisco fresco: anillas de calamar de 6 mm, 450 °F, 5–9 min. Repostería: rollos de canela, 330 °F, 10–15 min. Indica que la mayoría de los congelados no necesitan aceite añadido y que los huevos duros son la excepción al precalentado: van con la cesta fría."
+  },
+  {
+    "id": "instant-tabla-tiempos",
+    "titulo": "Air Fryer Timetables (tabla de tiempos de las freidoras de aire Instant, 2023)",
+    "editor": "Instant Pot South Africa",
+    "url": "https://www.instantpot.co.za/file/642bddece3d8d/air-fryer-cooking-timetable_2023.pdf",
+    "tipo": "fabricante",
+    "ambito": "equivalente",
+    "acceso": "leida",
+    "ajustes": true,
+    "consultada": "2026-12-19",
+    "notas": "Tabla de la web sudafricana de la marca, en °C, con el encabezado «Duo Crisp + Air Fryer»; una nota al pie menciona también las Vortex Plus. Aperitivos de masa congelados (samosas, rollitos de primavera, rollitos de salchicha): Bake, 185 °C, 10–12 min, vuelta a mitad. Gambas frescas: Air Fry, 193 °C, 3–5 min. Pizza congelada: Air Fry, 205 °C, 4–6 min. Nachos: Air Fry, 205 °C, 2–4 min en una fuente apta para horno. No da cantidades."
+  },
+  {
+    "id": "pescanova-caprichos-romana",
+    "titulo": "Cómo freír en airfryer caprichos a la romana",
+    "editor": "Pescanova",
+    "url": "https://www.pescanova.es/recetas/caprichos-a-la-roma-en-airfryer/",
+    "tipo": "receta",
+    "ambito": "equivalente",
+    "acceso": "leida",
+    "ajustes": true,
+    "consultada": "2026-12-19",
+    "notas": "Receta del fabricante del congelado (caprichos a la romana, 400 g, para 4): colocados de forma ordenada en la cesta, 6 min con la freidora precalentada a 190 °C; se sirven con salsa tártara casera. No menciona aceite ni vuelta, y la página no describe el producto más allá del nombre."
+  },
+  {
+    "id": "pescanova-rabas",
+    "titulo": "Rabas de calamar en airfryer con salsa de yogur",
+    "editor": "Pescanova",
+    "url": "https://www.pescanova.es/recetas/rabas-airfryer-salsa-yogur/",
+    "tipo": "receta",
+    "ambito": "equivalente",
+    "acceso": "leida",
+    "ajustes": true,
+    "consultada": "2026-12-19",
+    "notas": "Receta del fabricante del congelado (rabas empanadas, envase de 400 g, para 4): sin descongelar y sin aceite añadido, unos 7–8 min con la freidora precalentada a 200 °C; se retiran antes si ya están listas. Otra receta de la misma web da 6 min a 200 °C para las mismas rabas."
+  },
+  {
+    "id": "pescanova-gambon",
+    "titulo": "Gambón en freidora de aire o airfryer",
+    "editor": "Pescanova",
+    "url": "https://www.pescanova.es/recetas/gambon-en-freidora-de-aire/",
+    "tipo": "receta",
+    "ambito": "equivalente",
+    "acceso": "leida",
+    "ajustes": true,
+    "consultada": "2026-12-19",
+    "notas": "Receta del fabricante para 2: 6 gambones descongelados en la cubeta, con un aliño de 4 dientes de ajo picados, 3 cucharadas de aceite, zumo de medio limón, sal y guindilla por encima; 8 min con la freidora precalentada 5 min a 200 °C, con vuelta a mitad. No indica el peso de los gambones ni si van pelados."
+  },
+  {
+    "id": "cosori-chips-kale",
+    "titulo": "Crispy Air Fryer Kale Chips",
+    "editor": "Cosori",
+    "url": "https://cosori.com/blogs/recipes/crispy-air-fryer-kale-chips",
+    "tipo": "receta",
+    "ambito": "equivalente",
+    "acceso": "leida",
+    "ajustes": true,
+    "consultada": "2026-12-19",
+    "notas": "Receta del fabricante: un manojo de kale lavado y seco, sin el nervio central y en trozos de bocado, masajeado con 1 cucharada de aceite y media cucharadita de sal. Por tandas, en una capa sobre el fondo de la cesta y con la bandeja apoyada encima de las hojas: 5 min con la freidora precalentada a 350 °F (unos 175 °C)."
   }
 ]

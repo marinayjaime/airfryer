@@ -9,7 +9,6 @@ import polloPavo from '../../catalogo/recetas/pollo-pavo.json';
 import carnes from '../../catalogo/recetas/carnes.json';
 import pescadoMarisco from '../../catalogo/recetas/pescado-marisco.json';
 import verduras from '../../catalogo/recetas/verduras-guarniciones.json';
-import vegetarianas from '../../catalogo/recetas/vegetarianas.json';
 import picoteo from '../../catalogo/recetas/picoteo-congelados.json';
 import postres from '../../catalogo/recetas/postres-desayunos.json';
 import type {
@@ -35,7 +34,6 @@ export const recetas = [
   ...carnes,
   ...pescadoMarisco,
   ...verduras,
-  ...vegetarianas,
   ...picoteo,
   ...postres,
 ] as unknown as Receta[];
@@ -78,18 +76,7 @@ export function minutosTotalesMenu(m: Menu): number {
   return m.preparacionMin + minutosCoccionMenu(m);
 }
 
-export type Dieta = 'vegetariana' | 'vegana';
-
-/** Etiquetas de dieta calculadas solo a partir del origen declarado de los ingredientes. */
-export function dietaDe(r: Receta): Dieta[] {
-  const origenes = new Set(r.ingredientes.flatMap((i) => i.origen ?? []));
-  if (origenes.has('elaborado')) return []; // composición no verificable
-  if (origenes.has('carne') || origenes.has('pescado') || origenes.has('marisco')) return [];
-  if (origenes.has('huevo') || origenes.has('lacteo') || origenes.has('miel')) return ['vegetariana'];
-  return ['vegetariana', 'vegana'];
-}
-
-const PRINCIPALES: CategoriaId[] = ['pollo-pavo', 'carnes', 'pescado-marisco', 'vegetarianas'];
+const PRINCIPALES: CategoriaId[] = ['pollo-pavo', 'carnes', 'pescado-marisco'];
 
 /**
  * Platos principales caseros que se hacen en `limiteMin` o menos. Se alternan

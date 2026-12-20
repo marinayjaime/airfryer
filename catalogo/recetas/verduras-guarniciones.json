@@ -2266,5 +2266,110 @@
     ],
     "verificacion": "orientativa",
     "foto": "patatas-asadas-enteras"
+  },
+  {
+    "id": "VE21",
+    "slug": "chips-de-kale",
+    "titulo": "Chips de kale",
+    "descripcion": "Hojas de kale secas y crujientes, que se deshacen al morderlas, con aceite y sal. Se hacen a temperatura baja y en ocho minutos: de aperitivo o desmenuzadas sobre una crema.",
+    "categoria": "verduras-guarniciones",
+    "etiquetas": [
+      "basico",
+      "para-compartir"
+    ],
+    "raciones": {
+      "base": 2,
+      "min": 1,
+      "max": 4,
+      "maxPorZona": 2,
+      "reparto": "En un recipiente caben 100 g de hojas, que abultan mucho y encogen al secarse. Para 3 o 4 raciones repártelas entre los dos recipientes y usa Match Cook con los mismos ajustes."
+    },
+    "preparacionMin": 8,
+    "ingredientes": [
+      {
+        "nombre": "Kale",
+        "cantidad": 100,
+        "unidad": "g",
+        "escalable": true,
+        "nota": "col rizada; peso de las hojas ya sin el tallo central, en trozos de unos 5 cm"
+      },
+      {
+        "nombre": "Aceite de oliva virgen extra",
+        "cantidad": 10,
+        "unidad": "ml",
+        "escalable": true
+      },
+      {
+        "nombre": "Sal fina",
+        "cantidad": null,
+        "unidad": null,
+        "escalable": false,
+        "nota": "una pizca; las hojas encogen, así que sala poco"
+      },
+      {
+        "nombre": "Pimentón dulce",
+        "cantidad": null,
+        "unidad": null,
+        "escalable": false,
+        "nota": "una pizca al servir, opcional"
+      }
+    ],
+    "preparacion": [
+      "Lava las hojas, quítales el tallo central, que queda duro, y trocéalas con las manos en pedazos de unos 5 cm.",
+      "Sécalas a conciencia con una centrifugadora de ensalada o con un paño: con agua se cuecen y no crujen.",
+      "Ponlas en un bol con el aceite y la sal y masajéalas con las manos medio minuto, hasta que todas brillen. Con el aceite pesan algo más y el aire las mueve menos.",
+      "Coloca la rejilla en el recipiente y reparte las hojas sueltas, sin aplastarlas."
+    ],
+    "coccion": {
+      "rejilla": true,
+      "carga": {
+        "pesoPorZonaG": 100,
+        "grosorCm": null,
+        "colocacion": "Hojas troceadas y sueltas sobre la rejilla, sin aplastar; llenan el recipiente y bajan al secarse."
+      },
+      "fases": [
+        {
+          "funcion": "air-fry",
+          "temperaturaC": 150,
+          "minutos": 8,
+          "revisarDesdeMin": 6,
+          "avisos": [
+            {
+              "minuto": 4,
+              "accion": "remover",
+              "texto": "Remueve las hojas con unas pinzas y recoloca las que el aire haya movido."
+            }
+          ],
+          "nota": "Si al abrir ves que el aire levanta las hojas, apoya encima la rejilla del otro recipiente para sujetarlas."
+        }
+      ]
+    },
+    "final": [
+      "Están cuando crujen al tocarlas y siguen verdes, con los bordes apenas tostados. Si alguna sigue blanda, añade 1 minuto con el botón +1 min y no las pierdas de vista: del punto al amargor van uno o dos minutos.",
+      "Pásalas a un plato sin amontonarlas, con una pizca de pimentón si quieres, y tómalas enseguida: con la humedad se ablandan."
+    ],
+    "criterio": {
+      "tipo": "vegetales",
+      "senal": "Las hojas están rígidas y crujen al tocarlas, de color verde oscuro, con los bordes apenas tostados y sin zonas marrones."
+    },
+    "referencias": [
+      {
+        "fuente": "ninja-qsg-af300",
+        "dato": "Tabla Air Fry: kale para chips, 100 g por zona en trozos y sin tallos, sin aceite, 150 °C, 8 min.",
+        "adaptacion": "Misma carga y mismos ajustes. Añadimos 10 ml de aceite, que la tabla no pide, para que la sal se pegue y las hojas pesen algo más. Sin precalentar, se revisa desde el minuto 6 y se añade tiempo con «+1 min» si hace falta."
+      },
+      {
+        "fuente": "cosori-chips-kale",
+        "dato": "Receta del fabricante: un manojo de kale con 1 cucharada de aceite y media cucharadita de sal, por tandas en una capa, 5 min con la freidora precalentada a 350 °F (unos 175 °C); la bandeja de la cesta se apoya encima de las hojas.",
+        "adaptacion": "Se toman el aceite, el masaje de las hojas y el recurso de sujetarlas con la rejilla si el aire las levanta. La temperatura y el tiempo son los de la tabla de Ninja, más suaves."
+      },
+      {
+        "fuente": "aesan-2021-004",
+        "dato": "Vegetales cocinados: 70 °C durante 2 minutos en el centro.",
+        "adaptacion": "Sin cambios."
+      }
+    ],
+    "verificacion": "orientativa",
+    "foto": "chips-de-kale"
   }
 ]

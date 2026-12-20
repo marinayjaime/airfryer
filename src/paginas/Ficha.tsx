@@ -1,4 +1,4 @@
-import { buscarReceta, dietaDe, funcionDe, minutosCoccion, minutosTotales, nombreCategoria, perfil } from '../catalogo/datos.ts';
+import { buscarReceta, funcionDe, minutosCoccion, minutosTotales, nombreCategoria, perfil } from '../catalogo/datos.ts';
 import { calcularReparto } from '../catalogo/escalar.ts';
 import { claveFicha } from '../catalogo/fichas.ts';
 import {
@@ -42,7 +42,6 @@ export function Ficha({ slug }: { slug: string }) {
   const unidad = receta.raciones.unidad ?? 'raciones';
   const reparto = calcularReparto(perfil, receta, raciones);
   const plan = planDeReceta(receta, raciones);
-  const dieta = dietaDe(receta);
   const pasosPanel = plan.pasos.filter((p) => p.tipo === 'panel');
   const pasoFinal = plan.pasos.find((p) => p.tipo === 'coccion' && p.ultima);
   const criterios = pasoFinal?.tipo === 'coccion' ? pasoFinal.criterios : [];
@@ -77,11 +76,6 @@ export function Ficha({ slug }: { slug: string }) {
         <p className="ficha-descripcion">{receta.descripcion}</p>
         <div className="sellos">
           <SelloVerificacion verificacion={receta.verificacion} />
-          {dieta.includes('vegana') ? (
-            <p className="sello sello-dieta">Vegana</p>
-          ) : dieta.includes('vegetariana') ? (
-            <p className="sello sello-dieta">Vegetariana</p>
-          ) : null}
         </div>
       </header>
 

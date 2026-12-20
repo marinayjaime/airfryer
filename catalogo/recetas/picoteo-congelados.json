@@ -1358,5 +1358,363 @@
     ],
     "verificacion": "orientativa",
     "foto": "totopos-con-guacamole"
+  },
+  {
+    "id": "PI13",
+    "slug": "rollitos-de-primavera-congelados",
+    "titulo": "Rollitos de primavera (congelados)",
+    "descripcion": "Rollitos de primavera directos del congelador, con la masa dorada y crujiente por todas las caras sin sumergirlos en aceite. Diez minutos y una salsa agridulce para mojar.",
+    "categoria": "picoteo-congelados",
+    "etiquetas": [
+      "congelado",
+      "con-salsa",
+      "para-compartir"
+    ],
+    "raciones": {
+      "base": 2,
+      "min": 1,
+      "max": 4,
+      "maxPorZona": 2,
+      "reparto": "En un recipiente caben 4 rollitos grandes en una capa, sin tocarse. Para 3 o 4 raciones repártelos entre los dos recipientes y usa Match Cook con los mismos ajustes."
+    },
+    "preparacionMin": 3,
+    "reposoMin": 2,
+    "ingredientes": [
+      {
+        "nombre": "Rollitos de primavera congelados",
+        "cantidad": 4,
+        "unidad": "ud",
+        "escalable": true,
+        "nota": "grandes, de unos 70 g cada uno, sin descongelar; si son mini, de unos 20 g, cuenta 3 por cada uno grande",
+        "origen": [
+          "elaborado"
+        ],
+        "formas": [
+          "Rollito de primavera congelado",
+          "Rollitos de primavera congelados"
+        ]
+      },
+      {
+        "nombre": "Aceite de oliva en espray",
+        "cantidad": null,
+        "unidad": null,
+        "escalable": false,
+        "nota": "2 o 3 pulverizaciones por cada cara; opcional si el envase no lo pide"
+      },
+      {
+        "nombre": "Salsa agridulce",
+        "cantidad": 60,
+        "unidad": "ml",
+        "escalable": true,
+        "nota": "para mojar"
+      },
+      {
+        "nombre": "Hojas de lechuga",
+        "cantidad": null,
+        "unidad": null,
+        "escalable": false,
+        "nota": "para envolverlos al comer, opcional"
+      }
+    ],
+    "preparacion": [
+      "Lee el envase: si el fabricante da ajustes para freidora de aire, mandan los suyos. Mira también si pide pincelarlos con aceite.",
+      "Pon la salsa agridulce en un cuenco.",
+      "Coloca la rejilla en el recipiente y reparte los rollitos congelados en una capa, sin que se toquen. Pulverízalos con aceite por arriba."
+    ],
+    "coccion": {
+      "rejilla": true,
+      "carga": {
+        "pesoPorZonaG": 280,
+        "grosorCm": null,
+        "colocacion": "Cuatro rollitos grandes congelados en una sola capa sobre la rejilla, sin tocarse."
+      },
+      "fases": [
+        {
+          "funcion": "air-fry",
+          "temperaturaC": 200,
+          "minutos": 10,
+          "revisarDesdeMin": 8,
+          "rangoMin": [
+            8,
+            12
+          ],
+          "avisos": [
+            {
+              "minuto": 5,
+              "accion": "voltear",
+              "texto": "Da la vuelta a los rollitos con unas pinzas y pulveriza con aceite la otra cara."
+            }
+          ],
+          "nota": "Los rollitos mini suelen estar antes: míralos al darles la vuelta y sácalos en cuanto estén dorados."
+        }
+      ]
+    },
+    "final": [
+      "Parte un rollito por la mitad: el relleno debe estar muy caliente hasta el centro. Si sigue tibio, añade 1 o 2 minutos con el botón +1 min.",
+      "Déjalos reposar 2 minutos sobre un plato con papel de cocina, porque el relleno quema, y sírvelos con la salsa agridulce."
+    ],
+    "criterio": {
+      "tipo": "sobras",
+      "senal": "Masa dorada y crujiente por todas las caras, sin zonas pálidas ni blandas, y relleno muy caliente hasta el centro.",
+      "fabricante": true
+    },
+    "referencias": [
+      {
+        "fuente": "cosori-tiempos-coccion",
+        "dato": "Tabla de congelados del fabricante: rollitos de primavera (egg rolls o spring rolls), 400 °F (unos 205 °C), 6–10 min, con una vuelta; con 3 min de precalentado, en una capa y, en general, sin aceite añadido.",
+        "adaptacion": "200 °C, el máximo de Air Fry en el DD102EU. Sin precalentar y con rollitos grandes se usa un intervalo propio de 8–12 min: se programan 10 min, con vuelta en el minuto 5 y revisión desde el 8. Las pulverizaciones de aceite son opcionales. Prevalecen las indicaciones del envase."
+      },
+      {
+        "fuente": "instant-tabla-tiempos",
+        "dato": "Tabla de tiempos de la marca: aperitivos de masa congelados (samosas, rollitos de primavera, rollitos de salchicha), programa Bake a 185 °C, 10–12 min, con vuelta a mitad.",
+        "adaptacion": "Respalda el extremo largo del intervalo, a una temperatura algo menor. Se mantiene Air Fry, la función que el catálogo usa con los congelados de masa."
+      },
+      {
+        "fuente": "aesan-2021-004",
+        "dato": "Recalentamiento de comidas preparadas: 74 °C en el centro durante 15 segundos.",
+        "adaptacion": "Sin cambios."
+      }
+    ],
+    "verificacion": "orientativa",
+    "foto": "rollitos-de-primavera-congelados"
+  },
+  {
+    "id": "PI14",
+    "slug": "calamares-a-la-romana-congelados",
+    "titulo": "Calamares a la romana (congelados)",
+    "descripcion": "Anillas a la romana de bolsa, del congelador al plato en ocho minutos y sin aceite añadido. Con limón y un poco de mayonesa, de ración o en bocadillo.",
+    "categoria": "picoteo-congelados",
+    "etiquetas": [
+      "congelado",
+      "rebozado",
+      "para-compartir"
+    ],
+    "raciones": {
+      "base": 2,
+      "min": 1,
+      "max": 4,
+      "maxPorZona": 2,
+      "reparto": "En un recipiente caben 200 g de anillas en una capa, media bolsa. Para 3 o 4 raciones repártelas entre los dos recipientes y usa Match Cook con los mismos ajustes."
+    },
+    "preparacionMin": 3,
+    "ingredientes": [
+      {
+        "nombre": "Anillas de calamar a la romana congeladas",
+        "cantidad": 200,
+        "unidad": "g",
+        "escalable": true,
+        "nota": "media bolsa de 400 g, sin descongelar; valen también las de pota",
+        "origen": [
+          "marisco",
+          "elaborado"
+        ]
+      },
+      {
+        "nombre": "Limón",
+        "cantidad": 1,
+        "unidad": "ud",
+        "escalable": false,
+        "nota": "en gajos, para servir; con uno hay de sobra",
+        "formas": [
+          "Limón",
+          "Limones"
+        ]
+      },
+      {
+        "nombre": "Mayonesa",
+        "cantidad": 40,
+        "unidad": "g",
+        "escalable": true,
+        "nota": "o alioli, para mojar",
+        "origen": [
+          "huevo"
+        ]
+      },
+      {
+        "nombre": "Panecillos",
+        "cantidad": null,
+        "unidad": null,
+        "escalable": false,
+        "nota": "uno por persona si las quieres en bocadillo, opcional"
+      }
+    ],
+    "preparacion": [
+      "Lee el envase: si el fabricante da ajustes para freidora de aire, mandan los suyos.",
+      "Corta el limón en gajos y pon la mayonesa en un cuenco.",
+      "Coloca la rejilla en el recipiente y reparte las anillas congeladas en una capa, sin amontonarlas. No necesitan aceite añadido."
+    ],
+    "coccion": {
+      "rejilla": true,
+      "carga": {
+        "pesoPorZonaG": 200,
+        "grosorCm": null,
+        "colocacion": "Anillas congeladas en una sola capa sobre la rejilla, sin amontonar."
+      },
+      "fases": [
+        {
+          "funcion": "air-fry",
+          "temperaturaC": 190,
+          "minutos": 8,
+          "revisarDesdeMin": 6,
+          "rangoMin": [
+            6,
+            8
+          ],
+          "avisos": [
+            {
+              "minuto": 4,
+              "accion": "voltear",
+              "texto": "Da la vuelta a las anillas con unas pinzas y sepáralas si se han pegado."
+            }
+          ]
+        }
+      ]
+    },
+    "final": [
+      "Parte una anilla: el calamar debe estar blanco y muy caliente y el rebozado, dorado y seco. Si sigue pálido, añade 1 minuto con el botón +1 min, sin pasarte: el calamar se pone correoso.",
+      "Sírvelas enseguida con los gajos de limón y la mayonesa, o dentro de un panecillo."
+    ],
+    "criterio": {
+      "tipo": "pescado",
+      "senal": "Rebozado dorado y seco por las dos caras, sin zonas blandas, y calamar blanco y muy caliente hasta el centro.",
+      "fabricante": true
+    },
+    "referencias": [
+      {
+        "fuente": "pescanova-caprichos-romana",
+        "dato": "Receta del fabricante del producto: 400 g de sus caprichos a la romana, un rebozado a la romana congelado, para 4; colocados de forma ordenada en la cesta, 6 min con la freidora precalentada a 190 °C.",
+        "adaptacion": "Misma temperatura, con media bolsa por recipiente, aplicada a las anillas a la romana congeladas de cualquier marca. Aquí no se precalienta: se programan 8 min, con una vuelta en el minuto 4 que la fuente no pide, y se revisa desde el 6. Prevalecen las indicaciones del envase."
+      },
+      {
+        "fuente": "pescanova-rabas",
+        "dato": "Rabas de calamar empanadas del mismo fabricante: 400 g sin descongelar y sin aceite añadido, 7–8 min con la freidora precalentada a 200 °C; se retiran antes si ya están listas.",
+        "adaptacion": "Respalda el extremo largo del intervalo y que no hace falta aceite. Se mantiene la temperatura de la receta de las anillas a la romana."
+      },
+      {
+        "fuente": "aesan-2021-004",
+        "dato": "Pescado: 68 °C en el centro durante 15 segundos.",
+        "adaptacion": "El informe no da un valor propio para los cefalópodos; se aplica como referencia el del pescado."
+      }
+    ],
+    "verificacion": "orientativa",
+    "foto": "calamares-a-la-romana-congelados"
+  },
+  {
+    "id": "PI15",
+    "slug": "pan-de-ajo",
+    "titulo": "Pan de ajo",
+    "descripcion": "Un trozo de barra abierto y untado con mantequilla de ajo, tostado hasta que los bordes crujen y el centro queda tierno. Para acompañar una pasta, una ensalada o una crema.",
+    "categoria": "picoteo-congelados",
+    "etiquetas": [
+      "para-compartir",
+      "basico"
+    ],
+    "raciones": {
+      "base": 2,
+      "min": 1,
+      "max": 4,
+      "maxPorZona": 2,
+      "reparto": "En un recipiente caben dos mitades de unos 15 cm en una capa, con la miga hacia arriba. Para 3 o 4 raciones repártelas entre los dos recipientes y usa Match Cook con los mismos ajustes."
+    },
+    "preparacionMin": 8,
+    "ingredientes": [
+      {
+        "nombre": "Barra de pan",
+        "cantidad": 80,
+        "unidad": "g",
+        "escalable": true,
+        "nota": "un trozo de unos 15 cm de baguete o de barra; vale la del día anterior"
+      },
+      {
+        "nombre": "Mantequilla",
+        "cantidad": 20,
+        "unidad": "g",
+        "escalable": true,
+        "nota": "blanda, a temperatura ambiente",
+        "origen": [
+          "lacteo"
+        ]
+      },
+      {
+        "nombre": "Ajo",
+        "cantidad": 2,
+        "unidad": "ud",
+        "escalable": true,
+        "nota": "picados muy finos o rallados",
+        "formas": [
+          "Diente de ajo",
+          "Dientes de ajo"
+        ]
+      },
+      {
+        "nombre": "Aceite de oliva virgen extra",
+        "cantidad": 5,
+        "unidad": "ml",
+        "escalable": true
+      },
+      {
+        "nombre": "Queso parmesano rallado",
+        "cantidad": 5,
+        "unidad": "g",
+        "escalable": true,
+        "nota": "opcional",
+        "origen": [
+          "lacteo"
+        ]
+      },
+      {
+        "nombre": "Perejil fresco picado",
+        "cantidad": 5,
+        "unidad": "ml",
+        "escalable": true,
+        "nota": "para el final"
+      },
+      {
+        "nombre": "Sal",
+        "cantidad": null,
+        "unidad": null,
+        "escalable": false,
+        "nota": "una pizca"
+      }
+    ],
+    "preparacion": [
+      "Saca la mantequilla de la nevera con tiempo. Trabájala con un tenedor junto con el ajo, el aceite y la sal hasta tener una pasta.",
+      "Abre el trozo de pan a lo largo para sacar dos mitades y comprueba que caben tumbadas en el recipiente. Unta la miga con la pasta de ajo, de borde a borde, y reparte el parmesano por encima.",
+      "Coloca la rejilla en el recipiente y pon las dos mitades con la miga hacia arriba, en una capa."
+    ],
+    "coccion": {
+      "rejilla": true,
+      "carga": {
+        "pesoPorZonaG": 110,
+        "grosorCm": null,
+        "colocacion": "Dos mitades de pan de unos 15 cm con la miga untada hacia arriba, en una capa sobre la rejilla."
+      },
+      "fases": [
+        {
+          "funcion": "air-fry",
+          "temperaturaC": 160,
+          "minutos": 8,
+          "revisarDesdeMin": 6,
+          "avisos": []
+        }
+      ]
+    },
+    "final": [
+      "Está cuando los bordes se ven dorados y la mantequilla ha fundido y burbujea. Si lo quieres más tostado, añade 1 o 2 minutos con el botón +1 min.",
+      "Espolvorea el perejil y sírvelo enseguida, entero o cortado en trozos."
+    ],
+    "criterio": {
+      "tipo": "punto",
+      "senal": "Bordes dorados y crujientes, mantequilla fundida y ajo de color dorado claro, sin puntos oscuros."
+    },
+    "referencias": [
+      {
+        "fuente": "cosori-recetario-original",
+        "dato": "Pan de ajo para 4: una baguete de 30 cm en cuatro trozos de 15 cm, untados con una pasta de 4 dientes de ajo picados, 43 g de mantequilla y 15 ml de aceite, con 10 g de parmesano; programa Pan (160 °C, 8 min) con precalentado, y perejil al terminar.",
+        "adaptacion": "Media receta, dos trozos, con la misma temperatura y el mismo tiempo en Air Fry. Aquí no se precalienta: se revisa desde el minuto 6 y, si falta color, se añade tiempo con «+1 min»."
+      }
+    ],
+    "verificacion": "orientativa",
+    "foto": "pan-de-ajo"
   }
 ]

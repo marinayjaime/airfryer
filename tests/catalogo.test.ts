@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { catalogo, cenasRapidas, dietaDe, menus, minutosTotales, perfil, recetas } from '../src/catalogo/datos.ts';
+import { catalogo, cenasRapidas, menus, minutosTotales, perfil, recetas } from '../src/catalogo/datos.ts';
 import {
   FILTROS_VACIOS,
   INGREDIENTES_CLAVE,
@@ -16,7 +16,7 @@ import { planDeMenu, planDeReceta } from '../src/cocina/sesion.ts';
 import type { Menu, Receta } from '../src/catalogo/tipos.ts';
 
 const fichas = recetas.map((r) =>
-  fichaDeReceta(r, { minutos: minutosTotales(r), dieta: dietaDe(r), categoriaNombre: r.categoria }),
+  fichaDeReceta(r, { minutos: minutosTotales(r), categoriaNombre: r.categoria }),
 );
 const receta = (slug: string): Receta => {
   const r = recetas.find((x) => x.slug === slug);
@@ -178,7 +178,7 @@ describe('fotografías', () => {
   });
 });
 
-describe('raciones y dieta', () => {
+describe('raciones', () => {
   it('escala cantidades y deja intactas las no escalables', () => {
     const r = receta('pollo-al-limon');
     const pechugas = r.ingredientes[0];
@@ -248,12 +248,13 @@ describe('raciones y dieta', () => {
     expect(reparto.mensaje).toMatch(/Max Crisp solo funciona en una zona/);
   });
 
-  it('las etiquetas de dieta salen del origen de los ingredientes', () => {
-    expect(dietaDe(receta('pollo-al-limon'))).toEqual([]);
-    for (const r of recetas) {
-      const origenes = r.ingredientes.flatMap((i) => i.origen ?? []);
-      if (dietaDe(r).includes('vegana')) expect(origenes).toEqual([]);
-    }
+  it('todo plato principal y todo menú llevan carne, pescado o marisco', () => {
+    const lleva = (r: (typeof recetas)[number]) =>
+      r.ingredientes.some((i) => i.origen?.some((o) => ['carne', 'pescado', 'marisco', 'elaborado'].includes(o)));
+    const principales = recetas.filter((r) => ['pollo-pavo', 'carnes', 'pescado-marisco'].includes(r.categoria));
+    expect(principales.filter((r) => !lleva(r)).map((r) => r.slug)).toEqual([]);
+    const sinPrincipal = menus.filter((m) => !m.zonas.some((z) => lleva(receta(z.receta))));
+    expect(sinPrincipal.map((m) => m.slug)).toEqual([]);
   });
 
   it('las cenas rápidas no pasan de 30 minutos', () => {

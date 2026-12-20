@@ -54,28 +54,12 @@
     "origen": "",
     "generada": true
   },
-  "bastones-de-halloumi": {
-    "archivo": "bastones-de-halloumi.webp",
-    "alt": "Bastones de halloumi dorados apilados en un plato verde, con salsa de yogur y hierbabuena y ensalada de tomate y pepino",
-    "autor": "Imagen generada con IA",
-    "licencia": "Generada para Al Punto",
-    "origen": "",
-    "generada": true
-  },
   "berenjenas-con-miel-de-cana": {
     "archivo": "berenjenas-con-miel-de-cana.webp",
     "alt": "Trozos de berenjena rebozados y fritos, bañados en miel de caña oscura y brillante, en un plato blanco con filo azul",
     "autor": "Lagambadeoro",
     "licencia": "CC BY-SA 3.0",
     "origen": "https://commons.wikimedia.org/wiki/File:Berenjenas_con_miel_de_ca%C3%B1a_La_Gamba_de_ORO.jpg"
-  },
-  "berenjenas-glaseadas-con-miso": {
-    "archivo": "berenjenas-glaseadas-con-miso.webp",
-    "alt": "Mitades de berenjena glaseadas con miso, marcadas en rejilla, con sésamo y cebolleta en un plato negro, y arroz blanco al fondo",
-    "autor": "Imagen generada con IA",
-    "licencia": "Generada para Al Punto",
-    "origen": "",
-    "generada": true
   },
   "bizcocho-de-platano": {
     "archivo": "bizcocho-de-platano.webp",
@@ -96,14 +80,6 @@
   "boniato-especiado": {
     "archivo": "boniato-especiado.webp",
     "alt": "Dados de boniato tostados con pimentón y comino en un cuenco de porcelana blanca",
-    "autor": "Imagen generada con IA",
-    "licencia": "Generada para Al Punto",
-    "origen": "",
-    "generada": true
-  },
-  "boniatos-rellenos": {
-    "archivo": "boniatos-rellenos.webp",
-    "alt": "Dos boniatos asados abiertos a lo largo, rellenos de alubias negras con cebolleta y una cucharada de yogur, en un plato oscuro",
     "autor": "Imagen generada con IA",
     "licencia": "Generada para Al Punto",
     "origen": "",
@@ -160,6 +136,14 @@
     "licencia": "CC BY 2.0",
     "origen": "https://commons.wikimedia.org/wiki/File:Roasted_butternut_squash_(41368009070).jpg"
   },
+  "calamares-a-la-romana-congelados": {
+    "archivo": "calamares-a-la-romana-congelados.webp",
+    "alt": "Calamares a la romana dorados en una fuente blanca con gajos de limón y un cuenco de mayonesa",
+    "autor": "Imagen generada con IA",
+    "licencia": "Generada para Al Punto",
+    "origen": "",
+    "generada": true
+  },
   "camembert-fundido": {
     "archivo": "camembert-fundido.webp",
     "alt": "Camembert fundido en su caja de madera, con láminas de ajo y romero, una cuchara de madera y pan y picos alrededor",
@@ -174,6 +158,14 @@
     "autor": "avlxyz",
     "licencia": "CC BY-SA 2.0",
     "origen": "https://www.flickr.com/photos/10559879@N00/3922205288"
+  },
+  "chips-de-kale": {
+    "archivo": "chips-de-kale.webp",
+    "alt": "Chips de kale crujientes en un cuenco de cerámica claro, con escamas de sal y pimentón",
+    "autor": "Imagen generada con IA",
+    "licencia": "Generada para Al Punto",
+    "origen": "",
+    "generada": true
   },
   "chuletas-de-cerdo": {
     "archivo": "chuletas-de-cerdo.webp",
@@ -206,25 +198,9 @@
     "licencia": "CC BY-SA 2.0",
     "origen": "https://www.flickr.com/photos/18295242@N00/3178417437"
   },
-  "coliflor-asada-con-tahini": {
-    "archivo": "coliflor-asada-con-tahini.webp",
-    "alt": "Ramilletes de coliflor asada sobre garbanzos, regados con salsa de tahini, en un plato de cerámica clara",
-    "autor": "Imagen generada con IA",
-    "licencia": "Generada para Al Punto",
-    "origen": "",
-    "generada": true
-  },
   "coliflor-crujiente": {
     "archivo": "coliflor-crujiente.webp",
     "alt": "Ramilletes de coliflor tostados con pimentón en un plato oscuro, con un gajo de limón",
-    "autor": "Imagen generada con IA",
-    "licencia": "Generada para Al Punto",
-    "origen": "",
-    "generada": true
-  },
-  "coliflor-rebozada-picante": {
-    "archivo": "coliflor-rebozada-picante.webp",
-    "alt": "Bocados de coliflor rebozados en panko y pincelados con salsa picante, con un cuenco de salsa aparte",
     "autor": "Imagen generada con IA",
     "licencia": "Generada para Al Punto",
     "origen": "",
@@ -256,6 +232,14 @@
   "croquetas-rapidas-de-merluza": {
     "archivo": "croquetas-rapidas-de-merluza.webp",
     "alt": "Croquetas de merluza empanadas y doradas, una abierta con el interior de pescado y perejil, con gajos de limón",
+    "autor": "Imagen generada con IA",
+    "licencia": "Generada para Al Punto",
+    "origen": "",
+    "generada": true
+  },
+  "crumble-de-manzana": {
+    "archivo": "crumble-de-manzana.webp",
+    "alt": "Crumble de manzana en dos moldes blancos de cerámica, con una cucharada levantada que deja ver la manzana con canela",
     "autor": "Imagen generada con IA",
     "licencia": "Generada para Al Punto",
     "origen": "",
@@ -299,22 +283,6 @@
     "origen": "",
     "generada": true
   },
-  "fajitas-de-portobello": {
-    "archivo": "fajitas-de-portobello.webp",
-    "alt": "Dos tortillas de trigo rellenas de tiras de portobello asado, pimiento rojo y verde y cebolla morada, con un cuenco de guacamole y un gajo de lima",
-    "autor": "Imagen generada con IA",
-    "licencia": "Generada para Al Punto",
-    "origen": "",
-    "generada": true
-  },
-  "falafel": {
-    "archivo": "falafel.webp",
-    "alt": "Pan de pita relleno de falafel, lechuga, tomate y salsa de yogur, con más falafel y un cuenco de salsa al lado",
-    "autor": "Imagen generada con IA",
-    "licencia": "Generada para Al Punto",
-    "origen": "",
-    "generada": true
-  },
   "filetes-de-pollo-empanados": {
     "archivo": "filetes-de-pollo-empanados.webp",
     "alt": "Filetes de pollo empanados, dorados y crujientes, uno de ellos cortado, con ensalada de lechuga y tomate",
@@ -339,9 +307,9 @@
     "origen": "",
     "generada": true
   },
-  "garbanzos-especiados": {
-    "archivo": "garbanzos-especiados.webp",
-    "alt": "Bol de yogur con dados de pepino y tomate, coronado con garbanzos especiados crujientes",
+  "gambones-con-limon": {
+    "archivo": "gambones-con-limon.webp",
+    "alt": "Gambones enteros asados en una fuente blanca con sal gruesa, perejil y gajos de limón",
     "autor": "Imagen generada con IA",
     "licencia": "Generada para Al Punto",
     "origen": "",
@@ -362,13 +330,6 @@
     "licencia": "CC BY 2.0",
     "origen": "https://commons.wikimedia.org/wiki/File:12_gyozas_@_Gyoza_no_ho_@_Gen%C3%A8ve_(52727245414).jpg"
   },
-  "hamburguesas-de-alubias-blancas": {
-    "archivo": "hamburguesas-de-alubias-blancas.webp",
-    "alt": "Hamburguesa vegetal de alubias en pan con sésamo, con queso fundido, aguacate, lechuga y salsa blanca, sobre una tabla de madera",
-    "autor": "Maximilian Paradiz",
-    "licencia": "CC BY 2.0",
-    "origen": "https://commons.wikimedia.org/wiki/File:Bean_Burger_(24501090158).jpg"
-  },
   "hamburguesas-de-pavo": {
     "archivo": "hamburguesas-de-pavo.webp",
     "alt": "Hamburguesa de pavo con perejil sobre tomate y lechuga en un panecillo abierto, en un plato verde",
@@ -380,6 +341,14 @@
   "hamburguesas-de-ternera": {
     "archivo": "hamburguesas-de-ternera.webp",
     "alt": "Hamburguesa de ternera en panecillo con queso fundido, tomate, cebolla y lechuga sobre una tabla de madera",
+    "autor": "Imagen generada con IA",
+    "licencia": "Generada para Al Punto",
+    "origen": "",
+    "generada": true
+  },
+  "huevos-duros": {
+    "archivo": "huevos-duros.webp",
+    "alt": "Un huevo duro partido en dos mitades con la yema cuajada, sal y pimentón, junto a dos huevos con cáscara",
     "autor": "Imagen generada con IA",
     "licencia": "Generada para Al Punto",
     "origen": "",
@@ -444,13 +413,6 @@
     "licencia": "Generada para Al Punto",
     "origen": "",
     "generada": true
-  },
-  "macarrones-gratinados": {
-    "archivo": "macarrones-gratinados.webp",
-    "alt": "Pasta al horno cubierta de una costra de queso gratinado, dorada y con perejil picado, en una bandeja de aluminio",
-    "autor": "SpencerWMartin",
-    "licencia": "CC0",
-    "origen": "https://commons.wikimedia.org/wiki/File:BakedZiti_2025-12-04.jpg"
   },
   "magdalenas-de-platano": {
     "archivo": "magdalenas-de-platano.webp",
@@ -517,6 +479,14 @@
   "nuggets-de-pollo": {
     "archivo": "nuggets-de-pollo.webp",
     "alt": "Nuggets de pollo dorados y crujientes en un plato con papel, junto a un cuenco de salsa de mostaza y miel",
+    "autor": "Imagen generada con IA",
+    "licencia": "Generada para Al Punto",
+    "origen": "",
+    "generada": true
+  },
+  "pan-de-ajo": {
+    "archivo": "pan-de-ajo.webp",
+    "alt": "Dos mitades de baguete tostadas con mantequilla de ajo y perejil sobre una tabla de madera",
     "autor": "Imagen generada con IA",
     "licencia": "Generada para Al Punto",
     "origen": "",
@@ -619,14 +589,6 @@
     "origen": "",
     "generada": true
   },
-  "pimientos-rellenos-de-arroz": {
-    "archivo": "pimientos-rellenos-de-arroz.webp",
-    "alt": "Cuatro mitades de pimiento rojo rellenas de arroz con pesto y tomate seco, gratinadas con queso, en una fuente con ensalada",
-    "autor": "Imagen generada con IA",
-    "licencia": "Generada para Al Punto",
-    "origen": "",
-    "generada": true
-  },
   "pinchos-morunos": {
     "archivo": "pinchos-morunos.webp",
     "alt": "Cuatro pinchos morunos de cerdo adobado, tostados, en un plato de cerámica azul y blanca con pan",
@@ -674,17 +636,9 @@
     "licencia": "CC BY-SA 4.0",
     "origen": "https://commons.wikimedia.org/wiki/File:Chicken_Teriyaki_1_2016-10-21.jpg"
   },
-  "portobellos-rellenos": {
-    "archivo": "portobellos-rellenos.webp",
-    "alt": "Cuatro portobellos rellenos y gratinados con queso dorado, con hojas de rúcula en un plato oscuro",
-    "autor": "Imagen generada con IA",
-    "licencia": "Generada para Al Punto",
-    "origen": "",
-    "generada": true
-  },
-  "quesadillas-de-queso": {
-    "archivo": "quesadillas-de-queso.webp",
-    "alt": "Triángulos de quesadilla tostada con queso fundido y pimiento asado sobre una tabla, con un cuenco de guacamole",
+  "rollitos-de-primavera-congelados": {
+    "archivo": "rollitos-de-primavera-congelados.webp",
+    "alt": "Rollitos de primavera dorados en un plato oscuro, uno abierto con relleno de verduras, junto a un cuenco de salsa agridulce",
     "autor": "Imagen generada con IA",
     "licencia": "Generada para Al Punto",
     "origen": "",
@@ -716,6 +670,14 @@
   "salmon-con-mostaza": {
     "archivo": "salmon-con-mostaza.webp",
     "alt": "Dos lomos de salmón con costra dorada de mostaza, eneldo fresco y un gajo de limón en un plato de gres",
+    "autor": "Imagen generada con IA",
+    "licencia": "Generada para Al Punto",
+    "origen": "",
+    "generada": true
+  },
+  "sandwich-mixto": {
+    "archivo": "sandwich-mixto.webp",
+    "alt": "Sándwich de jamón y queso tostado, cortado en diagonal y apilado en un plato blanco, con el queso fundido",
     "autor": "Imagen generada con IA",
     "licencia": "Generada para Al Punto",
     "origen": "",
@@ -753,22 +715,6 @@
     "origen": "",
     "generada": true
   },
-  "tofu-crujiente": {
-    "archivo": "tofu-crujiente.webp",
-    "alt": "Dados de tofu dorados y glaseados con soja y miel, con sésamo y cebolleta, en un cuenco de gres oscuro",
-    "autor": "Imagen generada con IA",
-    "licencia": "Generada para Al Punto",
-    "origen": "",
-    "generada": true
-  },
-  "tomates-asados-con-feta": {
-    "archivo": "tomates-asados-con-feta.webp",
-    "alt": "Bloque de feta asado rodeado de tomates cherry reventados con ajo y orégano, con pan tostado al lado",
-    "autor": "Imagen generada con IA",
-    "licencia": "Generada para Al Punto",
-    "origen": "",
-    "generada": true
-  },
   "torreznos": {
     "archivo": "torreznos.webp",
     "alt": "Tiras de torrezno con la corteza inflada y crujiente apiladas en un plato blanco",
@@ -790,13 +736,6 @@
     "autor": "Adam Jones",
     "licencia": "CC BY 2.0",
     "origen": "https://commons.wikimedia.org/wiki/File:Mexican_Guacamole_-_Colima_-_Mexico_(52580195447).jpg"
-  },
-  "triangulos-de-espinacas-y-feta": {
-    "archivo": "triangulos-de-espinacas-y-feta.webp",
-    "alt": "Triángulos de masa filo dorados y crujientes, rellenos de espinacas, enfriándose sobre una rejilla",
-    "autor": "terri_bateman",
-    "licencia": "CC0",
-    "origen": "https://commons.wikimedia.org/wiki/File:Little_spinach_pies_for_a_pot_luck_(20265738272).jpg"
   },
   "varitas-de-merluza-caseras": {
     "archivo": "varitas-de-merluza-caseras.webp",

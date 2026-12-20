@@ -17,17 +17,14 @@ export type CategoriaId =
   | 'carnes'
   | 'pescado-marisco'
   | 'verduras-guarniciones'
-  | 'vegetarianas'
   | 'picoteo-congelados'
   | 'postres-desayunos';
 
 export type Unidad = 'g' | 'ml' | 'ud';
 
 /**
- * Origen animal de un ingrediente. Las etiquetas de dieta se derivan de aquí.
- * «elaborado» marca un producto preparado cuya composición depende del
- * fabricante (croquetas congeladas, rebozados…): la receta no recibe ninguna
- * etiqueta de dieta porque no se puede verificar.
+ * Origen animal de un ingrediente. «elaborado» marca un producto preparado cuya
+ * composición depende del fabricante (croquetas congeladas, rebozados…).
  */
 export type Origen = 'carne' | 'pescado' | 'marisco' | 'huevo' | 'lacteo' | 'miel' | 'elaborado';
 
@@ -273,12 +270,11 @@ export interface Catalogo {
 export const CATEGORIAS: { id: CategoriaId; nombre: string; corto: string; objetivo: number }[] = [
   { id: 'pollo-pavo', nombre: 'Pollo y pavo', corto: 'Pollo y pavo', objetivo: 16 },
   { id: 'carnes', nombre: 'Otras carnes', corto: 'Carnes', objetivo: 14 },
-  { id: 'pescado-marisco', nombre: 'Pescado y marisco', corto: 'Pescado', objetivo: 16 },
-  { id: 'verduras-guarniciones', nombre: 'Verduras y guarniciones', corto: 'Verduras', objetivo: 20 },
-  { id: 'vegetarianas', nombre: 'Vegetarianas de plato principal', corto: 'Vegetarianas', objetivo: 16 },
-  { id: 'picoteo-congelados', nombre: 'Picoteo y congelados', corto: 'Picoteo', objetivo: 12 },
-  { id: 'postres-desayunos', nombre: 'Postres y desayunos', corto: 'Postres', objetivo: 14 },
+  { id: 'pescado-marisco', nombre: 'Pescado y marisco', corto: 'Pescado', objetivo: 17 },
+  { id: 'verduras-guarniciones', nombre: 'Verduras y guarniciones', corto: 'Verduras', objetivo: 21 },
+  { id: 'picoteo-congelados', nombre: 'Picoteo y congelados', corto: 'Picoteo', objetivo: 15 },
+  { id: 'postres-desayunos', nombre: 'Postres y desayunos', corto: 'Postres', objetivo: 17 },
 ];
 
-export const OBJETIVO_RECETAS = 108;
+export const OBJETIVO_RECETAS = 100;
 export const OBJETIVO_MENUS = 20;

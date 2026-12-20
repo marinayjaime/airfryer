@@ -1,7 +1,6 @@
 // Búsqueda instantánea y filtros combinables.
 
 import type { CategoriaId, Menu, Receta } from './tipos.ts';
-import type { Dieta } from './datos.ts';
 
 /** Minúsculas y sin tildes ni diéresis: «Salmón» y «salmon» coinciden. La ñ se conserva. */
 export function normalizar(texto: string): string {
@@ -62,13 +61,12 @@ export interface Filtros {
   /** Tiempo total máximo en minutos. */
   tiempoMax: number | null;
   zonas: 1 | 2 | null;
-  dieta: Dieta | null;
 }
 
-export const FILTROS_VACIOS: Filtros = { q: '', ingrediente: null, categoria: null, tiempoMax: null, zonas: null, dieta: null };
+export const FILTROS_VACIOS: Filtros = { q: '', ingrediente: null, categoria: null, tiempoMax: null, zonas: null };
 
 export function hayFiltros(f: Filtros): boolean {
-  return f.q.trim() !== '' || f.ingrediente !== null || f.categoria !== null || f.tiempoMax !== null || f.zonas !== null || f.dieta !== null;
+  return f.q.trim() !== '' || f.ingrediente !== null || f.categoria !== null || f.tiempoMax !== null || f.zonas !== null;
 }
 
 /** Elemento del listado: una receta individual (una zona) o un menú (dos zonas). */
@@ -80,7 +78,6 @@ export interface Ficha {
   categoria: CategoriaId | null;
   minutos: number;
   zonas: 1 | 2;
-  dieta: Dieta[];
   foto?: string;
   /** Texto normalizado del título. */
   indiceTitulo: string;
@@ -92,7 +89,7 @@ export interface Ficha {
 
 export function fichaDeReceta(
   r: Receta,
-  extra: { minutos: number; dieta: Dieta[]; categoriaNombre: string },
+  extra: { minutos: number; categoriaNombre: string },
 ): Ficha {
   return {
     tipo: 'receta',
@@ -102,7 +99,6 @@ export function fichaDeReceta(
     categoria: r.categoria,
     minutos: extra.minutos,
     zonas: 1,
-    dieta: extra.dieta,
     foto: r.foto,
     indiceTitulo: normalizar(r.titulo),
     indiceResto: normalizar(
@@ -112,7 +108,7 @@ export function fichaDeReceta(
   };
 }
 
-export function fichaDeMenu(m: Menu, extra: { minutos: number; dieta: Dieta[]; ingredientes: string[] }): Ficha {
+export function fichaDeMenu(m: Menu, extra: { minutos: number; ingredientes: string[] }): Ficha {
   return {
     tipo: 'menu',
     slug: m.slug,
@@ -121,7 +117,6 @@ export function fichaDeMenu(m: Menu, extra: { minutos: number; dieta: Dieta[]; i
     categoria: null,
     minutos: extra.minutos,
     zonas: 2,
-    dieta: extra.dieta,
     foto: m.foto,
     indiceTitulo: normalizar(`${m.titulo} ${m.zonas.map((z) => z.plato).join(' ')}`),
     indiceResto: normalizar([...extra.ingredientes, 'menu dos zonas'].join(' ')),
@@ -156,7 +151,6 @@ export function filtrar(fichas: Ficha[], f: Filtros, orden: Orden = 'relevancia'
     if (f.categoria !== null && ficha.categoria !== f.categoria) return;
     if (f.tiempoMax !== null && ficha.minutos > f.tiempoMax) return;
     if (f.zonas !== null && ficha.zonas !== f.zonas) return;
-    if (f.dieta !== null && !ficha.dieta.includes(f.dieta)) return;
 
     let puntos = 0;
     for (const palabra of palabras) {

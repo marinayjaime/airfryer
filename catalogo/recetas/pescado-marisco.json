@@ -1899,7 +1899,7 @@
       {
         "fuente": "gastronosfera-pescado",
         "dato": "Filetes de caballa de unos 150 g: 200 °C, 8–10 min según el grosor, con la freidora precalentada.",
-        "adaptacion": "Filetes de unos 130 g, sin precalentar: se programan 9 min y se revisa desde el minuto 7. El aliño de alcaparras es propio y se añade al final."
+        "adaptacion": "Filetes de unos 130 g, sin precalentar: se programan 9 min y se revisa desde el minuto 8. El aliño de alcaparras es propio y se añade al final."
       },
       {
         "fuente": "okdiario-caballa",
@@ -2073,5 +2073,136 @@
     ],
     "verificacion": "orientativa",
     "foto": "langostinos-al-coco"
+  },
+  {
+    "id": "PE17",
+    "slug": "gambones-con-limon",
+    "titulo": "Gambones con limón y sal gruesa",
+    "descripcion": "Gambones enteros, con su cáscara, asados con un hilo de aceite y sal gruesa y terminados con limón y perejil. Como a la plancha, pero sin humo ni salpicaduras.",
+    "categoria": "pescado-marisco",
+    "etiquetas": [
+      "basico",
+      "para-compartir"
+    ],
+    "raciones": {
+      "base": 2,
+      "min": 1,
+      "max": 4,
+      "maxPorZona": 2,
+      "reparto": "En un recipiente caben 8 gambones en una capa, encajados cabeza con cola. Para 3 o 4 raciones repártelos entre los dos recipientes y usa Match Cook con los mismos ajustes."
+    },
+    "preparacionMin": 5,
+    "ingredientes": [
+      {
+        "nombre": "Gambones crudos enteros",
+        "cantidad": 8,
+        "unidad": "ud",
+        "escalable": true,
+        "nota": "unos 320 g, con cabeza y cáscara; si son congelados, descongelados en la nevera",
+        "origen": [
+          "marisco"
+        ],
+        "formas": [
+          "Gambón crudo entero",
+          "Gambones crudos enteros"
+        ]
+      },
+      {
+        "nombre": "Aceite de oliva virgen extra",
+        "cantidad": 15,
+        "unidad": "ml",
+        "escalable": true
+      },
+      {
+        "nombre": "Sal gruesa",
+        "cantidad": null,
+        "unidad": null,
+        "escalable": false,
+        "nota": "dos pellizcos, al gusto"
+      },
+      {
+        "nombre": "Limón",
+        "cantidad": 1,
+        "unidad": "ud",
+        "escalable": false,
+        "nota": "medio en zumo para el final y medio en gajos; con uno hay de sobra",
+        "formas": [
+          "Limón",
+          "Limones"
+        ]
+      },
+      {
+        "nombre": "Perejil fresco picado",
+        "cantidad": 15,
+        "unidad": "ml",
+        "escalable": true
+      },
+      {
+        "nombre": "Pimienta negra",
+        "cantidad": null,
+        "unidad": null,
+        "escalable": false,
+        "nota": "al gusto, opcional"
+      }
+    ],
+    "preparacion": [
+      "Ten los gambones en la nevera hasta el último momento. Sécalos muy bien con papel de cocina: mojados se cuecen en lugar de asarse.",
+      "Úntalos en un bol con el aceite y la sal gruesa, enteros y sin pelar. Con el aceite, la sal se queda pegada a la cáscara y no cae bajo la rejilla.",
+      "Coloca la rejilla en el recipiente y pon los gambones tumbados en una capa, sin montarlos."
+    ],
+    "coccion": {
+      "rejilla": true,
+      "carga": {
+        "pesoPorZonaG": 320,
+        "grosorCm": null,
+        "colocacion": "Ocho gambones enteros tumbados en una capa sobre la rejilla, sin montarse."
+      },
+      "fases": [
+        {
+          "funcion": "air-fry",
+          "temperaturaC": 200,
+          "minutos": 9,
+          "revisarDesdeMin": 8,
+          "rangoMin": [
+            8,
+            10
+          ],
+          "avisos": [
+            {
+              "minuto": 4,
+              "accion": "voltear",
+              "texto": "Da la vuelta a los gambones con unas pinzas."
+            }
+          ]
+        }
+      ]
+    },
+    "final": [
+      "Pela uno para comprobar el punto. Si la carne sigue translúcida junto a la cabeza, añade 1 minuto con el botón +1 min.",
+      "Pásalos a una fuente y riégalos allí, no en el recipiente caliente, con el zumo de medio limón y el perejil. Sírvelos enseguida con los gajos."
+    ],
+    "criterio": {
+      "tipo": "crustaceos",
+      "senal": "La cáscara está tostada por algunos puntos y se separa sola de la carne, que está blanca, opaca y firme hasta el centro, sin zonas grises ni translúcidas."
+    },
+    "referencias": [
+      {
+        "fuente": "pescanova-gambon",
+        "dato": "Gambón en freidora de aire para 2: 6 gambones descongelados en la cubeta, con un aliño de ajo picado, aceite, zumo de limón, sal y guindilla por encima; 8 min con la freidora precalentada 5 min a 200 °C, con vuelta a mitad.",
+        "adaptacion": "Misma temperatura y misma vuelta, con 8 gambones sobre la rejilla. Aquí no se precalienta: se usa un intervalo propio de 8–10 min, se programan 9 y se revisa desde el 8. Sin ajo ni guindilla, para no repetir los langostinos al ajillo del catálogo: solo aceite y sal, y el limón al final, fuera del recipiente."
+      },
+      {
+        "fuente": "ninja-qsg-af300",
+        "dato": "Tabla Air Fry: 16 langostinos grandes pelados y con cola (165 g) por zona, 1 cucharada de aceite, 200 °C, 3–4 min.",
+        "adaptacion": "Se toman la temperatura y la cucharada de aceite. Un gambón entero, con cabeza y cáscara, pesa unas cuatro veces más que uno de esos langostinos pelados: de ahí el tiempo más largo de la otra referencia."
+      },
+      {
+        "fuente": "aesan-2021-004",
+        "dato": "Pescado: 68 °C en el centro durante 15 segundos. El informe no fija un valor propio para crustáceos y este se aplica como referencia.",
+        "adaptacion": "Sin cambios."
+      }
+    ],
+    "verificacion": "orientativa",
+    "foto": "gambones-con-limon"
   }
 ]

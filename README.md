@@ -2,8 +2,8 @@
 
 Recetario en español para cocinar con la **Ninja CRISPi DualZone DD102EU** (dos recipientes de vidrio de 3,8 L). Es una aplicación web instalable (PWA) que funciona sin conexión, sin cuentas y sin servidor: todo lo que guardas se queda en tu dispositivo.
 
-- **108 recetas** para dos, repartidas en siete categorías, y **20 menús de dos zonas** que combinan dos recetas del catálogo con cantidades y pasos propios.
-- **«¿Qué tienes en casa?»**: eliges un ingrediente (pollo, patata, salmón o brócoli) y ves las recetas y menús que lo llevan de verdad, ordenados por tiempo. La búsqueda por nombre o ingrediente ignora mayúsculas y tildes, y los filtros de categoría, tiempo, zonas y dieta se abren desde el botón de la cabecera. Todo queda en la dirección, así que el estado se puede compartir: `#/recetas?ingrediente=pollo&orden=tiempo`.
+- **100 recetas** para dos, repartidas en siete categorías, y **20 menús de dos zonas** que combinan dos recetas del catálogo con cantidades y pasos propios.
+- **«¿Qué tienes en casa?»**: eliges un ingrediente (pollo, patata, salmón o brócoli) y ves las recetas y menús que lo llevan de verdad, ordenados por tiempo. La búsqueda por nombre o ingrediente ignora mayúsculas y tildes, y los filtros de categoría, tiempo y zonas se abren desde el botón de la cabecera. Todo queda en la dirección, así que el estado se puede compartir: `#/recetas?ingrediente=pollo&orden=tiempo`.
 - **Raciones ajustables** con explicación del reparto: un recipiente, los dos con Match Cook o varias tandas. El tiempo y la temperatura nunca se multiplican.
 - **Modo cocina** con pasos grandes y un recordatorio de tiempos por zona, pensado para Smart Finish.
 - **Mi freidora**: funciones, rangos, Smart Finish, Match Cook, criterios de cocción segura y el índice de fuentes.
@@ -117,7 +117,7 @@ Tecnología: React, TypeScript, Vite y `vite-plugin-pwa`. Rutas con hash (`/#/re
 - **«Probada en nuestra freidora»** solo se marca cuando lo confirmáis vosotros tras cocinarla (campo `verificacion` de la receta; ver `docs/CATALOGO.md`).
 - Los rangos de temperatura por función y las reglas de Smart Finish, Match Cook y Max Crisp viven en un único fichero, `catalogo/perfil-freidora.json`. El validador rechaza cualquier receta o menú que se salga de ahí. Las discrepancias y los datos por confirmar en el panel se ven en «Mi freidora».
 - Los criterios de temperatura interna siguen a AESAN. En congelados y precocinados mandan las instrucciones del fabricante.
-- Las etiquetas «Vegetariana» y «Vegana» se calculan a partir de los ingredientes de cada ficha. **No son una declaración de alérgenos.**
+- Las fichas **no son una declaración de alérgenos**: mira siempre el envase.
 
 ## Fotos e icono
 

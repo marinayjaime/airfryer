@@ -8,7 +8,6 @@ import {
   ordenEfectivo,
 } from '../catalogo/buscar.ts';
 import type { Filtros, Orden } from '../catalogo/buscar.ts';
-import type { Dieta } from '../catalogo/datos.ts';
 import { FICHAS } from '../catalogo/fichas.ts';
 import { CATEGORIAS } from '../catalogo/tipos.ts';
 import type { CategoriaId } from '../catalogo/tipos.ts';
@@ -26,7 +25,6 @@ function leerFiltros(consulta: URLSearchParams): Filtros {
   const categoria = consulta.get('categoria');
   const tiempo = Number(consulta.get('tiempo'));
   const zonas = consulta.get('zonas');
-  const dieta = consulta.get('dieta');
   const ingrediente = consulta.get('ingrediente');
   return {
     q: consulta.get('q') ?? '',
@@ -34,7 +32,6 @@ function leerFiltros(consulta: URLSearchParams): Filtros {
     categoria: CATEGORIAS.some((c) => c.id === categoria) ? (categoria as CategoriaId) : null,
     tiempoMax: TIEMPOS.includes(tiempo) ? tiempo : null,
     zonas: zonas === '1' ? 1 : zonas === '2' ? 2 : null,
-    dieta: dieta === 'vegetariana' || dieta === 'vegana' ? (dieta as Dieta) : null,
   };
 }
 
@@ -50,7 +47,6 @@ function aConsulta(f: Filtros, orden: Orden | null): string {
   if (f.categoria) p.set('categoria', f.categoria);
   if (f.tiempoMax) p.set('tiempo', String(f.tiempoMax));
   if (f.zonas) p.set('zonas', String(f.zonas));
-  if (f.dieta) p.set('dieta', f.dieta);
   if (orden) p.set('orden', orden);
   const texto = p.toString();
   return texto ? `/recetas?${texto}` : '/recetas';
@@ -58,7 +54,7 @@ function aConsulta(f: Filtros, orden: Orden | null): string {
 
 /** Filtros de la hoja: los que no se ven en la pantalla. */
 function filtrosDeHoja(f: Filtros): number {
-  return [f.categoria, f.tiempoMax, f.zonas, f.dieta].filter((v) => v !== null).length;
+  return [f.categoria, f.tiempoMax, f.zonas].filter((v) => v !== null).length;
 }
 
 function Opcion({ activa, onClick, children }: { activa: boolean; onClick: () => void; children: React.ReactNode }) {
@@ -152,23 +148,6 @@ function HojaFiltros({
               </Opcion>
             </div>
           </div>
-          <div className="filtro" role="group" aria-labelledby="f-dieta">
-            <h3 id="f-dieta">Dieta</h3>
-            <div className="filtro-opciones">
-              <Opcion
-                activa={filtros.dieta === 'vegetariana'}
-                onClick={() => cambiar({ dieta: filtros.dieta === 'vegetariana' ? null : 'vegetariana' })}
-              >
-                Vegetariana
-              </Opcion>
-              <Opcion
-                activa={filtros.dieta === 'vegana'}
-                onClick={() => cambiar({ dieta: filtros.dieta === 'vegana' ? null : 'vegana' })}
-              >
-                Vegana
-              </Opcion>
-            </div>
-          </div>
         </div>
 
         <footer className="hoja-pie">
@@ -199,7 +178,7 @@ export function Recetas({ consulta }: { consulta: URLSearchParams }) {
   const resultados = useMemo(() => filtrar(FICHAS, filtros, orden), [filtros, orden]);
   const cambiar = (parcial: Partial<Filtros>) => setFiltros((f) => ({ ...f, ...parcial }));
   // «Quitar filtros» solo borra los de la hoja; la búsqueda, el ingrediente y el orden están a la vista.
-  const quitarDeHoja = () => cambiar({ categoria: null, tiempoMax: null, zonas: null, dieta: null });
+  const quitarDeHoja = () => cambiar({ categoria: null, tiempoMax: null, zonas: null });
   const verTodas = () => {
     setFiltros(FILTROS_VACIOS);
     setOrdenElegido(null);

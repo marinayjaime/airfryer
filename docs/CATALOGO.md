@@ -23,9 +23,9 @@ El esquema exacto está en `src/catalogo/tipos.ts` y las reglas en `src/catalogo
 6. **Avisos dentro de la fase**, en minutos transcurridos desde el inicio, ordenados y sin repetir (`remover`, `voltear`, `comprobar`, `anadir`).
 7. **Carga por zona.** Se indican el peso por recipiente, el grosor cuando importe y la colocación en una capa. `raciones.maxPorZona` son las raciones que caben bien en un recipiente y `raciones.reparto` explica cómo repartir con Match Cook o cuántas tandas hacer. Los tiempos y temperaturas no se multiplican con las raciones.
 8. **Temperatura interna.** `criterio.tipo` elige el criterio de `criterios.json` y `criterio.senal` describe la señal de punto del plato. Aves, carne picada, piezas enteras, pescado y sobras tienen criterios distintos. Los congelados preparados llevan `"fabricante": true` y la etiqueta `congelado`.
-9. **Origen de los ingredientes.** Cada ingrediente de origen animal declara `origen` (`carne`, `pescado`, `marisco`, `huevo`, `lacteo`, `miel`). Las etiquetas «Vegetariana» y «Vegana» se calculan a partir de ahí. Un producto preparado cuya composición depende del fabricante (croquetas o rebozados congelados) se marca con `elaborado` y la receta se queda sin etiqueta de dieta. No se hacen afirmaciones sobre alérgenos.
+9. **Origen de los ingredientes.** Cada ingrediente de origen animal declara `origen` (`carne`, `pescado`, `marisco`, `huevo`, `lacteo`, `miel`). Todo plato principal y todo menú llevan carne, pescado o marisco: no hay platos principales vegetarianos. Un producto preparado cuya composición depende del fabricante (croquetas o rebozados congelados) se marca con `elaborado`. No se hacen afirmaciones sobre alérgenos.
 10. **Ingredientes sin cantidad** (al gusto, aceite para pulverizar): `cantidad` y `unidad` a `null`, `escalable` a `false` y una `nota` con la instrucción.
-11. **Verificación.** Todas las fichas nacen como `"orientativa"` («Ajustes orientativos»). Solo pasan a `"probada"` («Probada en nuestra freidora») cuando Marina o Jaime confirman una prueba real.
+11. **Verificación.** Todas las fichas nacen como `"orientativa"` («Ajustes orientativos»). Solo pasan a `"probada"` («Probada en nuestra freidora») cuando se confirma una prueba real.
 12. **Max Crisp** solo funciona en una zona a la vez y no admite Match Cook. Una receta que cambia de programa en marcha tiene varias `fases` y no puede formar parte de un menú.
 
 ## Estructura de una receta
@@ -66,4 +66,4 @@ La duración total, la espera de la zona corta y la hora de cada aviso se calcul
 
 Campos obligatorios, ids, slugs y títulos duplicados, categoría y fichero, unidades, ingredientes repetidos, origen animal no declarado, función, temperatura y tiempo compatibles con el perfil, avisos dentro de la fase, intervalo y punto de revisión, criterio de cocción acorde a la categoría y a los ingredientes, congelados con remisión al fabricante, referencias existentes y leídas, menús con dos recetas reales de una sola fase, raciones del menú dentro de la carga por zona, Max Crisp en una sola zona y fuera de Match Cook, foto con crédito en cada receta y cada menú, y recuento por categoría frente al objetivo.
 
-`npm run validar -- --estricto` falla también si no se alcanza el objetivo de 108 recetas y 20 menús.
+`npm run validar -- --estricto` falla también si no se alcanza el objetivo de 100 recetas y 20 menús.

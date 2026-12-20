@@ -1782,5 +1782,385 @@
     ],
     "verificacion": "orientativa",
     "foto": "frittata-de-jamon-y-queso"
+  },
+  {
+    "id": "PO15",
+    "slug": "crumble-de-manzana",
+    "titulo": "Crumble de manzana",
+    "descripcion": "Manzana en dados con canela, tierna y jugosa, bajo una capa de migas de mantequilla doradas. Se hace en dos ramequines: la fruta se ablanda primero y las migas entran a media cocción.",
+    "categoria": "postres-desayunos",
+    "etiquetas": [
+      "postre"
+    ],
+    "raciones": {
+      "base": 2,
+      "min": 2,
+      "max": 4,
+      "maxPorZona": 2,
+      "reparto": "En un recipiente caben dos ramequines sin tocarse. Para 4, dobla las cantidades, pon dos ramequines en cada recipiente y usa Match Cook con los mismos ajustes.",
+      "paso": 2
+    },
+    "preparacionMin": 12,
+    "reposoMin": 5,
+    "ingredientes": [
+      {
+        "nombre": "Manzana",
+        "cantidad": 250,
+        "unidad": "g",
+        "escalable": true,
+        "nota": "dos manzanas pequeñas, ya peladas y sin corazón, en dados de 1 cm; mejor de una variedad firme, como golden o reineta"
+      },
+      {
+        "nombre": "Azúcar moreno",
+        "cantidad": 45,
+        "unidad": "g",
+        "escalable": true,
+        "nota": "15 g para la manzana y 30 g para las migas"
+      },
+      {
+        "nombre": "Zumo de limón",
+        "cantidad": 15,
+        "unidad": "ml",
+        "escalable": true
+      },
+      {
+        "nombre": "Maicena",
+        "cantidad": 5,
+        "unidad": "ml",
+        "escalable": true,
+        "nota": "para espesar el jugo"
+      },
+      {
+        "nombre": "Canela molida",
+        "cantidad": 2.5,
+        "unidad": "ml",
+        "escalable": true
+      },
+      {
+        "nombre": "Mantequilla",
+        "cantidad": 35,
+        "unidad": "g",
+        "escalable": true,
+        "nota": "fundida y templada",
+        "origen": [
+          "lacteo"
+        ]
+      },
+      {
+        "nombre": "Harina de trigo",
+        "cantidad": 50,
+        "unidad": "g",
+        "escalable": true
+      },
+      {
+        "nombre": "Sal",
+        "cantidad": null,
+        "unidad": null,
+        "escalable": false,
+        "nota": "una pizca"
+      },
+      {
+        "nombre": "Yogur griego o helado de vainilla",
+        "cantidad": null,
+        "unidad": null,
+        "escalable": false,
+        "nota": "para servir, opcional",
+        "origen": [
+          "lacteo"
+        ]
+      }
+    ],
+    "preparacion": [
+      "Mezcla en un bol los dados de manzana con 15 g del azúcar moreno, el zumo de limón, la maicena y la canela, hasta que no quede polvo suelto.",
+      "Repártelos en 2 ramequines o cuencos aptos para horno de unos 250 ml, sin apretar. La manzana baja al cocerse y deja sitio para las migas.",
+      "Prepara el crumble: mezcla con un tenedor la mantequilla fundida, la harina, el resto del azúcar y la sal hasta tener migas gruesas, del tamaño de un garbanzo. Guárdalas en la nevera: entran a media cocción.",
+      "Coloca la rejilla en el recipiente y pon los ramequines encima, sin que se toquen."
+    ],
+    "coccion": {
+      "rejilla": true,
+      "carga": {
+        "pesoPorZonaG": null,
+        "grosorCm": null,
+        "colocacion": "Dos ramequines de unos 250 ml sobre la rejilla, sin tocarse; al principio solo con la manzana."
+      },
+      "fases": [
+        {
+          "funcion": "bake",
+          "temperaturaC": 180,
+          "minutos": 25,
+          "revisarDesdeMin": 23,
+          "avisos": [
+            {
+              "minuto": 15,
+              "accion": "anadir",
+              "texto": "Saca el recipiente y reparte las migas de crumble sobre la manzana de los dos ramequines, sin apretarlas."
+            }
+          ]
+        }
+      ]
+    },
+    "final": [
+      "El crumble está cuando las migas se ven doradas y el jugo burbujea en los bordes. Si siguen pálidas, añade tiempo con el botón +1 min.",
+      "Saca los ramequines con un paño seco, porque queman, apóyalos sobre un salvamanteles y déjalos templar 5 minutos: el jugo espesa al enfriarse.",
+      "Sírvelo templado en el mismo ramequín, solo o con una cucharada de yogur griego o una bola de helado."
+    ],
+    "criterio": {
+      "tipo": "punto",
+      "senal": "Las migas están doradas y secas al tocarlas, el jugo burbujea por los bordes y la manzana se deshace al pincharla con un cuchillo."
+    },
+    "referencias": [
+      {
+        "fuente": "sdf-crumble",
+        "dato": "Crumble para 6 en ramequines: 1 kg de manzana en láminas con agua, azúcar moreno, maicena y canela, 15 min a 180 °C hasta que esté tierna; se cubre con migas de mantequilla fundida (media taza), harina (una taza) y azúcar moreno (un tercio de taza) y sigue otros 10 min, hasta que el crumble esté dorado y crujiente. No indica precalentado.",
+        "adaptacion": "Un tercio de la receta en 2 ramequines de 250 ml, con la manzana en dados, zumo de limón en lugar de agua y menos azúcar. Misma temperatura y mismos tiempos, seguidos en una sola fase de 25 min con las migas en el minuto 15. Se programa en Bake, la función de la freidora para postres, y no en Air Fry: es un ajuste propio y puede pedir 1 o 2 min más."
+      },
+      {
+        "fuente": "cosori-crujiente-manzana",
+        "dato": "Crujiente de manzana y arándanos rojos para 6–8, con la fruta y la cobertura de avena directamente en la cesta: función Bake a 325 °F (unos 165 °C), 30 min.",
+        "adaptacion": "Solo se toma la función: el fabricante hornea este tipo de postre con Bake. La temperatura y los tiempos son los de la otra referencia, pensada para ramequines."
+      }
+    ],
+    "verificacion": "orientativa",
+    "foto": "crumble-de-manzana"
+  },
+  {
+    "id": "PO16",
+    "slug": "sandwich-mixto",
+    "titulo": "Sándwich mixto",
+    "descripcion": "Pan de molde tostado y crujiente por las dos caras, con jamón cocido y queso fundido dentro. El de la plancha de toda la vida, sin sartén ni sandwichera.",
+    "categoria": "postres-desayunos",
+    "etiquetas": [
+      "desayuno",
+      "basico"
+    ],
+    "raciones": {
+      "base": 2,
+      "min": 1,
+      "max": 4,
+      "maxPorZona": 2,
+      "reparto": "En un recipiente caben dos sándwiches de pan de molde normal, uno junto a otro y sin montarse. Para 3 o 4, o si el pan es de rebanada grande y solo cabe uno, repártelos entre los dos recipientes y usa Match Cook con los mismos ajustes."
+    },
+    "preparacionMin": 5,
+    "reposoMin": 1,
+    "ingredientes": [
+      {
+        "nombre": "Rebanadas de pan de molde",
+        "cantidad": 4,
+        "unidad": "ud",
+        "escalable": true,
+        "nota": "normal o integral",
+        "formas": [
+          "Rebanada de pan de molde",
+          "Rebanadas de pan de molde"
+        ]
+      },
+      {
+        "nombre": "Jamón cocido",
+        "cantidad": 80,
+        "unidad": "g",
+        "escalable": true,
+        "nota": "4 lonchas",
+        "origen": [
+          "carne"
+        ]
+      },
+      {
+        "nombre": "Queso en lonchas",
+        "cantidad": 80,
+        "unidad": "g",
+        "escalable": true,
+        "nota": "4 lonchas de un queso que funda bien: havarti, gouda o emmental",
+        "origen": [
+          "lacteo"
+        ]
+      },
+      {
+        "nombre": "Mantequilla",
+        "cantidad": 20,
+        "unidad": "g",
+        "escalable": true,
+        "nota": "blanda, para untar el pan por fuera",
+        "origen": [
+          "lacteo"
+        ]
+      }
+    ],
+    "preparacion": [
+      "Unta con mantequilla una cara de cada rebanada, de borde a borde: es la cara que queda por fuera y la que se dora.",
+      "Monta los 2 sándwiches con la mantequilla hacia fuera: una loncha de queso, dos de jamón y otra de queso, para que el queso pegue el pan por los dos lados. Que nada sobresalga del pan.",
+      "Atraviesa cada sándwich por el centro con un palillo de madera: el aire puede levantar la rebanada de arriba mientras el queso no la sujeta.",
+      "Coloca la rejilla en el recipiente y pon los sándwiches en una capa, sin montarlos."
+    ],
+    "coccion": {
+      "rejilla": true,
+      "carga": {
+        "pesoPorZonaG": 300,
+        "grosorCm": null,
+        "colocacion": "Dos sándwiches en una capa sobre la rejilla, sin montarse y sujetos con un palillo."
+      },
+      "fases": [
+        {
+          "funcion": "air-fry",
+          "temperaturaC": 190,
+          "minutos": 8,
+          "revisarDesdeMin": 6,
+          "rangoMin": [
+            6,
+            10
+          ],
+          "avisos": [
+            {
+              "minuto": 4,
+              "accion": "voltear",
+              "texto": "Da la vuelta a los sándwiches con una espátula, sin quitar el palillo."
+            }
+          ]
+        }
+      ]
+    },
+    "final": [
+      "Están cuando el pan se ve dorado por las dos caras y el queso asoma fundido por los bordes. Si el pan sigue pálido, añade 1 o 2 minutos con el botón +1 min.",
+      "Quita los palillos, deja reposar los sándwiches 1 minuto para que el queso no se escape al cortar y pártelos en diagonal."
+    ],
+    "criterio": {
+      "tipo": "carne",
+      "senal": "Pan dorado y crujiente por las dos caras, queso fundido que asoma por los bordes y jamón caliente en el centro."
+    },
+    "referencias": [
+      {
+        "fuente": "bbcgf-toastie",
+        "dato": "Un sándwich de jamón y queso con pan de masa madre untado con mantequilla por fuera: 190 °C con la freidora caliente, 10 min, con una vuelta, hasta que esté dorado y crujiente y el queso se haya fundido.",
+        "adaptacion": "Misma temperatura. El pan de molde es más fino que una rebanada de masa madre: se programan 8 min, con vuelta en el minuto 4, y se revisa desde el 6. El palillo que sujeta la rebanada de arriba es una precaución propia."
+      },
+      {
+        "fuente": "cosori-sandwich-queso",
+        "dato": "Dos sándwiches de pan blanco con dos lonchas de queso cada uno, rociados con aceite por fuera: Air Fry a 385 °F (unos 195 °C), 6 min, con vuelta a mitad.",
+        "adaptacion": "Marca el extremo corto del intervalo y la carga: dos sándwiches por tanda. Aquí el sándwich lleva además jamón y se unta con mantequilla."
+      },
+      {
+        "fuente": "cosori-recetario-original",
+        "dato": "Queso asado: dos sándwiches de pan blanco untados con mantequilla por las dos caras, programa Pan (160 °C, 8 min) con precalentado.",
+        "adaptacion": "Se toma la mantequilla en lugar del aceite. La temperatura es la de las otras dos referencias, más alta."
+      },
+      {
+        "fuente": "aesan-2021-004",
+        "dato": "Criterio general para carne: 70 °C en el centro del producto.",
+        "adaptacion": "El jamón cocido ya está cocinado y puede comerse frío; el criterio sirve aquí de referencia de que el centro del sándwich está bien caliente."
+      }
+    ],
+    "verificacion": "orientativa",
+    "foto": "sandwich-mixto"
+  },
+  {
+    "id": "PO17",
+    "slug": "huevos-duros",
+    "titulo": "Huevos duros",
+    "descripcion": "Huevos cocidos en su cáscara con aire caliente, sin cazo ni agua hirviendo. Salen con la yema cuajada, listos para una ensalada, un bocadillo o para tomarlos con sal y aceite.",
+    "categoria": "postres-desayunos",
+    "etiquetas": [
+      "desayuno",
+      "basico"
+    ],
+    "raciones": {
+      "base": 2,
+      "min": 1,
+      "max": 4,
+      "maxPorZona": 4,
+      "reparto": "En un recipiente caben hasta 8 huevos en una capa, sin tocarse, así que no hace falta repartir. Si quieres hacer más, pon el resto en el segundo recipiente y usa Match Cook con los mismos ajustes."
+    },
+    "preparacionMin": 12,
+    "reposoMin": 5,
+    "ingredientes": [
+      {
+        "nombre": "Huevos",
+        "cantidad": 4,
+        "unidad": "ud",
+        "escalable": true,
+        "nota": "tamaño L, sin grietas; fuera de la nevera unos 10 minutos antes",
+        "origen": [
+          "huevo"
+        ],
+        "formas": [
+          "Huevo",
+          "Huevos"
+        ]
+      },
+      {
+        "nombre": "Sal",
+        "cantidad": null,
+        "unidad": null,
+        "escalable": false,
+        "nota": "al gusto, para servir"
+      },
+      {
+        "nombre": "Aceite de oliva virgen extra",
+        "cantidad": null,
+        "unidad": null,
+        "escalable": false,
+        "nota": "un hilo para servir, opcional"
+      },
+      {
+        "nombre": "Pimentón dulce",
+        "cantidad": null,
+        "unidad": null,
+        "escalable": false,
+        "nota": "una pizca para servir, opcional"
+      }
+    ],
+    "preparacion": [
+      "Saca los huevos de la nevera unos 10 minutos antes: muy fríos, la cáscara se agrieta con más facilidad. Descarta los que tengan alguna fisura y sécalos si están húmedos.",
+      "Prepara un bol con agua fría y unos cubitos de hielo y déjalo junto a la freidora.",
+      "Coloca la rejilla en el recipiente y pon los huevos tumbados, en una capa y sin que se toquen."
+    ],
+    "coccion": {
+      "rejilla": true,
+      "carga": {
+        "pesoPorZonaG": 260,
+        "grosorCm": null,
+        "colocacion": "Huevos enteros, con su cáscara, tumbados en una capa sobre la rejilla y sin tocarse."
+      },
+      "fases": [
+        {
+          "funcion": "air-fry",
+          "temperaturaC": 150,
+          "minutos": 13,
+          "avisos": [],
+          "nota": "Un huevo no se puede comprobar sin abrirlo: al terminar, abre uno antes de enfriar los demás."
+        }
+      ]
+    },
+    "final": [
+      "Pasa un huevo al agua fría con unas pinzas, sin echar agua en el recipiente de vidrio caliente. Al minuto, pélalo y ábrelo: si el centro de la yema sigue húmedo y brillante, deja los demás 2 minutos más con el botón +1 min.",
+      "Cuando estén en su punto, pásalos todos al bol y déjalos 5 minutos en el agua fría: se corta la cocción y se pelan mejor.",
+      "Pélalos empezando por la base, donde está la cámara de aire. Tómalos con sal, un hilo de aceite y pimentón, o guárdalos en la nevera sin pelar."
+    ],
+    "criterio": {
+      "tipo": "huevo",
+      "senal": "Clara firme y yema cuajada hasta el centro, mate y de color amarillo pálido, sin zonas húmedas ni brillantes."
+    },
+    "referencias": [
+      {
+        "fuente": "jata-recetario-freidora",
+        "dato": "Huevos rellenos de bonito: 6 huevos XL limpios y secos en la cesta, 140 °C, 12 min; se pelan templados. No indica precalentado.",
+        "adaptacion": "140 °C queda por debajo del mínimo de Air Fry en el DD102EU (150 °C): se programa a 150 °C y 13 min, un punto intermedio entre las tres referencias, con huevos L atemperados. Es un ajuste propio: conviene abrir un huevo antes de enfriar el resto."
+      },
+      {
+        "fuente": "cosori-huevos-duros",
+        "dato": "Seis huevos en la freidora, 270 °F (unos 130 °C), 15 min, y baño de agua con hielo nada más sacarlos.",
+        "adaptacion": "Se toma el baño de agua fría. Es la referencia más suave y más larga; aquí la temperatura es algo mayor y el tiempo, más corto."
+      },
+      {
+        "fuente": "bbcgf-huevos-cocidos",
+        "dato": "Seis huevos a temperatura ambiente, en una capa, con la freidora caliente a 180 °C: 6 min para yema líquida, 7 para yema melosa y 9 para yema cuajada; después, un momento en agua helada.",
+        "adaptacion": "Solo se ofrece el punto de yema cuajada, que es el que cumple el criterio de cocción del huevo. Se toma la indicación de no cocerlos recién sacados de la nevera."
+      },
+      {
+        "fuente": "aesan-2021-004",
+        "dato": "Platos con huevo: 70 °C en el centro.",
+        "adaptacion": "Sin cambios."
+      }
+    ],
+    "verificacion": "orientativa",
+    "foto": "huevos-duros"
   }
 ]

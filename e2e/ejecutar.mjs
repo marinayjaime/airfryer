@@ -254,12 +254,6 @@ async function recorrer(nombreMotor) {
     await pagina.getByRole('searchbox').fill('zzzz');
     await pagina.getByRole('button', { name: 'Ver todas las recetas' }).click();
     afirmar((await pagina.locator('.tarjeta').count()) === TOTAL_FICHAS, 'el estado vacío no devuelve al listado');
-    // Dieta verificable.
-    await botonFiltros.click();
-    await hoja.getByRole('button', { name: 'Vegana' }).click();
-    await hoja.getByRole('button', { name: 'Cerrar filtros' }).click();
-    const veganas = await pagina.locator('.tarjeta-titulo').allInnerTexts();
-    afirmar(veganas.length > 0 && !veganas.some((t) => /pollo|salm|queso|croquetas/i.test(t)), 'filtro vegano dudoso');
     // Enlace antiguo, sin los parámetros nuevos.
     await ir(pagina, '#/recetas?categoria=postres-desayunos&tiempo=30');
     const postres = await pagina.locator('.tarjeta').count();

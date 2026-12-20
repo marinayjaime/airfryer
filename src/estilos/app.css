@@ -1464,8 +1464,7 @@ button {
   line-height: 1.3;
 }
 
-.sello-probada,
-.sello-dieta {
+.sello-probada {
   background: var(--exito-suave);
   color: var(--exito);
   font-weight: 600;
