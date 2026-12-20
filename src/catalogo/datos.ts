@@ -98,6 +98,12 @@ export function cenasRapidas(limiteMin = 30): Receta[] {
   return mezcla;
 }
 
+/** La foto del plato de cada zona, o nada si falta alguna. */
+export function fotosMenu(m: Menu): [string, string] | undefined {
+  const [a, b] = ([1, 2] as const).map((n) => buscarReceta(m.zonas.find((z) => z.zona === n)?.receta ?? '')?.foto);
+  return a && b ? [a, b] : undefined;
+}
+
 export function fotoDe(clave: string | undefined): FotoCredito | undefined {
   return clave ? fotos[clave] : undefined;
 }

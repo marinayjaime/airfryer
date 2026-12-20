@@ -64,9 +64,10 @@ export const INGREDIENTES_CLAVE: IngredienteClave[] = [
 export const ingredienteClave = (id: string | null): IngredienteClave | undefined =>
   INGREDIENTES_CLAVE.find((i) => i.id === id);
 
-export type Orden = 'relevancia' | 'tiempo' | 'nombre';
+export type Orden = 'caseras' | 'relevancia' | 'tiempo' | 'nombre';
 
 export const ORDENES: { id: Orden; nombre: string }[] = [
+  { id: 'caseras', nombre: 'Caseras primero' },
   { id: 'tiempo', nombre: 'Menos tiempo' },
   { id: 'relevancia', nombre: 'Relevancia' },
   { id: 'nombre', nombre: 'Nombre' },
@@ -97,7 +98,11 @@ export interface Ficha {
   categoria: CategoriaId | null;
   minutos: number;
   zonas: 1 | 2;
+  /** Parte de un producto congelado ya preparado. */
+  envasada: boolean;
   foto?: string;
+  /** En un menú, la foto del plato de cada zona. */
+  fotos?: [string, string];
   /** Texto normalizado del título. */
   indiceTitulo: string;
   /** Texto normalizado de ingredientes, categoría y etiquetas. */
@@ -118,6 +123,7 @@ export function fichaDeReceta(
     categoria: r.categoria,
     minutos: extra.minutos,
     zonas: 1,
+    envasada: r.etiquetas.includes('congelado'),
     foto: r.foto,
     indiceTitulo: normalizar(r.titulo),
     indiceResto: normalizar(
@@ -127,7 +133,7 @@ export function fichaDeReceta(
   };
 }
 
-export function fichaDeMenu(m: Menu, extra: { minutos: number; ingredientes: string[] }): Ficha {
+export function fichaDeMenu(m: Menu, extra: { minutos: number; ingredientes: string[]; fotos?: [string, string] }): Ficha {
   return {
     tipo: 'menu',
     slug: m.slug,
@@ -136,7 +142,9 @@ export function fichaDeMenu(m: Menu, extra: { minutos: number; ingredientes: str
     categoria: null,
     minutos: extra.minutos,
     zonas: 2,
+    envasada: false,
     foto: m.foto,
+    fotos: extra.fotos,
     indiceTitulo: normalizar(`${m.titulo} ${m.zonas.map((z) => z.plato).join(' ')}`),
     indiceResto: normalizar([...extra.ingredientes, 'menu dos zonas'].join(' ')),
     ingredientes: extra.ingredientes.map(normalizar),
@@ -148,12 +156,12 @@ export function llevaIngrediente(ficha: Ficha, clave: IngredienteClave): boolean
   return ficha.ingredientes.some((n) => clave.coincide.test(n) && !(clave.excluye?.test(n) ?? false));
 }
 
-/** Sin orden explícito: por relevancia cuando hay texto y por tiempo cuando no. */
+/** Sin orden explícito: por relevancia cuando hay texto y con las caseras delante cuando no. */
 export function ordenEfectivo(q: string, orden: Orden | null): Orden {
   const hayTexto = normalizar(q) !== '';
-  // Sin texto no hay relevancia que ordenar: se ordena por tiempo.
-  if (orden === 'relevancia' && !hayTexto) return 'tiempo';
-  return orden ?? (hayTexto ? 'relevancia' : 'tiempo');
+  // Sin texto no hay relevancia que ordenar.
+  if (orden === 'relevancia' && !hayTexto) return 'caseras';
+  return orden ?? (hayTexto ? 'relevancia' : 'caseras');
 }
 
 /**
@@ -180,13 +188,14 @@ export function filtrar(fichas: Ficha[], f: Filtros, orden: Orden = 'relevancia'
     resultado.push({ ficha, puntos, orden: posicion });
   });
 
-  const comparar =
-    orden === 'tiempo'
-      ? (a: (typeof resultado)[number], b: (typeof resultado)[number]) => a.ficha.minutos - b.ficha.minutos
-      : orden === 'nombre'
-        ? (a: (typeof resultado)[number], b: (typeof resultado)[number]) =>
-            a.ficha.titulo.localeCompare(b.ficha.titulo, 'es', { sensitivity: 'base' })
-        : (a: (typeof resultado)[number], b: (typeof resultado)[number]) => b.puntos - a.puntos;
+  type Fila = (typeof resultado)[number];
+  const comparadores: Record<Orden, (a: Fila, b: Fila) => number> = {
+    caseras: (a, b) => Number(a.ficha.envasada) - Number(b.ficha.envasada) || a.ficha.minutos - b.ficha.minutos,
+    tiempo: (a, b) => a.ficha.minutos - b.ficha.minutos,
+    nombre: (a, b) => a.ficha.titulo.localeCompare(b.ficha.titulo, 'es', { sensitivity: 'base' }),
+    relevancia: (a, b) => b.puntos - a.puntos,
+  };
+  const comparar = comparadores[orden];
 
   return resultado.sort((a, b) => comparar(a, b) || a.orden - b.orden).map((r) => r.ficha);
 }

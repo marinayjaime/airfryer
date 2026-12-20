@@ -24,6 +24,8 @@ const TRAZOS: Record<string, string> = {
   play: 'M8 5.5v13l10-6.5z',
   reiniciar: 'M5 12a7 7 0 1 0 2.2-5.1M5 5v4.5h4.5',
   pantalla: 'M7 3.5h10v17H7zM10.5 17.5h3',
+  'pantalla-no': 'M7 7.5v13h10v-3M17 13.5v-10H8.5M4 4l16 16',
+  silencio: 'M5 10v4h3l4 3.5v-11L8 10zM16 9.5l5 5M21 9.5l-5 5',
   sonido: 'M5 10v4h3l4 3.5v-11L8 10zM16 9a4 4 0 0 1 0 6',
   manual: 'M12 6Q8 3 2 5v15q5-2 10 1 5-3 10-1V5q-6-2-10 1v15',
   olla: 'M5 10h14v7a2.5 2.5 0 0 1-2.5 2.5h-9A2.5 2.5 0 0 1 5 17zM2.5 12H5M19 12h2.5M4 10h16M9 6.5q-1.2-1.3 0-2.7M14 6.5q-1.2-1.3 0-2.7',

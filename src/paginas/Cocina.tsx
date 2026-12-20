@@ -1,9 +1,14 @@
 // Modo cocina: un paso grande cada vez y un recordatorio de tiempos.
 // La app no controla la freidora: el reloj que manda es el del aparato.
 
-import { useEffect, useRef, useState } from 'react';
+import { useEffect, useMemo, useRef, useState } from 'react';
 import { BloqueCriterio, Confirmacion, TarjetaZona } from '../componentes/Comunes.tsx';
+import { Esfera } from '../componentes/Esfera.tsx';
 import { Icono } from '../componentes/Icono.tsx';
+import { VisorFreidora } from '../componentes/VisorFreidora.tsx';
+import { perfil } from '../catalogo/datos.ts';
+import { ingredientesPorPaso } from '../cocina/ingredientes.ts';
+import type { IngredientePaso } from '../cocina/ingredientes.ts';
 import {
   MINUTO,
   ajustarZona,
@@ -26,6 +31,10 @@ import { useAhora, useSesion, useTitulo } from '../util/hooks.ts';
 import { rutaFicha } from '../util/ruta.ts';
 import { pitido, prepararSonido, vibrar } from '../util/sonido.ts';
 import { horaLocal, nombreAccion } from '../util/texto.ts';
+
+/** Qué recipientes salen en el paso del panel: los que llevan comida. */
+const SALE_UNO = [true, false] as const;
+const SALEN_DOS = [true, true] as const;
 
 type EstadoPantalla = 'no-admitido' | 'inactiva' | 'activa' | 'error';
 
@@ -121,6 +130,9 @@ function CocinaActiva({
   const titulo = useRef<HTMLHeadingElement>(null);
   const paso = plan.pasos[sesion.paso];
   const total = plan.pasos.length;
+  const ingredientes = useMemo(() => ingredientesPorPaso(plan), [plan]);
+  // Mientras falte iniciar o acabar el reloj, «Siguiente» no compite con él.
+  const enReloj = paso.tipo === 'coccion' && sincronizar(sesion.relojes[paso.relojId], ahora).estado !== 'terminado';
 
   const guardar = (cambio: (s: Sesion) => Sesion) =>
     fijar((anterior) => (anterior ? { ...cambio(anterior), actualizadaEn: Date.now() } : anterior));
@@ -205,13 +217,43 @@ function CocinaActiva({
           <Icono nombre="atras" tamano={20} />
           <span>Salir</span>
         </a>
+        <div className="cocina-opciones" role="group" aria-label="Opciones del modo cocina">
+          <button
+            type="button"
+            className="boton-opcion"
+            aria-label="Pantalla encendida"
+            title="Pantalla encendida"
+            aria-pressed={preferencias.pantallaEncendida}
+            disabled={pantalla === 'no-admitido'}
+            onClick={() => fijarPreferencias((p) => ({ ...p, pantallaEncendida: !p.pantallaEncendida }))}
+          >
+            <Icono nombre={preferencias.pantallaEncendida ? 'pantalla' : 'pantalla-no'} tamano={22} />
+          </button>
+          <button
+            type="button"
+            className="boton-opcion"
+            aria-label="Sonido en los avisos"
+            title="Sonido en los avisos"
+            aria-pressed={preferencias.sonido}
+            onClick={alternarSonido}
+          >
+            <Icono nombre={preferencias.sonido ? 'sonido' : 'silencio'} tamano={22} />
+          </button>
+        </div>
         <p className="cocina-titulo">{sesion.titulo}</p>
-        <p className="cifras texto-secundario" aria-live="off">
+        <p className="cocina-cuenta cifras texto-secundario" aria-live="off">
           Paso {sesion.paso + 1} de {total}
         </p>
         <div className="progreso" role="progressbar" aria-valuemin={1} aria-valuemax={total} aria-valuenow={sesion.paso + 1} aria-label="Progreso de la receta">
           <span style={{ width: `${((sesion.paso + 1) / total) * 100}%` }} />
         </div>
+        <p className="cocina-nota texto-secundario" role="status">
+          {pantalla === 'no-admitido'
+            ? 'Este navegador no permite mantener la pantalla encendida: ajusta el bloqueo automático del teléfono.'
+            : pantalla === 'error'
+              ? 'No se ha podido mantener la pantalla encendida (puede ser el modo de bajo consumo).'
+              : ''}
+        </p>
       </header>
 
       <div className="cocina-avisos" aria-live="assertive">
@@ -239,6 +281,7 @@ function CocinaActiva({
       <div className="cocina-paso">
         <ContenidoPaso
           paso={paso}
+          ingredientes={ingredientes[sesion.paso]}
           sesion={sesion}
           ahora={ahora}
           refTitulo={titulo}
@@ -249,35 +292,17 @@ function CocinaActiva({
         />
       </div>
 
-      <section className="cocina-opciones" aria-label="Opciones del modo cocina">
-        <button
-          type="button"
-          className="chip"
-          aria-pressed={preferencias.pantallaEncendida}
-          disabled={pantalla === 'no-admitido'}
-          onClick={() => fijarPreferencias((p) => ({ ...p, pantallaEncendida: !p.pantallaEncendida }))}
-        >
-          <Icono nombre="pantalla" tamano={18} /> Pantalla encendida
-        </button>
-        <button type="button" className="chip" aria-pressed={preferencias.sonido} onClick={alternarSonido}>
-          <Icono nombre="sonido" tamano={18} /> Sonido en los avisos
-        </button>
-        <p className="texto-secundario" role="status">
-          {pantalla === 'no-admitido'
-            ? 'Este navegador no permite mantener la pantalla encendida: ajusta el bloqueo automático del teléfono.'
-            : pantalla === 'error'
-              ? 'No se ha podido mantener la pantalla encendida (puede ser el modo de bajo consumo).'
-              : ''}
-        </p>
-      </section>
-
       <nav className="cocina-nav" aria-label="Pasos">
         <button type="button" className="boton boton-secundario" disabled={sesion.paso === 0} onClick={() => irA(sesion.paso - 1)}>
           <Icono nombre="atras" tamano={20} />
           <span>Anterior</span>
         </button>
         {sesion.paso < total - 1 ? (
-          <button type="button" className="boton boton-primario" onClick={() => irA(sesion.paso + 1)}>
+          <button
+            type="button"
+            className={`boton ${enReloj ? 'boton-secundario' : 'boton-primario'}`}
+            onClick={() => irA(sesion.paso + 1)}
+          >
             <span>Siguiente</span>
             <Icono nombre="adelante" tamano={20} />
           </button>
@@ -313,6 +338,7 @@ function AvisoPendiente({ aviso, zona, onHecho }: { aviso: AvisoReloj; zona: str
 
 function ContenidoPaso({
   paso,
+  ingredientes,
   sesion,
   ahora,
   refTitulo,
@@ -320,6 +346,7 @@ function ContenidoPaso({
   alIniciar,
 }: {
   paso: Paso;
+  ingredientes: IngredientePaso[];
   sesion: Sesion;
   ahora: number;
   refTitulo: React.RefObject<HTMLHeadingElement | null>;
@@ -333,6 +360,19 @@ function ContenidoPaso({
           {paso.tipo === 'preparacion' ? 'Preparación' : 'Para terminar'}
         </h1>
         <p className="paso-texto">{paso.texto}</p>
+        {ingredientes.length > 0 && (
+          <ul className="paso-ingredientes" aria-label="Ingredientes de este paso">
+            {ingredientes.map((i) => (
+              <li key={i.nombre}>
+                <span>
+                  {i.cantidad && <strong className="cifras">{i.cantidad} </strong>}
+                  {i.nombre}
+                </span>
+                {i.detalle && <span className="texto-secundario cifras">{i.detalle}</span>}
+              </li>
+            ))}
+          </ul>
+        )}
       </>
     );
   }
@@ -340,6 +380,9 @@ function ContenidoPaso({
   if (paso.tipo === 'panel') {
     return (
       <>
+        <div className="cocina-visor">
+          <VisorFreidora modelo={perfil.modelo} cajones={paso.modo === 'una-zona' ? SALE_UNO : SALEN_DOS} />
+        </div>
         <h1 ref={refTitulo} tabIndex={-1} className="sobretitulo">
           En el panel de la freidora
         </h1>
@@ -433,32 +476,43 @@ function PanelReloj({
           const enPausa = reloj.estado === 'pausado' && estado.fase !== 'terminada';
           return (
             <section key={zona.zona} className={`zona-reloj zona-${estado.fase}`} aria-label={zona.nombre}>
-              <header>
-                <h2>{zona.nombre}</h2>
-                <p className={`estado estado-${estado.fase}`}>
-                  {enPausa ? 'En pausa' : NOMBRE_FASE[estado.fase]}
+              <h2>
+                {zona.nombre.split(' · ').map((parte) => (
+                  <span key={parte}>{parte}</span>
+                ))}
+              </h2>
+              <Esfera
+                zona={zona}
+                fase={estado.fase}
+                restanteMs={estado.restanteMs}
+                esperaRestanteMs={estado.esperaRestanteMs}
+                atendidos={reloj.atendidos}
+              >
+                <p className="tiempo cifras" role="timer" aria-live="off" aria-label={`Quedan ${formatearTiempo(estado.restanteMs)}`}>
+                  {formatearTiempo(estado.restanteMs)}
                 </p>
-              </header>
-              <p className="tiempo cifras" role="timer" aria-live="off" aria-label={`Quedan ${formatearTiempo(estado.restanteMs)}`}>
-                {formatearTiempo(estado.restanteMs)}
-              </p>
-              {estado.fase === 'en-espera' && (
-                <p className="cifras">En HOLD. Empieza en {formatearTiempo(estado.esperaRestanteMs)}.</p>
-              )}
-              {estado.fase === 'sin-iniciar' && zona.esperaMs > 0 && (
-                <p className="cifras">Esperará {Math.round(zona.esperaMs / MINUTO)} min en HOLD antes de empezar.</p>
-              )}
-              <p className="texto-secundario cifras">
-                {ajuste.panel} · {ajuste.temperaturaC} °C · {Math.round(zona.duracionMs / MINUTO)} min
-              </p>
-              {proximo && estado.fase !== 'terminada' && (
-                <p className="cifras proximo">
-                  <Icono nombre="campana" tamano={18} /> {nombreAccion(proximo.aviso.accion)}
-                  {reloj.estado === 'sin-iniciar'
-                    ? ` en el minuto ${proximo.aviso.minuto}`
-                    : ` en ${formatearTiempo(proximo.faltanMs)}`}
+                <p className={`estado estado-${estado.fase}`}>{enPausa ? 'En pausa' : NOMBRE_FASE[estado.fase]}</p>
+              </Esfera>
+              <div className="zona-notas">
+                {estado.fase === 'en-espera' && (
+                  <p className="cifras">En HOLD. Empieza en {formatearTiempo(estado.esperaRestanteMs)}.</p>
+                )}
+                {estado.fase === 'sin-iniciar' && zona.esperaMs > 0 && (
+                  <p className="cifras">Esperará {Math.round(zona.esperaMs / MINUTO)} min en HOLD.</p>
+                )}
+                <p className="texto-secundario cifras">
+                  {ajuste.panel} · <span className="sin-corte">{ajuste.temperaturaC} °C</span>
+                  {!dosZonas && ` · ${Math.round(zona.duracionMs / MINUTO)} min`}
                 </p>
-              )}
+                {proximo && estado.fase !== 'terminada' && (
+                  <p className="cifras proximo">
+                    <Icono nombre="campana" tamano={18} /> {nombreAccion(proximo.aviso.accion)}
+                    {reloj.estado === 'sin-iniciar'
+                      ? ` · min ${proximo.aviso.minuto}`
+                      : ` en ${formatearTiempo(proximo.faltanMs)}`}
+                  </p>
+                )}
+              </div>
               <div className="ajuste-minutos" role="group" aria-label={`Ajustar minutos de ${zona.nombre}`}>
                 <button
                   type="button"
@@ -496,7 +550,7 @@ function PanelReloj({
           </button>
         )}
         {reloj.estado === 'en-marcha' && (
-          <button type="button" className="boton boton-primario boton-grande" onClick={() => cambiar((r, t) => pausar(r, t))}>
+          <button type="button" className="boton boton-secundario boton-grande" onClick={() => cambiar((r, t) => pausar(r, t))}>
             <Icono nombre="pausa" tamano={20} />
             <span>Pausar</span>
           </button>

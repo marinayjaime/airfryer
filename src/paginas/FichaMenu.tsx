@@ -1,4 +1,4 @@
-import { buscarMenu, buscarReceta, minutosCoccionMenu, minutosTotalesMenu } from '../catalogo/datos.ts';
+import { buscarMenu, buscarReceta, fotosMenu, minutosCoccionMenu, minutosTotalesMenu } from '../catalogo/datos.ts';
 import { claveFicha } from '../catalogo/fichas.ts';
 import {
   BloqueCriterio,
@@ -46,6 +46,7 @@ export function FichaMenu({ slug }: { slug: string }) {
         <Portada
           titulo={menu.titulo}
           foto={menu.foto}
+          fotos={fotosMenu(menu)}
           rotulo="Dos zonas"
           minutos={minutosTotalesMenu(menu)}
           tono={tonoDe(menu.slug)}
@@ -66,30 +67,21 @@ export function FichaMenu({ slug }: { slug: string }) {
           <Icono nombre="reloj" tamano={21} />
           <span className="cifras">{minutosTexto(minutosTotalesMenu(menu))} en total</span>
         </p>
+        <p className="ficha-ajustes">
+          <Icono nombre="freidora" tamano={21} />
+          <span className="cifras">
+            {menu.estrategia === 'match-cook' ? 'Match Cook' : 'Smart Finish'} ·{' '}
+            <span className="sin-corte">{minutosTexto(minutosCoccionMenu(menu))}</span>
+          </span>
+        </p>
+        <p className="texto-secundario cifras">
+          {minutosTexto(menu.preparacionMin)} de preparación · Para {menu.raciones}
+        </p>
         <p className="ficha-descripcion">{menu.descripcion}</p>
         <div className="sellos">
           <SelloVerificacion verificacion={menu.verificacion} />
         </div>
       </header>
-
-      <dl className="datos">
-        <div>
-          <dt>Raciones</dt>
-          <dd className="cifras">{menu.raciones}</dd>
-        </div>
-        <div>
-          <dt>Preparación</dt>
-          <dd className="cifras">{minutosTexto(menu.preparacionMin)}</dd>
-        </div>
-        <div>
-          <dt>Cocción</dt>
-          <dd className="cifras">{minutosTexto(minutosCoccionMenu(menu))}</dd>
-        </div>
-        <div>
-          <dt>Modo</dt>
-          <dd>{menu.estrategia === 'match-cook' ? 'Match Cook' : 'Smart Finish'}</dd>
-        </div>
-      </dl>
 
       <div className="acciones">
         <BotonCocinar crearPlan={() => plan} />

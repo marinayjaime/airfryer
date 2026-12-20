@@ -1,4 +1,4 @@
-import { buscarReceta, funcionDe, minutosCoccion, minutosTotales, nombreCategoria, perfil } from '../catalogo/datos.ts';
+import { buscarReceta, funcionDe, minutosTotales, nombreCategoria, perfil } from '../catalogo/datos.ts';
 import { calcularReparto } from '../catalogo/escalar.ts';
 import { claveFicha } from '../catalogo/fichas.ts';
 import {
@@ -73,45 +73,35 @@ export function Ficha({ slug }: { slug: string }) {
           <Icono nombre="reloj" tamano={21} />
           <span className="cifras">{minutosTexto(minutosTotales(receta))} en total</span>
         </p>
+        <p className="ficha-ajustes">
+          <Icono nombre="freidora" tamano={21} />
+          <span className="cifras">
+            {fases.map((f, n) => (
+              <span key={n}>
+                {n > 0 && ' y después '}
+                {funcionDe(f.funcion).panel} · <span className="sin-corte">{f.temperaturaC} °C</span> ·{' '}
+                <span className="sin-corte">{minutosTexto(f.minutos)}</span>
+              </span>
+            ))}
+          </span>
+        </p>
+        <p className="texto-secundario cifras">
+          {minutosTexto(receta.preparacionMin)} de preparación
+          {receta.reposoMin ? ` y ${minutosTexto(receta.reposoMin)} de reposo` : ''}
+        </p>
+        {receta.aparte && (
+          <p className="aparte">
+            <Icono nombre="olla" tamano={24} />
+            <span>
+              <strong>Fuera de la freidora.</strong> {receta.aparte}
+            </span>
+          </p>
+        )}
         <p className="ficha-descripcion">{receta.descripcion}</p>
         <div className="sellos">
           <SelloVerificacion verificacion={receta.verificacion} />
         </div>
       </header>
-
-      <dl className="datos">
-        <div>
-          <dt>Preparación</dt>
-          <dd className="cifras">{minutosTexto(receta.preparacionMin)}</dd>
-        </div>
-        <div>
-          <dt>{receta.aparte ? 'Freidora' : 'Cocción'}</dt>
-          <dd className="cifras">{minutosTexto(minutosCoccion(receta))}</dd>
-        </div>
-        {receta.reposoMin ? (
-          <div>
-            <dt>Reposo</dt>
-            <dd className="cifras">{minutosTexto(receta.reposoMin)}</dd>
-          </div>
-        ) : null}
-        <div>
-          <dt>Función</dt>
-          <dd>{[...new Set(fases.map((f) => funcionDe(f.funcion).panel))].join(' + ')}</dd>
-        </div>
-        <div>
-          <dt>Temperatura</dt>
-          <dd className="cifras">{fases.map((f) => `${f.temperaturaC} °C`).join(' + ')}</dd>
-        </div>
-      </dl>
-
-      {receta.aparte && (
-        <p className="aparte">
-          <Icono nombre="olla" tamano={24} />
-          <span>
-            <strong>Fuera de la freidora.</strong> {receta.aparte}
-          </span>
-        </p>
-      )}
 
       <div className="acciones">
         <BotonCocinar crearPlan={() => plan} />

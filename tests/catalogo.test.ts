@@ -166,18 +166,33 @@ describe('búsqueda', () => {
     expect([...porTiempo].map((f) => f.slug).sort()).toEqual(sinOrdenar.map((f) => f.slug).sort());
   });
 
+  it('«caseras primero» deja los congelados al final y, dentro de cada grupo, ordena por tiempo', () => {
+    const lista = filtrar(FICHAS, FILTROS_VACIOS, 'caseras');
+    const corte = lista.findIndex((f) => f.envasada);
+    expect(corte).toBeGreaterThan(90);
+    expect(lista.slice(corte).every((f) => f.envasada)).toBe(true);
+    for (const grupo of [lista.slice(0, corte), lista.slice(corte)]) {
+      const minutos = grupo.map((f) => f.minutos);
+      expect(minutos).toEqual([...minutos].sort((x, y) => x - y));
+    }
+  });
+
+  it('cada menú lleva la foto de sus dos platos', () => {
+    for (const f of FICHAS.filter((x) => x.tipo === 'menu')) expect(new Set(f.fotos).size, f.slug).toBe(2);
+  });
+
   it('ordena por nombre sin distinguir tildes', () => {
     const porNombre = filtrar(FICHAS, FILTROS_VACIOS, 'nombre').map((f) => f.titulo);
     expect(porNombre).toEqual([...porNombre].sort((a, b) => a.localeCompare(b, 'es', { sensitivity: 'base' })));
   });
 
-  it('sin orden elegido: por tiempo, o por relevancia cuando se escribe', () => {
-    expect(ordenEfectivo('', null)).toBe('tiempo');
-    expect(ordenEfectivo('  ', null)).toBe('tiempo');
+  it('sin orden elegido: caseras primero, o por relevancia cuando se escribe', () => {
+    expect(ordenEfectivo('', null)).toBe('caseras');
+    expect(ordenEfectivo('  ', null)).toBe('caseras');
     expect(ordenEfectivo('salmon', null)).toBe('relevancia');
     expect(ordenEfectivo('salmon', 'nombre')).toBe('nombre');
     // Sin texto no hay relevancia que ordenar.
-    expect(ordenEfectivo('', 'relevancia')).toBe('tiempo');
+    expect(ordenEfectivo('', 'relevancia')).toBe('caseras');
     expect(ordenEfectivo('salmon', 'relevancia')).toBe('relevancia');
   });
 });

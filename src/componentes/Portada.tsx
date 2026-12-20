@@ -7,6 +7,8 @@ import { fotoDe } from '../catalogo/datos.ts';
 interface Props {
   titulo: string;
   foto?: string;
+  /** Menú de dos zonas: la foto de cada plato, partida como los dos recipientes. */
+  fotos?: [string, string];
   /** Texto corto sobre la portada tipográfica: «Pescado», «Dos zonas»… */
   rotulo: string;
   /** Cifra grande: minutos totales. */
@@ -27,36 +29,56 @@ export function tonoDe(slug: string): number {
   return (suma >>> 3) % 5;
 }
 
-export function Portada({ titulo, foto, rotulo, minutos, tono = 0, grande = false, prioridad = false, conCredito = false, decorativa = false }: Props) {
-  const credito = fotoDe(foto);
+export function Portada({
+  titulo,
+  foto,
+  fotos,
+  rotulo,
+  minutos,
+  tono = 0,
+  grande = false,
+  prioridad = false,
+  conCredito = false,
+  decorativa = false,
+}: Props) {
+  const creditos = (fotos ?? [foto]).map(fotoDe);
   const [fallo, setFallo] = useState(false);
-  const clase = `portada${grande ? ' portada-grande' : ''}`;
+  const clase = `portada${grande ? ' portada-grande' : ''}${fotos ? ' portada-doble' : ''}`;
 
-  if (credito && !fallo) {
+  if (!fallo && creditos.every((c) => c !== undefined)) {
     const imagen = (
       <div className={clase}>
-        <img
-          src={`${import.meta.env.BASE_URL}fotos/${credito.archivo}`}
-          alt={decorativa ? '' : credito.alt}
-          width={960}
-          height={720}
-          loading={prioridad ? 'eager' : 'lazy'}
-          decoding="async"
-          onError={() => setFallo(true)}
-        />
+        {creditos.map((credito) => (
+          <img
+            key={credito.archivo}
+            src={`${import.meta.env.BASE_URL}fotos/${credito.archivo}`}
+            alt={decorativa ? '' : credito.alt}
+            width={960}
+            height={720}
+            loading={prioridad ? 'eager' : 'lazy'}
+            decoding="async"
+            onError={() => setFallo(true)}
+          />
+        ))}
       </div>
     );
     if (!conCredito) return imagen;
+    // Las licencias Creative Commons obligan a citar al autor; las imágenes propias van sin pie.
+    const ajenas = creditos.filter((c) => !c.generada);
     return (
       <figure className="portada-figura">
         {imagen}
-        {/* Las licencias Creative Commons obligan a citar al autor; las imágenes propias van sin pie. */}
-        {!credito.generada && (
+        {ajenas.length > 0 && (
           <figcaption className="texto-secundario">
-            Foto: {credito.autor},{' '}
-            <a href={credito.origen} target="_blank" rel="noreferrer">
-              {credito.licencia}
-            </a>
+            {ajenas.map((c, i) => (
+              <span key={c.archivo}>
+                {i === 0 ? (ajenas.length > 1 ? 'Fotos: ' : 'Foto: ') : ' · '}
+                {c.autor},{' '}
+                <a href={c.origen} target="_blank" rel="noreferrer">
+                  {c.licencia}
+                </a>
+              </span>
+            ))}
           </figcaption>
         )}
       </figure>

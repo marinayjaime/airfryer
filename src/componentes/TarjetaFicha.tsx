@@ -43,6 +43,7 @@ export function TarjetaFicha({ ficha, prioridad = false, titulo }: { ficha: Fich
         <Portada
           titulo={ficha.titulo}
           foto={ficha.foto}
+          fotos={ficha.fotos}
           rotulo={rotuloFicha(ficha)}
           minutos={ficha.minutos}
           tono={tonoDe(ficha.slug)}

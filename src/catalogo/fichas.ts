@@ -2,6 +2,7 @@
 
 import {
   buscarReceta,
+  fotosMenu,
   menus,
   minutosTotales,
   minutosTotalesMenu,
@@ -21,6 +22,7 @@ export const FICHAS_RECETAS: Ficha[] = recetas.map((r) =>
 export const FICHAS_MENUS: Ficha[] = menus.map((m) =>
   fichaDeMenu(m, {
     minutos: minutosTotalesMenu(m),
+    fotos: fotosMenu(m),
     ingredientes: m.zonas.flatMap((z) => buscarReceta(z.receta)?.ingredientes.map((i) => i.nombre) ?? []),
   }),
 );

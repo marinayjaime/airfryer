@@ -147,6 +147,8 @@ async function listaSinConexion(pagina) {
   afirmar((await pagina.locator('.aviso-app').count()) === 0, 'sale un aviso al abrir la app');
 }
 
+/** Botón de una categoría, en la fila que está siempre a la vista. */
+const categoria = (pagina, nombre) => pagina.locator('.categorias').getByRole('button', { name: nombre, exact: true });
 const zona = (pagina, n) => pagina.locator('.zona-reloj').nth(n - 1);
 const estado = (pagina, n) => zona(pagina, n).locator('.estado').innerText();
 const tiempo = (pagina, n) => zona(pagina, n).locator('.tiempo').innerText();
@@ -207,7 +209,7 @@ async function recorrer(nombreMotor) {
         await ir(pagina, hash);
         if (hash === '#/mi-freidora') await visorListo(pagina);
         const pequenos = await pagina.evaluate(() =>
-          [...document.querySelectorAll('button, select, .boton, .boton-icono, .boton-flotante, .chip, .nav-enlace, .tarjeta-enlace, .fila-menu, summary, label.ingrediente, .volver, .enlace-seccion, input[type=search]')]
+          [...document.querySelectorAll('button, select, .boton, .boton-opcion, .boton-icono, .boton-flotante, .chip, .nav-enlace, .tarjeta-enlace, .fila-menu, summary, label.ingrediente, .volver, .enlace-seccion, input[type=search]')]
             .map((el) => ({ el, r: el.getBoundingClientRect() }))
             .filter(({ el }) => !el.closest('.visor-zonas')) // visibles solo con el teclado
             .filter(({ r }) => r.width > 0 && r.height > 0 && (r.height < 43.5 || r.width < 43.5))
@@ -267,15 +269,12 @@ async function recorrer(nombreMotor) {
     afirmar(pagina.url().endsWith('#/recetas?q=salmon'), `quitar filtros deja la URL en ${pagina.url()}`);
     // Búsqueda por ingrediente y categoría.
     await pagina.getByRole('searchbox').fill('OREGANO');
-    await botonFiltros.click();
-    await hoja.getByRole('button', { name: 'Pollo y pavo' }).click();
-    await hoja.getByRole('button', { name: /^Ver \d+ resultado/ }).click();
-    await hoja.waitFor({ state: 'hidden' });
+    await categoria(pagina, 'Pollo y pavo').click();
     await pagina.locator('.tarjeta-titulo', { hasText: 'Pollo al limón' }).first().waitFor();
     // Estado vacío con acción.
     await pagina.getByRole('searchbox').fill('zzzz');
     await pagina.getByRole('button', { name: 'Ver todas las recetas' }).click();
-    afirmar((await pagina.locator('.tarjeta').count()) === TOTAL_FICHAS, 'el estado vacío no devuelve al listado');
+    afirmar((await pagina.locator('.estante').count()) === 8, 'el estado vacío no devuelve al inicio de Recetas');
     // Enlace antiguo, sin los parámetros nuevos.
     await ir(pagina, '#/recetas?categoria=postres-desayunos&tiempo=30');
     const postres = await pagina.locator('.tarjeta').count();
@@ -344,7 +343,7 @@ async function recorrer(nombreMotor) {
     const opciones = pagina.getByRole('listbox', { name: 'Ordenar por' });
     // Sin texto de búsqueda no se ofrece «Relevancia».
     afirmar(
-      (await opciones.getByRole('option').allInnerTexts()).map((t) => t.trim()).join('|') === 'Menos tiempo|Nombre',
+      (await opciones.getByRole('option').allInnerTexts()).map((t) => t.trim()).join('|') === 'Caseras primero|Menos tiempo|Nombre',
       'las opciones de orden no son las esperadas',
     );
     afirmar(
@@ -497,8 +496,8 @@ async function recorrer(nombreMotor) {
     await tarjeta.getByRole('link').click();
     await pagina.locator('h1', { hasText: 'Pollo al limón con patatas baby' }).waitFor();
     afirmar((await pagina.locator('.ficha-cabecera .tarjeta-tiempo').innerText()).includes('35 min en total'), 'total distinto de 35 min');
-    const datos = await pagina.locator('.datos').innerText();
-    afirmar(/Cocción\s+20 min/.test(datos), `cocción: ${datos}`);
+    const datos = await pagina.locator('.ficha-ajustes').innerText();
+    afirmar(datos.includes('Smart Finish · 20 min'), `cocción: ${datos}`);
     const pie = await pagina.locator('.barras figcaption').innerText();
     afirmar(/empieza la zona 2; la zona 1 se activa a los 2 min\. Total, 20 min/.test(pie), `Smart Finish: ${pie}`);
     // Las barras acaban juntas: la del pollo lleva un tramo de espera delante.
@@ -667,7 +666,7 @@ async function recorrer(nombreMotor) {
         visible?.click();
         return visible?.getAttribute('href') ?? null;
       });
-    await ir(pagina, '#/recetas');
+    await ir(pagina, '#/recetas?orden=caseras');
     await pagina.evaluate(() => window.scrollTo(0, 1500));
     await pagina.waitForTimeout(150);
     const ficha = await tocarVisible();
@@ -685,7 +684,9 @@ async function recorrer(nombreMotor) {
     await pagina.waitForFunction((h) => window.location.hash === h, ficha);
     await pagina.waitForTimeout(150);
     afirmar((await y()) === 0, `al reabrir la ficha se queda a media página (y=${await y()})`);
-    // Otra pestaña y vuelta: la lista empieza arriba.
+    // Otra pestaña y vuelta: la lista empieza arriba. En la ficha, el sitio de las pestañas es de «Empezar a cocinar».
+    await pagina.getByRole('link', { name: 'Volver', exact: true }).click();
+    await pagina.locator('.rejilla').waitFor();
     await pagina.locator('.nav').getByRole('link', { name: 'Inicio', exact: true }).click();
     await pagina.getByRole('heading', { level: 1 }).waitFor();
     await pagina.locator('.nav').getByRole('link', { name: 'Recetas', exact: true }).click();
@@ -700,7 +701,7 @@ async function recorrer(nombreMotor) {
     await pagina.locator('.nav').getByRole('link', { name: 'Recetas', exact: true }).click();
     await pagina.waitForFunction(() => window.location.hash === '#/recetas' && window.scrollY === 0);
     afirmar((await pagina.getByRole('searchbox').inputValue()) === '', 'la pestaña activa no limpia la búsqueda');
-    afirmar((await pagina.locator('.tarjeta').count()) === TOTAL_FICHAS, 'la pestaña activa no restaura la lista');
+    afirmar((await pagina.locator('.estante').count()) === 8, 'la pestaña activa no restaura las categorías');
     afirmar((await pagina.evaluate(() => window.history.length)) === entradas, 'la pestaña activa añade historial');
     // Con la hoja de filtros abierta, la lista de detrás no se mueve.
     await pagina.getByRole('button', { name: /^Filtros/ }).click();
@@ -806,9 +807,7 @@ async function recorrer(nombreMotor) {
     const { contexto, pagina, fallos } = await abrir(navegador, { viewport: { width: 390, height: 800 } });
     const tarjetas = pagina.locator('.tarjeta');
     await ir(pagina, '#/recetas');
-    await pagina.getByRole('button', { name: 'Filtros' }).click();
-    await pagina.getByRole('dialog').getByRole('button', { name: 'Pasta', exact: true }).click();
-    await pagina.keyboard.press('Escape');
+    await categoria(pagina, 'Pasta').click();
     await pagina.waitForFunction(() => document.querySelectorAll('.tarjeta').length === 8);
     for (const [texto, titulo] of [
       ['lasaña', 'Lasaña de carne'],
@@ -823,11 +822,12 @@ async function recorrer(nombreMotor) {
       afirmar((await tarjetas.first().innerText()).includes(titulo), `«${texto}» no encuentra ${titulo}`);
     }
     await ir(pagina, '#/recetas/macarrones-con-chorizo-y-tomate');
+    // Se lee al abrir la ficha, sin desplazarse y por encima del botón de empezar.
     const aparte = await pagina.locator('.aparte').boundingBox();
     const empezar = await pagina.getByRole('button', { name: 'Empezar a cocinar' }).boundingBox();
-    afirmar(aparte.y < empezar.y, 'el aviso de la olla no sale antes de empezar');
-    const datos = await pagina.locator('.datos').innerText();
-    afirmar(/Freidora\s+18 min/.test(datos) && /Preparación\s+25 min/.test(datos), `tiempos: ${datos}`);
+    afirmar(aparte.y + aparte.height < empezar.y, 'el aviso de la olla no sale antes de empezar');
+    const datos = await pagina.locator('.ficha-cabecera').innerText();
+    afirmar(/180 °C · 18 min/.test(datos) && /25 min de preparación/.test(datos), `tiempos: ${datos}`);
     afirmar((await pagina.locator('.tarjeta-tiempo').innerText()).includes('46 min en total'), 'el total no suma la olla');
     await pagina.getByRole('button', { name: 'Más raciones' }).click();
     await pagina.getByRole('button', { name: 'Más raciones' }).click();
@@ -844,6 +844,95 @@ async function recorrer(nombreMotor) {
     await hastaElReloj(pagina);
     await pagina.getByRole('button', { name: 'Iniciar' }).click();
     afirmar(/^0?[34]:/.test(await tiempo(pagina, 1)), `el reloj marca ${await tiempo(pagina, 1)}`);
+    afirmar(fallos.length === 0, fallos.join('; '));
+    await contexto.close();
+  });
+
+  await P('recetas por categorías, caseras primero y menús con sus dos fotos', async () => {
+    const { contexto, pagina, fallos } = await abrir(navegador, { viewport: { width: 390, height: 800 } });
+    await ir(pagina, '#/recetas');
+    afirmar((await pagina.locator('.estante').count()) === 8, 'no hay una fila por categoría');
+    const alto = await pagina.evaluate(() => document.documentElement.scrollHeight);
+    afirmar(alto < 800 * 5, `Recetas mide ${alto} px de alto`);
+    // «Ver las 16» abre la categoría entera, arriba, y «Todo» vuelve.
+    await pagina.evaluate(() => window.scrollTo(0, 900));
+    await pagina.getByRole('button', { name: 'Ver las 14 de Carnes' }).click();
+    await pagina.getByRole('heading', { name: 'Carnes', exact: true }).waitFor();
+    afirmar((await pagina.locator('.tarjeta').count()) === 14, 'la categoría no sale entera');
+    afirmar((await pagina.evaluate(() => window.scrollY)) === 0, 'la categoría no abre arriba');
+    afirmar((await categoria(pagina, 'Carnes').getAttribute('aria-pressed')) === 'true', 'la categoría no queda marcada');
+    afirmar(pagina.url().endsWith('?categoria=carnes'), 'la categoría no queda en la URL');
+    // Los congelados van detrás de lo casero.
+    await categoria(pagina, 'Picoteo').click();
+    await pagina.getByRole('heading', { name: 'Picoteo', exact: true }).waitFor();
+    const picoteo = await pagina.locator('.tarjeta-titulo').allInnerTexts();
+    const congelados = picoteo.map((t) => /congelad/i.test(t));
+    afirmar(congelados.includes(true) && congelados.indexOf(true) > congelados.lastIndexOf(false) - 1, `orden: ${picoteo.join(', ')}`);
+    await categoria(pagina, 'Todo').click();
+    await pagina.locator('.estante').first().waitFor();
+    // Lista completa, si se quiere.
+    await pagina.getByRole('button', { name: `Ver las ${TOTAL_FICHAS} en una lista` }).click();
+    await pagina.locator('.rejilla').waitFor();
+    afirmar((await pagina.locator('.tarjeta').count()) === TOTAL_FICHAS, 'la lista no está completa');
+    // Cada menú enseña sus dos platos.
+    await ir(pagina, '#/dos-zonas');
+    const dobles = await pagina.locator('.tarjeta-menu .portada').evaluateAll((p) => p.map((x) => new Set([...x.querySelectorAll('img')].map((i) => i.src)).size));
+    afirmar(dobles.length === 20 && dobles.every((n) => n === 2), `fotos por menú: ${dobles.join(', ')}`);
+    afirmar(fallos.length === 0, fallos.join('; '));
+    await contexto.close();
+  });
+
+  await P('empezar siempre a mano, ingredientes en cada paso, cajón fuera y un solo botón principal', async () => {
+    const { contexto, pagina, fallos } = await abrir(navegador, { viewport: { width: 390, height: 800 }, reducedMotion: 'reduce' });
+    await pagina.clock.install({ time: new Date('2026-12-19T20:00:00') });
+    await ir(pagina, '#/recetas/pollo-al-limon');
+    const empezar = pagina.getByRole('button', { name: 'Empezar a cocinar' });
+    const visible = async () => {
+      const c = await empezar.boundingBox();
+      return c !== null && c.y > 0 && c.y + c.height <= 800;
+    };
+    afirmar(await visible(), '«Empezar a cocinar» no se ve al abrir la ficha');
+    await pagina.evaluate(() => window.scrollTo(0, 99999));
+    await pagina.waitForTimeout(150);
+    afirmar(await visible(), '«Empezar a cocinar» se pierde al bajar');
+    // Lo último de la ficha no queda debajo de la barra.
+    const fin = await pagina.locator('.referencias').boundingBox();
+    const barra = await pagina.locator('.ficha > .acciones').boundingBox();
+    afirmar(fin.y + fin.height <= barra.y, 'la barra tapa el final de la ficha');
+    await pagina.getByRole('button', { name: 'Más raciones' }).click();
+    await pagina.getByRole('button', { name: 'Más raciones' }).click();
+    await empezar.click();
+    const ingredientes = pagina.getByRole('list', { name: 'Ingredientes de este paso' });
+    afirmar(/4 pechugas de pollo/.test(await ingredientes.innerText()), 'el paso 1 no lleva las pechugas para cuatro');
+    await pagina.getByRole('button', { name: 'Siguiente' }).click();
+    await pagina.getByText('Paso 2 de').waitFor();
+    afirmar(/60 ml de zumo de limón/.test(await ingredientes.innerText()), `paso 2: ${await ingredientes.innerText()}`);
+    afirmar((await ingredientes.getByRole('listitem').count()) === 6, 'faltan ingredientes en el paso 2');
+    // Para cuatro van los dos recipientes: los dos salen.
+    for (let i = 0; i < 6 && !(await pagina.locator('.visor').count()); i += 1) await pagina.getByRole('button', { name: 'Siguiente' }).click();
+    await visorListo(pagina);
+    await pagina.waitForFunction(() => document.querySelectorAll('.visor-zonas [aria-pressed="true"]').length === 2);
+    await hastaElReloj(pagina);
+    const principales = () => pagina.locator('.cocina .boton-primario:visible').allInnerTexts();
+    afirmar((await principales()).join('|') === 'Iniciar', `botones principales: ${(await principales()).join('|')}`);
+    const iniciar = await pagina.getByRole('button', { name: 'Iniciar' }).boundingBox();
+    const pie = await pagina.locator('.cocina-nav').boundingBox();
+    afirmar(iniciar.y + iniciar.height <= pie.y, '«Iniciar» queda tapado');
+    await pagina.getByRole('button', { name: 'Iniciar' }).click();
+    // La esfera se vacía: a los 6 de 18 minutos quedan dos tercios.
+    await pagina.clock.fastForward(6 * MIN);
+    await esperarTiempo(pagina, 1, '12:00');
+    const queda = Number.parseFloat(await pagina.locator('.esfera-resto').getAttribute('stroke-dasharray'));
+    afirmar(Math.abs(queda - 2 / 3) < 0.01, `la esfera marca ${queda}`);
+    afirmar((await principales()).length === 0, 'con el reloj en marcha sobra algún botón principal');
+    await pagina.clock.fastForward(12 * MIN + 1000);
+    await pagina.locator('.comprobacion-activa').waitFor();
+    afirmar((await principales()).join('|') === 'Siguiente', 'al acabar, lo siguiente es «Siguiente»');
+    // Opciones de la cabecera.
+    const sonido = pagina.getByRole('button', { name: 'Sonido en los avisos' });
+    const antes = await sonido.getAttribute('aria-pressed');
+    await sonido.click();
+    afirmar((await sonido.getAttribute('aria-pressed')) !== antes, 'el botón del sonido no cambia');
     afirmar(fallos.length === 0, fallos.join('; '));
     await contexto.close();
   });

@@ -57,7 +57,9 @@ export function Inicio() {
           </div>
           <div className="destacada-texto">
             <p className="sobretitulo">Receta de hoy</p>
-            <h2 id="destacada-titulo">{receta.titulo}</h2>
+            <h2 id="destacada-titulo">
+              <a href={rutaReceta(receta.slug)}>{receta.titulo}</a>
+            </h2>
             <p className="tarjeta-tiempo">
               <Icono nombre="reloj" tamano={19} />
               <span className="cifras">{minutosTexto(minutosTotales(receta))}</span>

@@ -3,9 +3,9 @@
 Recetario en español para cocinar con la **Ninja CRISPi DualZone DD102EU** (dos recipientes de vidrio de 3,8 L). Es una aplicación web instalable (PWA) que funciona sin conexión, sin cuentas y sin servidor: todo lo que guardas se queda en tu dispositivo.
 
 - **108 recetas** para dos, repartidas en siete categorías, y **20 menús de dos zonas** que combinan dos recetas del catálogo con cantidades y pasos propios.
-- **«¿Qué tienes en casa?»**: eliges un ingrediente entre dieciséis (pollo, ternera, merluza, huevo, patata…) y ves las recetas y menús que lo llevan de verdad, ordenados por tiempo. La búsqueda por nombre o ingrediente ignora mayúsculas y tildes, y los filtros de categoría, tiempo y zonas se abren desde el botón de la cabecera. Todo queda en la dirección, así que el estado se puede compartir: `#/recetas?ingrediente=pollo&orden=tiempo`.
+- **«¿Qué tienes en casa?»**: eliges un ingrediente entre dieciséis (pollo, ternera, merluza, huevo, patata…) y ves las recetas y menús que lo llevan de verdad, las caseras antes que los congelados. Sin elegir nada, hay una fila por categoría. La búsqueda por nombre o ingrediente ignora mayúsculas y tildes, y las categorías están a la vista y los filtros de tiempo y zonas se abren desde el botón de la cabecera. Todo queda en la dirección, así que el estado se puede compartir: `#/recetas?ingrediente=pollo&orden=tiempo`.
 - **Raciones ajustables** con explicación del reparto: un recipiente, los dos con Match Cook o varias tandas. El tiempo y la temperatura nunca se multiplican.
-- **Modo cocina** con pasos grandes y un recordatorio de tiempos por zona, pensado para Smart Finish.
+- **Modo cocina** con pasos grandes, los ingredientes de cada paso con su cantidad, la freidora en 3D con el recipiente fuera y un reloj por zona que se va vaciando, pensado para Smart Finish. Qué ingrediente toca en cada paso se deduce del texto en `src/cocina/ingredientes.ts`; una prueba comprueba que no se quede ninguno sin sitio.
 - **Mi freidora**: funciones, rangos, Smart Finish, Match Cook, criterios de cocción segura y el índice de fuentes.
 
 Al Punto **no controla la freidora**. El reloj que manda es siempre el del aparato; la app solo te recuerda qué programar y cuándo remover, dar la vuelta o comprobar.

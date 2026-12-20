@@ -550,11 +550,14 @@ button {
   color: var(--sobre-acento);
 }
 
-.boton-primario:hover:not(:disabled) {
-  background: var(--acento-fuerte);
+/* Solo con ratón: al tocar, el color se quedaría puesto. */
+@media (hover: hover) {
+  .boton-primario:hover:not(:disabled) {
+    background: var(--acento-fuerte);
+  }
 }
 
-@media (prefers-color-scheme: dark) {
+@media (hover: hover) and (prefers-color-scheme: dark) {
   .boton-primario:hover:not(:disabled) {
     background: #f01b06;
   }
@@ -684,6 +687,19 @@ button {
 
 .portada-grande {
   aspect-ratio: 4 / 3;
+}
+
+/* Menú de dos zonas: un plato en cada mitad, como los dos recipientes. */
+.portada-doble {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 3px;
+  background: var(--fondo);
+}
+
+/* Las dos mitades llenan el marco aunque la foto sea cuadrada. */
+.portada-doble img {
+  min-height: 0;
 }
 
 /* Alternativa sin fotografía (sin conexión o si la imagen no carga). */
@@ -824,7 +840,56 @@ button {
   margin-inline: calc(var(--margen-rejilla) - var(--margen));
 }
 
+/* Estante: una fila por categoría que se desliza, con la siguiente tarjeta asomando. */
+.estante {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: max(44%, 148px);
+  gap: 8px;
+  margin-inline: calc(-1 * var(--margen));
+  padding-inline: var(--margen-rejilla);
+  scroll-padding-inline: var(--margen-rejilla);
+  scroll-snap-type: x proximity;
+  overflow-x: auto;
+  overflow-y: hidden;
+  overscroll-behavior-x: contain;
+  scrollbar-width: none;
+}
+
+.estante::-webkit-scrollbar {
+  display: none;
+}
+
+.estante > li {
+  scroll-snap-align: start;
+}
+
+/* Tarjeta más estrecha: las palabras largas caben enteras. */
+.estante .tarjeta-titulo {
+  font-size: 1.0625rem;
+  line-height: 1.18;
+}
+
+/* La foto partida ya dice que son dos zonas. */
+.estante .tarjeta-zonas {
+  display: none;
+}
+
+/* Dentro de la fila, que recorta lo que sobresale. */
+.estante .tarjeta-enlace:focus-visible {
+  outline-offset: -3px;
+}
+
 @media (min-width: 620px) {
+  .estante {
+    grid-auto-columns: 30%;
+    gap: 16px;
+  }
+
+  .estante .tarjeta-titulo {
+    font-size: 1.25rem;
+  }
+
   .rejilla {
     grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: 28px 16px;
@@ -837,6 +902,11 @@ button {
 }
 
 @media (min-width: 960px) {
+  .estante {
+    grid-auto-columns: 22.5%;
+    gap: 20px;
+  }
+
   .rejilla {
     grid-template-columns: repeat(4, minmax(0, 1fr));
     gap: 36px 20px;
@@ -907,6 +977,26 @@ button {
   border-radius: 50%;
   background: none;
   color: var(--tinta-2);
+}
+
+/* Categorías, siempre a la vista y en una fila que se desliza. */
+.categorias {
+  display: flex;
+  gap: 8px;
+  margin-inline: calc(-1 * var(--margen));
+  padding: 3px var(--margen);
+  scroll-padding-inline: var(--margen);
+  overflow-x: auto;
+  overscroll-behavior-x: contain;
+  scrollbar-width: none;
+}
+
+.pagina-lista > .categorias {
+  margin-top: 11px;
+}
+
+.categorias::-webkit-scrollbar {
+  display: none;
 }
 
 /* Selector de ingredientes: se desliza con el dedo y la quinta foto asoma; la
@@ -998,6 +1088,10 @@ button {
     max-width: 560px;
   }
 
+  .categorias {
+    flex-wrap: wrap;
+  }
+
   .selector {
     grid-auto-flow: row;
     grid-template-columns: repeat(auto-fill, minmax(118px, 1fr));
@@ -1042,6 +1136,19 @@ button {
 
 .resultados-cabecera .enlace-seccion {
   text-decoration: none;
+}
+
+.enlace-estante {
+  min-height: 44px;
+  padding: 0 4px 0 12px;
+  border-radius: 10px;
+  color: var(--acento-texto);
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+.resultados-cabecera:has(.enlace-estante) h2 {
+  font-size: clamp(1.375rem, 6.4vw, 1.875rem);
 }
 
 .resultados > .entradilla {
@@ -1285,12 +1392,37 @@ button {
   margin: 0;
 }
 
+.destacada-texto a:not(.boton) {
+  color: inherit;
+  text-decoration: none;
+}
+
 .destacada-descripcion {
   color: var(--tinta-2);
 }
 
-.destacada-texto .boton {
-  margin-top: 8px;
+/* En el móvil basta la foto y el nombre, que abren la receta: así asoma lo siguiente. */
+@media (max-width: 759px) {
+  .destacada {
+    gap: 10px;
+  }
+
+  .destacada .portada-grande {
+    aspect-ratio: 16 / 10;
+  }
+
+  .destacada-texto {
+    gap: 3px;
+  }
+
+  .destacada-texto h2 {
+    font-size: clamp(1.5rem, 6.8vw, 2rem);
+  }
+
+  .destacada-descripcion,
+  .destacada-texto .boton {
+    display: none;
+  }
 }
 
 @media (min-width: 760px) {
@@ -1466,31 +1598,26 @@ button {
   font-weight: 600;
 }
 
-.datos {
+.ficha-ajustes {
   display: flex;
-  flex-wrap: wrap;
-  gap: 8px;
-}
-
-.datos > div {
-  display: flex;
-  flex: 1 1 118px;
-  flex-direction: column;
-  gap: 2px;
-  padding: 12px 14px;
-  border-radius: 14px;
-  background: var(--superficie-2);
-}
-
-.datos dt {
-  color: var(--tinta-2);
-  font-size: 1rem;
-}
-
-.datos dd {
+  align-items: flex-start;
+  gap: 7px;
   font-size: 1.125rem;
   font-weight: 700;
-  line-height: 1.25;
+  line-height: 1.35;
+}
+
+.ficha-ajustes .icono {
+  margin-top: 2px;
+  color: var(--acento);
+}
+
+.ficha-cabecera > .tarjeta-tiempo + .ficha-ajustes {
+  margin-top: -4px;
+}
+
+.ficha-ajustes + .texto-secundario {
+  margin-top: -6px;
 }
 
 .acciones {
@@ -1509,6 +1636,54 @@ button {
 
 .acciones > .boton {
   min-height: 56px;
+}
+
+/* En el móvil, empezar a cocinar está siempre a mano: ocupa el sitio de la navegación. */
+@media (max-width: 899px) {
+  .app:has(.ficha) .nav {
+    display: none;
+  }
+
+  .app:has(.ficha) .contenido {
+    padding-bottom: calc(112px + var(--seguro-abajo));
+  }
+
+  .app:has(.ficha) .aviso-app {
+    bottom: calc(92px + var(--seguro-abajo));
+  }
+
+  .ficha > .acciones {
+    position: fixed;
+    inset: auto 0 0 0;
+    z-index: 20;
+    padding: 10px calc(var(--margen) + var(--seguro-der)) calc(10px + var(--seguro-abajo))
+      calc(var(--margen) + var(--seguro-izq));
+    background: var(--barra);
+    -webkit-backdrop-filter: saturate(1.8) blur(20px);
+    backdrop-filter: saturate(1.8) blur(20px);
+    border-top: 1px solid color-mix(in srgb, var(--tinta) 9%, transparent);
+  }
+
+  .ficha > .acciones .cocinar {
+    flex-flow: row wrap;
+    max-width: var(--ancho-lectura);
+    margin-inline: auto;
+  }
+
+  .ficha > .acciones .boton-grande {
+    flex: 1 1 190px;
+    padding-inline: 16px;
+  }
+
+  .ficha > .acciones .boton-texto {
+    flex: 0 1 100px;
+  }
+
+  /* La pregunta sale encima del botón que la abre. */
+  .ficha > .acciones .confirmacion {
+    flex-basis: 100%;
+    order: -1;
+  }
 }
 
 .confirmacion {
@@ -2032,15 +2207,49 @@ details[open] > summary::after {
   margin-bottom: 0;
 }
 
-.cocina-cabecera .cifras {
-  text-align: right;
-}
-
 .cocina-titulo {
-  grid-column: 1 / -1;
   font-size: 1.125rem;
   font-weight: 700;
   line-height: 1.25;
+}
+
+.cocina-cuenta {
+  white-space: nowrap;
+}
+
+.cocina-opciones {
+  display: flex;
+  gap: 8px;
+}
+
+.boton-opcion {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: var(--superficie-2);
+  color: var(--tinta-2);
+}
+
+.boton-opcion[aria-pressed='true'] {
+  background: var(--tinta);
+  color: var(--fondo);
+}
+
+.boton-opcion:disabled {
+  opacity: 0.45;
+  cursor: default;
+}
+
+.cocina-nota {
+  grid-column: 1 / -1;
+}
+
+.cocina-nota:empty {
+  display: none;
 }
 
 .progreso {
@@ -2101,7 +2310,6 @@ details[open] > summary::after {
   display: flex;
   flex-direction: column;
   gap: 18px;
-  min-height: 34vh;
 }
 
 .paso-texto {
@@ -2113,22 +2321,45 @@ details[open] > summary::after {
   text-wrap: pretty;
 }
 
+/* Lo que hay que tener a mano en el paso, con su cantidad. */
+.paso-ingredientes {
+  display: grid;
+  border-top: 1px solid var(--linea);
+}
+
+.paso-ingredientes li {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0 14px;
+  padding: 12px 0;
+  border-bottom: 1px solid var(--linea);
+  font-size: 1.1875rem;
+  line-height: 1.3;
+}
+
+.paso-ingredientes strong {
+  font-weight: 800;
+}
+
+.paso-ingredientes .texto-secundario {
+  font-size: 1rem;
+}
+
+.cocina-visor {
+  margin-bottom: -6px;
+}
+
+.cocina-visor .visor {
+  aspect-ratio: auto;
+  height: clamp(190px, 30vh, 320px);
+}
+
 .nota-panel {
   padding: 12px 14px;
   border-radius: var(--radio-s);
   background: var(--superficie-2);
-}
-
-.cocina-opciones {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px;
-  padding-top: 18px;
-  border-top: 1px solid var(--linea);
-}
-
-.cocina-opciones p {
-  flex-basis: 100%;
 }
 
 .cocina-nav {
@@ -2165,48 +2396,104 @@ details[open] > summary::after {
 
 .reloj-zonas {
   display: grid;
-  gap: 12px;
+  gap: 6px 16px;
 }
 
-@media (min-width: 560px) {
-  .reloj-dos {
-    grid-template-columns: 1fr 1fr;
-  }
+/* Las dos zonas van lado a lado, como en la freidora, con sus filas alineadas. */
+.reloj-dos {
+  grid-template-columns: 1fr 1fr;
 }
 
 .zona-reloj {
-  display: flex;
-  flex-direction: column;
-  gap: 6px;
-  padding: 16px;
-  border: 2px solid var(--linea);
-  border-radius: var(--radio);
-  background: var(--superficie);
-}
-
-.zona-reloj header {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  justify-content: space-between;
-  gap: 6px 10px;
+  display: grid;
+  grid-row: span 4;
+  grid-template-rows: subgrid;
+  justify-items: center;
+  min-width: 0;
+  text-align: center;
 }
 
 .zona-reloj h2 {
-  font-size: 1.0625rem;
+  font-size: 1.125rem;
+  line-height: 1.25;
+  letter-spacing: -0.02em;
+  overflow-wrap: anywhere;
 }
 
-.zona-cocinando {
-  border-color: var(--acento);
+.zona-reloj h2 span {
+  display: block;
 }
 
-.zona-en-espera {
-  border-style: dashed;
-  border-color: var(--borde);
+.reloj-dos .zona-reloj h2 span:first-child:not(:only-child) {
+  color: var(--acento-texto);
+  font-size: 1rem;
 }
 
-.zona-terminada {
-  border-color: var(--exito);
+.zona-notas {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+}
+
+.esfera {
+  position: relative;
+  /* En pantallas bajas encoge para que «Iniciar» quede a la vista. */
+  width: min(100%, clamp(190px, 34dvh, 276px));
+  aspect-ratio: 1;
+}
+
+.esfera svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.esfera circle {
+  fill: none;
+}
+
+.esfera-pista {
+  stroke: var(--campo);
+  stroke-width: 15;
+}
+
+.esfera .esfera-resto {
+  stroke: var(--acento);
+  stroke-width: 15;
+}
+
+.esfera-sin-iniciar .esfera-resto {
+  stroke: color-mix(in srgb, var(--tinta) 30%, var(--fondo));
+}
+
+.esfera-en-espera .esfera-resto {
+  stroke: #e0b21d;
+}
+
+.esfera-terminada .esfera-resto {
+  stroke: var(--exito);
+}
+
+.esfera-minutos {
+  stroke: color-mix(in srgb, var(--tinta) 26%, transparent);
+  stroke-width: 5;
+}
+
+.esfera .esfera-aviso {
+  fill: var(--fondo);
+  stroke: var(--tinta);
+  stroke-width: 3;
+}
+
+.esfera-centro {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
 }
 
 .estado {
@@ -2234,14 +2521,38 @@ details[open] > summary::after {
 }
 
 .tiempo {
-  font-size: clamp(3.5rem, 19vw, 5.5rem);
+  font-size: 4rem;
   font-weight: 800;
   line-height: 1;
-  letter-spacing: -0.03em;
+  letter-spacing: -0.04em;
+}
+
+.reloj-dos .esfera {
+  width: min(100%, 250px);
+  container-type: inline-size;
 }
 
 .reloj-dos .tiempo {
-  font-size: clamp(3.25rem, 17vw, 4.5rem);
+  font-size: clamp(1.875rem, 24cqi, 3.25rem);
+}
+
+.reloj-dos .esfera-centro {
+  gap: 3px;
+}
+
+/* Junto a otra esfera no sobra sitio: el punto del aro ya marca el aviso. */
+.reloj-dos .proximo .icono {
+  display: none;
+}
+
+/* En la esfera pequeña el estado va sin pastilla, que no cabe. */
+.reloj-dos .estado {
+  padding: 0;
+  background: none;
+}
+
+.reloj-dos .estado-cocinando {
+  color: var(--acento-texto);
 }
 
 .zona-en-espera .tiempo,
@@ -2252,6 +2563,7 @@ details[open] > summary::after {
 .proximo {
   display: flex;
   align-items: center;
+  justify-content: center;
   gap: 6px;
   font-weight: 600;
 }
@@ -2264,12 +2576,20 @@ details[open] > summary::after {
   display: grid;
   grid-template-columns: 1fr 1fr;
   gap: 8px;
+  width: 100%;
+  max-width: 320px;
   margin-top: 8px;
+}
+
+.ajuste-minutos .boton {
+  padding-inline: 4px;
+  white-space: nowrap;
 }
 
 .reloj-controles {
   display: flex;
   flex-wrap: wrap;
+  justify-content: center;
   gap: 10px;
 }
 
@@ -2286,6 +2606,7 @@ details[open] > summary::after {
 }
 
 .reloj-estado {
+  text-align: center;
   font-weight: 600;
 }
 

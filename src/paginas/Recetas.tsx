@@ -4,11 +4,12 @@ import {
   INGREDIENTES_CLAVE,
   ORDENES,
   filtrar,
+  hayFiltros,
   ingredienteClave,
   ordenEfectivo,
 } from '../catalogo/buscar.ts';
-import type { Filtros, Orden } from '../catalogo/buscar.ts';
-import { FICHAS } from '../catalogo/fichas.ts';
+import type { Ficha, Filtros, Orden } from '../catalogo/buscar.ts';
+import { FICHAS, FICHAS_MENUS } from '../catalogo/fichas.ts';
 import { CATEGORIAS } from '../catalogo/tipos.ts';
 import type { CategoriaId } from '../catalogo/tipos.ts';
 import { Cabecera, Titular } from '../componentes/Cabecera.tsx';
@@ -52,9 +53,46 @@ function aConsulta(f: Filtros, orden: Orden | null): string {
   return texto ? `/recetas?${texto}` : '/recetas';
 }
 
+/** Sin nada elegido, Recetas enseña unas pocas de cada categoría. */
+const POR_ESTANTE = 6;
+const ESTANTES = CATEGORIAS.map((c) => {
+  const fichas = filtrar(FICHAS, { ...FILTROS_VACIOS, categoria: c.id }, 'caseras');
+  return { ...c, total: fichas.length, fichas: fichas.slice(0, POR_ESTANTE) };
+});
+
+function Estante({
+  id,
+  titulo,
+  fichas,
+  prioridad = false,
+  children,
+}: {
+  id: string;
+  titulo: string;
+  fichas: Ficha[];
+  prioridad?: boolean;
+  children: React.ReactNode;
+}) {
+  return (
+    <section className="resultados" aria-labelledby={`t-${id}`}>
+      <div className="resultados-cabecera">
+        <h2 id={`t-${id}`}>{titulo}</h2>
+        {children}
+      </div>
+      <ul className="estante">
+        {fichas.map((f, i) => (
+          <li key={f.slug}>
+            <TarjetaFicha ficha={f} prioridad={prioridad && i < 3} />
+          </li>
+        ))}
+      </ul>
+    </section>
+  );
+}
+
 /** Filtros de la hoja: los que no se ven en la pantalla. */
 function filtrosDeHoja(f: Filtros): number {
-  return [f.categoria, f.tiempoMax, f.zonas].filter((v) => v !== null).length;
+  return [f.tiempoMax, f.zonas].filter((v) => v !== null).length;
 }
 
 function Opcion({ activa, onClick, children }: { activa: boolean; onClick: () => void; children: React.ReactNode }) {
@@ -109,20 +147,6 @@ function HojaFiltros({
         </header>
 
         <div className="hoja-grupos">
-          <div className="filtro" role="group" aria-labelledby="f-categoria">
-            <h3 id="f-categoria">Categoría</h3>
-            <div className="filtro-opciones">
-              {CATEGORIAS.map((c) => (
-                <Opcion
-                  key={c.id}
-                  activa={filtros.categoria === c.id}
-                  onClick={() => cambiar({ categoria: filtros.categoria === c.id ? null : c.id })}
-                >
-                  {c.corto}
-                </Opcion>
-              ))}
-            </div>
-          </div>
           <div className="filtro" role="group" aria-labelledby="f-tiempo">
             <h3 id="f-tiempo">Tiempo total</h3>
             <div className="filtro-opciones">
@@ -163,6 +187,15 @@ function HojaFiltros({
   );
 }
 
+/** Desliza una fila hasta que su opción elegida se vea entera. */
+function aLaVista(lista: HTMLUListElement | null): void {
+  const activa = lista?.querySelector<HTMLElement>('[aria-pressed="true"]');
+  if (!lista || !activa) return;
+  const a = activa.getBoundingClientRect();
+  const l = lista.getBoundingClientRect();
+  if (a.left < l.left || a.right > l.right) lista.scrollLeft += a.left - l.left - (l.width - a.width) / 2;
+}
+
 export function Recetas({ consulta }: { consulta: URLSearchParams }) {
   useTitulo('Recetas');
   const [filtros, setFiltros] = useState<Filtros>(() => leerFiltros(consulta));
@@ -180,17 +213,12 @@ export function Recetas({ consulta }: { consulta: URLSearchParams }) {
 
   // Al llegar con un ingrediente elegido (enlace o «volver»), su foto queda a la vista.
   const selector = useRef<HTMLUListElement>(null);
-  useLayoutEffect(() => {
-    const lista = selector.current;
-    const activa = lista?.querySelector<HTMLElement>('[aria-pressed="true"]');
-    if (!lista || !activa) return;
-    const a = activa.getBoundingClientRect();
-    const l = lista.getBoundingClientRect();
-    if (a.left < l.left || a.right > l.right) lista.scrollLeft += a.left - l.left - (l.width - a.width) / 2;
-  }, []);
+  const categorias = useRef<HTMLUListElement>(null);
+  useLayoutEffect(() => aLaVista(selector.current), []);
+  useLayoutEffect(() => aLaVista(categorias.current), [filtros.categoria]);
 
-  // «Quitar filtros» solo borra los de la hoja; la búsqueda, el ingrediente y el orden están a la vista.
-  const quitarDeHoja = () => cambiar({ categoria: null, tiempoMax: null, zonas: null });
+  // «Quitar filtros» solo borra los de la hoja; la búsqueda, la categoría, el ingrediente y el orden están a la vista.
+  const quitarDeHoja = () => cambiar({ tiempoMax: null, zonas: null });
   const verTodas = () => {
     setFiltros(FILTROS_VACIOS);
     setOrdenElegido(null);
@@ -198,7 +226,18 @@ export function Recetas({ consulta }: { consulta: URLSearchParams }) {
   const enHoja = filtrosDeHoja(filtros);
   const botonFiltros = useRef<HTMLButtonElement>(null);
   const clave = ingredienteClave(filtros.ingrediente);
-  const titulo = clave ? clave.titulo : filtros.q.trim() ? 'Resultados' : enHoja > 0 ? 'Filtradas' : 'Todas';
+  const categoria = CATEGORIAS.find((c) => c.id === filtros.categoria);
+  const titulo = clave
+    ? clave.titulo
+    : filtros.q.trim()
+      ? 'Resultados'
+      : (categoria?.corto ?? (enHoja > 0 ? 'Filtradas' : 'Todas'));
+  const enEstantes = !hayFiltros(filtros) && ordenElegido === null;
+  /** Cambia de los estantes a una lista, que empieza arriba. */
+  const abrir = (accion: () => void) => {
+    accion();
+    window.scrollTo(0, 0);
+  };
   const ordenes = filtros.q.trim() ? ORDENES : ORDENES.filter((o) => o.id !== 'relevancia');
 
   return (
@@ -248,6 +287,30 @@ export function Recetas({ consulta }: { consulta: URLSearchParams }) {
         )}
       </div>
 
+      <ul className="categorias" aria-label="Categorías" ref={categorias}>
+        <li>
+          <Opcion
+            activa={filtros.categoria === null}
+            onClick={() => {
+              cambiar({ categoria: null });
+              setOrdenElegido(null);
+            }}
+          >
+            Todo
+          </Opcion>
+        </li>
+        {CATEGORIAS.map((c) => (
+          <li key={c.id}>
+            <Opcion
+              activa={filtros.categoria === c.id}
+              onClick={() => cambiar({ categoria: filtros.categoria === c.id ? null : c.id })}
+            >
+              {c.corto}
+            </Opcion>
+          </li>
+        ))}
+      </ul>
+
       <ul className="selector" aria-label="Ingredientes" ref={selector}>
         {INGREDIENTES_CLAVE.map((i) => {
           const activo = filtros.ingrediente === i.id;
@@ -277,41 +340,69 @@ export function Recetas({ consulta }: { consulta: URLSearchParams }) {
         })}
       </ul>
 
-      <section className="resultados" aria-labelledby="t-resultados">
-        <div className="resultados-cabecera">
-          <h2 id="t-resultados">{titulo}</h2>
-          <Desplegable etiqueta="Ordenar por" opciones={ordenes} valor={orden} alCambiar={setOrdenElegido} />
-        </div>
-        <p className="visualmente-oculto" role="status" aria-live="polite">
-          {plural(resultados.length, 'resultado', 'resultados')}
-        </p>
-        {enHoja > 0 && (
-          <p className="filtros-activos">
-            <span>{plural(enHoja, 'filtro activo', 'filtros activos')}</span>
-            <button type="button" className="boton boton-texto" onClick={quitarDeHoja}>
-              Quitar filtros
-            </button>
+      {enEstantes ? (
+        <>
+          <p className="visualmente-oculto" role="status" aria-live="polite">
+            {plural(resultados.length, 'resultado', 'resultados')}
           </p>
-        )}
-
-        {resultados.length > 0 ? (
-          <ul className="rejilla">
-            {resultados.map((f, i) => (
-              <li key={`${f.tipo}:${f.slug}`}>
-                <TarjetaFicha ficha={f} prioridad={i < 4} />
-              </li>
-            ))}
-          </ul>
-        ) : (
-          <div className="vacio">
-            <h3>Nada con esos filtros</h3>
-            <p>Prueba con otra palabra o quita algún filtro.</p>
-            <button type="button" className="boton boton-primario" onClick={verTodas}>
-              Ver todas las recetas
-            </button>
+          {ESTANTES.map((e, i) => (
+            <Estante key={e.id} id={e.id} titulo={e.corto} fichas={e.fichas} prioridad={i === 0}>
+              <button
+                type="button"
+                className="boton enlace-estante"
+                aria-label={`Ver las ${e.total} de ${e.corto}`}
+                onClick={() => abrir(() => cambiar({ categoria: e.id }))}
+              >
+                Ver las {e.total}
+              </button>
+            </Estante>
+          ))}
+          <Estante id="menus" titulo="Dos zonas" fichas={FICHAS_MENUS.slice(0, POR_ESTANTE)}>
+            <a className="enlace-seccion" href="#/dos-zonas">
+              Ver los {FICHAS_MENUS.length}
+            </a>
+          </Estante>
+          <button type="button" className="boton boton-secundario" onClick={() => abrir(() => setOrdenElegido('caseras'))}>
+            Ver las {resultados.length} en una lista
+          </button>
+        </>
+      ) : (
+        <section className="resultados" aria-labelledby="t-resultados">
+          <div className="resultados-cabecera">
+            <h2 id="t-resultados">{titulo}</h2>
+            <Desplegable etiqueta="Ordenar por" opciones={ordenes} valor={orden} alCambiar={setOrdenElegido} />
           </div>
-        )}
-      </section>
+          <p className="visualmente-oculto" role="status" aria-live="polite">
+            {plural(resultados.length, 'resultado', 'resultados')}
+          </p>
+          {enHoja > 0 && (
+            <p className="filtros-activos">
+              <span>{plural(enHoja, 'filtro activo', 'filtros activos')}</span>
+              <button type="button" className="boton boton-texto" onClick={quitarDeHoja}>
+                Quitar filtros
+              </button>
+            </p>
+          )}
+
+          {resultados.length > 0 ? (
+            <ul className="rejilla">
+              {resultados.map((f, i) => (
+                <li key={`${f.tipo}:${f.slug}`}>
+                  <TarjetaFicha ficha={f} prioridad={i < 4} />
+                </li>
+              ))}
+            </ul>
+          ) : (
+            <div className="vacio">
+              <h3>Nada con esos filtros</h3>
+              <p>Prueba con otra palabra o quita algún filtro.</p>
+              <button type="button" className="boton boton-primario" onClick={verTodas}>
+                Ver todas las recetas
+              </button>
+            </div>
+          )}
+        </section>
+      )}
 
       <HojaFiltros
         abierta={hojaAbierta}

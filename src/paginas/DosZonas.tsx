@@ -1,4 +1,4 @@
-import { menus, minutosTotalesMenu } from '../catalogo/datos.ts';
+import { fotosMenu, menus, minutosTotalesMenu } from '../catalogo/datos.ts';
 import type { Menu } from '../catalogo/tipos.ts';
 import { claveFicha } from '../catalogo/fichas.ts';
 import { Cabecera, Titular } from '../componentes/Cabecera.tsx';
@@ -103,6 +103,7 @@ export function DosZonas() {
                   <Portada
                     titulo={menu.titulo}
                     foto={menu.foto}
+                    fotos={fotosMenu(menu)}
                     rotulo="Dos zonas"
                     minutos={minutosTotalesMenu(menu)}
                     tono={tonoDe(menu.slug)}
