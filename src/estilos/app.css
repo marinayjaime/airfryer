@@ -1542,6 +1542,21 @@ button {
   font-size: 1.5rem;
 }
 
+/* Lo que se cocina fuera de la freidora: se lee antes de empezar. */
+.aparte {
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
+  padding: 12px 14px;
+  border-radius: 14px;
+  background: var(--superficie-2);
+}
+
+.aparte .icono {
+  flex: none;
+  color: var(--acento);
+}
+
 .reparto {
   padding: 12px 14px;
   border-radius: var(--radio-s);

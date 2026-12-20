@@ -24,9 +24,10 @@ El esquema exacto está en `src/catalogo/tipos.ts` y las reglas en `src/catalogo
 7. **Carga por zona.** Se indican el peso por recipiente, el grosor cuando importe y la colocación en una capa. `raciones.maxPorZona` son las raciones que caben bien en un recipiente y `raciones.reparto` explica cómo repartir con Match Cook o cuántas tandas hacer. Los tiempos y temperaturas no se multiplican con las raciones.
 8. **Temperatura interna.** `criterio.tipo` elige el criterio de `criterios.json` y `criterio.senal` describe la señal de punto del plato. Aves, carne picada, piezas enteras, pescado y sobras tienen criterios distintos. Los congelados preparados llevan `"fabricante": true` y la etiqueta `congelado`.
 9. **Origen de los ingredientes.** Cada ingrediente de origen animal declara `origen` (`carne`, `pescado`, `marisco`, `huevo`, `lacteo`, `miel`). Todo plato principal y todo menú llevan carne, pescado o marisco: no hay platos principales vegetarianos. Un producto preparado cuya composición depende del fabricante (croquetas o rebozados congelados) se marca con `elaborado`. No se hacen afirmaciones sobre alérgenos.
-10. **Ingredientes sin cantidad** (al gusto, aceite para pulverizar): `cantidad` y `unidad` a `null`, `escalable` a `false` y una `nota` con la instrucción.
-11. **Verificación.** Todas las fichas nacen como `"orientativa"` («Ajustes orientativos»). Solo pasan a `"probada"` («Probada en nuestra freidora») cuando se confirma una prueba real.
-12. **Max Crisp** solo funciona en una zona a la vez y no admite Match Cook. Una receta que cambia de programa en marcha tiene varias `fases` y no puede formar parte de un menú.
+10. **Pasta.** El ingrediente indica en la `nota` si se pesa en seco o fresca, y los pasos dicen cuándo poner el agua. Lo que va al recipiente de vidrio se deja templar antes: el manual pide no echar comida caliente en el vidrio frío.
+11. **Ingredientes sin cantidad** (al gusto, aceite para pulverizar): `cantidad` y `unidad` a `null`, `escalable` a `false` y una `nota` con la instrucción.
+12. **Verificación.** Todas las fichas nacen como `"orientativa"` («Ajustes orientativos»). Solo pasan a `"probada"` («Probada en nuestra freidora») cuando se confirma una prueba real.
+13. **Max Crisp** solo funciona en una zona a la vez y no admite Match Cook. Una receta que cambia de programa en marcha tiene varias `fases` y no puede formar parte de un menú.
 
 ## Estructura de una receta
 
@@ -34,7 +35,8 @@ El esquema exacto está en `src/catalogo/tipos.ts` y las reglas en `src/catalogo
 
 - `id` (único, p. ej. `PP01`), `slug` (único, minúsculas y guiones, sin tildes), `titulo`, `descripcion` (una o dos frases), `categoria` (igual que el nombre del fichero), `etiquetas`.
 - `raciones`: `base`, `min`, `max`, `maxPorZona`, `reparto` y, si lo que se cuenta no son raciones, `unidad` («magdalenas», «porciones»). `paso` fija el salto del ajuste cuando no tiene sentido ir de uno en uno (un queso entero, una hornada).
-- `preparacionMin`, `reposoMin` (opcional).
+- `preparacionMin`, `reposoMin` (opcional) y `aparte` (opcional, obligatorio en `pasta`): qué se cocina fuera de la freidora y con qué cacharros. La ficha lo avisa antes de empezar.
+- `preparacionMin` cuenta todo el trabajo previo a poner en marcha la freidora, incluida el agua de la pasta. Lo que se hace a la vez que la freidora no se suma otra vez.
 - `ingredientes[]`: `nombre`, `cantidad`, `unidad`, `escalable`, `nota`, `origen` y, si la unidad es `ud`, `formas` con el singular y el plural que se muestran junto a la cantidad (`["Diente de ajo", "Dientes de ajo"]`).
 - `preparacion[]`: pasos antes de programar la freidora. El último deja la comida colocada en el recipiente.
 - `coccion`: `rejilla`, `carga` (`pesoPorZonaG`, `grosorCm`, `colocacion`) y `fases[]` (`funcion`, `temperaturaC`, `minutos`, `revisarDesdeMin`, `rangoMin`, `avisos[]`, `nota`). El paso «en el panel» lo genera la app a partir de estos datos, así que no se escribe a mano.
@@ -66,4 +68,4 @@ La duración total, la espera de la zona corta y la hora de cada aviso se calcul
 
 Campos obligatorios, ids, slugs y títulos duplicados, categoría y fichero, unidades, ingredientes repetidos, origen animal no declarado, función, temperatura y tiempo compatibles con el perfil, avisos dentro de la fase, intervalo y punto de revisión, criterio de cocción acorde a la categoría y a los ingredientes, congelados con remisión al fabricante, referencias existentes y leídas, menús con dos recetas reales de una sola fase, raciones del menú dentro de la carga por zona, Max Crisp en una sola zona y fuera de Match Cook, foto con crédito en cada receta y cada menú, y recuento por categoría frente al objetivo.
 
-`npm run validar -- --estricto` falla también si no se alcanza el objetivo de 100 recetas y 20 menús.
+`npm run validar -- --estricto` falla también si no se alcanza el objetivo de 108 recetas y 20 menús.

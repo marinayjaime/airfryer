@@ -1,0 +1,1238 @@
+[
+  {
+    "id": "PA01",
+    "slug": "macarrones-con-chorizo-y-tomate",
+    "titulo": "Macarrones con chorizo y tomate",
+    "descripcion": "Los macarrones de siempre, con su chorizo y su tomate. La pasta se cuece en la olla y la freidora gratina el queso sin secar la salsa.",
+    "categoria": "pasta",
+    "etiquetas": [
+      "sin-rejilla",
+      "basico"
+    ],
+    "raciones": {
+      "base": 2,
+      "min": 2,
+      "max": 4,
+      "maxPorZona": 2,
+      "reparto": "En un recipiente caben los macarrones para dos. Para más raciones, reparte la mezcla entre los dos recipientes, también sin rejilla, y usa Match Cook con los mismos ajustes."
+    },
+    "preparacionMin": 25,
+    "reposoMin": 3,
+    "aparte": "Necesitas una olla para cocer la pasta y una sartén para el chorizo. Pon el agua a hervir lo primero.",
+    "ingredientes": [
+      {
+        "nombre": "Macarrones",
+        "cantidad": 160,
+        "unidad": "g",
+        "escalable": true,
+        "nota": "peso en seco"
+      },
+      {
+        "nombre": "Chorizo",
+        "cantidad": 80,
+        "unidad": "g",
+        "escalable": true,
+        "nota": "dulce o picante, en dados pequeños",
+        "origen": [
+          "carne"
+        ]
+      },
+      {
+        "nombre": "Tomate frito",
+        "cantidad": 300,
+        "unidad": "g",
+        "escalable": true
+      },
+      {
+        "nombre": "Mozzarella rallada",
+        "cantidad": 80,
+        "unidad": "g",
+        "escalable": true,
+        "nota": "o un queso para fundir",
+        "origen": [
+          "lacteo"
+        ]
+      },
+      {
+        "nombre": "Queso curado rallado",
+        "cantidad": 20,
+        "unidad": "g",
+        "escalable": true,
+        "origen": [
+          "lacteo"
+        ]
+      },
+      {
+        "nombre": "Orégano seco",
+        "cantidad": 2.5,
+        "unidad": "ml",
+        "escalable": true
+      },
+      {
+        "nombre": "Aceite de oliva virgen extra",
+        "cantidad": 5,
+        "unidad": "ml",
+        "escalable": true,
+        "nota": "para engrasar el recipiente"
+      },
+      {
+        "nombre": "Sal",
+        "cantidad": null,
+        "unidad": null,
+        "escalable": false,
+        "nota": "para el agua de la pasta y al gusto"
+      }
+    ],
+    "preparacion": [
+      "Antes de nada, pon a hervir una olla grande con agua y sal, litro y medio para dos. Tarda unos 10 minutos: mientras, corta el chorizo.",
+      "Cuece los macarrones un minuto menos de lo que indique el paquete y escúrrelos, guardando medio vasito del agua.",
+      "Mientras se cuecen, dora el chorizo 3 minutos en una sartén sin aceite. Baja el fuego, añade el tomate frito y el orégano y deja que se caliente.",
+      "Mezcla los macarrones con la salsa y dos cucharadas del agua de cocción, para que no se sequen al gratinar. Déjalos templar 5 minutos: el vidrio frío no debe recibir comida muy caliente.",
+      "Retira la rejilla, engrasa el fondo del recipiente, vierte los macarrones y nivélalos sin apretar. Reparte por encima los dos quesos."
+    ],
+    "coccion": {
+      "rejilla": false,
+      "carga": {
+        "pesoPorZonaG": 850,
+        "grosorCm": null,
+        "colocacion": "Macarrones con su salsa, nivelados en el fondo del recipiente y cubiertos de queso."
+      },
+      "fases": [
+        {
+          "funcion": "roast",
+          "temperaturaC": 180,
+          "minutos": 18,
+          "revisarDesdeMin": 15,
+          "rangoMin": [
+            15,
+            20
+          ],
+          "avisos": []
+        }
+      ]
+    },
+    "final": [
+      "Saca el recipiente y apóyalo sobre un salvamanteles seco: el vidrio sale muy caliente.",
+      "Deja reposar 3 minutos y sirve con una cuchara grande, llegando hasta el fondo para coger salsa."
+    ],
+    "criterio": {
+      "tipo": "carne",
+      "senal": "El queso está dorado, la salsa burbujea por los bordes y el centro humea al hundir una cuchara."
+    },
+    "referencias": [
+      {
+        "fuente": "bbcgf-mac-cheese",
+        "dato": "250 g de macarrones cocidos, para 3 raciones, con salsa de queso en una fuente apta para horno: 180 °C, 15–20 min, hasta que la costra esté dorada y la salsa burbujee.",
+        "adaptacion": "Misma temperatura y mismo intervalo para 160 g de pasta con tomate y chorizo ya dorado, directamente en el recipiente de vidrio. Se programan 18 min y se revisa desde el 15."
+      },
+      {
+        "fuente": "ninja-qsg-af300",
+        "dato": "Receta de la guía: pimientos rellenos de arroz cubiertos de queso, sin rejilla, Roast 180 °C, 22–25 min.",
+        "adaptacion": "De aquí tomamos la función Roast y la colocación sin rejilla para gratinar en el propio recipiente."
+      },
+      {
+        "fuente": "ninja-guia-dd10x",
+        "dato": "Los cambios bruscos de temperatura pueden romper el vidrio: no hay que echar comida o líquido calientes en un recipiente frío, ni fríos en uno caliente.",
+        "adaptacion": "La mezcla se deja templar fuera antes de pasarla al recipiente."
+      },
+      {
+        "fuente": "aesan-2021-004",
+        "dato": "Criterio general para carne: 70 °C en el centro.",
+        "adaptacion": "Sin cambios."
+      }
+    ],
+    "verificacion": "orientativa",
+    "foto": "macarrones-con-chorizo-y-tomate"
+  },
+  {
+    "id": "PA02",
+    "slug": "lasana-de-carne",
+    "titulo": "Lasaña de carne",
+    "descripcion": "Capas de boloñesa, bechamel y placas de pasta sin cocer, que se hacen con el jugo de la salsa. La salsa se prepara en el fuego y la freidora hace el horneado.",
+    "categoria": "pasta",
+    "etiquetas": [
+      "sin-rejilla"
+    ],
+    "raciones": {
+      "base": 2,
+      "min": 2,
+      "max": 4,
+      "maxPorZona": 2,
+      "reparto": "En un recipiente caben las capas para dos. Para más raciones, reparte la mezcla entre los dos recipientes, también sin rejilla, y usa Match Cook con los mismos ajustes.",
+      "paso": 2
+    },
+    "preparacionMin": 40,
+    "reposoMin": 5,
+    "aparte": "Necesitas una cazuela para la boloñesa y un cazo para la bechamel. Las placas no se cuecen aparte.",
+    "ingredientes": [
+      {
+        "nombre": "Placas de lasaña",
+        "cantidad": 6,
+        "unidad": "ud",
+        "escalable": true,
+        "nota": "secas, de las que no necesitan cocción previa; unos 110 g en total",
+        "formas": [
+          "Placa de lasaña",
+          "Placas de lasaña"
+        ]
+      },
+      {
+        "nombre": "Carne picada de ternera",
+        "cantidad": 300,
+        "unidad": "g",
+        "escalable": true,
+        "origen": [
+          "carne"
+        ]
+      },
+      {
+        "nombre": "Tomate triturado",
+        "cantidad": 400,
+        "unidad": "g",
+        "escalable": true
+      },
+      {
+        "nombre": "Cebolla",
+        "cantidad": 80,
+        "unidad": "g",
+        "escalable": true,
+        "nota": "media, muy picada"
+      },
+      {
+        "nombre": "Ajo",
+        "cantidad": 1,
+        "unidad": "ud",
+        "escalable": true,
+        "nota": "picado",
+        "formas": [
+          "Diente de ajo",
+          "Dientes de ajo"
+        ]
+      },
+      {
+        "nombre": "Leche",
+        "cantidad": 300,
+        "unidad": "ml",
+        "escalable": true,
+        "nota": "para la bechamel",
+        "origen": [
+          "lacteo"
+        ]
+      },
+      {
+        "nombre": "Mantequilla",
+        "cantidad": 25,
+        "unidad": "g",
+        "escalable": true,
+        "nota": "para la bechamel",
+        "origen": [
+          "lacteo"
+        ]
+      },
+      {
+        "nombre": "Harina de trigo",
+        "cantidad": 25,
+        "unidad": "g",
+        "escalable": true,
+        "nota": "para la bechamel"
+      },
+      {
+        "nombre": "Queso curado rallado",
+        "cantidad": 60,
+        "unidad": "g",
+        "escalable": true,
+        "origen": [
+          "lacteo"
+        ]
+      },
+      {
+        "nombre": "Aceite de oliva virgen extra",
+        "cantidad": 15,
+        "unidad": "ml",
+        "escalable": true
+      },
+      {
+        "nombre": "Orégano seco",
+        "cantidad": 2.5,
+        "unidad": "ml",
+        "escalable": true
+      },
+      {
+        "nombre": "Nuez moscada",
+        "cantidad": null,
+        "unidad": null,
+        "escalable": false,
+        "nota": "una pizca, para la bechamel"
+      },
+      {
+        "nombre": "Sal",
+        "cantidad": null,
+        "unidad": null,
+        "escalable": false,
+        "nota": "y pimienta, al gusto"
+      }
+    ],
+    "preparacion": [
+      "Dora la carne con el aceite en una cazuela, a fuego vivo, unos 5 minutos. Añade la cebolla y el ajo y sofríelos 2 minutos más.",
+      "Agrega el tomate, el orégano, sal y pimienta, tapa y deja cocer 15 minutos a fuego suave. Tiene que quedar jugosa: las placas se hidratan con esa salsa.",
+      "Mientras, derrite la mantequilla en un cazo, remueve la harina 1 minuto y ve echando la leche sin dejar de batir hasta que espese. Sazona con sal y nuez moscada.",
+      "Aparta las dos salsas y espera unos 10 minutos a que estén templadas: el vidrio frío no debe recibir comida muy caliente.",
+      "Retira la rejilla y presenta las placas en el fondo del recipiente, sin montar una sobre otra. Si no encajan, pártelas a medida.",
+      "Monta en el recipiente: un poco de boloñesa, una capa de placas, boloñesa, bechamel y algo de queso. Repite dos veces más y termina con salsa, bechamel y el resto del queso. Que no asome pasta seca por ningún lado."
+    ],
+    "coccion": {
+      "rejilla": false,
+      "carga": {
+        "pesoPorZonaG": 1100,
+        "grosorCm": 5,
+        "colocacion": "Tres capas de placas con sus salsas, montadas en el recipiente y cubiertas de bechamel y queso."
+      },
+      "fases": [
+        {
+          "funcion": "roast",
+          "temperaturaC": 180,
+          "minutos": 30,
+          "revisarDesdeMin": 25,
+          "avisos": [
+            {
+              "minuto": 15,
+              "accion": "comprobar",
+              "texto": "Mira la superficie. Si ya está muy dorada, cúbrela con papel de aluminio bien sujeto a los bordes y sigue."
+            }
+          ]
+        }
+      ]
+    },
+    "final": [
+      "Pincha el centro con un cuchillo fino: debe atravesar las placas sin resistencia. Si no, añade tiempo con el botón +1 min.",
+      "Saca el recipiente y apóyalo sobre un salvamanteles seco: el vidrio sale muy caliente.",
+      "Deja reposar 5 minutos para que las capas se asienten y córtala con una espátula que no raye el vidrio."
+    ],
+    "criterio": {
+      "tipo": "carne-picada",
+      "senal": "El cuchillo atraviesa las placas sin resistencia, la salsa burbujea por los bordes y la superficie está dorada."
+    },
+    "referencias": [
+      {
+        "fuente": "fooby-lasana",
+        "dato": "Para 2: 300 g de carne picada, 400 g de tomate, 6 placas sin cocer, 200 ml de nata y 80 g de parmesano: unos 30 min a 180 °C y 5 min de reposo.",
+        "adaptacion": "Mismas cantidades de carne, tomate y placas, mismos 180 °C y 30 min, con bechamel en lugar de nata y en el recipiente de vidrio. Se revisa desde el minuto 25."
+      },
+      {
+        "fuente": "happyfoodie-lasana",
+        "dato": "Lasaña para 4 con 500 g de carne y 8–10 placas: 170 °C; si la capa de arriba se tuesta demasiado, se cubre con papel de aluminio y se sigue. La ternura se comprueba con un cuchillo.",
+        "adaptacion": "De aquí tomamos la forma de comprobar el punto y el recurso del papel de aluminio, no los tiempos."
+      },
+      {
+        "fuente": "ninja-qsg-af300",
+        "dato": "Receta de la guía: pimientos rellenos de arroz cubiertos de queso, sin rejilla, Roast 180 °C, 22–25 min.",
+        "adaptacion": "De aquí tomamos la función Roast y la colocación sin rejilla para gratinar en el propio recipiente."
+      },
+      {
+        "fuente": "ninja-guia-dd10x",
+        "dato": "Los cambios bruscos de temperatura pueden romper el vidrio: no hay que echar comida o líquido calientes en un recipiente frío, ni fríos en uno caliente.",
+        "adaptacion": "La mezcla se deja templar fuera antes de pasarla al recipiente."
+      },
+      {
+        "fuente": "aesan-stec-2025",
+        "dato": "Carne picada: cocinarla completamente, a 70 °C o más en el centro durante al menos 2 minutos.",
+        "adaptacion": "La carne se cocina del todo en la cazuela antes de montar la lasaña."
+      }
+    ],
+    "verificacion": "orientativa",
+    "foto": "lasana-de-carne"
+  },
+  {
+    "id": "PA03",
+    "slug": "canelones-de-pollo-asado",
+    "titulo": "Canelones de pollo asado",
+    "descripcion": "La mejor salida para el pollo asado que sobró. Se rellenan en un momento y la freidora dora la bechamel por encima.",
+    "categoria": "pasta",
+    "etiquetas": [
+      "sin-rejilla",
+      "aprovechamiento"
+    ],
+    "raciones": {
+      "base": 2,
+      "min": 2,
+      "max": 4,
+      "maxPorZona": 2,
+      "reparto": "En un recipiente caben ocho canelones para dos. Para más raciones, reparte la mezcla entre los dos recipientes, también sin rejilla, y usa Match Cook con los mismos ajustes.",
+      "paso": 2
+    },
+    "preparacionMin": 35,
+    "reposoMin": 5,
+    "aparte": "Necesitas una olla para las placas, un cazo para la bechamel y una sartén para el relleno. Pon el agua lo primero.",
+    "ingredientes": [
+      {
+        "nombre": "Placas para canelones",
+        "cantidad": 8,
+        "unidad": "ud",
+        "escalable": true,
+        "nota": "secas; unos 60 g en total",
+        "formas": [
+          "Placa para canelones",
+          "Placas para canelones"
+        ]
+      },
+      {
+        "nombre": "Pollo asado sin piel ni huesos",
+        "cantidad": 250,
+        "unidad": "g",
+        "escalable": true,
+        "nota": "ya cocinado, muy picado",
+        "origen": [
+          "carne"
+        ]
+      },
+      {
+        "nombre": "Cebolla",
+        "cantidad": 80,
+        "unidad": "g",
+        "escalable": true,
+        "nota": "media, muy picada"
+      },
+      {
+        "nombre": "Tomate frito",
+        "cantidad": 45,
+        "unidad": "ml",
+        "escalable": true
+      },
+      {
+        "nombre": "Leche",
+        "cantidad": 450,
+        "unidad": "ml",
+        "escalable": true,
+        "origen": [
+          "lacteo"
+        ]
+      },
+      {
+        "nombre": "Mantequilla",
+        "cantidad": 35,
+        "unidad": "g",
+        "escalable": true,
+        "origen": [
+          "lacteo"
+        ]
+      },
+      {
+        "nombre": "Harina de trigo",
+        "cantidad": 35,
+        "unidad": "g",
+        "escalable": true
+      },
+      {
+        "nombre": "Queso rallado para gratinar",
+        "cantidad": 40,
+        "unidad": "g",
+        "escalable": true,
+        "origen": [
+          "lacteo"
+        ]
+      },
+      {
+        "nombre": "Aceite de oliva virgen extra",
+        "cantidad": 10,
+        "unidad": "ml",
+        "escalable": true
+      },
+      {
+        "nombre": "Nuez moscada",
+        "cantidad": null,
+        "unidad": null,
+        "escalable": false,
+        "nota": "una pizca"
+      },
+      {
+        "nombre": "Sal",
+        "cantidad": null,
+        "unidad": null,
+        "escalable": false,
+        "nota": "para el agua y al gusto"
+      }
+    ],
+    "preparacion": [
+      "Antes de nada, pon agua con sal a calentar en una olla ancha y prepara las placas como indique el paquete: unas se cuecen y otras solo se remojan. Extiéndelas sobre un paño limpio sin que se toquen.",
+      "Mientras, derrite la mantequilla en un cazo, remueve la harina 1 minuto y añade la leche poco a poco, batiendo, hasta que espese. Sazona con sal y nuez moscada.",
+      "Sofríe la cebolla en una sartén con el aceite 5 minutos. Añade el pollo, el tomate y 4 cucharadas de bechamel y remueve hasta que el relleno humee.",
+      "Reparte el relleno entre las placas y enróllalas. Deja templar la bechamel: el vidrio frío no debe recibir comida muy caliente.",
+      "Retira la rejilla y extiende un par de cucharadas de bechamel en el fondo del recipiente. Coloca los canelones en una capa, con la unión hacia abajo. Si no caben todos sin montarse, usa los dos recipientes.",
+      "Cúbrelos por completo con el resto de la bechamel, para que no se seque la pasta, y reparte el queso."
+    ],
+    "coccion": {
+      "rejilla": false,
+      "carga": {
+        "pesoPorZonaG": 900,
+        "grosorCm": 4,
+        "colocacion": "Canelones en una sola capa, con la unión hacia abajo y cubiertos del todo de bechamel."
+      },
+      "fases": [
+        {
+          "funcion": "roast",
+          "temperaturaC": 180,
+          "minutos": 20,
+          "revisarDesdeMin": 15,
+          "rangoMin": [
+            15,
+            20
+          ],
+          "avisos": []
+        }
+      ]
+    },
+    "final": [
+      "Saca el recipiente y apóyalo sobre un salvamanteles seco: el vidrio sale muy caliente.",
+      "Deja reposar 5 minutos: la bechamel se asienta y los canelones salen enteros."
+    ],
+    "criterio": {
+      "tipo": "sobras",
+      "senal": "La bechamel burbujea por los bordes, el queso está dorado y el relleno quema al abrir un canelón."
+    },
+    "referencias": [
+      {
+        "fuente": "bbcgf-mac-cheese",
+        "dato": "Pasta ya cocida con una bechamel con queso, en una fuente apta para horno: 180 °C, 15–20 min, hasta que esté dorada y burbujee.",
+        "adaptacion": "Mismos ajustes para pasta rellena ya hidratada y cubierta de bechamel. Se programa el extremo alto, porque el relleno va en el centro, y se revisa desde el minuto 15."
+      },
+      {
+        "fuente": "hysapientia-canelones",
+        "dato": "Para 2, con carne ya cocinada y bechamel, en una capa y cubiertos del todo: 180 °C, 20 min tapados y 10–15 min destapados, con los tubos rellenos sin hidratar; 5 min de reposo.",
+        "adaptacion": "Confirma la temperatura, la colocación y el reposo. El tiempo es menor aquí porque las placas ya van hidratadas."
+      },
+      {
+        "fuente": "ninja-qsg-af300",
+        "dato": "Receta de la guía: pimientos rellenos de arroz cubiertos de queso, sin rejilla, Roast 180 °C, 22–25 min.",
+        "adaptacion": "De aquí tomamos la función Roast y la colocación sin rejilla para gratinar en el propio recipiente."
+      },
+      {
+        "fuente": "ninja-guia-dd10x",
+        "dato": "Los cambios bruscos de temperatura pueden romper el vidrio: no hay que echar comida o líquido calientes en un recipiente frío, ni fríos en uno caliente.",
+        "adaptacion": "La mezcla se deja templar fuera antes de pasarla al recipiente."
+      },
+      {
+        "fuente": "aesan-2021-004",
+        "dato": "Comida ya cocinada y refrigerada: recalentar hasta 74 °C en el centro.",
+        "adaptacion": "Sin cambios."
+      }
+    ],
+    "verificacion": "orientativa",
+    "foto": "canelones-de-pollo-asado"
+  },
+  {
+    "id": "PA04",
+    "slug": "espirales-con-atun-y-aceitunas",
+    "titulo": "Espirales con atún y aceitunas",
+    "descripcion": "Cena de despensa: pasta, dos latas de atún, tomate y aceitunas. La pasta se cuece en la olla y la mozzarella se gratina en la freidora.",
+    "categoria": "pasta",
+    "etiquetas": [
+      "sin-rejilla",
+      "basico"
+    ],
+    "raciones": {
+      "base": 2,
+      "min": 2,
+      "max": 4,
+      "maxPorZona": 2,
+      "reparto": "En un recipiente caben las espirales para dos. Para más raciones, reparte la mezcla entre los dos recipientes, también sin rejilla, y usa Match Cook con los mismos ajustes."
+    },
+    "preparacionMin": 25,
+    "reposoMin": 3,
+    "aparte": "Necesitas una olla para cocer la pasta. Pon el agua a hervir lo primero.",
+    "ingredientes": [
+      {
+        "nombre": "Espirales",
+        "cantidad": 150,
+        "unidad": "g",
+        "escalable": true,
+        "nota": "peso en seco"
+      },
+      {
+        "nombre": "Atún en aceite de oliva",
+        "cantidad": 120,
+        "unidad": "g",
+        "escalable": true,
+        "nota": "peso escurrido, unas dos latas pequeñas",
+        "origen": [
+          "pescado"
+        ]
+      },
+      {
+        "nombre": "Tomate frito",
+        "cantidad": 300,
+        "unidad": "g",
+        "escalable": true
+      },
+      {
+        "nombre": "Aceitunas negras sin hueso",
+        "cantidad": 40,
+        "unidad": "g",
+        "escalable": true,
+        "nota": "en rodajas"
+      },
+      {
+        "nombre": "Mozzarella rallada",
+        "cantidad": 70,
+        "unidad": "g",
+        "escalable": true,
+        "origen": [
+          "lacteo"
+        ]
+      },
+      {
+        "nombre": "Orégano seco",
+        "cantidad": 2.5,
+        "unidad": "ml",
+        "escalable": true
+      },
+      {
+        "nombre": "Aceite de oliva virgen extra",
+        "cantidad": 5,
+        "unidad": "ml",
+        "escalable": true,
+        "nota": "para engrasar el recipiente"
+      },
+      {
+        "nombre": "Sal",
+        "cantidad": null,
+        "unidad": null,
+        "escalable": false,
+        "nota": "para el agua de la pasta"
+      }
+    ],
+    "preparacion": [
+      "Antes de nada, pon a hervir una olla grande con agua y sal, litro y medio para dos. Tarda unos 10 minutos.",
+      "Cuece las espirales un minuto menos de lo que indique el paquete y escúrrelas, guardando medio vasito del agua.",
+      "En la misma olla, fuera del fuego, mezcla la pasta con el tomate, el atún escurrido, las aceitunas, el orégano y la mitad de la mozzarella. Afloja con dos cucharadas del agua de cocción.",
+      "Déjalo templar 5 minutos: el vidrio frío no debe recibir comida muy caliente.",
+      "Retira la rejilla, engrasa el fondo del recipiente, vierte la pasta y nivélala. Reparte por encima el resto de la mozzarella."
+    ],
+    "coccion": {
+      "rejilla": false,
+      "carga": {
+        "pesoPorZonaG": 850,
+        "grosorCm": null,
+        "colocacion": "Pasta con su salsa, nivelada en el fondo del recipiente y cubierta de mozzarella."
+      },
+      "fases": [
+        {
+          "funcion": "roast",
+          "temperaturaC": 170,
+          "minutos": 15,
+          "revisarDesdeMin": 10,
+          "avisos": []
+        }
+      ]
+    },
+    "final": [
+      "Saca el recipiente y apóyalo sobre un salvamanteles seco: el vidrio sale muy caliente.",
+      "Deja reposar 3 minutos y sirve con un poco más de orégano."
+    ],
+    "criterio": {
+      "tipo": "pescado",
+      "senal": "La mozzarella está fundida y dorada, la salsa burbujea por los bordes y el centro humea."
+    },
+    "referencias": [
+      {
+        "fuente": "bbcgf-pasta-atun",
+        "dato": "Para 2: 150 g de pasta cocida aparte, una lata de atún de 145–165 g, tomate y 50 g de mozzarella en una fuente apta para horno con la salsa ya caliente: 170 °C, 5 min al aire y 5 min tapada.",
+        "adaptacion": "Mismos 170 °C y cantidades parecidas. Aquí el recipiente entra frío y la salsa templada, así que se programan 15 min y se revisa desde el minuto 10."
+      },
+      {
+        "fuente": "ninja-qsg-af300",
+        "dato": "Receta de la guía: pimientos rellenos de arroz cubiertos de queso, sin rejilla, Roast 180 °C, 22–25 min.",
+        "adaptacion": "De aquí tomamos la función Roast y la colocación sin rejilla para gratinar en el propio recipiente."
+      },
+      {
+        "fuente": "ninja-guia-dd10x",
+        "dato": "Los cambios bruscos de temperatura pueden romper el vidrio: no hay que echar comida o líquido calientes en un recipiente frío, ni fríos en uno caliente.",
+        "adaptacion": "La mezcla se deja templar fuera antes de pasarla al recipiente."
+      },
+      {
+        "fuente": "aesan-2021-004",
+        "dato": "Pescado: 68 °C en el centro durante al menos 15 segundos.",
+        "adaptacion": "Sin cambios."
+      }
+    ],
+    "verificacion": "orientativa",
+    "foto": "espirales-con-atun-y-aceitunas"
+  },
+  {
+    "id": "PA05",
+    "slug": "tortellini-de-jamon-con-salsa-de-queso",
+    "titulo": "Tortellini de jamón con salsa de queso",
+    "descripcion": "Pasta fresca rellena que se hace en crudo, dentro de su propia salsa de nata y queso. Sin olla y sin escurrir nada.",
+    "categoria": "pasta",
+    "etiquetas": [
+      "sin-rejilla",
+      "rapida"
+    ],
+    "raciones": {
+      "base": 2,
+      "min": 2,
+      "max": 4,
+      "maxPorZona": 2,
+      "reparto": "En un recipiente caben los tortellini para dos. Para más raciones, reparte la mezcla entre los dos recipientes, también sin rejilla, y usa Match Cook con los mismos ajustes."
+    },
+    "preparacionMin": 8,
+    "reposoMin": 3,
+    "aparte": "Nada: los tortellini frescos se cuecen en la salsa, dentro del recipiente.",
+    "ingredientes": [
+      {
+        "nombre": "Tortellini frescos de jamón y queso",
+        "cantidad": 300,
+        "unidad": "g",
+        "escalable": true,
+        "nota": "pasta fresca rellena, del refrigerado, sin cocer",
+        "origen": [
+          "carne",
+          "lacteo",
+          "huevo"
+        ]
+      },
+      {
+        "nombre": "Nata para cocinar",
+        "cantidad": 120,
+        "unidad": "ml",
+        "escalable": true,
+        "origen": [
+          "lacteo"
+        ]
+      },
+      {
+        "nombre": "Caldo de pollo",
+        "cantidad": 80,
+        "unidad": "ml",
+        "escalable": true,
+        "nota": "a temperatura ambiente",
+        "origen": [
+          "carne"
+        ]
+      },
+      {
+        "nombre": "Queso curado rallado",
+        "cantidad": 30,
+        "unidad": "g",
+        "escalable": true,
+        "nota": "para la salsa",
+        "origen": [
+          "lacteo"
+        ]
+      },
+      {
+        "nombre": "Mozzarella rallada",
+        "cantidad": 60,
+        "unidad": "g",
+        "escalable": true,
+        "nota": "para gratinar",
+        "origen": [
+          "lacteo"
+        ]
+      },
+      {
+        "nombre": "Ajo en polvo",
+        "cantidad": 2.5,
+        "unidad": "ml",
+        "escalable": true
+      },
+      {
+        "nombre": "Pimienta negra",
+        "cantidad": null,
+        "unidad": null,
+        "escalable": false,
+        "nota": "al gusto"
+      }
+    ],
+    "preparacion": [
+      "Retira la rejilla del recipiente: los tortellini se cuecen en su salsa.",
+      "Mezcla en el recipiente la nata, el caldo, el queso curado, el ajo en polvo y pimienta. No hace falta sal: ya la llevan el queso y el relleno.",
+      "Añade los tortellini, separándolos con los dedos, y remueve para que queden todos mojados. Nivélalos."
+    ],
+    "coccion": {
+      "rejilla": false,
+      "carga": {
+        "pesoPorZonaG": 600,
+        "grosorCm": null,
+        "colocacion": "Tortellini crudos repartidos en su salsa, en el fondo del recipiente."
+      },
+      "fases": [
+        {
+          "funcion": "roast",
+          "temperaturaC": 180,
+          "minutos": 24,
+          "revisarDesdeMin": 20,
+          "avisos": [
+            {
+              "minuto": 12,
+              "accion": "anadir",
+              "texto": "Remueve bien, hundiendo los tortellini en la salsa, y reparte la mozzarella por encima."
+            }
+          ]
+        }
+      ]
+    },
+    "final": [
+      "Prueba un tortellini: debe estar tierno por el borde, que es lo más grueso. Si no, añade tiempo con el botón +1 min.",
+      "Saca el recipiente y apóyalo sobre un salvamanteles seco: el vidrio sale muy caliente.",
+      "Deja reposar 3 minutos: la salsa espesa al templarse."
+    ],
+    "criterio": {
+      "tipo": "carne",
+      "senal": "La pasta está tierna en el pliegue, el relleno quema y el queso está dorado y burbujea."
+    },
+    "referencias": [
+      {
+        "fuente": "bttr-tortellini",
+        "dato": "Para 4, en la cesta sin rejilla: 750 g de tortellini sin cocer con 120 ml de caldo, 200 g de nata y tomates cherry, 180 °C, 24 min; se remueve a mitad y el queso se añade cuando faltan 10–12 min.",
+        "adaptacion": "Para 300 g, sin los tomates ni la cebolla y con algo más de líquido en proporción, porque los tomates sueltan jugo. Misma temperatura y mismo tiempo, revisando desde el minuto 20."
+      },
+      {
+        "fuente": "ninja-qsg-af300",
+        "dato": "Receta de la guía: pimientos rellenos de arroz cubiertos de queso, sin rejilla, Roast 180 °C, 22–25 min.",
+        "adaptacion": "De aquí tomamos la función Roast y la colocación sin rejilla para gratinar en el propio recipiente."
+      },
+      {
+        "fuente": "aesan-2021-004",
+        "dato": "Criterio general para carne: 70 °C en el centro.",
+        "adaptacion": "Sin cambios."
+      }
+    ],
+    "verificacion": "orientativa",
+    "foto": "tortellini-de-jamon-con-salsa-de-queso"
+  },
+  {
+    "id": "PA06",
+    "slug": "espaguetis-con-gambas-al-ajillo",
+    "titulo": "Espaguetis con gambas al ajillo",
+    "descripcion": "Las gambas se hacen en cuatro minutos con su ajo y su guindilla, justo los que les faltan a los espaguetis en la olla. El aceite del ajillo es la salsa.",
+    "categoria": "pasta",
+    "etiquetas": [
+      "sin-rejilla",
+      "picante",
+      "rapida"
+    ],
+    "raciones": {
+      "base": 2,
+      "min": 1,
+      "max": 4,
+      "maxPorZona": 2,
+      "reparto": "En un recipiente caben 200 g de gambas en una capa. Para 3 o 4 raciones repártelas entre los dos recipientes y usa Match Cook con los mismos ajustes; la pasta se cuece toda junta."
+    },
+    "preparacionMin": 16,
+    "aparte": "Necesitas una olla para los espaguetis, que se cuecen a la vez. Pon el agua a hervir lo primero.",
+    "ingredientes": [
+      {
+        "nombre": "Espaguetis",
+        "cantidad": 160,
+        "unidad": "g",
+        "escalable": true,
+        "nota": "peso en seco"
+      },
+      {
+        "nombre": "Gambas crudas peladas",
+        "cantidad": 200,
+        "unidad": "g",
+        "escalable": true,
+        "nota": "si eran congeladas, ya descongeladas y bien secas",
+        "origen": [
+          "marisco"
+        ]
+      },
+      {
+        "nombre": "Aceite de oliva virgen extra",
+        "cantidad": 45,
+        "unidad": "ml",
+        "escalable": true
+      },
+      {
+        "nombre": "Ajo",
+        "cantidad": 3,
+        "unidad": "ud",
+        "escalable": true,
+        "nota": "en láminas finas",
+        "formas": [
+          "Diente de ajo",
+          "Dientes de ajo"
+        ]
+      },
+      {
+        "nombre": "Guindilla seca",
+        "cantidad": 1,
+        "unidad": "ud",
+        "escalable": true,
+        "nota": "desmenuzada, o una pizca de copos de chile",
+        "formas": [
+          "Guindilla seca",
+          "Guindillas secas"
+        ]
+      },
+      {
+        "nombre": "Perejil fresco picado",
+        "cantidad": 15,
+        "unidad": "ml",
+        "escalable": true,
+        "nota": "para servir"
+      },
+      {
+        "nombre": "Sal",
+        "cantidad": null,
+        "unidad": null,
+        "escalable": false,
+        "nota": "para el agua de la pasta y al gusto"
+      }
+    ],
+    "preparacion": [
+      "Antes de nada, pon a hervir una olla grande con agua y sal, litro y medio para dos. Tarda unos 10 minutos.",
+      "Mientras, seca muy bien las gambas y mézclalas en un cuenco con el aceite, el ajo, la guindilla y una pizca de sal.",
+      "Retira la rejilla y pasa las gambas al fondo del recipiente con todo su aceite, en una capa y con el ajo mojado para que no se queme.",
+      "Echa los espaguetis en el agua hirviendo. Pon en marcha la freidora cuando les falten unos 5 minutos para estar al dente."
+    ],
+    "coccion": {
+      "rejilla": false,
+      "carga": {
+        "pesoPorZonaG": 200,
+        "grosorCm": null,
+        "colocacion": "Gambas en una sola capa en el fondo del recipiente, con su aceite y el ajo."
+      },
+      "fases": [
+        {
+          "funcion": "air-fry",
+          "temperaturaC": 200,
+          "minutos": 4,
+          "revisarDesdeMin": 3,
+          "rangoMin": [
+            3,
+            4
+          ],
+          "avisos": [
+            {
+              "minuto": 2,
+              "accion": "remover",
+              "texto": "Remueve las gambas para darles la vuelta y mojar el ajo en el aceite."
+            }
+          ]
+        }
+      ]
+    },
+    "final": [
+      "Comprueba el punto. Si alguna gamba sigue translúcida, añade 1 minuto con el botón +1 min.",
+      "Escurre los espaguetis, guardando medio vasito del agua, y devuélvelos a la olla.",
+      "Vuelca encima las gambas con todo su aceite y dos cucharadas del agua. Remueve medio minuto, hasta que la salsa se agarre, y sirve con el perejil."
+    ],
+    "criterio": {
+      "tipo": "crustaceos",
+      "senal": "Las gambas están rosadas por fuera, opacas por dentro y curvadas en forma de C. El ajo, dorado sin oscurecerse."
+    },
+    "referencias": [
+      {
+        "fuente": "ninja-qsg-af300",
+        "dato": "Tabla Air Fry: 16 langostinos jumbo enteros y pelados (165 g) por zona, con 1 cucharada de aceite, 200 °C, 3–4 min.",
+        "adaptacion": "200 g de gambas peladas con ajo, guindilla y más aceite, sin rejilla para que no se pierda la salsa. Se programa el extremo alto y se revisa desde el minuto 3; si son pequeñas, estarán antes. La pasta se cuece aparte según su paquete."
+      },
+      {
+        "fuente": "aesan-2021-004",
+        "dato": "Pescado: 68 °C en el centro durante 15 segundos. El informe no fija un valor propio para crustáceos y este se aplica como referencia.",
+        "adaptacion": "Sin cambios."
+      }
+    ],
+    "verificacion": "orientativa",
+    "foto": "espaguetis-con-gambas-al-ajillo"
+  },
+  {
+    "id": "PA07",
+    "slug": "tagliatelle-con-salmon-y-limon",
+    "titulo": "Tagliatelle con salmón y limón",
+    "descripcion": "Salmón asado en la freidora, en lascas grandes, sobre cintas con una salsa ligera de nata y limón. La pasta se cuece mientras tanto.",
+    "categoria": "pasta",
+    "etiquetas": [
+      "rapida"
+    ],
+    "raciones": {
+      "base": 2,
+      "min": 1,
+      "max": 4,
+      "maxPorZona": 2,
+      "reparto": "En un recipiente caben dos lomos de salmón en una capa. Para 3 o 4 raciones repártelos entre los dos recipientes y usa Match Cook con los mismos ajustes; la pasta se cuece toda junta."
+    },
+    "preparacionMin": 12,
+    "aparte": "Necesitas una olla para los tagliatelle, que se cuecen a la vez. Pon el agua a hervir lo primero.",
+    "ingredientes": [
+      {
+        "nombre": "Tagliatelle",
+        "cantidad": 160,
+        "unidad": "g",
+        "escalable": true,
+        "nota": "peso en seco, al huevo o normales",
+        "origen": [
+          "huevo"
+        ]
+      },
+      {
+        "nombre": "Lomos de salmón",
+        "cantidad": 2,
+        "unidad": "ud",
+        "escalable": true,
+        "nota": "de unos 130 g y 2,5 cm de grosor",
+        "origen": [
+          "pescado"
+        ],
+        "formas": [
+          "Lomo de salmón",
+          "Lomos de salmón"
+        ]
+      },
+      {
+        "nombre": "Nata para cocinar",
+        "cantidad": 100,
+        "unidad": "ml",
+        "escalable": true,
+        "origen": [
+          "lacteo"
+        ]
+      },
+      {
+        "nombre": "Zumo de limón",
+        "cantidad": 15,
+        "unidad": "ml",
+        "escalable": true,
+        "nota": "una cucharada"
+      },
+      {
+        "nombre": "Ralladura de limón",
+        "cantidad": null,
+        "unidad": null,
+        "escalable": false,
+        "nota": "la de medio limón"
+      },
+      {
+        "nombre": "Aceite de oliva virgen extra",
+        "cantidad": 10,
+        "unidad": "ml",
+        "escalable": true,
+        "nota": "para el salmón"
+      },
+      {
+        "nombre": "Eneldo fresco",
+        "cantidad": 5,
+        "unidad": "ml",
+        "escalable": true,
+        "nota": "picado, o una pizca del seco"
+      },
+      {
+        "nombre": "Sal",
+        "cantidad": null,
+        "unidad": null,
+        "escalable": false,
+        "nota": "y pimienta, al gusto; y sal para el agua de la pasta"
+      }
+    ],
+    "preparacion": [
+      "Antes de nada, pon a hervir una olla grande con agua y sal, litro y medio para dos. Tarda unos 10 minutos.",
+      "Mientras, seca los lomos, úntalos con el aceite y salpimiéntalos. Ten a mano la nata, el limón y el eneldo.",
+      "Coloca la rejilla en el recipiente y pon los lomos encima con la piel hacia abajo, sin que se toquen.",
+      "Cuando hierva el agua, echa los tagliatelle y pon en marcha la freidora: las dos cosas terminan casi a la vez."
+    ],
+    "coccion": {
+      "rejilla": true,
+      "carga": {
+        "pesoPorZonaG": 260,
+        "grosorCm": 2.5,
+        "colocacion": "Dos lomos en una capa sobre la rejilla, con la piel hacia abajo y separados."
+      },
+      "fases": [
+        {
+          "funcion": "air-fry",
+          "temperaturaC": 200,
+          "minutos": 10,
+          "revisarDesdeMin": 8,
+          "rangoMin": [
+            8,
+            10
+          ],
+          "avisos": []
+        }
+      ]
+    },
+    "final": [
+      "Escurre los tagliatelle en cuanto estén al dente, guardando medio vasito del agua. Devuélvelos a la olla con la nata, la ralladura y dos cucharadas del agua y remueve 1 minuto a fuego suave.",
+      "Fuera del fuego, añade el zumo de limón y el eneldo. Con el fuego encendido, la nata se puede cortar.",
+      "Quita la piel al salmón, sepáralo en lascas grandes, retirando las espinas que encuentres, y ponlo sobre la pasta."
+    ],
+    "criterio": {
+      "tipo": "pescado",
+      "senal": "El salmón se separa en lascas al presionarlo y el centro ha perdido el tono translúcido."
+    },
+    "referencias": [
+      {
+        "fuente": "ninja-qsg-af300",
+        "dato": "Tabla Air Fry: 2 lomos de salmón (260 g) por zona, pincelados con aceite, 200 °C, 8–10 min.",
+        "adaptacion": "Mismos ajustes. La pasta y la salsa se hacen aparte, en la olla, según el paquete."
+      },
+      {
+        "fuente": "aesan-2021-004",
+        "dato": "Pescado: 68 °C en el centro durante 15 segundos.",
+        "adaptacion": "Sin cambios."
+      }
+    ],
+    "verificacion": "orientativa",
+    "foto": "tagliatelle-con-salmon-y-limon"
+  },
+  {
+    "id": "PA08",
+    "slug": "rigatoni-con-albondigas",
+    "titulo": "Rigatoni con albóndigas",
+    "descripcion": "Albóndigas doradas en la freidora, sin freír ni salpicar, que terminan en una salsa de tomate con la pasta. Todo queda listo a la vez.",
+    "categoria": "pasta",
+    "etiquetas": [],
+    "raciones": {
+      "base": 2,
+      "min": 1,
+      "max": 4,
+      "maxPorZona": 3,
+      "reparto": "En un recipiente caben hasta 3 raciones, 15 albóndigas, en una capa y sin tocarse. Para 4 raciones repártelas entre los dos recipientes y usa Match Cook con los mismos ajustes; la pasta se cuece toda junta."
+    },
+    "preparacionMin": 20,
+    "aparte": "Necesitas una olla para los rigatoni y una cazuela para la salsa, que se hacen a la vez. Pon el agua a hervir lo primero.",
+    "ingredientes": [
+      {
+        "nombre": "Rigatoni",
+        "cantidad": 160,
+        "unidad": "g",
+        "escalable": true,
+        "nota": "peso en seco"
+      },
+      {
+        "nombre": "Carne picada mixta de ternera y cerdo",
+        "cantidad": 250,
+        "unidad": "g",
+        "escalable": true,
+        "origen": [
+          "carne"
+        ]
+      },
+      {
+        "nombre": "Pan rallado",
+        "cantidad": 15,
+        "unidad": "g",
+        "escalable": true
+      },
+      {
+        "nombre": "Leche",
+        "cantidad": 25,
+        "unidad": "ml",
+        "escalable": true,
+        "origen": [
+          "lacteo"
+        ]
+      },
+      {
+        "nombre": "Ajo",
+        "cantidad": 2,
+        "unidad": "ud",
+        "escalable": true,
+        "nota": "uno rallado para la carne y otro en láminas para la salsa",
+        "formas": [
+          "Diente de ajo",
+          "Dientes de ajo"
+        ]
+      },
+      {
+        "nombre": "Tomate triturado",
+        "cantidad": 400,
+        "unidad": "g",
+        "escalable": true
+      },
+      {
+        "nombre": "Aceite de oliva virgen extra",
+        "cantidad": 15,
+        "unidad": "ml",
+        "escalable": true,
+        "nota": "para la salsa"
+      },
+      {
+        "nombre": "Aceite de oliva en espray",
+        "cantidad": null,
+        "unidad": null,
+        "escalable": false,
+        "nota": "2 o 3 pulverizaciones"
+      },
+      {
+        "nombre": "Queso curado rallado",
+        "cantidad": 20,
+        "unidad": "g",
+        "escalable": true,
+        "nota": "para servir",
+        "origen": [
+          "lacteo"
+        ]
+      },
+      {
+        "nombre": "Albahaca fresca",
+        "cantidad": null,
+        "unidad": null,
+        "escalable": false,
+        "nota": "unas hojas, opcional"
+      },
+      {
+        "nombre": "Sal",
+        "cantidad": null,
+        "unidad": null,
+        "escalable": false,
+        "nota": "y pimienta, al gusto; y sal para el agua de la pasta"
+      }
+    ],
+    "preparacion": [
+      "Antes de nada, pon a hervir una olla grande con agua y sal, litro y medio para dos. Mientras se calienta, mezcla el pan rallado con la leche.",
+      "Añade al pan la carne, el ajo rallado, sal y pimienta. Trabaja la mezcla lo justo y forma albóndigas de unos 3 cm, cinco por ración, con las manos húmedas.",
+      "Dora el ajo en láminas con el aceite en una cazuela, añade el tomate y una pizca de sal y deja cocer la salsa a fuego suave hasta que acabe la freidora.",
+      "Coloca la rejilla en el recipiente, reparte las albóndigas en una capa sin que se toquen y pulverízalas con aceite.",
+      "Echa los rigatoni en el agua hirviendo y pon en marcha la freidora: tardan más o menos lo mismo."
+    ],
+    "coccion": {
+      "rejilla": true,
+      "carga": {
+        "pesoPorZonaG": 290,
+        "grosorCm": 3,
+        "colocacion": "Diez albóndigas en una capa sobre la rejilla, con hueco entre ellas."
+      },
+      "fases": [
+        {
+          "funcion": "air-fry",
+          "temperaturaC": 190,
+          "minutos": 12,
+          "revisarDesdeMin": 10,
+          "avisos": [
+            {
+              "minuto": 6,
+              "accion": "remover",
+              "texto": "Mueve las albóndigas con unas pinzas para que se doren por todos lados."
+            }
+          ]
+        }
+      ]
+    },
+    "final": [
+      "Abre una albóndiga para comprobar que no queda rosada por dentro.",
+      "Pasa las albóndigas a la salsa y dales un hervor de 2 minutos.",
+      "Escurre los rigatoni, mézclalos con la salsa y sirve con el queso y la albahaca."
+    ],
+    "criterio": {
+      "tipo": "carne-picada",
+      "senal": "Están doradas por fuera y, al abrir una, el centro se ve hecho por igual, sin zonas rosadas."
+    },
+    "referencias": [
+      {
+        "fuente": "ninja-qsg-af300",
+        "dato": "Tabla Air Fry: 4 hamburguesas de 125 g y 2,5 cm de grosor por zona, 190 °C, 12 min.",
+        "adaptacion": "El mismo picado en bolas de 3 cm, con los mismos 190 °C y 12 min, moviéndolas a mitad. La pasta y la salsa se hacen aparte."
+      },
+      {
+        "fuente": "aesan-stec-2025",
+        "dato": "Carne picada: cocinarla completamente, a 70 °C o más en el centro durante al menos 2 minutos.",
+        "adaptacion": "Sin cambios."
+      }
+    ],
+    "verificacion": "orientativa",
+    "foto": "rigatoni-con-albondigas"
+  }
+]

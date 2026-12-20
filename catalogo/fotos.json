@@ -152,6 +152,14 @@
     "origen": "",
     "generada": true
   },
+  "canelones-de-pollo-asado": {
+    "archivo": "canelones-de-pollo-asado.webp",
+    "alt": "Canelones cubiertos de bechamel gratinada, con uno abierto que deja ver el relleno de pollo",
+    "autor": "Imagen generada con IA",
+    "licencia": "Generada para Al Punto",
+    "origen": "",
+    "generada": true
+  },
   "champinones-al-ajillo": {
     "archivo": "champinones-al-ajillo.webp",
     "alt": "Champiñones enteros salteados con perejil picado en una cazuela de barro sobre una mesa de madera",
@@ -268,12 +276,28 @@
     "origen": "",
     "generada": true
   },
+  "espaguetis-con-gambas-al-ajillo": {
+    "archivo": "espaguetis-con-gambas-al-ajillo.webp",
+    "alt": "Espaguetis con gambas, láminas de ajo dorado, guindilla y perejil",
+    "autor": "Imagen generada con IA",
+    "licencia": "Generada para Al Punto",
+    "origen": "",
+    "generada": true
+  },
   "esparragos-verdes": {
     "archivo": "esparragos-verdes.webp",
     "alt": "Espárragos verdes a la plancha, con las yemas tostadas, sobre un plato blanco con filo azul",
     "autor": "Lablascovegmenu from London",
     "licencia": "CC BY 2.0",
     "origen": "https://commons.wikimedia.org/wiki/File:Grilled_asparagus_(6722646999).jpg"
+  },
+  "espirales-con-atun-y-aceitunas": {
+    "archivo": "espirales-con-atun-y-aceitunas.webp",
+    "alt": "Espirales con tomate, atún y aceitunas negras bajo mozzarella gratinada",
+    "autor": "Imagen generada con IA",
+    "licencia": "Generada para Al Punto",
+    "origen": "",
+    "generada": true
   },
   "fajitas-de-pollo": {
     "archivo": "fajitas-de-pollo.webp",
@@ -398,6 +422,14 @@
     "origen": "",
     "generada": true
   },
+  "lasana-de-carne": {
+    "archivo": "lasana-de-carne.webp",
+    "alt": "Porción de lasaña con capas de pasta, boloñesa y bechamel y el queso dorado por encima",
+    "autor": "Imagen generada con IA",
+    "licencia": "Generada para Al Punto",
+    "origen": "",
+    "generada": true
+  },
   "lomo-empanado": {
     "archivo": "lomo-empanado.webp",
     "alt": "Filetes de lomo empanado dorados y crujientes, uno partido por la mitad, en un plato blanco con ensalada",
@@ -409,6 +441,14 @@
   "lubina-al-limon": {
     "archivo": "lubina-al-limon.webp",
     "alt": "Dos filetes de lubina con ralladura de limón, perejil y rodajas de limón en una fuente gris",
+    "autor": "Imagen generada con IA",
+    "licencia": "Generada para Al Punto",
+    "origen": "",
+    "generada": true
+  },
+  "macarrones-con-chorizo-y-tomate": {
+    "archivo": "macarrones-con-chorizo-y-tomate.webp",
+    "alt": "Macarrones con tomate y dados de chorizo, gratinados con queso dorado en una fuente blanca",
     "autor": "Imagen generada con IA",
     "licencia": "Generada para Al Punto",
     "origen": "",
@@ -636,6 +676,14 @@
     "licencia": "CC BY-SA 4.0",
     "origen": "https://commons.wikimedia.org/wiki/File:Chicken_Teriyaki_1_2016-10-21.jpg"
   },
+  "rigatoni-con-albondigas": {
+    "archivo": "rigatoni-con-albondigas.webp",
+    "alt": "Rigatoni con salsa de tomate, albóndigas, queso rallado y albahaca",
+    "autor": "Imagen generada con IA",
+    "licencia": "Generada para Al Punto",
+    "origen": "",
+    "generada": true
+  },
   "rollitos-de-primavera-congelados": {
     "archivo": "rollitos-de-primavera-congelados.webp",
     "alt": "Rollitos de primavera dorados en un plato oscuro, uno abierto con relleno de verduras, junto a un cuenco de salsa agridulce",
@@ -699,6 +747,14 @@
     "origen": "",
     "generada": true
   },
+  "tagliatelle-con-salmon-y-limon": {
+    "archivo": "tagliatelle-con-salmon-y-limon.webp",
+    "alt": "Tagliatelle con lascas de salmón, eneldo y ralladura de limón",
+    "autor": "Imagen generada con IA",
+    "licencia": "Generada para Al Punto",
+    "origen": "",
+    "generada": true
+  },
   "tarta-de-queso-y-yogur": {
     "archivo": "tarta-de-queso-y-yogur.webp",
     "alt": "Tarta de queso y yogur sin base, dorada por arriba y con una porción cortada, en un plato blanco con frambuesas y arándanos.",
@@ -725,6 +781,14 @@
   "torrijas-rapidas-de-brioche": {
     "archivo": "torrijas-rapidas-de-brioche.webp",
     "alt": "Dos torrijas gruesas de brioche doradas y espolvoreadas con canela, con fresas y piel de limón",
+    "autor": "Imagen generada con IA",
+    "licencia": "Generada para Al Punto",
+    "origen": "",
+    "generada": true
+  },
+  "tortellini-de-jamon-con-salsa-de-queso": {
+    "archivo": "tortellini-de-jamon-con-salsa-de-queso.webp",
+    "alt": "Tortellini de jamón en salsa de queso, gratinados y con pimienta negra",
     "autor": "Imagen generada con IA",
     "licencia": "Generada para Al Punto",
     "origen": "",

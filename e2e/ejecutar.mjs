@@ -802,6 +802,52 @@ async function recorrer(nombreMotor) {
     await contexto.close();
   });
 
+  await P('pasta: filtro, búsqueda, aviso de la olla, raciones, guardar y reloj', async () => {
+    const { contexto, pagina, fallos } = await abrir(navegador, { viewport: { width: 390, height: 800 } });
+    const tarjetas = pagina.locator('.tarjeta');
+    await ir(pagina, '#/recetas');
+    await pagina.getByRole('button', { name: 'Filtros' }).click();
+    await pagina.getByRole('dialog').getByRole('button', { name: 'Pasta', exact: true }).click();
+    await pagina.keyboard.press('Escape');
+    await pagina.waitForFunction(() => document.querySelectorAll('.tarjeta').length === 8);
+    for (const [texto, titulo] of [
+      ['lasaña', 'Lasaña de carne'],
+      ['espaguetis', 'Espaguetis con gambas al ajillo'],
+      ['rigatoni', 'Rigatoni con albóndigas'],
+      ['canelones', 'Canelones de pollo asado'],
+    ]) {
+      await ir(pagina, '#/');
+      await ir(pagina, '#/recetas');
+      await pagina.getByRole('searchbox').fill(texto);
+      await pagina.waitForFunction(() => document.querySelectorAll('.tarjeta').length === 1);
+      afirmar((await tarjetas.first().innerText()).includes(titulo), `«${texto}» no encuentra ${titulo}`);
+    }
+    await ir(pagina, '#/recetas/macarrones-con-chorizo-y-tomate');
+    const aparte = await pagina.locator('.aparte').boundingBox();
+    const empezar = await pagina.getByRole('button', { name: 'Empezar a cocinar' }).boundingBox();
+    afirmar(aparte.y < empezar.y, 'el aviso de la olla no sale antes de empezar');
+    const datos = await pagina.locator('.datos').innerText();
+    afirmar(/Freidora\s+18 min/.test(datos) && /Preparación\s+25 min/.test(datos), `tiempos: ${datos}`);
+    afirmar((await pagina.locator('.tarjeta-tiempo').innerText()).includes('46 min en total'), 'el total no suma la olla');
+    await pagina.getByRole('button', { name: 'Más raciones' }).click();
+    await pagina.getByRole('button', { name: 'Más raciones' }).click();
+    const lista = await pagina.locator('.ingredientes').innerText();
+    afirmar(/320 g de macarrones/.test(lista) && lista.includes('peso en seco'), `raciones: ${lista.slice(0, 80)}`);
+    afirmar((await pagina.locator('.reparto').innerText()).includes('Match Cook'), 'no explica el reparto en dos zonas');
+    await pagina.getByRole('button', { name: 'Guardar', exact: true }).click();
+    await ir(pagina, '#/guardadas');
+    await pagina.getByText('Macarrones con chorizo y tomate').first().waitFor();
+    // El reloj es el de la freidora, no el tiempo total.
+    await ir(pagina, '#/recetas/espaguetis-con-gambas-al-ajillo');
+    await pagina.getByRole('button', { name: 'Empezar a cocinar' }).click();
+    await pagina.getByText('pon a hervir una olla').first().waitFor();
+    await hastaElReloj(pagina);
+    await pagina.getByRole('button', { name: 'Iniciar' }).click();
+    afirmar(/^0?[34]:/.test(await tiempo(pagina, 1)), `el reloj marca ${await tiempo(pagina, 1)}`);
+    afirmar(fallos.length === 0, fallos.join('; '));
+    await contexto.close();
+  });
+
   await P('mi freidora: apartados, ocho fichas y enlace a recetas', async () => {
     const { contexto, pagina, fallos } = await abrir(navegador, { viewport: { width: 390, height: 800 } });
     await ir(pagina, '#/mi-freidora');

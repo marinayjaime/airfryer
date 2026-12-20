@@ -16,6 +16,7 @@ export type CategoriaId =
   | 'pollo-pavo'
   | 'carnes'
   | 'pescado-marisco'
+  | 'pasta'
   | 'verduras-guarniciones'
   | 'picoteo-congelados'
   | 'postres-desayunos';
@@ -189,6 +190,8 @@ export interface Receta {
   };
   preparacionMin: number;
   reposoMin?: number;
+  /** Qué se cocina fuera de la freidora y con qué cacharros. Se avisa antes de empezar; su tiempo ya cuenta en el total. */
+  aparte?: string;
   ingredientes: Ingrediente[];
   preparacion: string[];
   coccion: {
@@ -272,10 +275,11 @@ export const CATEGORIAS: { id: CategoriaId; nombre: string; corto: string; objet
   { id: 'pollo-pavo', nombre: 'Pollo y pavo', corto: 'Pollo y pavo', objetivo: 16 },
   { id: 'carnes', nombre: 'Otras carnes', corto: 'Carnes', objetivo: 14 },
   { id: 'pescado-marisco', nombre: 'Pescado y marisco', corto: 'Pescado', objetivo: 17 },
+  { id: 'pasta', nombre: 'Pasta', corto: 'Pasta', objetivo: 8 },
   { id: 'verduras-guarniciones', nombre: 'Verduras y guarniciones', corto: 'Verduras', objetivo: 21 },
   { id: 'picoteo-congelados', nombre: 'Picoteo y congelados', corto: 'Picoteo', objetivo: 15 },
   { id: 'postres-desayunos', nombre: 'Postres y desayunos', corto: 'Postres', objetivo: 17 },
 ];
 
-export const OBJETIVO_RECETAS = 100;
+export const OBJETIVO_RECETAS = 108;
 export const OBJETIVO_MENUS = 20;

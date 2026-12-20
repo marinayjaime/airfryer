@@ -262,10 +262,26 @@ describe('raciones', () => {
   it('todo plato principal y todo menú llevan carne, pescado o marisco', () => {
     const lleva = (r: (typeof recetas)[number]) =>
       r.ingredientes.some((i) => i.origen?.some((o) => ['carne', 'pescado', 'marisco', 'elaborado'].includes(o)));
-    const principales = recetas.filter((r) => ['pollo-pavo', 'carnes', 'pescado-marisco'].includes(r.categoria));
+    const principales = recetas.filter((r) => ['pollo-pavo', 'carnes', 'pescado-marisco', 'pasta'].includes(r.categoria));
     expect(principales.filter((r) => !lleva(r)).map((r) => r.slug)).toEqual([]);
     const sinPrincipal = menus.filter((m) => !m.zonas.some((z) => lleva(receta(z.receta))));
     expect(sinPrincipal.map((m) => m.slug)).toEqual([]);
+  });
+
+  it('pasta: ocho platos que avisan de lo que se hace fuera de la freidora', () => {
+    const pasta = recetas.filter((r) => r.categoria === 'pasta');
+    expect(pasta).toHaveLength(8);
+    for (const r of pasta) {
+      expect(r.aparte, r.slug).toBeTruthy();
+      expect(r.raciones.base, r.slug).toBe(2);
+      // Si la olla hace falta, el primer paso ya pone el agua a calentar.
+      const olla = !/^Nada/.test(r.aparte ?? '') && r.ingredientes.some((i) => /agua/.test(i.nota ?? ''));
+      if (olla) expect(r.preparacion[0], r.slug).toMatch(/agua/);
+      // Lo caliente se templa antes de pasar al vidrio.
+      if (!r.coccion.rejilla && olla && r.coccion.fases[0].funcion === 'roast') {
+        expect(r.preparacion.join(' '), r.slug).toMatch(/templa/);
+      }
+    }
   });
 
   it('las cenas rápidas no pasan de 30 minutos', () => {

@@ -125,6 +125,7 @@ const CRITERIOS_POR_CATEGORIA: Partial<Record<CategoriaId, CriterioId[]>> = {
   'pollo-pavo': ['aves'],
   carnes: ['carne-picada', 'pieza-entera', 'carne'],
   'pescado-marisco': ['pescado', 'crustaceos'],
+  pasta: ['carne-picada', 'carne', 'pescado', 'crustaceos', 'aves', 'sobras'],
 };
 
 function esTexto(v: unknown, min = 1): v is string {
@@ -219,6 +220,14 @@ function validarReceta(cat: Catalogo, r: Receta, errores: string[]) {
     for (const ing of r.ingredientes) validarIngrediente(ing, d, errores);
     const nombres = r.ingredientes.map((i) => i.nombre.toLowerCase());
     if (new Set(nombres).size !== nombres.length) errores.push(`${d}: ingredientes repetidos`);
+  }
+
+  if (r.aparte !== undefined && !esTexto(r.aparte, 20)) errores.push(`${d}: «aparte» vacío o demasiado corto`);
+  if (r.categoria === 'pasta') {
+    if (r.aparte === undefined) errores.push(`${d}: la pasta debe explicar en «aparte» qué se hace fuera de la freidora`);
+    if (!(r.ingredientes ?? []).some((i) => /\b(en seco|secas?|fresca)\b/.test(i.nota ?? ''))) {
+      errores.push(`${d}: falta indicar si la pasta se pesa en seco o fresca`);
+    }
   }
 
   if (!Array.isArray(r.preparacion) || r.preparacion.length < 1 || r.preparacion.some((p) => !esTexto(p, 10))) {

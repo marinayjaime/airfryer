@@ -85,7 +85,7 @@ export function Ficha({ slug }: { slug: string }) {
           <dd className="cifras">{minutosTexto(receta.preparacionMin)}</dd>
         </div>
         <div>
-          <dt>Cocción</dt>
+          <dt>{receta.aparte ? 'Freidora' : 'Cocción'}</dt>
           <dd className="cifras">{minutosTexto(minutosCoccion(receta))}</dd>
         </div>
         {receta.reposoMin ? (
@@ -103,6 +103,15 @@ export function Ficha({ slug }: { slug: string }) {
           <dd className="cifras">{fases.map((f) => `${f.temperaturaC} °C`).join(' + ')}</dd>
         </div>
       </dl>
+
+      {receta.aparte && (
+        <p className="aparte">
+          <Icono nombre="olla" tamano={24} />
+          <span>
+            <strong>Fuera de la freidora.</strong> {receta.aparte}
+          </span>
+        </p>
+      )}
 
       <div className="acciones">
         <BotonCocinar crearPlan={() => plan} />

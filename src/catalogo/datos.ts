@@ -8,6 +8,7 @@ import fotosJson from '../../catalogo/fotos.json';
 import polloPavo from '../../catalogo/recetas/pollo-pavo.json';
 import carnes from '../../catalogo/recetas/carnes.json';
 import pescadoMarisco from '../../catalogo/recetas/pescado-marisco.json';
+import pasta from '../../catalogo/recetas/pasta.json';
 import verduras from '../../catalogo/recetas/verduras-guarniciones.json';
 import picoteo from '../../catalogo/recetas/picoteo-congelados.json';
 import postres from '../../catalogo/recetas/postres-desayunos.json';
@@ -33,6 +34,7 @@ export const recetas = [
   ...polloPavo,
   ...carnes,
   ...pescadoMarisco,
+  ...pasta,
   ...verduras,
   ...picoteo,
   ...postres,
@@ -76,7 +78,7 @@ export function minutosTotalesMenu(m: Menu): number {
   return m.preparacionMin + minutosCoccionMenu(m);
 }
 
-const PRINCIPALES: CategoriaId[] = ['pollo-pavo', 'carnes', 'pescado-marisco'];
+const PRINCIPALES: CategoriaId[] = ['pollo-pavo', 'carnes', 'pescado-marisco', 'pasta'];
 
 /**
  * Platos principales caseros que se hacen en `limiteMin` o menos. Se alternan

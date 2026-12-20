@@ -706,5 +706,77 @@
     "ajustes": true,
     "consultada": "2026-12-19",
     "notas": "Receta del fabricante: un manojo de kale lavado y seco, sin el nervio central y en trozos de bocado, masajeado con 1 cucharada de aceite y media cucharadita de sal. Por tandas, en una capa sobre el fondo de la cesta y con la bandeja apoyada encima de las hojas: 5 min con la freidora precalentada a 350 °F (unos 175 °C)."
+  },
+  {
+    "id": "bbcgf-mac-cheese",
+    "titulo": "Air fryer mac & cheese",
+    "editor": "BBC Good Food Middle East",
+    "url": "https://www.bbcgoodfoodme.com/recipes/air-fryer-mac-cheese/",
+    "tipo": "receta",
+    "ambito": "equivalente",
+    "acceso": "leida",
+    "ajustes": true,
+    "consultada": "2026-12-20",
+    "notas": "250 g de macarrones cocidos, para 3 raciones, con una salsa de leche, mantequilla, harina y 65 g de cheddar, en una fuente apta para horno y cubiertos con 30 g de panko y queso: 180 °C, 15–20 min, hasta que la costra esté dorada y la salsa burbujee."
+  },
+  {
+    "id": "bbcgf-pasta-atun",
+    "titulo": "Air-fryer tuna pasta bake",
+    "editor": "BBC Good Food Middle East",
+    "url": "https://www.bbcgoodfoodme.com/recipes/air-fryer-tuna-pasta-bake/",
+    "tipo": "receta",
+    "ambito": "equivalente",
+    "acceso": "leida",
+    "ajustes": true,
+    "consultada": "2026-12-20",
+    "notas": "Para 2, con la freidora caliente: sofrito y tomate en la propia fuente a 190 °C, 3 + 5 min; después, 150 g de pasta cocida aparte, una lata de atún de 145–165 g y 50 g de mozzarella a 170 °C, 5 min al aire y 5 min tapado con papel de aluminio."
+  },
+  {
+    "id": "fooby-lasana",
+    "titulo": "Air fryer lasagne",
+    "editor": "Fooby (Coop Suiza)",
+    "url": "https://fooby.ch/en/recipes/amp.id-28080.html",
+    "tipo": "receta",
+    "ambito": "equivalente",
+    "acceso": "leida",
+    "ajustes": true,
+    "consultada": "2026-12-20",
+    "notas": "Para 2: 300 g de carne picada, 400 g de tomate, 6 placas sin cocer, 200 ml de nata y 80 g de parmesano, en un molde dentro de la cesta: unos 30 min a 180 °C y 5 min de reposo."
+  },
+  {
+    "id": "happyfoodie-lasana",
+    "titulo": "High Protein Air Fryer Lasagne (The Good Bite)",
+    "editor": "The Happy Foodie (Penguin Random House)",
+    "url": "https://thehappyfoodie.co.uk/recipes/air-fryer-lasagne/",
+    "tipo": "receta",
+    "ambito": "equivalente",
+    "acceso": "leida",
+    "ajustes": true,
+    "consultada": "2026-12-20",
+    "notas": "Para 4: 500 g de carne picada, 8–10 placas sin cocer y 300 g de bechamel, montada en la cesta sobre papel de horno: 170 °C, 15 min según los pasos (la cabecera suma 35 min de cocción), comprobando con un cuchillo; si se tuesta, se cubre con papel de aluminio. Reposo de 10 min."
+  },
+  {
+    "id": "hysapientia-canelones",
+    "titulo": "Cannelloni with Corned Beef and Sauerkraut",
+    "editor": "HYSapientia",
+    "url": "https://www.hysapientia.com/recipes/Air-Fryer-Cannelloni-with-Corned-Beef",
+    "tipo": "receta",
+    "ambito": "equivalente",
+    "acceso": "leida",
+    "ajustes": true,
+    "consultada": "2026-12-20",
+    "notas": "Receta del fabricante para su horno freidora de 24 L, para 2: 12 tubos sin hidratar, rellenos de carne ya cocinada y cubiertos del todo de bechamel, en una capa y con la freidora caliente: 180 °C, 20 min tapados con papel de aluminio y 10–15 min destapados. Reposo de 5 min."
+  },
+  {
+    "id": "bttr-tortellini",
+    "titulo": "Air Fryer Tortellini Gratin with Tomatoes",
+    "editor": "Bake to the roots",
+    "url": "https://baketotheroots.de/air-fryer-tortellini-gratin-with-tomatoes/",
+    "tipo": "receta",
+    "ambito": "equivalente",
+    "acceso": "leida",
+    "ajustes": true,
+    "consultada": "2026-12-20",
+    "notas": "Para 4, en la cesta sin rejilla: cebolla 8 min a 200 °C; después, 750 g de tortellini sin cocer con tomates cherry, 120 ml de caldo y 200 g de nata a 180 °C, unos 24 min, removiendo a mitad y con 150 g de mozzarella en los últimos 10–12 min."
   }
 ]
