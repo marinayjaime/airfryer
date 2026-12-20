@@ -47,7 +47,7 @@ npm run e2e
 2. Buscar «salmon» y encontrar «salmón» (cada resultado lo lleva en el título o entre los ingredientes), combinar filtros en la hoja inferior, cerrarla con Escape y recuperar el foco. Selector de ingredientes: selección, deselección, orden ascendente por tiempo y por nombre, enlace compartido, corazón que guarda sin navegar y vuelta de una ficha con la misma consulta y el mismo desplazamiento. Abrir una ficha, cambiar raciones, y que favoritos, raciones e ingredientes marcados sigan ahí tras recargar. Recuperación de un almacenamiento dañado.
 3. Uso solo con teclado y tema oscuro.
 4. Menú «Pollo al limón con patatas baby»: 35 min en total, 20 de cocción y el pollo con 18 min y 2 de espera. Reloj de dos zonas con 22 y 14 minutos: la segunda zona espera 8 y las dos terminan a la vez. También empate, pausa y reanudación, vuelta del segundo plano, avisos por zona, ajuste de minutos, sesión restaurada tras recargar y rechazo de Max Crisp en dos zonas o con Match Cook.
-5. Manifest e iconos, aviso de «lista sin conexión», recarga sin red, apertura de una ficha no visitada y actualización que espera a que termine la sesión de cocina.
+5. Manifest e iconos, que se guarda sin avisar al abrir, recarga sin red, apertura de una ficha no visitada y actualización que espera a que termine la sesión de cocina.
 
 Las capturas quedan en `e2e/capturas/` (no se versionan). Para un solo navegador: `npm run e2e -- chromium`.
 
@@ -56,7 +56,7 @@ Las capturas quedan en `e2e/capturas/` (no se versionan). Para un solo navegador
 ## Instalarla en el iPhone
 
 1. Abre la dirección de la app en **Safari** con conexión a internet. La primera visita necesita red para descargar la app y el catálogo.
-2. Espera al aviso «Al Punto ya está lista para usarse sin conexión».
+2. Espera unos segundos a que termine de cargar. En **Mi freidora**, al final, pone «funciona sin conexión» cuando ya está guardada.
 3. **Safari → Compartir → Añadir a pantalla de inicio.**
 
 A partir de ahí se abre a pantalla completa y funciona sin conexión. Las fotos se guardan según se van viendo; el catálogo, los pasos, los favoritos y el reloj no necesitan red. Cuando hay una versión nueva, la app lo avisa y deja aplicarla al terminar de cocinar, nunca a mitad de una cocción.

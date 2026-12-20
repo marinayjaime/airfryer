@@ -1,17 +1,17 @@
-// Registro del service worker, aviso de «lista sin conexión» y actualizaciones.
+// Registro del service worker y aviso de versión nueva. Que la app ya funciona
+// sin conexión se anota sin avisar: se consulta en «Mi freidora».
 // Una actualización nunca se aplica con una cocción en marcha.
 
-import { useEffect, useState } from 'react';
+import { useEffect } from 'react';
 import { useRegisterSW } from 'virtual:pwa-register/react';
 import { cocinando } from '../cocina/sesion.ts';
 import { SESION, SIN_CONEXION, escribir, useAlmacen } from '../util/almacen.ts';
 
 export function EstadoPWA() {
   const [sesion] = useAlmacen(SESION);
-  const [verListo, setVerListo] = useState(false);
   const {
     needRefresh: [hayActualizacion, setHayActualizacion],
-    offlineReady: [lista, setLista],
+    offlineReady: [lista],
     updateServiceWorker,
   } = useRegisterSW({
     onRegisteredSW(_url, registro) {
@@ -24,15 +24,8 @@ export function EstadoPWA() {
   });
 
   useEffect(() => {
-    if (!lista) return;
-    escribir(SIN_CONEXION, true);
-    setVerListo(true);
-    const temporizador = window.setTimeout(() => {
-      setVerListo(false);
-      setLista(false);
-    }, 8000);
-    return () => window.clearTimeout(temporizador);
-  }, [lista, setLista]);
+    if (lista) escribir(SIN_CONEXION, true);
+  }, [lista]);
 
   const enCocina = cocinando(sesion);
 
@@ -65,15 +58,5 @@ export function EstadoPWA() {
     );
   }
 
-  if (verListo) {
-    return (
-      <div className="aviso-app" role="status">
-        <p>Lista para usarse sin conexión.</p>
-        <button type="button" className="boton boton-texto" onClick={() => setVerListo(false)}>
-          Entendido
-        </button>
-      </div>
-    );
-  }
   return null;
 }

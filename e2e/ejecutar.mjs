@@ -120,6 +120,14 @@ async function hastaElReloj(pagina) {
   throw new Error('No se llegó al paso de cocción');
 }
 
+/** Espera a que la app quede guardada en el dispositivo; no se anuncia en pantalla. */
+async function listaSinConexion(pagina) {
+  await pagina.waitForFunction(() => localStorage.getItem('alpunto.v1.lista-sin-conexion') === 'true', null, {
+    timeout: 20_000,
+  });
+  afirmar((await pagina.locator('.aviso-app').count()) === 0, 'sale un aviso al abrir la app');
+}
+
 const zona = (pagina, n) => pagina.locator('.zona-reloj').nth(n - 1);
 const estado = (pagina, n) => zona(pagina, n).locator('.estado').innerText();
 const tiempo = (pagina, n) => zona(pagina, n).locator('.tiempo').innerText();
@@ -762,10 +770,10 @@ async function recorrer(nombreMotor) {
     await contexto.close();
   });
 
-  await P('sin conexión: aviso de disponibilidad, recarga, ficha no visitada, favoritos y reloj', async () => {
+  await P('sin conexión: sin aviso al abrir, recarga, ficha no visitada, favoritos y reloj', async () => {
     const { contexto, pagina } = await abrir(navegador, { serviceWorkers: 'allow' });
     await ir(pagina, '#/');
-    await pagina.getByText('Lista para usarse sin conexión.').waitFor({ timeout: 20_000 });
+    await listaSinConexion(pagina);
     await pagina.evaluate(() => navigator.serviceWorker.ready);
     await contexto.setOffline(true);
     await pagina.reload();
@@ -796,7 +804,7 @@ async function recorrer(nombreMotor) {
     await ir(pagina, '#/mi-freidora');
     await pagina.locator('[data-sello]', { hasText: 'prueba-A' }).waitFor();
     await pagina.evaluate(() => navigator.serviceWorker.ready);
-    await pagina.getByText('Lista para usarse sin conexión.').waitFor({ timeout: 20_000 });
+    await listaSinConexion(pagina);
     // Segunda visita: la página ya está controlada por el service worker.
     await pagina.reload();
     await pagina.waitForFunction(() => navigator.serviceWorker.controller !== null);

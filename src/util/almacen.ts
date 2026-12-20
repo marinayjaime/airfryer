@@ -155,7 +155,7 @@ export const PREFERENCIAS: Definicion<Preferencias> = {
   sanear: sanearPreferencias,
 };
 
-/** Si el service worker ya avisó de que la app está lista sin conexión. */
+/** Si la app ya está guardada y funciona sin conexión. */
 export const SIN_CONEXION: Definicion<boolean> = {
   clave: 'lista-sin-conexion',
   porDefecto: false,
